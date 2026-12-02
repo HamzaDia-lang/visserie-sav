@@ -1,0 +1,29 @@
+# Consulte la base Supabase tous les deux jours pour qu'elle ne soit jamais mise en pause (offre gratuite : pause après 7 jours sans activité).
+# Une fois par mois, enregistre aussi un petit fichier : GitHub désactive les tâches planifiées d'un dépôt resté 60 jours sans modification.
+name: Garder la base active
+on:
+  schedule:
+    - cron: "17 5 */2 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consulter la base
+        run: |
+          curl -sS --fail -X POST "https://eoarxregfmsuhaibckbw.supabase.co/rest/v1/rpc/vis_etat" \
+            -H "apikey: sb_publishable_kJF1Hx3YLT8jXZQ70AjAnQ_TuDQ5KfI" \
+            -H "Content-Type: application/json" \
+            -d '{"p_code":null,"p_args":{}}'
+      - uses: actions/checkout@v4
+      - name: Trace mensuelle
+        run: |
+          if [ "$(date -u +%d)" -le 2 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            date -u > derniere-activite.txt
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add derniere-activite.txt
+            git commit -m "Base active" && git push || echo "rien à enregistrer"
+          fi
