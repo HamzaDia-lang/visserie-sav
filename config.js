@@ -6,7 +6,7 @@
 // =====================================================================
 window.VISSERIE_CONFIG = {
   // Adresse du projet, par exemple : "https://abcdefghijklmnop.supabase.co"
-  url: "",
+  url: "https://eoarxregfmsuhaibckbw.supabase.co",
   // Clé publique (« Publishable key »), commence par sb_publishable_
-  cle: ""
+  cle: "sb_publishable_kJF1Hx3YLT8jXZQ70AjAnQ_TuDQ5KfI"
 };
