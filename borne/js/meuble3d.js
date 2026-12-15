@@ -2,10 +2,10 @@
    MEUBLE EN 3D : démontage animé, pièces cliquables, synchronisé avec la borne.
    Chargé en module. Expose window.M3D. La borne garde le même canevas entre deux rendus.
    ===================================================================== */
-import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import * as THREE from '../lib/three/build/three.module.js';
+import { OrbitControls } from '../lib/three/examples/jsm/controls/OrbitControls.js';
+import { RoundedBoxGeometry } from '../lib/three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import { RoomEnvironment } from '../lib/three/examples/jsm/environments/RoomEnvironment.js';
 
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
@@ -451,7 +451,7 @@ function creer(F, rappels) {
     '<div class="m3d-cmd"><label class="m3d-pill m3d-curseur"><span>' + esc3(F.txt.monte) + '</span><input type="range" min="0" max="100" value="0" aria-label="' + esc3(F.txt.demontage) + '"><span>' + esc3(F.txt.demonte) + '</span></label><button class="m3d-pill m3d-bleu"></button></div>' +
     '<div class="m3d-note">' + esc3(F.txt.note) + '</div>';
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));   /* 1,5 suffit à l'œil et soulage les tablettes à écran très fin */ renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
   el.prepend(renderer.domElement);
   const scene = new THREE.Scene(); scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture;
@@ -511,6 +511,8 @@ function creer(F, rappels) {
   menu.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; fermerMenu(); rappels.choisir(b.dataset.id); });
   const cv = renderer.domElement, p0 = {};
   cv.addEventListener('pointerdown', e => { p0.x = e.clientX; p0.y = e.clientY; fermerMenu(); });
+  /* dernier geste du client : pendant un geste (et 1,5 s après) la vue est dessinée à chaque image, sinon une image sur deux */
+  let geste = performance.now(), saut = false; ['pointerdown', 'pointermove', 'wheel', 'touchstart', 'touchmove'].forEach(n => cv.addEventListener(n, () => { geste = performance.now(); }, { passive: true }));
   cv.addEventListener('pointerup', e => { if (Math.hypot(e.clientX - p0.x, e.clientY - p0.y) > 6) { st.touche = true; st.vol = null; return; }
     const c = toucher(e); if (!c.un) return; if (st.cible < 1 || st.eclat < .95) { demonter(); return; }
     if (c.vis && c.pan) return ouvrirMenu([c.vis.userData.p.id, c.pan.userData.p.id], c.mx, c.my);
@@ -559,7 +561,9 @@ function creer(F, rappels) {
   function boucle() {
     if (!vivant) return;
     requestAnimationFrame(boucle);
-    if (!el.isConnected) return;                       // la borne affiche autre chose : on ne calcule rien
+    if (!el.isConnected || st.pause || document.hidden) return;   // la borne affiche autre chose : on ne calcule rien, on ne dessine rien
+    /* rien ne bouge sous le doigt : 30 images par seconde suffisent (pulsation des vis, rotation lente) */
+    if (!st.vol && !st.glisse && st.eclat === st.cible && performance.now() - geste > 1500) { saut = !saut; if (saut) return; }
     const W = el.clientWidth, H = el.clientHeight; if (W + 'x' + H !== taille && W && H) { taille = W + 'x' + H; renderer.setSize(W, H); camera.aspect = W / H; camera.updateProjectionMatrix(); }
     const dt = Math.min(horloge.getDelta(), .05), t = horloge.elapsedTime;
     if (!st.glisse) st.eclat += Math.sign(st.cible - st.eclat) * Math.min(Math.abs(st.cible - st.eclat), dt / 2.8);
@@ -602,6 +606,13 @@ function creer(F, rappels) {
   return {
     el,
     get vivant() { return vivant; },
+    /* la borne montre un autre écran : la vue ne dessine plus rien tant qu'elle n'est pas rappelée */
+    pause(v) { st.pause = !!v; if (!v) geste = performance.now(); },
+    /* les images des pièces, une à la fois, pour ne jamais bloquer les appuis du client ; fin(images) ou fin(null) si la vue a disparu */
+    vignettesLent(fin) { const out = {}, file = pieces.filter(p => p.id); let i = 0;
+      const pas = () => { if (!vivant) return fin(null); while (i < file.length && out[file[i].id]) i++;
+        if (i >= file.length) return fin(out); const u = imageDe(file[i].obj); if (u) out[file[i].id] = u; else out[file[i].id] = ''; i++; setTimeout(pas, 60); };
+      setTimeout(pas, 60); },
     /* libère la carte graphique de cette vue (la borne en garde peu à la fois) */
     detruire() { vivant = false; try { renderer.dispose(); renderer.forceContextLoss(); } catch (e) { /* déjà libérée */ } el.remove(); },
     /* une image par pièce du meuble (id -> image), aux couleurs choisies */

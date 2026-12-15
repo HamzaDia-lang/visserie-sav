@@ -287,6 +287,9 @@ button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .mitem.gris .th::after{display:none}
 .mitem.gris{color:var(--muted)}
 .vg{display:block;background-repeat:no-repeat;border-radius:10px}
+.tile .tv img.vg{max-width:none;max-height:none;width:100%;height:100%;object-fit:cover}
+/* longues listes : la tablette ne dessine que les lignes à l'écran, et n'anime que les premières */
+.tiles .tile{content-visibility:auto;contain-intrinsic-size:auto 96px}.tiles .tile:nth-child(n+13){animation:none}
 .cphoto{position:relative;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;min-height:340px}
 .cimg{width:min(84%,560px);aspect-ratio:1;background-repeat:no-repeat}
 .cvide{color:var(--muted);font-size:14px}
@@ -659,7 +662,6 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="js/fiches.js"></script>
 <script src="js/langue.js"></script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script>/* images des vis hors comptoir (1,9 Mo) : chargées après l'affichage, pour ne pas ralentir le démarrage */
 window.addEventListener("load",()=>setTimeout(()=>{const s=document.createElement("script");s.src="js/images_vis.js";document.head.appendChild(s);},1500));</script>
 <script type="module" src="js/meuble3d.js"></script>
@@ -706,7 +708,7 @@ function put(f,ref,alt,then){const l=f.querySelector(".lift");l.classList.add("s
 
 /* navigation */
 function go(id){
-  if(id===cur)return;setTimeout(cadrerCrops,30);
+  if(id===cur)return;if(S.m3d&&S.m3d.pause)S.m3d.pause(id!=="v-meuble");setTimeout(cadrerCrops,30);
   const fwd=ORDER.indexOf(id)>ORDER.indexOf(cur);
   document.querySelectorAll(".view").forEach(v=>{
     if(v.id===id){v.classList.remove("left");v.style.setProperty("--dx",fwd?"32px":"-32px");void v.offsetWidth;v.classList.add("on");}
@@ -862,13 +864,15 @@ const enStock=id=>!!PARTS[id];
 /* Images d'un meuble rangées dans un seul fichier (meubles/<modèle>.json : pages de notice + photos en base64), lu une fois.
    L'hébergement limite le nombre de fichiers : un fichier par modèle au lieu d'un par image. */
 const PACKU={},PACKP={},TRANSP="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
-function chargerPack(F){if(!F||!F.pack)return Promise.resolve();if(!PACKP[F.pack])PACKP[F.pack]=fetch(F.pack).then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{const U={};Object.keys(d).forEach(k=>{U[k]="data:image/webp;base64,"+d[k];});PACKU[F.pack]=U;}).catch(()=>{delete PACKP[F.pack];});return PACKP[F.pack];}
+function chargerPack(F){return Promise.resolve();}
+/* site : chaque image est un fichier (meubles/<nom>/<clé>.webp), chargé seulement quand il s'affiche */
+(window.FICHES||[]).forEach(F=>{if(F.pack&&!PACKU[F.pack]){const d=F.pack.replace(/\.json$/,"/");PACKU[F.pack]=new Proxy({},{get:(_,k)=>typeof k==="string"?d+k+".webp":undefined});}});
 /* chemin d'une image du meuble : morceau du paquet s'il est chargé, sinon le fichier lui-même (meubles sans paquet) */
 const IMGP=(F,path)=>{if(!path)return "";if(!F||!F.pack)return path;const k=path.slice(path.lastIndexOf("/")+1).replace(/\.webp$/,"");return (PACKU[F.pack]||{})[k]||"";};
 /* photo du meuble : photo du catalogue (planches déjà en ligne) tant que le paquet n'est pas chargé */
 function photoStyle(F){const m=CATI[F.refBrute]||((F.variantes||[]).map(v=>CATI[v.art]).find(x=>x&&x.pm));return m&&m.pm?bgPl("photos",m.pm,4,p=>"p_"+String(p).padStart(3,"0"))+";background-repeat:no-repeat":"";}
 function setPhoto(img,F,i,taille){const u=IMGP(F,F.photos[i||0]);if(u){img.src=u;img.removeAttribute("style");return;}const st=photoStyle(F);img.src=TRANSP;if(st)img.setAttribute("style",(taille||"")+st);else img.removeAttribute("style");}
-const photoTile=F=>{const u=IMGP(F,F.photos[0]);return u?'<img src="'+u+'" alt="">':'<img src="'+TRANSP+'" style="width:86%;height:86%;'+photoStyle(F)+'" alt="">';};
+const photoTile=F=>{const u=IMGP(F,F.photos[0]);return u?'<img src="'+u.replace(/\.webp$/,".mini.webp")+'" loading="lazy" decoding="async" alt="">':'<img src="'+TRANSP+'" style="width:86%;height:86%;'+photoStyle(F)+'" alt="">';};
 /* au comptoir pour la couleur choisie : si la référence change avec la couleur (visMap), c'est elle qui compte */
 const SUBST={"104321":"104322"};/* vis absente du comptoir → vis équivalente rangée au comptoir (KALLAX : 104322 noire pour la 104321 zinguée) */
 const subDe=r=>!enStock(r)&&SUBST[r]&&enStock(SUBST[r])?SUBST[r]:null;
@@ -899,7 +903,10 @@ const imgVis=r=>(window.VIS_IMG||{})[r]||"";
 document.addEventListener("error",e=>{const i=e.target;if(!i||i.tagName!=="IMG"||i.dataset.sec)return;const m=/images\/([^\/.]+)\.webp/.exec(i.getAttribute("src")||"");if(!m)return;i.dataset.sec=1;const u=imgVis(m[1]);if(u)i.src=u;else i.style.visibility="hidden";},true);
 const img3d=(F,id)=>{const g=F._vg&&F._vg[S.vars[F.ref]||0];return g&&g[id]||"";};
 const vignette=(F,id)=>{const p=F.pieces[id],g=img3d(F,id);if(p.genre==="pd")return g?'<img src="'+g+'" alt="">':svgPanneau(p,60);const rv=visRef(F,id),im=enStock(rv)?rv:subDe(rv);return im?'<img src="images/'+im+'.webp" alt=""'+(g?' onerror="this.onerror=null;this.src=\''+g+'\'"':'')+'>':(g||imgVis(rv)||imgVis(id))?'<img src="'+(g||imgVis(rv)||imgVis(id))+'" alt="">':'<span style="color:#9aa4b1;font-size:20px">⚙</span>';};
-function faireVignettes(F,v){if(!v.vignettes)return;const k=S.vars[F.ref]||0;F._vg=F._vg||{};if(F._vg[k])return;setTimeout(()=>{if(F._vg[k])return;F._vg[k]=v.vignettes();if(cur==="v-meuble"&&S.mb===F.ref)renderMb();},350);}
+/* images des pièces : faites une à une après l'ouverture, pour que la tablette reste réactive */
+function faireVignettes(F,v){if(!v.vignettes)return;const k=S.vars[F.ref]||0;F._vg=F._vg||{};F._vgc=F._vgc||{};if(F._vg[k]||F._vgc[k])return;F._vgc[k]=1;
+  const fin=o=>{delete F._vgc[k];if(!o)return;Object.keys(o).forEach(i=>{if(!o[i])delete o[i];});F._vg[k]=o;if(cur==="v-meuble"&&S.mb===F.ref)renderMb();};
+  setTimeout(()=>{if(F._vg[k])return void delete F._vgc[k];if(v.vignettesLent)v.vignettesLent(fin);else fin(v.vignettes());},700);}
 
 /* ----- recherche texte ----- */
 const TYPES=["Étagère","Bibliothèque","Armoire","Commode","Lit","Bureau","Table"];
@@ -909,7 +916,7 @@ let CAT=[];const CATI={},FARTS=new Set();FICHES.forEach(F=>{FARTS.add(F.refBrute
 fetch("data/catalogue.json").then(r=>r.json()).then(d=>{CAT=d;d.forEach(m=>{CATI[m.a]=m;});if(cur==="v-search")paintQ();}).catch(()=>{});
 /* image tirée d'une planche : [planche, colonne, ligne, lignes] */
 function bgPl(dos,pl,cols,nom){const [p,c,l,n]=pl;return 'background-image:url('+dos+'/'+nom(p)+'.webp);background-size:'+cols*100+'% auto;background-position:'+(cols>1?c/(cols-1)*100:0)+'% '+(n>1?l/(n-1)*100:0)+'%';}
-const vg=(m,px)=>m.s?'<span class="vg" style="width:'+px+'px;height:'+px+'px;'+bgPl("vign",m.s,10,p=>"planche_"+String(p).padStart(2,"0"))+'"></span>':'';
+const vg=(m,px)=>m.s?'<img class="vg" loading="lazy" decoding="async" width="'+px+'" height="'+px+'" src="vign/v_'+m.s[0]+'_'+m.s[1]+'_'+m.s[2]+'.webp" alt="">':'';
 const DICO=[["SIDE PANEL","Côté"],["TOP/BOT PANEL","Dessus / dessous"],["TOP PANEL","Dessus"],["BOTTOM PANEL","Dessous"],["BACK PANEL","Fond"],["SHELF","Tablette"],["PARTITION WALL","Séparation"],["PARTITION","Séparation"],["DRAWER FRONT","Façade de tiroir"],["DRAWER SIDE","Côté de tiroir"],["DRAWER BACK","Arrière de tiroir"],["DRAWER BOTTOM","Fond de tiroir"],["DOOR","Porte"],["PLINTH","Plinthe"],["LEG","Pied"],["RAIL","Rail"],["HEADBOARD","Tête de lit"],["FOOTBOARD","Pied de lit"],["BED SIDE","Côté de lit"],["SLATTED","Sommier à lattes"],["TABLE TOP","Plateau"],["FRAME","Cadre"],["HANDLE","Poignée"],["KNOB","Bouton"],["HINGE","Charnière"],["GLASS","Verre"],["MIRROR","Miroir"],["RAIL","Rail"]];
 function nomPd(nom){const u=(nom||"").toUpperCase();const d=DICO.find(([en])=>u.includes(en));return d?d[1]:(nom||"Pièce");}
 function svgPd(nom,ep){const m=(nom||"").match(/(\d{2,4})\s*[xX×]\s*(\d{2,4})(?:\s*[xX×]\s*(\d{1,3}))?/);if(!m)return "";const v=[+m[1],+m[2],+(m[3]||18)];return svgPanneau({dims:{a:v[0],b:v[1],c:v[2]}},ep||40);}
@@ -1005,7 +1012,7 @@ function brancher3d(F){const host=$("m3dHost");if(!window.M3D){window.addEventLi
       note:F.note3d||"Mesures réelles de chaque panneau (Spartacus). Vis placées d'après la notice. Teintes indicatives."}}),{choisir:id=>{if(id&&cur==="v-meuble")choisirMb(id);}});}
   catch(e){/* la tablette refuse une vue 3D de plus : la liste des pièces et la notice restent utilisables */console.warn("m3d",e&&e.message||e);S.m3d=null;S.recharge=true;host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';return;}
   if(v.el.parentNode!==host){host.innerHTML="";host.appendChild(v.el);}
-  S.m3d=v;if(v.teinte)v.teinte(VAR(F));sync3d();faireVignettes(F,v);}
+  if(S.m3d&&S.m3d!==v&&S.m3d.pause)S.m3d.pause(true);S.m3d=v;if(v.pause)v.pause(cur!=="v-meuble");if(v.teinte)v.teinte(VAR(F));sync3d();faireVignettes(F,v);}
 /* la carte graphique a lâché la vue 3D du meuble affiché : on la refait (3 essais par minute au plus) */
 let perdus=[];window.addEventListener("m3d-perdu",e=>{if(cur!=="v-meuble"||!S.mb||e.detail!==S.mb)return;const m=Date.now();perdus=perdus.filter(x=>m-x<60000);perdus.push(m);const F=FI(S.mb),host=$("m3dHost");
   if(perdus.length>3){host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';return;}host.innerHTML='<div class="wait">Chargement du meuble…</div>';setTimeout(()=>{if(cur==="v-meuble"&&S.mb===F.ref)brancher3d(F);},300);});

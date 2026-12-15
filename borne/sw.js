@@ -2,9 +2,9 @@
    Tout fichier déjà chargé est resservi depuis la tablette : la borne s'ouvre vite et tient avec un wifi faible.
    La page elle-même est toujours redemandée au site d'abord (4 s au plus), pour prendre les mises à jour.
    À chaque mise en ligne, VERSION change : la tablette repart avec une copie neuve et jette l'ancienne. */
-const VERSION = '20261215-132432', CACHE = 'borne-' + VERSION;
+const VERSION = '20261215-133456', CACHE = 'borne-' + VERSION;
 const DEBUT = ['./', 'js/liaison.js', 'js/fiches.js', 'js/langue.js', 'js/meuble3d.js', 'js/images_vis.js', 'data/catalogue.json', 'data/en.json',
-  'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js', 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js'];
+  'lib/three/build/three.module.js', 'lib/three/examples/jsm/controls/OrbitControls.js', 'lib/three/examples/jsm/geometries/RoundedBoxGeometry.js', 'lib/three/examples/jsm/environments/RoomEnvironment.js', 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js'];
 const AILLEURS = ['cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 self.addEventListener('install', e => { self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(DEBUT.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {}))))); });
