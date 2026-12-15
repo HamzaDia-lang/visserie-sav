@@ -729,7 +729,7 @@ function go(id){
 }
 function reset(){if(window.LANGUE)LANGUE.mettre("fr");tkMode(false);msg("ticket","Tapez le numéro imprimé sur votre ticket.");S.qte=1;S.vars={};S.cat=null;S.ticket="";S.ref="";S.q="";S.mb=null;S.pd=null;S.from=null;paintQ();paint("ticket");paint("ref");hideIdle();go("v-splash");
   /* accueil : les vues 3D sont rendues à la tablette ; si une vue a été refusée pendant ce parcours, la page se recharge au repos */
-  setTimeout(()=>{if(cur!=="v-meuble"&&window.M3D&&M3D.liberer){M3D.liberer();S.m3d=null;}if(cur!=="v-splash")return;if(S.recharge){S.recharge=false;if(window.LIAISON&&LIAISON.actif&&LIAISON.recharger)LIAISON.recharger();else location.reload();}},900);}
+  setTimeout(()=>{if(cur!=="v-meuble"&&window.M3D&&M3D.liberer){M3D.liberer();S.m3d=null;S.m3dRef=null;}if(cur!=="v-splash")return;if(S.recharge){S.recharge=false;if(window.LIAISON&&LIAISON.actif&&LIAISON.recharger)LIAISON.recharger();else location.reload();}},900);}
 function back(){const to={"v-ticket":"v-splash","v-choix":"v-ticket","v-ref":"v-choix","v-search":"v-choix","v-meuble":S.mbFrom||"v-search","v-cat":S.catFrom||"v-search","v-part":S.from||"v-ref","v-no":S.from==="v-meuble"?"v-meuble":S.from==="v-ref"?"v-ref":"v-splash"}[cur]||"v-splash";if(to==="v-meuble")openMeuble(S.mb,S.mbFrom);else go(to);}
 
 /* end screens: visible countdown, any touch restarts it */
@@ -871,7 +871,7 @@ function chargerPack(F){return Promise.resolve();}
 const IMGP=(F,path)=>{if(!path)return "";if(!F||!F.pack)return path;const k=path.slice(path.lastIndexOf("/")+1).replace(/\.webp$/,"");return (PACKU[F.pack]||{})[k]||"";};
 /* photo du meuble : photo du catalogue (planches déjà en ligne) tant que le paquet n'est pas chargé */
 function photoStyle(F){const m=CATI[F.refBrute]||((F.variantes||[]).map(v=>CATI[v.art]).find(x=>x&&x.pm));return m&&m.pm?bgPl("photos",m.pm,4,p=>"p_"+String(p).padStart(3,"0"))+";background-repeat:no-repeat":"";}
-function setPhoto(img,F,i,taille){const u=IMGP(F,F.photos[i||0]);if(u){img.src=u;img.removeAttribute("style");return;}const st=photoStyle(F);img.src=TRANSP;if(st)img.setAttribute("style",(taille||"")+st);else img.removeAttribute("style");}
+function setPhoto(img,F,i,taille){const u=IMGP(F,F.photos[i||0]);if(u){const neuf=img.getAttribute("src")!==u;img.removeAttribute("style");if(neuf){/* l'ancienne photo ne reste pas affichée pendant que la nouvelle arrive */img.style.visibility="hidden";const voir=()=>{if(img.getAttribute("src")===u)img.style.visibility="";};img.addEventListener("load",voir,{once:true});img.addEventListener("error",voir,{once:true});img.src=u;}return;}const st=photoStyle(F);img.src=TRANSP;if(st)img.setAttribute("style",(taille||"")+st);else img.removeAttribute("style");}
 const photoTile=F=>{const u=IMGP(F,F.photos[0]);return u?'<img src="'+u.replace(/\.webp$/,".mini.webp")+'" loading="lazy" decoding="async" alt="">':'<img src="'+TRANSP+'" style="width:86%;height:86%;'+photoStyle(F)+'" alt="">';};
 /* au comptoir pour la couleur choisie : si la référence change avec la couleur (visMap), c'est elle qui compte */
 const SUBST={"104321":"104322"};/* vis absente du comptoir → vis équivalente rangée au comptoir (KALLAX : 104322 noire pour la 104321 zinguée) */
@@ -1005,14 +1005,18 @@ function enteteVar(F){const v=VAR(F);$("mSous").textContent=F.type+", "+(v?v.cou
   box.innerHTML=F.variantes.map((x,i)=>'<button type="button" data-vi="'+i+'" class="'+(x===v?"on":"")+'" style="--sw:'+x.hex+'"><i></i>'+escH(x.couleur)+'</button>').join("");}
 document.addEventListener("click",e=>{const b=e.target.closest("#mVar [data-vi]");if(!b)return;const F=FI(S.mb);if(!F)return;
   S.vars[F.ref]=+b.dataset.vi;enteteVar(F);renderMb();if(S.m3d&&S.m3d.teinte)S.m3d.teinte(VAR(F));if(S.m3d)faireVignettes(F,S.m3d);touch();});
-function brancher3d(F){const host=$("m3dHost");if(!window.M3D){window.addEventListener("m3d-pret",()=>{if(cur==="v-meuble")brancher3d(F);},{once:true});return;}
+function brancher3d(F){const host=$("m3dHost");
+  /* un autre meuble était affiché : on le retire tout de suite, pour ne jamais montrer l'ancien meuble sous le nom du nouveau */
+  if(S.m3dRef&&S.m3dRef!==F.ref){if(S.m3d&&S.m3d.pause)S.m3d.pause(true);S.m3d=null;S.m3dRef=null;host.innerHTML='<div class="wait">Chargement du meuble…</div>';}
+  if(!host.firstChild)host.innerHTML='<div class="wait">Chargement du meuble…</div>';
+  if(!window.M3D){window.addEventListener("m3d-pret",()=>{if(cur==="v-meuble")brancher3d(F);},{once:true});return;}
   /* modèle générique : sa description (data/m3d/<notice>.json) se charge à la première ouverture du meuble */
   if(F.modele==="generique"&&!F.m3d){if(F._m3dCharge)return;F._m3dCharge=1;fetch(F.m3dSrc).then(r=>r.json()).then(d=>{F.m3d=d;if(cur==="v-meuble"&&S.mb===F.ref)brancher3d(F);}).catch(e=>{console.error("m3d",e&&e.stack||e);F._m3dCharge=0;host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';});return;}
   let v;try{v=M3D.vue(Object.assign({},F,{txt:{toucher:"Touchez le meuble pour le démonter",piece:"Touchez une vis ou une pièce pour voir sa référence",quoi:"Que cherchez-vous ?",monte:"Monté",demonte:"Démonté",demonter:"Démonter",remonter:"Remonter",demontage:"Démontage",
       note:F.note3d||"Mesures réelles de chaque panneau (Spartacus). Vis placées d'après la notice. Teintes indicatives."}}),{choisir:id=>{if(id&&cur==="v-meuble")choisirMb(id);}});}
   catch(e){/* la tablette refuse une vue 3D de plus : la liste des pièces et la notice restent utilisables */console.warn("m3d",e&&e.message||e);S.m3d=null;S.recharge=true;host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';return;}
   if(v.el.parentNode!==host){host.innerHTML="";host.appendChild(v.el);}
-  if(S.m3d&&S.m3d!==v&&S.m3d.pause)S.m3d.pause(true);S.m3d=v;if(v.pause)v.pause(cur!=="v-meuble");if(v.teinte)v.teinte(VAR(F));sync3d();faireVignettes(F,v);}
+  if(S.m3d&&S.m3d!==v&&S.m3d.pause)S.m3d.pause(true);S.m3d=v;S.m3dRef=F.ref;if(v.pause)v.pause(cur!=="v-meuble");if(v.teinte)v.teinte(VAR(F));sync3d();faireVignettes(F,v);}
 /* la carte graphique a lâché la vue 3D du meuble affiché : on la refait (3 essais par minute au plus) */
 let perdus=[];window.addEventListener("m3d-perdu",e=>{if(cur!=="v-meuble"||!S.mb||e.detail!==S.mb)return;const m=Date.now();perdus=perdus.filter(x=>m-x<60000);perdus.push(m);const F=FI(S.mb),host=$("m3dHost");
   if(perdus.length>3){host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';return;}host.innerHTML='<div class="wait">Chargement du meuble…</div>';setTimeout(()=>{if(cur==="v-meuble"&&S.mb===F.ref)brancher3d(F);},300);});
