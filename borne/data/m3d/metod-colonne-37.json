@@ -1,0 +1,3691 @@
+{
+ "notice": "AA-2238501-5",
+ "titre": "METOD colonne 37 cm de profondeur",
+ "sources": {
+  "cotes": "dessins PDoc 2197094-2 (ensemble, nomenclature), 2196105-3 (côté 366), 2196305-4 (dessous 364), 2187031-3 (étagère fixe 37), 2186202-6 (fonds)",
+  "montage": "notice AA-2238501-5, étapes 1 à 17 (p. 8 à 26)"
+ },
+ "params": {
+  "L": 60,
+  "H": 200,
+  "P": 36.6,
+  "noir": 0
+ },
+ "calc": {
+  "xi": "L/2-1.8",
+  "xs": "L/2-0.9",
+  "yb": 1.0,
+  "yt": "H-1.0",
+  "zr": -18.33,
+  "zg1": -14.2,
+  "zg2": 14.6,
+  "zd1": -11.0,
+  "zd2": 11.4,
+  "yp": "H-6.0",
+  "Lf": "L-1.4",
+  "Hf": "H-1.6",
+  "Ws": "L-3.6",
+  "ys": 94.9
+ },
+ "etapes": [
+  {
+   "titre": "Retirer l'étagère fixe",
+   "notice": "étape 16 (p. 20) / étape 17 (p. 26)"
+  },
+  {
+   "titre": "Retirer les 4 chevilles expansibles des côtés",
+   "notice": "étape 16 (p. 20) / étape 17 (p. 26)"
+  },
+  {
+   "titre": "Retirer les 2 capuchons des équerres",
+   "notice": "étape 15 (p. 19) / étape 16 (p. 25)"
+  },
+  {
+   "titre": "Retirer les 4 vis qui relient deux meubles",
+   "notice": "encadré i p. 17 et p. 24"
+  },
+  {
+   "titre": "Montage par vis : retirer les 2 plaques d'accrochage",
+   "notice": "étape 15 (p. 23)"
+  },
+  {
+   "titre": "Montage par vis : retirer les 2 plaques entretoises",
+   "notice": "étape 13 (p. 21)"
+  },
+  {
+   "titre": "Montage sur rail : retirer les 2 verrous de suspension",
+   "notice": "étape 14 (p. 18)"
+  },
+  {
+   "titre": "Retirer les 10 clous du fond",
+   "notice": "étape 12 (p. 14)"
+  },
+  {
+   "titre": "Retirer les 2 entretoises du fond et leurs clous",
+   "notice": "étape 11 (p. 14)"
+  },
+  {
+   "titre": "Retirer le clou du haut du fond",
+   "notice": "étape 10 (p. 13)"
+  },
+  {
+   "titre": "Retirer le clou du bas du fond",
+   "notice": "étape 9 (p. 13)"
+  },
+  {
+   "titre": "Retirer le clou du côté du fond",
+   "notice": "étape 8 (p. 12)"
+  },
+  {
+   "titre": "Desserrer les 4 excentriques et écarter le côté droit",
+   "notice": "étape 7 (p. 11)"
+  },
+  {
+   "titre": "Retirer les 4 tourillons du côté droit",
+   "notice": "étape 6 (p. 10)"
+  },
+  {
+   "titre": "Retirer le fond (il sort vers le haut)",
+   "notice": "étape 5 (p. 10)"
+  },
+  {
+   "titre": "Desserrer les 4 excentriques et écarter le côté gauche",
+   "notice": "étape 4 (p. 9)"
+  },
+  {
+   "titre": "Retirer les 4 tourillons du côté gauche",
+   "notice": "étape 3 (p. 9)"
+  },
+  {
+   "titre": "Dévisser les 2 équerres de suspension (6 vis)",
+   "notice": "étape 2 (p. 8)"
+  },
+  {
+   "titre": "Dévisser les 8 goujons des côtés",
+   "notice": "étape 1 (p. 8)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "coteG",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    1.8,
+    "H",
+    36.6
+   ],
+   "pos": [
+    "-1*xs",
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "grille": {
+      "depart": [
+       "0.9",
+       "H/2-5",
+       -9.3
+      ],
+      "pas": [
+       0,
+       -5,
+       0
+      ],
+      "n": "H/5-1"
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "grille": {
+      "depart": [
+       "0.9",
+       "H/2-5",
+       13.1
+      ],
+      "pas": [
+       0,
+       -5,
+       0
+      ],
+      "n": "H/5-1"
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "grille": {
+      "depart": [
+       "0.9",
+       "H/2-10",
+       16.3
+      ],
+      "pas": [
+       0,
+       -5,
+       0
+      ],
+      "n": "H/5-2"
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       "0.9",
+       "-(H/2-1.0)",
+       "zg1"
+      ],
+      [
+       "0.9",
+       "-(H/2-1.0)",
+       "zg2"
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.4,
+     "pts": [
+      [
+       "0.9",
+       "-(H/2-1.0)",
+       "zd1"
+      ],
+      [
+       "0.9",
+       "-(H/2-1.0)",
+       "zd2"
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       "0.9",
+       "(H/2-1.0)",
+       "zg1"
+      ],
+      [
+       "0.9",
+       "(H/2-1.0)",
+       "zg2"
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.4,
+     "pts": [
+      [
+       "0.9",
+       "(H/2-1.0)",
+       "zd1"
+      ],
+      [
+       "0.9",
+       "(H/2-1.0)",
+       "zd2"
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.2,
+     "pts": [
+      [
+       "0.9",
+       "yp-H/2-1.5+0.1",
+       -14.2
+      ],
+      [
+       "0.9",
+       "yp-H/2",
+       -15.8
+      ],
+      [
+       "0.9",
+       "yp-H/2+1.6",
+       -14.2
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "depl": [
+     -34,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "coteD",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    1.8,
+    "H",
+    36.6
+   ],
+   "pos": [
+    "1*xs",
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "grille": {
+      "depart": [
+       "-0.9",
+       "H/2-5",
+       -9.3
+      ],
+      "pas": [
+       0,
+       -5,
+       0
+      ],
+      "n": "H/5-1"
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "grille": {
+      "depart": [
+       "-0.9",
+       "H/2-5",
+       13.1
+      ],
+      "pas": [
+       0,
+       -5,
+       0
+      ],
+      "n": "H/5-1"
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "grille": {
+      "depart": [
+       "-0.9",
+       "H/2-10",
+       16.3
+      ],
+      "pas": [
+       0,
+       -5,
+       0
+      ],
+      "n": "H/5-2"
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       "-0.9",
+       "-(H/2-1.0)",
+       "zg1"
+      ],
+      [
+       "-0.9",
+       "-(H/2-1.0)",
+       "zg2"
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.4,
+     "pts": [
+      [
+       "-0.9",
+       "-(H/2-1.0)",
+       "zd1"
+      ],
+      [
+       "-0.9",
+       "-(H/2-1.0)",
+       "zd2"
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       "-0.9",
+       "(H/2-1.0)",
+       "zg1"
+      ],
+      [
+       "-0.9",
+       "(H/2-1.0)",
+       "zg2"
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.4,
+     "pts": [
+      [
+       "-0.9",
+       "(H/2-1.0)",
+       "zd1"
+      ],
+      [
+       "-0.9",
+       "(H/2-1.0)",
+       "zd2"
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.2,
+     "pts": [
+      [
+       "-0.9",
+       "yp-H/2-1.5+0.1",
+       -14.2
+      ],
+      [
+       "-0.9",
+       "yp-H/2",
+       -15.8
+      ],
+      [
+       "-0.9",
+       "yp-H/2+1.6",
+       -14.2
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "depl": [
+     34,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "bas",
+   "id": "pd-dessous",
+   "nom": "Panneau du bas",
+   "dims": [
+    "2*xi",
+    1.8,
+    36.4
+   ],
+   "pos": [
+    0,
+    "yb",
+    -0.1
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.75,
+     "pts": [
+      [
+       "-1*(xi-3.4)",
+       0.9,
+       "zg1+0.1"
+      ],
+      [
+       "-1*(xi-3.4)",
+       0.9,
+       "zg2+0.1"
+      ],
+      [
+       "1*(xi-3.4)",
+       0.9,
+       "zg1+0.1"
+      ],
+      [
+       "1*(xi-3.4)",
+       0.9,
+       "zg2+0.1"
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "haut",
+   "id": "pd-dessus",
+   "nom": "Panneau du haut",
+   "dims": [
+    "2*xi",
+    1.8,
+    36.4
+   ],
+   "pos": [
+    0,
+    "yt",
+    -0.1
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.75,
+     "pts": [
+      [
+       "-1*(xi-3.4)",
+       -0.9,
+       "zg1+0.1"
+      ],
+      [
+       "-1*(xi-3.4)",
+       -0.9,
+       "zg2+0.1"
+      ],
+      [
+       "1*(xi-3.4)",
+       -0.9,
+       "zg1+0.1"
+      ],
+      [
+       "1*(xi-3.4)",
+       -0.9,
+       "zg2+0.1"
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "fond",
+   "id": "pd-fond",
+   "nom": "Fond (2,5 mm)",
+   "forme": "profil",
+   "fil": "y",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.25,
+    "points": [
+     [
+      "-Lf/2",
+      "-Hf/2"
+     ],
+     [
+      "Lf/2",
+      "-Hf/2"
+     ],
+     [
+      "Lf/2",
+      "Hf/2-8.2"
+     ],
+     [
+      "Lf/2-5.5",
+      "Hf/2-8.2"
+     ],
+     [
+      "Lf/2-5.5",
+      "Hf/2"
+     ],
+     [
+      "-Lf/2+5.5",
+      "Hf/2"
+     ],
+     [
+      "-Lf/2+5.5",
+      "Hf/2-8.2"
+     ],
+     [
+      "-Lf/2",
+      "Hf/2-8.2"
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    "zr+0.125"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "coteG",
+    "coteD",
+    "bas",
+    "haut"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     -70
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "cle": "etagere",
+   "id": "pd-etagere",
+   "nom": "Étagère fixe",
+   "dims": [
+    "Ws",
+    1.8,
+    35.05
+   ],
+   "pos": [
+    0,
+    "ys",
+    0.575
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 1.0,
+     "pts": [
+      [
+       "-1*Ws/2",
+       0.05,
+       -9.875
+      ],
+      [
+       "-1*Ws/2",
+       0.05,
+       12.525
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 1.0,
+     "pts": [
+      [
+       "1*Ws/2",
+       0.05,
+       -9.875
+      ],
+      [
+       "1*Ws/2",
+       0.05,
+       12.525
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 40,
+    "depl": [
+     0,
+     0,
+     20
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*xi",
+    "yb",
+    "zg1"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*xi",
+    "yb",
+    "zg2"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "-1*(xi-0.45)",
+    "yb",
+    "zd1"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "-1*(xi-0.45)",
+    "yb",
+    "zd2"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "-1*(xi-3.4)",
+    "yb+0.9",
+    "zg1"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "-1*(xi-3.4)",
+    "yb+0.9",
+    "zg2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*xi",
+    "yt",
+    "zg1"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*xi",
+    "yt",
+    "zg2"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "-1*(xi-0.45)",
+    "yt",
+    "zd1"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "-1*(xi-0.45)",
+    "yt",
+    "zd2"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "-1*(xi-3.4)",
+    "yt-0.9",
+    "zg1"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     -7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "-1*(xi-3.4)",
+    "yt-0.9",
+    "zg2"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     -7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*xi",
+    "yb",
+    "zg1"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*xi",
+    "yb",
+    "zg2"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "1*(xi-0.45)",
+    "yb",
+    "zd1"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "etiquette": true
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "1*(xi-0.45)",
+    "yb",
+    "zd2"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "1*(xi-3.4)",
+    "yb+0.9",
+    "zg1"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "1*(xi-3.4)",
+    "yb+0.9",
+    "zg2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*xi",
+    "yt",
+    "zg1"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*xi",
+    "yt",
+    "zg2"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.2,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "1*(xi-0.45)",
+    "yt",
+    "zd1"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "1*(xi-0.45)",
+    "yt",
+    "zd2"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "1*(xi-3.4)",
+    "yt-0.9",
+    "zg1"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     -7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "1*(xi-3.4)",
+    "yt-0.9",
+    "zg2"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     -7,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xi",
+    "ys",
+    -9.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "coteG",
+    "etagere"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.14
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.205,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.41,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "note": "Cheville expansible ø5x11,4 / tête ø8x4,1 (PDoc 2197094-2, pos. 15) ; hauteur de l'étagère mesurée sur la vue de face du dessin 2197094-2 (±1 cm)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.5,
+    "depl": [
+     4,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xi",
+    "ys",
+    13.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "coteG",
+    "etagere"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.14
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.205,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.41,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "note": "Cheville expansible ø5x11,4 / tête ø8x4,1 (PDoc 2197094-2, pos. 15) ; hauteur de l'étagère mesurée sur la vue de face du dessin 2197094-2 (±1 cm)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.5,
+    "depl": [
+     4,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xi",
+    "ys",
+    -9.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "coteD",
+    "etagere"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.14
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.205,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.41,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "note": "Cheville expansible ø5x11,4 / tête ø8x4,1 (PDoc 2197094-2, pos. 15) ; hauteur de l'étagère mesurée sur la vue de face du dessin 2197094-2 (±1 cm)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.5,
+    "depl": [
+     -4,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xi",
+    "ys",
+    13.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "coteD",
+    "etagere"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.14
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.205,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.41,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "note": "Cheville expansible ø5x11,4 / tête ø8x4,1 (PDoc 2197094-2, pos. 15) ; hauteur de l'étagère mesurée sur la vue de face du dessin 2197094-2 (±1 cm)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.5,
+    "depl": [
+     -4,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "cle": "eqcoteG",
+   "id": "10049278",
+   "type": "assemblage",
+   "pos": [
+    "-1*xi",
+    "yp",
+    "zr"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.0625,
+      0,
+      2.25
+     ],
+     "dims": [
+      0.125,
+      5.0,
+      4.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.1,
+      0,
+      0.0625
+     ],
+     "dims": [
+      4.2,
+      5.0,
+      0.125
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.1,
+      0,
+      0.0625
+     ],
+     "d": 1.8,
+     "len": 0.14,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.9,
+      0,
+      0.15
+     ],
+     "dims": [
+      0.5,
+      5.0,
+      0.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.3,
+      0,
+      0.15
+     ],
+     "dims": [
+      0.5,
+      5.0,
+      0.3
+     ]
+    }
+   ],
+   "note": "42 x 50 x 45 mm : désignation Spartacus ; trous de vis : dessin 2196105-3 (44, 60, 76 mm du haut) ; forme : notice p. 7",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     7,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-0.125-0.65)",
+    "H-4.4",
+    -14.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-0.125-0.65)",
+    "H-6.0",
+    -15.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-0.125-0.65)",
+    "H-7.6",
+    -14.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "cle": "eqcoteD",
+   "id": "10049278",
+   "type": "assemblage",
+   "pos": [
+    "1*xi",
+    "yp",
+    "zr"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.0625,
+      0,
+      2.25
+     ],
+     "dims": [
+      0.125,
+      5.0,
+      4.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.1,
+      0,
+      0.0625
+     ],
+     "dims": [
+      4.2,
+      5.0,
+      0.125
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.1,
+      0,
+      0.0625
+     ],
+     "d": 1.8,
+     "len": 0.14,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.9,
+      0,
+      0.15
+     ],
+     "dims": [
+      0.5,
+      5.0,
+      0.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.3,
+      0,
+      0.15
+     ],
+     "dims": [
+      0.5,
+      5.0,
+      0.3
+     ]
+    }
+   ],
+   "note": "42 x 50 x 45 mm : désignation Spartacus ; trous de vis : dessin 2196105-3 (44, 60, 76 mm du haut) ; forme : notice p. 7",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -7,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-0.125-0.65)",
+    "H-4.4",
+    -14.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-0.125-0.65)",
+    "H-6.0",
+    -15.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-0.125-0.65)",
+    "H-7.6",
+    -14.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "124518",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "si": "!noir",
+   "pos": [
+    "-1*(xi-0.125)",
+    "yp",
+    "zr+0.125"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteG",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.1,
+      0,
+      4.0
+     ],
+     "dims": [
+      0.2,
+      5.0,
+      8.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.0,
+      0,
+      0.1
+     ],
+     "dims": [
+      6.0,
+      5.0,
+      0.2
+     ]
+    }
+   ],
+   "note": "Désignation Spartacus « cover cap 50x80x8x6 » : 50 mm de haut, 80 mm le long du côté, 60 mm vers l'intérieur (lecture supposée) ; forme : notice p. 19 et 25",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "depl": [
+     "(-1*(L/2+26))-(-1*(xi-0.125))-(0)",
+     "(H-10-0)-(yp)-(0)",
+     "(12)-(zr+0.125)-(6)"
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "124519",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "si": "noir",
+   "pos": [
+    "-1*(xi-0.125)",
+    "yp",
+    "zr+0.125"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteG",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.1,
+      0,
+      4.0
+     ],
+     "dims": [
+      0.2,
+      5.0,
+      8.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.0,
+      0,
+      0.1
+     ],
+     "dims": [
+      6.0,
+      5.0,
+      0.2
+     ]
+    }
+   ],
+   "note": "Désignation Spartacus « cover cap 50x80x8x6 » : 50 mm de haut, 80 mm le long du côté, 60 mm vers l'intérieur (lecture supposée) ; forme : notice p. 19 et 25",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "depl": [
+     "(1*(L/2+26))-(-1*(xi-0.125))-(0)",
+     "(H-10-0)-(yp)-(0)",
+     "(12)-(zr+0.125)-(6)"
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "124518",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "si": "!noir",
+   "pos": [
+    "1*(xi-0.125)",
+    "yp",
+    "zr+0.125"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteD",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.1,
+      0,
+      4.0
+     ],
+     "dims": [
+      0.2,
+      5.0,
+      8.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.0,
+      0,
+      0.1
+     ],
+     "dims": [
+      6.0,
+      5.0,
+      0.2
+     ]
+    }
+   ],
+   "note": "Désignation Spartacus « cover cap 50x80x8x6 » : 50 mm de haut, 80 mm le long du côté, 60 mm vers l'intérieur (lecture supposée) ; forme : notice p. 19 et 25",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "depl": [
+     "(-1*(L/2+26))-(1*(xi-0.125))-(0)",
+     "(H-10-14)-(yp)-(0)",
+     "(12)-(zr+0.125)-(6)"
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "124519",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "si": "noir",
+   "pos": [
+    "1*(xi-0.125)",
+    "yp",
+    "zr+0.125"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteD",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.1,
+      0,
+      4.0
+     ],
+     "dims": [
+      0.2,
+      5.0,
+      8.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.0,
+      0,
+      0.1
+     ],
+     "dims": [
+      6.0,
+      5.0,
+      0.2
+     ]
+    }
+   ],
+   "note": "Désignation Spartacus « cover cap 50x80x8x6 » : 50 mm de haut, 80 mm le long du côté, 60 mm vers l'intérieur (lecture supposée) ; forme : notice p. 19 et 25",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "depl": [
+     "(1*(L/2+26))-(1*(xi-0.125))-(0)",
+     "(H-10-14)-(yp)-(0)",
+     "(12)-(zr+0.125)-(6)"
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "10035574",
+   "type": "vis",
+   "len": 3.0,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    "xi+1.5",
+    "H-15",
+    13.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "suit": "coteD",
+   "note": "Position estimée : encadré i p. 17/24, 4 vis (2 en haut, 2 en bas) dans les colonnes de trous avant (314 et 346 mm de l'arrière)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.4,
+    "depl": [
+     "(-1*(L/2+26))-(xi+1.5)-(-3.4)",
+     "(H-10-28)-(H-15)-(0.0)",
+     "(12)-(13.1)-(0.0)"
+    ],
+    "echelle": 2.6
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10035574",
+   "type": "vis",
+   "len": 3.0,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    "xi+1.5",
+    "H-15",
+    16.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "suit": "coteD",
+   "note": "Position estimée : encadré i p. 17/24, 4 vis (2 en haut, 2 en bas) dans les colonnes de trous avant (314 et 346 mm de l'arrière)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.4,
+    "depl": [
+     "(1*(L/2+26))-(xi+1.5)-(-3.4)",
+     "(H-10-28)-(H-15)-(0.0)",
+     "(12)-(16.3)-(0.0)"
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "10035574",
+   "type": "vis",
+   "len": 3.0,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    "xi+1.5",
+    "10",
+    13.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "suit": "coteD",
+   "note": "Position estimée : encadré i p. 17/24, 4 vis (2 en haut, 2 en bas) dans les colonnes de trous avant (314 et 346 mm de l'arrière)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.4,
+    "depl": [
+     "(-1*(L/2+26))-(xi+1.5)-(-3.4)",
+     "(H-10-42)-(10)-(0.0)",
+     "(12)-(13.1)-(0.0)"
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "10035574",
+   "type": "vis",
+   "len": 3.0,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    "xi+1.5",
+    "10",
+    16.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "suit": "coteD",
+   "note": "Position estimée : encadré i p. 17/24, 4 vis (2 en haut, 2 en bas) dans les colonnes de trous avant (314 et 346 mm de l'arrière)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.4,
+    "depl": [
+     "(1*(L/2+26))-(xi+1.5)-(-3.4)",
+     "(H-10-42)-(10)-(0.0)",
+     "(12)-(16.3)-(0.0)"
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "103693",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-1*(xi-2.1)",
+    "H-6.6",
+    "zr+0.125+0.09"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteG",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.1,
+      2.8,
+      0.18
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.2,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "dims": [
+      0.4,
+      1.3,
+      0.2
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "note": "Plaque 30 x 21 mm à trou de serrure (désignation Spartacus) ; épaisseur supposée",
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "depl": [
+     "(-1*(L/2+26))-(-1*(xi-2.1))-(0.0)",
+     "(H-10-56)-(H-6.6)-(0.0)",
+     "(12)-(zr+0.125+0.09)-(2.0)"
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "103693",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "1*(xi-2.1)",
+    "H-6.6",
+    "zr+0.125+0.09"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteD",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.1,
+      2.8,
+      0.18
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.2,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "dims": [
+      0.4,
+      1.3,
+      0.2
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "note": "Plaque 30 x 21 mm à trou de serrure (désignation Spartacus) ; épaisseur supposée",
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "depl": [
+     "(1*(L/2+26))-(1*(xi-2.1))-(0.0)",
+     "(H-10-56)-(H-6.6)-(0.0)",
+     "(12)-(zr+0.125+0.09)-(2.0)"
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "10039571",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*(xi-2.1)",
+    "H-6.0",
+    "zr-0.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "eqcoteG",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "dims": [
+      3.7,
+      4.2,
+      0.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 2.2,
+     "len": 1.0,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.7,
+     "len": 1.02,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.2,
+      1.85,
+      0
+     ],
+     "dims": [
+      0.8,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.2,
+      -1.85,
+      0
+     ],
+     "dims": [
+      0.8,
+      0.5,
+      1.0
+     ]
+    }
+   ],
+   "note": "Plaque 37 x 42 mm, trou ø17 (Spartacus) ; épaisseur 10 mm = entretoise de 10 mm du dessin 2197094-2 (pos. 5)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "depl": [
+     "(-1*(L/2+26))-(-1*(xi-2.1))-(3.5)",
+     "(H-10-70)-(H-6.0)-(0.0)",
+     "(12)-(zr-0.5)-(0.0)"
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "10039571",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*(xi-2.1)",
+    "H-6.0",
+    "zr-0.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "ancre": "eqcoteD",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "dims": [
+      3.7,
+      4.2,
+      0.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 2.2,
+     "len": 1.0,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.7,
+     "len": 1.02,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.2,
+      1.85,
+      0
+     ],
+     "dims": [
+      0.8,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.2,
+      -1.85,
+      0
+     ],
+     "dims": [
+      0.8,
+      0.5,
+      1.0
+     ]
+    }
+   ],
+   "note": "Plaque 37 x 42 mm, trou ø17 (Spartacus) ; épaisseur 10 mm = entretoise de 10 mm du dessin 2197094-2 (pos. 5)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "depl": [
+     "(1*(L/2+26))-(1*(xi-2.1))-(-3.5)",
+     "(H-10-70)-(H-6.0)-(0.0)",
+     "(12)-(zr-0.5)-(0.0)"
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "124526",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(xi-2.1)",
+    "H-4.4",
+    "zr+0.125+0.2"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteG",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.0,
+      1.6,
+      0.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.4,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.4,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      0.15,
+      1.2,
+      0.42
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "note": "Verrou ovale d'après la page 7 ; taille supposée",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.2,
+    "depl": [
+     "(-1*(L/2+26))-(-1*(xi-2.1))-(0.0)",
+     "(H-10-84)-(H-4.4)-(0.0)",
+     "(12)-(zr+0.125+0.2)-(1.2)"
+    ],
+    "echelle": 3.0,
+    "tours": 1
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "124526",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(xi-2.1)",
+    "H-4.4",
+    "zr+0.125+0.2"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqcoteD",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.0,
+      1.6,
+      0.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.4,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.4,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      0.15,
+      1.2,
+      0.42
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "note": "Verrou ovale d'après la page 7 ; taille supposée",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.2,
+    "depl": [
+     "(1*(L/2+26))-(1*(xi-2.1))-(0.0)",
+     "(H-10-84)-(H-4.4)-(0.0)",
+     "(12)-(zr+0.125+0.2)-(1.2)"
+    ],
+    "echelle": 3.0,
+    "tours": 1
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "xs",
+    "0.1*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+26))-(xs)-(0.0)",
+     "(H-10-98)-(0.1*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   },
+   "etiquette": true
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "-xs",
+    "0.1*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+26))-(-xs)-(0.0)",
+     "(H-10-98)-(0.1*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "xs",
+    "0.3*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+26))-(xs)-(0.0)",
+     "(H-10-112)-(0.3*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "-xs",
+    "0.3*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+26))-(-xs)-(0.0)",
+     "(H-10-112)-(0.3*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "xs",
+    "0.5*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+26))-(xs)-(0.0)",
+     "(H-10-126)-(0.5*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "-xs",
+    "0.5*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+26))-(-xs)-(0.0)",
+     "(H-10-126)-(0.5*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "xs",
+    "0.7*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+26))-(xs)-(0.0)",
+     "(H-10-140)-(0.7*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "-xs",
+    "0.7*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+26))-(-xs)-(0.0)",
+     "(H-10-140)-(0.7*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "xs",
+    "0.9*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+26))-(xs)-(0.0)",
+     "(H-10-154)-(0.9*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "-xs",
+    "0.9*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+26))-(-xs)-(0.0)",
+     "(H-10-154)-(0.9*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "10036383",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "si": "!noir",
+   "pos": [
+    "-1*(L/2-3.0)",
+    1.8,
+    "zr-0.5"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "fond",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.8,
+      2.0,
+      1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 1.02,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "28 x 20 x 12 mm (Spartacus) ; 10 mm visibles (dessin 2197094-2, pos. 5) ; bas du dos, position estimée (notice p. 14)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.5,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+38))-(-1*(L/2-3.0))-(0.0)",
+     "(H-10-0)-(1.8)-(0.0)",
+     "(12)-(zr-0.5)-(-1.5)"
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "10039201",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "si": "noir",
+   "pos": [
+    "-1*(L/2-3.0)",
+    1.8,
+    "zr-0.5"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "fond",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.8,
+      2.0,
+      1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 1.02,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "28 x 20 x 12 mm (Spartacus) ; 10 mm visibles (dessin 2197094-2, pos. 5) ; bas du dos, position estimée (notice p. 14)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.5,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+38))-(-1*(L/2-3.0))-(0.0)",
+     "(H-10-0)-(1.8)-(0.0)",
+     "(12)-(zr-0.5)-(-1.5)"
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "10036383",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "si": "!noir",
+   "pos": [
+    "1*(L/2-3.0)",
+    1.8,
+    "zr-0.5"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "fond",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.8,
+      2.0,
+      1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 1.02,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "28 x 20 x 12 mm (Spartacus) ; 10 mm visibles (dessin 2197094-2, pos. 5) ; bas du dos, position estimée (notice p. 14)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.5,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+38))-(1*(L/2-3.0))-(0.0)",
+     "(H-10-14)-(1.8)-(0.0)",
+     "(12)-(zr-0.5)-(-1.5)"
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "10039201",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "si": "noir",
+   "pos": [
+    "1*(L/2-3.0)",
+    1.8,
+    "zr-0.5"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "fond",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.8,
+      2.0,
+      1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 1.02,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "28 x 20 x 12 mm (Spartacus) ; 10 mm visibles (dessin 2197094-2, pos. 5) ; bas du dos, position estimée (notice p. 14)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.5,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+38))-(1*(L/2-3.0))-(0.0)",
+     "(H-10-14)-(1.8)-(0.0)",
+     "(12)-(zr-0.5)-(-1.5)"
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "-1*(L/2-3.0)",
+    "yb",
+    "zr-1.0"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+38))-(-1*(L/2-3.0))-(0.0)",
+     "(H-10-28)-(yb)-(0.0)",
+     "(12)-(zr-1.0)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "1*(L/2-3.0)",
+    "yb",
+    "zr-1.0"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+38))-(1*(L/2-3.0))-(0.0)",
+     "(H-10-28)-(yb)-(0.0)",
+     "(12)-(zr-1.0)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    0,
+    "yt",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+38))-(0)-(0.0)",
+     "(H-10-42)-(yt)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    0,
+    "yb",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(1*(L/2+38))-(0)-(0.0)",
+     "(H-10-42)-(yb)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  },
+  {
+   "id": "319503",
+   "type": "clou",
+   "d": 0.45,
+   "len": 2.5,
+   "pos": [
+    "xs",
+    "0.4*H",
+    "zr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "ancre": "fond",
+   "note": "Position estimée d'après les vues de la notice (p. 12 à 14)",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "echelle": 3.0,
+    "depl": [
+     "(-1*(L/2+38))-(xs)-(0.0)",
+     "(H-10-56)-(0.4*H)-(0.0)",
+     "(12)-(zr)-(-3.0)"
+    ]
+   }
+  }
+ ]
+}

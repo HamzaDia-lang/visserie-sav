@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Borne Visserie SAV — recherche par meuble</title>
+<meta name="claude:search" content="Borne tactile de libre-service pour retrouver une vis ou une pièce détachée de meuble. Le client tape une référence ou le nom de son meuble, choisit sa couleur, voit le meuble se démonter en 3D et touche la pièce qui lui manque. Écran de tablette clair, style kiosque, avec notice de montage annotée.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;800&display=swap">
+<style>
+/* VOICE occasion, hushed: a kiosk that answers one question at a time and never makes you wait for it.
+   IDEA a 16:10 tablet kiosk on the service counter; inside, a pegboard screen, one step per view.
+   PICTURE the part itself, lifted off the board, gently floating.
+   COLOUR store blue #0058a3, store yellow #ffdb00, pegboard white, navy counter around the device.
+   TYPE Archivo for titles, Inter for text, JetBrains Mono for numbers you type or read aloud.
+   LAYOUT laptop: device centred, one persistent bar, content left and keypad or part right; phone: stacked. */
+:root{color-scheme:light;
+  --counter:#0a1830;--counter2:#13294b;--bezel:#05080e;
+  --screen:#f7f6f2;--peg:#e4e1d8;--card:#ffffff;--ink:#0f1c2e;--muted:#5d6b7c;--line:#e6e3dc;
+  --blue:#0058a3;--blue2:#004a8a;--yellow:#ffdb00;--ok:#13865a;--okbg:#e6f5ee;--warn:#c2620a;--warnbg:#fff2e2;
+  --spring:cubic-bezier(.32,.72,0,1);--ease:cubic-bezier(.25,.1,.25,1);
+  --fd:"Archivo","Segoe UI",system-ui,sans-serif;--fb:"Inter","Segoe UI",system-ui,sans-serif;--fm:"JetBrains Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,var(--counter2),var(--counter) 60%);color:var(--ink);font:16px/1.5 var(--fb);-webkit-font-smoothing:antialiased;min-height:100%;
+  padding:28px max(16px,env(safe-area-inset-right,0px)) 28px max(16px,env(safe-area-inset-left,0px));overflow-x:clip}
+button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.device{max-width:1120px;margin:0 auto;background:var(--bezel);border-radius:36px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.06)}
+.screen{position:relative;aspect-ratio:16/10;border-radius:24px;overflow:hidden;overflow:clip;background:var(--screen);background-image:radial-gradient(circle at 1px 1px,var(--peg) 1.6px,transparent 1.8px);background-size:26px 26px;isolation:isolate}
+
+/* one persistent bar: nothing reloads between steps */
+.top{position:absolute;z-index:5;top:0;left:0;right:0;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:20px 26px 0;pointer-events:none}
+.top>*{pointer-events:auto}
+.left{display:flex;align-items:center;gap:10px}
+.back{width:44px;height:44px;border-radius:50%;border:0;background:var(--card);box-shadow:0 0 0 1px var(--line),0 6px 14px -8px rgba(15,28,46,.35);display:grid;place-items:center;cursor:pointer;transition:transform .45s var(--spring),opacity .3s,width .45s var(--spring),margin .45s var(--spring)}
+.back svg{width:10px;height:17px}
+.back:active{transform:scale(.9)}
+.back.off{opacity:0;width:0;margin-right:-10px;pointer-events:none}
+.mark{display:flex;align-items:center;gap:10px;font-family:var(--fd);font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;transition:color .5s}
+.mark{white-space:nowrap}
+.mark i{flex:none;width:30px;height:30px;border-radius:9px;background:var(--blue);display:grid;place-items:center;font-style:normal;color:var(--yellow);font-size:17px;font-weight:900;transition:background .5s}
+.on-splash .mark{color:#fff}.on-splash .mark i{background:var(--yellow);color:var(--blue)}
+.prog{display:flex;gap:6px;transition:opacity .4s}
+.prog b{width:30px;height:6px;border-radius:6px;background:var(--line);overflow:hidden;position:relative}
+.prog b::after{content:"";position:absolute;inset:0;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--spring)}
+.prog b.on::after{transform:none}
+.on-splash .prog,.on-end .prog{opacity:0}
+.tk{white-space:nowrap;justify-self:end;font-family:var(--fm);font-size:13px;background:var(--card);box-shadow:0 0 0 1px var(--line);padding:8px 14px;border-radius:999px;color:var(--muted);transition:transform .5s var(--spring),opacity .3s}
+.tk b{color:var(--ink)}
+.tk.off{opacity:0;transform:translateY(-8px) scale(.9)}
+.lg{position:absolute;right:26px;top:18px;display:none;background:#fff;border-radius:999px;padding:3px;box-shadow:0 0 0 1px var(--line),0 8px 20px -12px rgba(15,28,46,.4)}
+.on-splash .lg{display:inline-flex}
+.lg button{border:0;background:transparent;color:var(--muted);font-family:var(--fd);font-weight:800;font-size:15px;min-width:52px;min-height:40px;border-radius:999px;cursor:pointer}
+.lg button.on{background:var(--blue);color:#fff}
+.kzone{justify-self:center;width:100%;max-width:460px;min-width:0}.kzone .keys{margin:0 auto}
+.abc{display:none;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;width:100%}
+.kzone.lettres .keys{display:none}.kzone.lettres .abc{display:grid}
+.abc button{position:relative;overflow:hidden;aspect-ratio:1;border-radius:14px;border:0;background:var(--card);box-shadow:0 2px 0 var(--line),0 8px 18px -12px rgba(15,28,46,.35);font-family:var(--fm);font-weight:800;font-size:20px;cursor:pointer;transition:transform .5s var(--spring),box-shadow .2s;display:grid;place-items:center;padding:0}
+.abc button:active{transform:scale(.92) translateY(2px);box-shadow:0 0 0 var(--line);transition-duration:.08s}
+.abc .del{color:var(--muted);background:transparent;box-shadow:none}.abc .del svg{width:26px;height:21px}
+.abc .ok{background:var(--blue);color:#fff;font-family:var(--fd);font-size:16px;box-shadow:0 2px 0 var(--blue2)}
+.abc .ok[aria-disabled=true]{background:#dfe3e8;color:#9aa4b1;box-shadow:0 2px 0 #cfd5dc}
+#tkAlt{margin-top:6px}
+.qte{margin-top:16px;display:flex;align-items:center;gap:14px}
+.qte>span{font-weight:600;color:var(--muted);font-size:16px}
+.qte .pm{display:inline-flex;align-items:center;gap:4px;background:var(--card);border-radius:999px;box-shadow:0 0 0 1px var(--line);padding:4px}
+.qte button{width:46px;height:46px;border-radius:50%;border:0;background:var(--screen);font-family:var(--fm);font-weight:800;font-size:24px;line-height:1;cursor:pointer;color:var(--ink);transition:transform .4s var(--spring)}
+.qte button:active{transform:scale(.9)}.qte button[disabled]{opacity:.35;cursor:default}
+.qte b{min-width:44px;text-align:center;font-family:var(--fm);font-weight:800;font-size:24px}
+.qte+.q{margin-top:14px}
+
+/* views: directional spring transitions with staggered content */
+.view{position:absolute;inset:0;padding:78px 40px 30px;display:flex;flex-direction:column;opacity:0;pointer-events:none;transform:translateX(var(--dx,32px));transition:opacity .4s var(--ease),transform .7s var(--spring)}
+.view.on{opacity:1;transform:none;pointer-events:auto}
+.view.left{--dx:-32px}
+.view .s{opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .8s var(--spring)}
+.view.on .s{opacity:1;transform:none}
+.view.on .s:nth-child(2){transition-delay:.05s}.view.on .s:nth-child(3){transition-delay:.1s}.view.on .s:nth-child(4){transition-delay:.15s}.view.on .s:nth-child(5){transition-delay:.2s}.view.on .s:nth-child(6){transition-delay:.25s}
+
+/* splash */
+#v-splash{padding:0;cursor:pointer;background:linear-gradient(115deg,var(--blue) 0%,var(--blue2) 46%,transparent 46.2%)}
+#v-splash .grid{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+.hero{padding:70px 7% 0 8%;color:#fff;display:flex;flex-direction:column;gap:18px}
+.hero .eyebrow{font-weight:600;font-size:15px;color:var(--yellow)}
+.hero h1{font-family:var(--fd);font-weight:900;font-size:clamp(40px,6.2vw,76px);line-height:.95;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.hero p{margin:0;font-size:clamp(16px,1.7vw,20px);line-height:1.5;color:rgba(255,255,255,.84);max-width:30ch}
+.steps3{display:flex;gap:18px;flex-wrap:wrap}
+.steps3 div{font-size:13px;color:rgba(255,255,255,.78);display:flex;align-items:center;gap:8px}
+.steps3 span{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.15);display:grid;place-items:center;font-weight:700;color:#fff;font-size:12px}
+.touch{align-self:flex-start;margin-top:6px;display:inline-flex;align-items:center;gap:10px;background:var(--yellow);color:var(--ink);font-family:var(--fd);font-weight:800;font-size:18px;padding:16px 26px;border-radius:999px;border:0;cursor:pointer;animation:pulse 2.4s infinite;transition:transform .4s var(--spring)}
+.touch:active{transform:scale(.96)}
+.touch svg{width:9px;height:15px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,219,0,.55)}70%{box-shadow:0 0 0 22px rgba(255,219,0,0)}100%{box-shadow:0 0 0 0 rgba(255,219,0,0)}}
+.show{position:relative;height:100%;min-height:320px}
+.disc{position:absolute;left:50%;top:50%;width:min(78%,440px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#fff 0 55%,rgba(255,255,255,0) 72%)}
+.disc::after{content:"";position:absolute;inset:6%;border-radius:50%;border:2px dashed rgba(0,88,163,.18);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cap{position:absolute;left:0;right:0;bottom:8%;text-align:center;font-size:14px;color:var(--muted);transition:opacity .4s}
+.cap b{font-family:var(--fm);color:var(--ink);margin-right:8px}
+
+/* the floating part */
+.obj{position:absolute;inset:12% 16% 18%;display:grid;place-items:center}
+.obj .lift{position:relative;width:100%;height:100%;animation:bob 5s cubic-bezier(.45,0,.55,1) infinite;transition:opacity .45s var(--ease),transform .7s var(--spring)}
+.obj .lift.swap{opacity:0;transform:translateY(12px) scale(.94)}
+.obj img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;filter:drop-shadow(0 1px 1px rgba(15,28,46,.25)) drop-shadow(0 22px 26px rgba(15,28,46,.22))}
+.obj .floor{position:absolute;left:26%;right:26%;bottom:-6%;height:7%;border-radius:50%;background:radial-gradient(closest-side,rgba(15,28,46,.3),transparent);animation:floor 5s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@keyframes floor{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.88);opacity:.7}}
+
+/* number entry */
+.body{flex:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.ask h2{font-family:var(--fd);font-weight:900;font-size:clamp(28px,3.6vw,46px);line-height:1.02;letter-spacing:-.015em;margin:0 0 12px;text-wrap:balance}
+.ask p{margin:0;color:var(--muted);font-size:17px;max-width:40ch}
+.disp{margin-top:26px;display:flex;align-items:center;background:var(--card);border-radius:22px;padding:0 22px;height:92px;box-shadow:0 0 0 2px var(--line);transition:box-shadow .3s}
+.disp.live{box-shadow:0 0 0 2px var(--blue),0 12px 30px -16px rgba(0,88,163,.5)}
+.disp.bad{box-shadow:0 0 0 2px var(--warn);animation:shake .42s}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.digits{display:flex;align-items:center;font-family:var(--fm);font-weight:800;font-size:clamp(32px,3.8vw,46px);letter-spacing:.06em}
+.digits span{display:inline-block;animation:pop .45s var(--spring)}
+.digits .gap{width:.35em}
+.digits .ph{color:#c9cdd4;animation:none}
+.caret{width:3px;height:.95em;border-radius:2px;background:var(--blue);margin-left:4px;animation:blink 1.06s steps(1) infinite}
+@keyframes pop{from{transform:translateY(40%) scale(.6);opacity:0}}
+@keyframes blink{50%{opacity:0}}
+.msg{min-height:24px;margin-top:10px;font-size:15px;color:var(--muted);transition:color .3s}
+.msg.err{color:var(--warn);font-weight:600}
+.match{margin-top:6px;display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:10px 16px 10px 10px;box-shadow:0 0 0 1px var(--line),0 14px 30px -18px rgba(15,28,46,.4);max-width:420px;border:0;width:100%;text-align:left;cursor:pointer;
+  opacity:0;transform:translateY(10px) scale(.98);pointer-events:none;transition:opacity .35s var(--ease),transform .6s var(--spring)}
+.match.on{opacity:1;transform:none;pointer-events:auto}
+.match img{width:52px;height:52px;object-fit:contain;background:var(--screen);border-radius:12px;flex:none}
+.match b{display:block;font-family:var(--fd);font-size:17px}.match small{color:var(--muted);font-size:13px}
+.match em{margin-left:auto;font-style:normal;color:var(--blue);font-weight:700;font-size:14px;white-space:nowrap}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:400px;justify-self:center;width:100%}
+.keys button{position:relative;overflow:hidden;aspect-ratio:1.45;border-radius:20px;border:0;background:var(--card);box-shadow:0 2px 0 var(--line),0 10px 24px -14px rgba(15,28,46,.35);font-family:var(--fm);font-weight:800;font-size:28px;cursor:pointer;transition:transform .5s var(--spring),box-shadow .2s,background .3s,color .3s,opacity .3s}
+.keys button:active{transform:scale(.93) translateY(2px);box-shadow:0 0 0 var(--line);transition-duration:.08s}
+.keys button i{position:absolute;width:12px;height:12px;border-radius:50%;background:rgba(0,88,163,.18);transform:scale(0);pointer-events:none;animation:ripple .55s var(--ease) forwards}
+@keyframes ripple{to{transform:scale(14);opacity:0}}
+.keys .ok{background:var(--blue);color:#fff;font-family:var(--fd);font-size:20px;box-shadow:0 2px 0 var(--blue2)}
+.keys .ok[aria-disabled=true]{background:#dfe3e8;color:#9aa4b1;box-shadow:0 2px 0 #cfd5dc}
+.keys .del{color:var(--muted);background:transparent;box-shadow:none}
+.keys .del svg{width:30px;height:24px}
+
+/* part */
+#v-part .body{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+#v-part .stage{position:sticky;top:0;align-self:start;height:min(620px,calc(100vh - 150px))}
+.stage{position:relative;height:100%;min-height:340px;border-radius:28px;background:radial-gradient(70% 60% at 50% 45%,#fff 0%,rgba(255,255,255,.6) 60%,rgba(255,255,255,0) 100%)}
+.info .ref{font-family:var(--fm);font-weight:800;font-size:clamp(32px,3.8vw,48px);letter-spacing:.05em;line-height:1}
+.info .nm{font-family:var(--fd);font-weight:800;font-size:clamp(22px,2.4vw,30px);margin:10px 0 16px;line-height:1.1}
+.spec{margin:0;background:var(--card);border-radius:18px;box-shadow:0 0 0 1px var(--line)}
+.spec div{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
+.spec div:first-child{border-top:0}
+.spec dt{color:var(--muted)}.spec dd{margin:0;font-weight:600;white-space:nowrap}
+.q{margin-top:22px;font-family:var(--fd);font-weight:900;font-size:clamp(22px,2.4vw,30px)}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.btn{font-family:var(--fd);font-weight:800;font-size:18px;border:0;border-radius:999px;min-height:58px;padding:0 28px;cursor:pointer;transition:transform .5s var(--spring),background .2s}
+.btn:active{transform:scale(.96);transition-duration:.1s}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 12px 24px -12px rgba(0,88,163,.8)}
+.btn.sec{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+
+/* answers */
+.res{flex:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center}
+.state{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+.state.ok{background:var(--okbg);color:var(--ok)}.state.no{background:var(--warnbg);color:var(--warn)}
+.res h2{font-family:var(--fd);font-weight:900;font-size:clamp(34px,4.6vw,58px);line-height:.98;letter-spacing:-.02em;margin:16px 0 14px;text-wrap:balance}
+.res p{margin:0;color:var(--muted);font-size:17px;max-width:42ch}
+.res p b{color:var(--ink);font-weight:700}
+.later{margin-top:22px;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.ring{width:22px;height:22px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:2.5}
+.ring .bg{stroke:var(--line)}.ring .fg{stroke:var(--blue);stroke-dasharray:56.5;stroke-dashoffset:0;transition:stroke-dashoffset 1s linear}
+.slip{background:var(--card);border-radius:28px;padding:26px;box-shadow:0 30px 50px -30px rgba(15,28,46,.45);display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+.slip.yellow{background:var(--yellow)}
+.slip small{font-size:13px;color:var(--ink);font-weight:600;opacity:.75}
+.bac{font-family:var(--fd);font-weight:900;font-size:clamp(70px,8vw,110px);line-height:.95;color:var(--blue);letter-spacing:-.03em}
+.mini{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.6);border-radius:16px;padding:8px 14px 8px 8px;text-align:left}
+.mini img{width:48px;height:48px;object-fit:contain;background:#fff;border-radius:12px}
+.mini b{display:block;font-size:15px}.mini span{font-size:13px;color:var(--muted);font-family:var(--fm)}
+.check{width:72px;height:72px}
+.check circle{fill:var(--ok);transform-origin:center;transform:scale(0);transition:transform .6s var(--spring) .1s}
+.check path{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:44;stroke-dashoffset:44;transition:stroke-dashoffset .45s var(--ease) .45s}
+.view.on .check circle{transform:none}.view.on .check path{stroke-dashoffset:0}
+.qrbox{background:#fff;padding:14px;border-radius:20px;box-shadow:0 0 0 1px var(--line);line-height:0}
+
+/* idle sheet */
+.horsligne{position:absolute;left:50%;top:14px;transform:translate(-50%,-160%);z-index:9;background:#0f1c2e;color:#fff;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;transition:transform .4s;pointer-events:none}
+.horsligne.on{transform:translate(-50%,0)}
+.sortie{position:absolute;inset:0;z-index:10;display:none;place-items:center;background:rgba(15,28,46,.45)}.sortie.on{display:grid}
+.sortie .sheet{width:min(460px,92%);background:var(--card);border-radius:26px;padding:26px;text-align:center;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.sortie h3{margin:0 0 6px;font-size:22px}.sortie p{margin:6px 0;color:var(--mut,#5b6677)}.sortie .sm{min-height:20px;font-size:14px;color:#b3261e}
+.sortie input{width:100%;font-size:22px;padding:12px 14px;border-radius:14px;border:2px solid #c9ced6;margin:8px 0;text-align:center}.sortie .btnrow{justify-content:center}
+.idle{position:absolute;inset:0;z-index:8;display:grid;place-items:end center;background:rgba(15,28,46,0);pointer-events:none;transition:background .4s}
+.idle.on{background:rgba(15,28,46,.35);pointer-events:auto}
+.idle .sheet{width:min(560px,92%);margin-bottom:22px;background:var(--card);border-radius:30px;padding:28px;text-align:center;transform:translateY(120%);transition:transform .7s var(--spring);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.idle.on .sheet{transform:none}
+.idle h3{font-family:var(--fd);font-weight:900;font-size:28px;margin:0 0 6px}
+.idle p{margin:0;color:var(--muted)}
+.idle .btnrow{justify-content:center}
+
+/* demo */
+.demo{max-width:1120px;margin:22px auto 0;color:#cfd8e6;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;font-size:13px}
+.demo strong{color:#fff;font-family:var(--fd)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--fm);font-size:13px;font-weight:800;padding:8px 11px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;min-height:36px}
+.chip.no{border-color:#f0a35a;color:#ffc58a}
+.demo .lbl{color:#93a3bb}
+
+@media (max-width:760px){
+  .screen{aspect-ratio:auto;min-height:760px}
+  .top{padding:14px 16px 0}.lg{right:16px;top:12px}
+  .prog b{width:18px}
+  .view{position:absolute;padding:72px 18px 24px;overflow-y:auto}
+  #v-splash{background:linear-gradient(180deg,var(--blue) 0 52%,transparent 52%)}
+  #v-splash .grid,.body,#v-part .body,.res{grid-template-columns:minmax(0,1fr);gap:22px;align-content:start}
+  .hero{padding-top:70px}
+  .show{min-height:300px}
+  .stage{min-height:260px}
+  #v-part .stage{position:relative;height:auto}
+  .disp{height:78px}
+}
+
+/* ===== recherche par meuble ===== */
+.alt{margin-top:12px;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;border:0;background:var(--card);box-shadow:0 0 0 1px var(--line);border-radius:999px;color:var(--blue);font-weight:700;font-size:15px;cursor:pointer;padding:10px 16px 10px 12px;transition:transform .45s var(--spring)}
+.alt:active{transform:scale(.96)}
+.alt svg{width:22px;height:22px;flex:none}
+#v-search .body{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:30px;align-items:stretch;min-height:0}
+#v-search .ask{display:flex;flex-direction:column;min-height:0}
+#v-search .kb{align-self:center}
+#v-search .found{flex:1;min-height:0;overflow:auto;padding:4px 4px 10px;margin-left:-4px;margin-right:-4px;overscroll-behavior:contain}
+#v-search .ask p{font-size:15px}
+#v-search .ask h2{font-size:clamp(26px,3.2vw,40px)}
+.disp.txt .digits{font-family:var(--fd);font-weight:800;letter-spacing:.01em;font-size:clamp(26px,3vw,36px)}
+.disp.txt{height:78px;margin-top:18px}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.type{border:0;background:var(--card);box-shadow:0 0 0 1px var(--line);border-radius:999px;padding:9px 15px;font-weight:600;font-size:14px;cursor:pointer;transition:transform .4s var(--spring),background .2s,color .2s}
+.type:active{transform:scale(.95)}
+.type.on{background:var(--ink);color:#fff;box-shadow:none}
+.found{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.found .lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:4px 2px -2px}
+.found .none{color:var(--muted);font-size:15px;background:var(--card);border-radius:16px;padding:14px 16px;box-shadow:0 0 0 1px var(--line)}
+.mcard{display:flex;align-items:center;gap:14px;width:100%;background:var(--card);border:0;border-radius:18px;padding:10px 16px 10px 10px;box-shadow:0 0 0 1px var(--line),0 14px 30px -18px rgba(15,28,46,.4);text-align:left;cursor:pointer;animation:cin .55s var(--spring) both;transition:transform .45s var(--spring)}
+.mcard:active{transform:scale(.98)}
+@keyframes cin{from{opacity:0;transform:translateY(10px) scale(.98)}}
+.mcard .ph{width:60px;height:60px;border-radius:12px;background:var(--screen);display:grid;place-items:center;flex:none;overflow:hidden}
+.mcard .ph img{max-width:88%;max-height:88%;object-fit:contain}
+.mcard .ph svg{width:50px;height:38px}
+.mcard b{display:block;font-family:var(--fd);font-size:18px;letter-spacing:.01em}
+.mcard small{display:block;color:var(--muted);font-size:13px}
+.mcard em{margin-left:auto;font-style:normal;color:var(--blue);font-weight:700;font-size:14px;white-space:nowrap}
+.pdtag{display:inline-block;font-size:11px;font-weight:700;color:#5b34b5;background:#f0ebfa;border-radius:999px;padding:2px 8px;margin-top:3px}
+.kb{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;width:100%}
+.kb button{position:relative;overflow:hidden;height:52px;border-radius:14px;border:0;background:var(--card);box-shadow:0 2px 0 var(--line),0 8px 18px -12px rgba(15,28,46,.35);font-family:var(--fb);font-weight:600;font-size:19px;cursor:pointer;transition:transform .5s var(--spring),box-shadow .2s}
+.kb button:active{transform:scale(.92) translateY(2px);box-shadow:0 0 0 var(--line);transition-duration:.08s}
+.kb button i{position:absolute;width:12px;height:12px;border-radius:50%;background:rgba(0,88,163,.18);transform:scale(0);pointer-events:none;animation:ripple .55s var(--ease) forwards}
+.kb .k-del{grid-column:span 3;color:var(--muted)}.kb .k-del svg{width:28px;height:22px}
+.kb .k-sp{grid-column:span 10;font-size:14px;color:var(--muted)}
+
+/* ===== vue meuble ===== */
+#v-meuble{padding-top:74px;padding-bottom:22px}
+.mb{flex:1;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:18px;min-height:0}
+.m3d{position:relative;border-radius:24px;overflow:hidden;background:radial-gradient(70% 62% at 50% 42%,#fff 0%,rgba(255,255,255,.55) 65%,rgba(255,255,255,.15) 100%);box-shadow:0 0 0 1px var(--line)}
+.m3d .wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-weight:600}
+.mpanel{background:var(--card);border-radius:24px;box-shadow:0 0 0 1px var(--line),0 24px 40px -30px rgba(15,28,46,.5);display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.mhead{display:flex;gap:12px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.mhead .ph{width:50px;height:50px;border-radius:12px;background:var(--screen);display:grid;place-items:center;flex:none;border:0;padding:0;cursor:pointer}
+.mhead .ph img{max-width:86%;max-height:86%}
+.mhead b{font-family:var(--fd);font-size:21px;letter-spacing:.02em;display:block;line-height:1.1}
+.mhead small{color:var(--muted);font-size:12.5px}
+.mvar{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.mvar button{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px 4px 5px;font:inherit;font-size:12px;color:var(--ink);cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.mvar button i{width:16px;height:16px;border-radius:50%;background:var(--sw);box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);flex:none}
+.mvar button.on{border-color:var(--blue);box-shadow:0 0 0 2px rgba(0,88,163,.18);font-weight:700}
+.mref{display:inline-block;font-family:var(--fm,monospace);font-weight:700;color:var(--ink)}
+.seg{display:inline-flex;background:var(--screen);border-radius:999px;padding:3px;margin-left:auto;flex:none}
+.seg button{border:0;background:transparent;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;cursor:pointer;color:var(--muted);transition:background .25s,color .25s,box-shadow .25s}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 2px 8px -2px rgba(15,28,46,.28)}
+.mscroll{position:relative;flex:1;overflow:auto;padding:10px 12px 14px;overscroll-behavior:contain}
+.mgrp{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 6px 4px}
+.mgrp i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.mitem{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;border-radius:14px;padding:7px;text-align:left;cursor:pointer;transition:background .2s}
+.mitem:active,.mitem:hover{background:var(--screen)}
+.mitem .th{width:46px;height:46px;border-radius:12px;background:var(--screen);display:grid;place-items:center;position:relative;flex:none}
+.mitem:hover .th{background:#fff}
+.mitem .th img{max-width:38px;max-height:40px}
+.mitem .th svg{width:40px;height:30px}
+.mitem .th::after{content:"";position:absolute;right:-3px;top:-3px;width:11px;height:11px;border-radius:50%;background:var(--c);border:2px solid #fff}
+.mitem.gris .th::after{display:none}
+.mitem.gris{color:var(--muted)}
+.vg{display:block;background-repeat:no-repeat;border-radius:10px}
+.cphoto{position:relative;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;min-height:340px}
+.cimg{width:min(84%,560px);aspect-ratio:1;background-repeat:no-repeat}
+.cvide{color:var(--muted);font-size:14px}
+.c3d{position:absolute;left:14px;bottom:14px;font-size:12.5px;color:var(--muted);background:var(--screen);border-radius:999px;padding:6px 12px}
+.sx-plus{grid-column:1/-1;color:var(--muted);font-size:13px;padding:2px 6px 8px}
+.mref{font-size:11.5px;color:var(--muted)}
+.mitem b{display:block;font-size:15px;font-weight:600}
+.mitem small{display:block;color:var(--muted);font-size:12.5px}
+.mitem .q{margin-left:auto;font-family:var(--fm);font-weight:800;color:var(--muted);font-size:14px}
+.mlien{display:inline-block;margin-left:4px;border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--blue);text-decoration:underline;cursor:pointer}
+.mnote{margin:2px 8px 8px 66px;font-size:13px;color:var(--warn);background:var(--warnbg);border-radius:10px;padding:7px 10px;animation:cin .4s var(--spring)}
+.mhint{font-size:12.5px;color:var(--muted);margin:10px 6px 0}
+.mrail{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px}
+.mrail button{flex:none;width:64px;border:2px solid transparent;background:var(--screen);border-radius:12px;padding:4px;cursor:pointer;text-align:center;transition:border-color .2s,background .2s}
+.mrail button.on{border-color:var(--blue);background:#fff}
+.mrail img{width:100%;aspect-ratio:758/1075;object-fit:cover;border-radius:7px;background:#fff;display:block}
+.mrail small{display:block;font-size:11px;font-weight:700;margin-top:3px}
+.mpage{position:relative;width:100%;aspect-ratio:758/1075;background:#fff;border-radius:12px;box-shadow:0 0 0 1px var(--line);overflow:hidden}
+.mpage img{width:100%;height:100%;display:block}
+.mpage .traits{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mpage .traits line{stroke:var(--c);stroke-width:1.4}
+.mpage .traits circle{fill:var(--c);stroke:#fff;stroke-width:1.5}
+.pin{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--c);color:#fff;font-family:var(--fm);font-size:12px;font-weight:800;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.22);padding:0;cursor:pointer;transition:transform .35s var(--spring)}
+.pin:hover,.pin:active{transform:scale(1.2)}
+.mleg{display:grid;gap:2px;margin-top:8px}
+.mleg button{display:flex;align-items:center;gap:10px;border:0;background:transparent;border-radius:10px;padding:7px 8px;text-align:left;cursor:pointer;font-weight:600;font-size:14px}
+.mleg button:hover{background:var(--screen)}
+.mleg button.gris{color:var(--muted)}
+.mleg .num{width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font-family:var(--fm);font-size:11px;font-weight:800;display:grid;place-items:center;flex:none}
+.mleg em{margin-left:auto;font-style:normal;font-weight:400;color:var(--muted);font-size:12.5px;font-family:var(--fm)}
+/* 3D */
+.m3d-vue{position:absolute;inset:0}
+.m3d-vue canvas{display:block;touch-action:none}
+.m3d-consigne{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;display:flex;gap:8px;transition:opacity .35s,transform .5s var(--spring);z-index:2}
+.m3d-consigne span{animation:bob 1.6s ease-in-out infinite}
+.m3d-consigne.off{opacity:0;transform:translate(-50%,-8px);pointer-events:none}
+.m3d-cmd{position:absolute;left:12px;bottom:12px;display:flex;gap:8px;align-items:center;z-index:2}
+.m3d-pill{border:0;background:rgba(255,255,255,.95);color:var(--ink);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px;box-shadow:0 0 0 1px var(--line),0 8px 18px -12px rgba(15,28,46,.4);cursor:pointer;font-family:var(--fb)}
+.m3d-bleu{background:var(--blue);color:#fff;box-shadow:0 10px 20px -12px rgba(0,88,163,.9)}
+.m3d-curseur{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);margin:0}
+.m3d-curseur input{width:100px;accent-color:var(--blue)}
+.m3d-note{display:none;position:absolute;right:12px;bottom:12px;max-width:190px;text-align:right;font-size:10.5px;line-height:1.35;color:var(--muted);z-index:1}
+.m3d-choix{position:absolute;display:none;flex-direction:column;gap:6px;background:#fff;border:1px solid #e3e1da;border-radius:14px;padding:8px;box-shadow:0 10px 28px rgba(0,0,0,.22);z-index:6;min-width:210px}.m3d-choix p{margin:2px 6px 4px;font-size:12.5px;color:#667085}.m3d-choix button{border:1px solid #e3e1da;background:#fff;border-radius:10px;font:inherit;font-size:15px;font-weight:600;padding:13px 12px;text-align:left;cursor:pointer;display:flex;align-items:center;gap:9px}.m3d-choix button:active{background:#f0efe9}.m3d-choix i{width:12px;height:12px;border-radius:50%;flex:none}
+.m3d-etiq{position:absolute;background:var(--c);color:#fff;font-family:var(--fm);font-weight:800;font-size:11.5px;padding:3px 8px;border-radius:999px;pointer-events:none;white-space:nowrap;transition:opacity .3s;box-shadow:0 3px 10px rgba(0,0,0,.18);z-index:2}
+.m3d-traits{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible}.m3d-traits line{stroke-width:1.6;transition:opacity .3s}.m3d-traits circle{stroke:#fff;stroke-width:1.5;transition:opacity .3s}
+.m3d-etiq.off{opacity:0}
+
+/* ===== fiche : bascule pièce / notice ===== */
+.stage .seg{position:absolute;right:14px;top:12px;z-index:3;margin:0;background:rgba(255,255,255,.9);box-shadow:0 0 0 1px var(--line)}
+.stage .zoomv{position:absolute;inset:6% 4%;border-radius:20px;background-color:#fff;background-repeat:no-repeat;box-shadow:0 0 0 1px var(--line),0 24px 40px -26px rgba(15,28,46,.45);opacity:0;transform:scale(.97);transition:opacity .4s var(--ease),transform .6s var(--spring);pointer-events:none}
+.stage .zoomv i{position:absolute;left:50%;top:50%;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:3px solid var(--c);box-shadow:0 0 0 5px rgba(255,255,255,.75)}
+.stage .zoomv span{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:600;color:var(--muted);background:#fff;border-radius:999px;padding:3px 10px;box-shadow:0 0 0 1px var(--line)}
+.stage.notice .zoomv{opacity:1;transform:none}
+.stage.notice .obj{opacity:0;transition:opacity .3s}
+.stage .obj{transition:opacity .3s}
+.alerte{margin-top:12px;font-size:13.5px;color:var(--warn);background:var(--warnbg);border-radius:12px;padding:9px 12px}
+.slip .pdbig svg{width:150px;height:110px}
+@media (max-width:760px){.mb{grid-template-columns:minmax(0,1fr)}.m3d{min-height:340px}#v-search .body{grid-template-columns:minmax(0,1fr)}}
+
+
+/* ===== plein écran : la tablette affiche la borne seule ===== */
+html,body{height:100%}
+body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
+.device{max-width:none;margin:0;border-radius:0;padding:0;box-shadow:none;background:none;height:100vh;height:100dvh}
+.screen{aspect-ratio:auto;height:100%;border-radius:0}
+.view{padding:84px 44px 32px}
+.top{padding:22px 30px 0}
+
+/* ===== choix : numéro ou meuble ===== */
+.choix{flex:1;display:flex;flex-direction:column;justify-content:center;gap:28px;max-width:1080px;width:100%;margin:0 auto;padding-bottom:4vh}
+.choix h2{font-family:var(--fd);font-weight:900;font-size:clamp(30px,3.6vw,46px);letter-spacing:-.015em;margin:0;text-align:center}
+.cards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.ccard{display:flex;flex-direction:column;border:0;background:var(--card);border-radius:28px;padding:16px;text-align:left;cursor:pointer;box-shadow:0 0 0 1px var(--line),0 24px 44px -30px rgba(15,28,46,.55);transition:transform .5s var(--spring),box-shadow .3s}
+.ccard:active{transform:scale(.97)}
+.ccard:hover{box-shadow:0 0 0 2px var(--blue),0 24px 44px -26px rgba(0,88,163,.45)}
+.cvis{position:relative;height:clamp(150px,24vh,230px);border-radius:20px;background:var(--screen);overflow:hidden;display:grid;place-items:center}
+.cvis.photo img{width:100%;height:100%;object-fit:contain;padding:6%}
+.cvis.notice{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.cvis.notice img{height:78%;width:auto;transform:rotate(-38deg);filter:drop-shadow(0 10px 12px rgba(15,28,46,.18))}
+.cvis .nb{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);font-family:var(--fm);font-weight:800;font-size:clamp(22px,2.4vw,30px);letter-spacing:.06em;color:var(--blue);background:#fff;border:2.5px solid var(--blue);border-radius:12px;padding:2px 12px}
+.cvis .qx{position:absolute;right:16%;top:16%;font-family:var(--fm);font-weight:800;font-size:22px;color:var(--muted)}
+.ctxt{padding:18px 8px 6px;display:block}
+.ctxt b{display:block;font-family:var(--fd);font-weight:900;font-size:clamp(24px,2.5vw,32px);line-height:1.05;margin-bottom:8px}
+.ctxt small{display:block;color:var(--muted);font-size:16px;line-height:1.45}
+.ccard em{margin:14px 8px 4px;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;font-style:normal;font-family:var(--fd);font-weight:800;font-size:18px;color:#fff;background:var(--blue);padding:14px 22px;border-radius:999px}
+.ccard em svg{width:8px;height:14px}
+
+/* ===== recherche : champ en haut, résultats au milieu, clavier en bas ===== */
+#v-search{padding-bottom:18px}
+.sx{flex:1;display:flex;flex-direction:column;min-height:0;gap:14px;max-width:1180px;width:100%;margin:0 auto}
+.sx-head h2{font-family:var(--fd);font-weight:900;font-size:clamp(24px,2.6vw,32px);margin:0 0 12px;letter-spacing:-.01em}
+.sx-field{display:flex;gap:10px;align-items:center}
+.disp.txt{flex:1;height:64px;margin:0;padding:0 18px;cursor:text;gap:12px}
+.disp.txt .loupe{width:24px;height:24px;color:var(--muted);flex:none}
+.disp.txt .digits{font-size:clamp(22px,2.2vw,28px)}
+.disp.txt .ph{color:#aeb6c1;font-weight:600}
+.sx-clear{border:0;background:var(--card);box-shadow:0 0 0 1px var(--line);border-radius:999px;height:52px;padding:0 20px;font-weight:700;font-size:15px;color:var(--muted);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s}
+.sx-clear.on{opacity:1;pointer-events:auto}
+.types{margin-top:12px;gap:10px}
+.type{font-size:15px;padding:11px 18px}
+.sx-res{flex:1;min-height:0;overflow-y:auto;margin:0 -6px;padding:2px 6px 8px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.sx-count{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:2px 2px 10px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.tile{position:relative;display:flex;align-items:center;gap:14px;border:0;background:var(--card);border-radius:20px;padding:12px 14px 12px 12px;text-align:left;cursor:pointer;box-shadow:0 0 0 1px var(--line),0 14px 28px -22px rgba(15,28,46,.5);animation:cin .5s var(--spring) both;transition:transform .45s var(--spring),box-shadow .2s;min-height:96px}
+.tile:active{transform:scale(.97)}
+.tile:hover{box-shadow:0 0 0 2px var(--blue)}
+.tile .tv{width:72px;height:72px;border-radius:14px;background:var(--screen);display:grid;place-items:center;flex:none;overflow:hidden}
+.tile .tv img{max-width:86%;max-height:86%;object-fit:contain}
+.tile .tv svg{width:60px;height:44px}
+.tile.mb .tv{width:84px;height:84px}
+.tile .tt{min-width:0;padding-right:4px}
+.tile b{display:block;font-family:var(--fd);font-size:19px;line-height:1.15;margin-bottom:3px}
+.tile small{display:block;color:var(--muted);font-size:13.5px;line-height:1.35}
+.tile small.mono{font-family:var(--fm);font-size:12.5px}
+.tile .kind{position:absolute;top:10px;right:12px;font-size:11px;font-weight:700;color:var(--blue);background:#e7f0fa;border-radius:999px;padding:3px 9px}
+.tile .kind.pd{color:#5b34b5;background:#f0ebfa}
+.tile .kind.vis{color:var(--muted);background:var(--screen)}
+.tile.mb{box-shadow:0 0 0 2px rgba(0,88,163,.25),0 14px 28px -22px rgba(15,28,46,.5)}
+.sx-none{background:var(--card);border-radius:20px;padding:22px 24px;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column;gap:6px}
+.sx-none b{font-family:var(--fd);font-size:20px}.sx-none span{color:var(--muted)}
+.sx-kb{position:relative;background:rgba(228,225,216,.55);border-radius:24px;padding:12px;transition:max-height .5s var(--spring),opacity .3s,padding .4s;max-height:320px;overflow:hidden}
+.sx-kb.off{max-height:0;opacity:0;padding:0 12px}
+.kb{max-width:980px;margin:0 auto;gap:8px}
+.kb button{height:clamp(46px,6.4vh,58px);font-size:20px;border-radius:14px}
+.kb .k-sp{grid-column:span 10}
+.kb .k-del{grid-column:span 3}
+.kb-hide{display:block;margin:10px auto 0;border:0;background:transparent;color:var(--muted);font-weight:600;font-size:14px;cursor:pointer;padding:6px 14px}
+#v-search .kb{grid-template-columns:repeat(10,minmax(0,1fr))}
+
+/* ===== meuble : panneau plus lisible ===== */
+.mb{gap:20px}
+.mitem{padding:9px}
+.mitem b{font-size:16px}
+@media (max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}.cvis{height:150px}}
+@media (max-height:700px){.view{padding-top:76px}.cvis{height:140px}.ctxt small{font-size:14px}.kb button{height:44px}}
+/* Aucun contenu hors de l'écran : sur les pages de pièce et de résultat, la colonne trop haute défile et les boutons restent atteignables. */
+@media (min-width:761px){
+  #v-part .body,.res{grid-template-rows:minmax(0,1fr);min-height:0}
+  #v-part .info,.res>*{max-height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+  #v-part .info::-webkit-scrollbar,.res>*::-webkit-scrollbar{display:none}
+  #v-part .info{padding:2px 2px 6px}
+}
+@media (max-height:760px) and (min-width:761px){
+  .info .nm{margin:6px 0 10px}.spec div{padding:8px 14px}.q{margin-top:12px}.btnrow{margin-top:10px;gap:10px}
+  .qte{margin-top:10px}.qte button{width:38px;height:38px;font-size:20px}.qte b{font-size:20px;min-width:36px}.qte+.q{margin-top:8px}
+  .abc{gap:6px}.abc button{font-size:17px;border-radius:11px}
+  #v-part .info .btnrow{flex-wrap:nowrap}#v-part .info .btnrow .btn{min-height:0;padding:12px 18px;font-size:16px;white-space:nowrap}
+  .res h2{font-size:clamp(28px,3.8vw,46px);margin:10px 0 10px}.later{margin-top:12px}
+  .slip{padding:18px;gap:10px}
+  .stage{min-height:0}#v-part .stage{height:min(620px,calc(100vh - 110px))}
+}
+
+
+.ncrop{background-color:#fff;background-repeat:no-repeat;position:relative;overflow:hidden}
+.ncrop .anneau{position:absolute;border-radius:999px;border:3px solid var(--blue);box-shadow:0 0 0 5px rgba(0,88,163,.12);animation:pulse2 2.2s ease-in-out infinite}
+@keyframes pulse2{50%{box-shadow:0 0 0 10px rgba(0,88,163,.05)}}
+.ncrop .hint{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:600;color:var(--muted);background:#fff;border-radius:999px;padding:3px 10px;box-shadow:0 0 0 1px var(--line)}
+.cvis.ncrop{box-shadow:inset 0 0 0 1px var(--line)}
+.cvis.photo img{object-fit:cover;padding:0}
+.ou{margin-top:18px;display:flex;gap:14px;align-items:center;background:var(--card);border-radius:18px;padding:10px;box-shadow:0 0 0 1px var(--line);max-width:460px}
+.ou .mini{width:120px;height:96px;border-radius:12px;flex:none;box-shadow:inset 0 0 0 1px var(--line)}
+.ou .mini .anneau{border-width:2.5px}
+.ou b{display:block;font-family:var(--fd);font-size:16px;margin-bottom:2px}
+.ou span:last-child{font-size:14px;color:var(--muted);line-height:1.4}
+.ask:has(.match.on) .ou{display:none}
+.tile .kind{position:static;display:inline-block;margin-bottom:5px}
+.tile.mb{min-height:118px}
+.tile.mb .tv{width:96px;height:96px}
+.tile b{font-size:18px}
+
+
+.sx-res{min-height:130px}
+@media (max-height:700px){
+  .view{padding:72px 28px 16px}
+  .sx{gap:8px}
+  .sx-head h2{display:none}
+  .disp.txt{height:52px}
+  .types{margin-top:8px}.type{padding:8px 14px;font-size:14px}
+  .sx-kb{padding:8px}.kb{gap:6px}.kb button{height:38px;font-size:17px}
+  .kb-hide{margin-top:4px;padding:2px 10px}
+  .tile{min-height:80px}.tile.mb{min-height:96px}.tile .tv{width:60px;height:60px}.tile.mb .tv{width:74px;height:74px}
+}
+@media (orientation:portrait){
+  .steps3{flex-direction:column;align-items:flex-start;gap:8px}
+  .mb{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,46%) minmax(0,1fr)}
+  .cards{grid-template-columns:minmax(0,1fr)}
+}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.check path{stroke-dashoffset:0}.check circle{transform:none}}
+</style>
+</head>
+<body>
+<div class="device">
+  <div class="screen on-splash" id="screen">
+    <div class="top">
+      <div class="left">
+        <button class="back off" id="back" type="button" aria-label="Retour"><svg viewBox="0 0 10 17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 1.5 1.5 8.5l7 7"/></svg></button>
+        <div class="mark"><i>+</i>Visserie SAV</div>
+      </div>
+      <div class="prog" id="prog" aria-hidden="true"><b></b><b></b><b></b></div>
+      <div class="tk off" id="tk">Ticket <b id="tkn"></b></div>
+      <div class="lg" id="lg" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" class="on" lang="fr">FR</button><button type="button" data-l="en" lang="en">EN</button></div>
+    </div>
+
+    <section class="view on" id="v-splash" aria-label="Accueil">
+      <div class="grid">
+        <div class="hero">
+          <div class="eyebrow s">Service après-vente</div>
+          <h1 class="s">Une vis vous manque&nbsp;?</h1>
+          <p class="s">Trouvez votre pièce ici en moins d'une minute. Si nous l'avons, un collaborateur vous l'apporte.</p>
+          <div class="steps3 s"><div><span>1</span>Votre ticket</div><div><span>2</span>Le numéro ou le meuble</div><div><span>3</span>C'est réglé</div></div>
+          <button class="touch s" type="button">Touchez pour commencer <svg viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 6 6-6 6"/></svg></button>
+        </div>
+        <div class="show"><div class="disc"></div><div id="splashObj"></div><div class="cap" id="splashCap"></div></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-ticket" aria-label="Numéro de ticket">
+      <div class="body">
+        <div class="ask">
+          <h2 class="s">Quel est votre numéro de ticket&nbsp;?</h2>
+          <p class="s">Il est imprimé sur le ticket pris à l'entrée du service après-vente.</p>
+          <div class="disp s" id="d-ticket"><div class="digits" id="g-ticket" aria-live="polite"></div></div>
+          <div class="msg s" id="m-ticket">Tapez le numéro imprimé sur votre ticket.</div>
+          <button class="alt s" type="button" id="tkAlt">Mon ticket a une lettre</button>
+        </div>
+        <div class="kzone s" id="kzone"><div class="keys" data-k="ticket"></div><div class="abc" id="abc"></div></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-choix" aria-label="Comment trouver votre pièce">
+      <div class="choix">
+        <h2 class="s">Comment trouver votre pièce&nbsp;?</h2>
+        <div class="cards">
+          <button class="ccard s" type="button" id="c-num">
+            <span class="cvis ncrop" data-x="0.27" data-y="0.75" data-z="1.25" data-rx="0.198" data-ry="0.81"><i class="anneau"></i><span class="hint">Exemple de notice</span></span>
+            <span class="ctxt"><b>J'ai son numéro</b><small>6 chiffres, écrits sous le dessin de la pièce dans la notice de montage.</small></span>
+            <em>Taper le numéro <svg viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 6 6-6 6"/></svg></em>
+          </button>
+          <button class="ccard s" type="button" id="c-mb">
+            <span class="cvis photo"><img data-apres="meubles/kallax/photo-2.webp" alt=""></span>
+            <span class="ctxt"><b>Je cherche par meuble</b><small>Son nom (KALLAX…) ou son type (étagère, armoire…). Vous touchez ensuite la pièce sur le meuble.</small></span>
+            <em>Chercher le meuble <svg viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 6 6-6 6"/></svg></em>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="v-ref" aria-label="Référence de la pièce">
+      <div class="body">
+        <div class="ask">
+          <h2 class="s">Tapez la référence de votre pièce</h2>
+          <p class="s">6 chiffres pour une pièce, 8 chiffres pour l'article du meuble.</p>
+          <div class="disp s" id="d-ref"><div class="digits" id="g-ref" aria-live="polite"></div></div>
+          <div class="msg s" id="m-ref">La pièce apparaît dès que la référence est complète.</div>
+          <div class="ou s" id="ouNum"><span class="ncrop mini" data-x="0.2" data-y="0.78" data-z="2.1" data-rx="0.198" data-ry="0.81"><i class="anneau"></i></span><span><b>Où trouver le numéro&nbsp;?</b>Dans la notice, sous ou à côté du dessin de la pièce, écrit à la verticale.</span></div>
+          <button class="match" id="match" type="button"><img alt=""><div><b></b><small></small></div><em>Voir</em></button>
+        </div>
+        <div class="keys s" data-k="ref"></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-part" aria-label="Votre pièce">
+      <div class="body">
+        <div class="stage s" id="partStage"></div>
+        <div class="info">
+          <div class="ref s" id="p-ref"></div>
+          <div class="nm s" id="p-name"></div>
+          <dl class="spec s" id="p-spec"></dl>
+          <div class="alerte" id="p-alerte" style="display:none"></div>
+          <div class="qte s" id="p-qte"><span>Quantité</span><div class="pm"><button type="button" id="q-moins" aria-label="Moins">−</button><b id="q-n" aria-live="polite">1</b><button type="button" id="q-plus" aria-label="Plus">+</button></div></div>
+          <div class="q s">C'est bien cette pièce&nbsp;?</div>
+          <div class="btnrow s"><button class="btn pri" type="button" id="b-yes">Oui, c'est elle</button><button class="btn sec" type="button" id="b-no">Non, autre référence</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="v-ok" aria-label="En stock">
+      <div class="res">
+        <div>
+          <svg class="check s" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36"/><path d="M22 37.5 31.5 47 50 27"/></svg>
+          <h2 class="s" id="ok-titre">On l'a&nbsp;! On vous l'apporte.</h2>
+          <p class="s">Gardez votre ticket <b data-tkn></b>. Un collaborateur prépare votre pièce et vous appelle.</p>
+          <div class="btnrow s"><button class="btn pri" type="button" data-again>Une autre pièce</button><button class="btn sec" type="button" data-home>Terminer</button></div>
+          <div class="later s"><svg class="ring" viewBox="0 0 22 22"><circle class="bg" cx="11" cy="11" r="9"/><circle class="fg" cx="11" cy="11" r="9"/></svg><span data-count></span></div>
+        </div>
+        <div class="slip yellow s"><small>Bac du mural de visserie</small><div class="bac" id="ok-bac"></div><div class="mini"><img id="ok-img" alt=""><div><b id="ok-name"></b><span id="ok-ref"></span></div></div></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-no" aria-label="À commander en ligne">
+      <div class="res">
+        <div>
+          <div class="state no s" id="no-etat">● Pas en stock au SAV</div>
+          <h2 class="s">Commandez-la gratuitement, livrée chez vous.</h2>
+          <p class="s">Scannez le code avec votre téléphone : la page de commande s'ouvre déjà sur la pièce <b id="no-ref"></b>. Votre ticket <b data-tkn></b> sera clôturé.</p>
+          <p class="s" id="no-plus" style="display:none"></p>
+          <div class="btnrow s"><button class="btn pri" type="button" data-again>Une autre pièce</button><button class="btn sec" type="button" data-home>Terminer</button></div>
+          <div class="later s"><svg class="ring" viewBox="0 0 22 22"><circle class="bg" cx="11" cy="11" r="9"/><circle class="fg" cx="11" cy="11" r="9"/></svg><span data-count></span></div>
+        </div>
+        <div class="slip s"><small>Scannez pour commander</small><div class="qrbox" id="qr"></div><div class="mini"><img id="no-img" alt=""><div><b id="no-name"></b><span id="no-ref2"></span></div></div></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-search" aria-label="Recherche par meuble">
+      <div class="sx">
+        <div class="sx-head s">
+          <h2>Quel meuble montez-vous&nbsp;?</h2>
+          <div class="sx-field"><div class="disp txt" id="d-q"><svg class="loupe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><div class="digits" id="g-q" aria-live="polite"></div></div>
+            <button class="sx-clear" type="button" id="qClear" aria-label="Effacer la recherche">Effacer</button></div>
+          <div class="types" id="types"></div>
+        </div>
+        <div class="sx-res s" id="found"></div>
+        <div class="sx-kb s" id="kbWrap"><div class="kb" id="kb"></div><button class="kb-hide" type="button" id="kbHide">Masquer le clavier</button></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-meuble" aria-label="Votre meuble">
+      <div class="mb">
+        <div class="m3d s" id="m3dHost"><div class="wait">Chargement du meuble…</div></div>
+        <div class="mpanel s">
+          <div class="mhead"><button class="ph" type="button" id="mPhoto" aria-label="Photo du meuble"><img alt=""></button><div><b id="mNom"></b><small id="mSous"></small></div>
+            <div class="seg" id="mSeg"><button type="button" data-o="pieces" class="on">Pièces</button><button type="button" data-o="notice">Notice</button></div></div>
+          <div class="mscroll" id="mBody"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="v-cat" aria-label="Votre meuble">
+      <div class="mb">
+        <div class="cphoto s" id="cPhoto"></div>
+        <div class="mpanel s">
+          <div class="mhead"><div class="ph" id="cMini"></div><div><b id="cNom"></b><small id="cSous"></small></div></div>
+          <div class="mscroll" id="cBody"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="v-pd" aria-label="Pièce détachée demandée">
+      <div class="res">
+        <div>
+          <svg class="check s" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36"/><path d="M22 37.5 31.5 47 50 27"/></svg>
+          <h2 class="s">C'est noté. On vérifie pour vous.</h2>
+          <p class="s">Gardez votre ticket <b data-tkn></b>. Un collaborateur regarde si cette pièce détachée est au SAV et vous appelle.</p>
+          <div class="btnrow s"><button class="btn pri" type="button" data-again>Une autre pièce</button><button class="btn sec" type="button" data-home>Terminer</button></div>
+          <div class="later s"><svg class="ring" viewBox="0 0 22 22"><circle class="bg" cx="11" cy="11" r="9"/><circle class="fg" cx="11" cy="11" r="9"/></svg><span data-count></span></div>
+        </div>
+        <div class="slip s"><small>Pièce détachée</small><div class="pdbig" id="pd-svg"></div><div class="mini"><div><b id="pd-name"></b><span id="pd-meuble"></span></div></div></div>
+      </div>
+    </section>
+
+    <div class="horsligne" id="horsligne" role="status">Hors ligne. Reconnexion en cours…</div>
+    <div class="sortie" id="sortie"><div class="sheet"><h3>Quitter le mode borne</h3><p>Code collaborateur ou responsable&nbsp;:</p>
+      <input id="sortieCode" type="password" autocomplete="off" autocapitalize="off" spellcheck="false"><p class="sm" id="sortieMsg"></p>
+      <div class="btnrow"><button class="btn pri" type="button" id="sortieOui">Quitter</button><button class="btn sec" type="button" id="sortieNon">Rester</button></div></div></div>
+    <div class="idle" id="idle" aria-live="assertive">
+      <div class="sheet">
+        <h3>Toujours là&nbsp;?</h3>
+        <p>L'écran revient à l'accueil dans <b id="idleN">10</b> s.</p>
+        <div class="btnrow"><button class="btn pri" type="button" id="idleGo">Continuer</button><button class="btn sec" type="button" id="idleEnd">Recommencer</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<script src="../config.js"></script>
+<script src="js/liaison.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/fiches.js"></script>
+<script src="js/langue.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script src="js/images_vis.js" async></script>
+<script type="module" src="js/meuble3d.js"></script>
+<script>/* données lourdes hébergées ailleurs (config.js : donnees) : toutes les adresses relatives qui suivent partent de là */
+if(window.LIAISON&&LIAISON.donnees){const b=document.createElement("base");b.href=LIAISON.donnees;document.head.appendChild(b);}
+document.querySelectorAll("img[data-apres]").forEach(i=>{i.src=i.dataset.apres;});</script>
+<script>
+{
+const PARTS={"100013":["Goujon fileté","M6 × 32","Acier zingué","A1"],"100014":["Goujon fileté","M6 × 38","Acier zingué","A2"],"100017":["Goujon fileté","M6 × 51","Acier zingué","A1"],"100018":["Goujon fileté","M6 × 57","Acier zingué","A2"],"100037":["Goujon fileté","M8 × 57","Acier zingué","A3"],"100087":["Vis d'assemblage","ø7 × 70","Acier zingué","B10"],"100092":["Clé hexagonale","","Acier zingué","C25"],"100108":["Vis","M6 × 63","Acier zingué","A5"],"100136":["Vis noire","M6 × 63","Acier noir","B2"],"100159":["Vis","M6 × 65","Acier zingué","B5"],"100215":["Vis d'assemblage","ø7 × 60","Acier zingué","B15"],"100229":["Vis d'assemblage","ø5 × 50","Acier zingué","B22"],"100325":["Vis Euro","","Acier zingué","B32"],"100344":["Vis Euro","ø6 × 13","Acier zingué","A41"],"100347":["Vis Euro","ø6.2 × 11.5","Acier zingué","A38"],"100372":["Vis Euro","ø6.2 × 17","Acier zingué","B33"],"100400":["Vis","M4 × 12","Acier zingué","A32"],"100404":["Vis","M4 × 10","Acier zingué","A33"],"100412":["Vis","M4 × 23","Acier zingué","A31"],"100471":["Vis","M8 × 50","Acier zingué","A8"],"100505":["Écrou barillet","ø10 × 20","Acier zingué","A12"],"100514":["Écrou barillet","ø10 × 14","Acier zingué","A6"],"100644":["Douille filetée","M4 × 25","Acier zingué","A10"],"100646":["Douille filetée","M4 × 13.5","Acier zingué","A11"],"100710":["Écrou","","Acier zingué","A29"],"100712":["Écrou","","Acier zingué","A29"],"100716":["Écrou frein","","Acier zingué","A27"],"100751":["Écrou à griffes","ø9.9/22.2 × 9.6","Acier zingué","B34"],"100843":["Rondelle ressort","ø8.1/14.8 × 2","Acier zingué","A27"],"100854":["Rondelle","ø8.4/22 × 1.5","Acier zingué","A28"],"101065":["Vis","ø3.5 × 13","Acier zingué","A16"],"101221":["Sachet de 30 clous","ø1,4 × 25","Plastique","C19"],"101345":["Tourillon en bois","ø6 × 30","Bois","C11"],"101350":["Tourillon en bois","ø8 × 30","Bois","C12"],"101351":["Tourillon en bois","ø8 × 35","Bois","C14"],"101352":["Tourillon en bois","ø8 × 40","Bois","C10"],"101356":["Tourillon en bois","ø8 × 50","Bois","C16"],"101359":["Tourillon en bois","ø10 × 40","Bois","C13"],"101367":["Tourillon en bois","ø12 × 60","Bois","C9"],"101375":["Tourillon en bois","ø5 × 30","Bois","C15"],"101385":["Vis à bois noire","ø6.3 × 80","Acier noir","A13"],"101514":["Taquet d'étagère","ø3/5 × 17","Acier zingué","B28"],"101577":["Taquet d'étagère","ø5/7.6 × 17","Acier zingué","B23"],"102267":["Insert fileté","ø11 × 13","Plastique","C29"],"102284":["Support de tringle","","Plastique","C20"],"102335":["Rondelle noire","","Acier noir","C31"],"102372":["Patin","","Plastique","C17"],"102509":["Excentrique de serrage","","Acier zingué","A34"],"102534":["Excentrique de serrage noire","","Acier noir","A21"],"103437":["Tige d'excentrique","ø6 × 11","Acier zingué","B25"],"103693":["Plaque d'accrochage","","Acier zingué","B38"],"104322":["Vis d'assemblage noire","ø7 × 70","Acier noir","B35"],"104323":["Vis d'assemblage","ø7 × 85","Acier zingué","B3"],"104325":["Vis d'assemblage noire","ø7 × 85","Acier noir","A15"],"105021":["Vis","M4 × 9","Acier zingué","A9"],"105236":["Vis","M6 × 70","Acier zingué","C27"],"105657":["Piton","","Acier zingué","B37"],"106720":["Excentrique de serrage","","Acier zingué","A24"],"107091":["Butoirs adhésifs","ø8 × 1.8","Plastique","C7"],"108001":["Tige d'excentrique","ø6 × 11","Acier zingué","B14"],"108278":["Excentrique de serrage","","Acier zingué","A37"],"108903":["Écrou barillet","ø10 × 12.5","Acier zingué","A7"],"109021":["Vis Euro","ø6.2 × 19","Acier zingué","A14"],"109049":["Vis","ø4.0 × 16","Acier zingué","A39"],"109060":["Vis Euro","ø6.2 × 30","Acier zingué","A14"],"110115":["Tige d'excentrique","ø7 × 79","Acier zingué","B6"],"110328":["Entretoise","ø10/13 × 20","Acier zingué","A28"],"110364":["Charnière","","Plastique","C2"],"110391":["Bande silicone","","Acier zingué","B7"],"110519":["Cheville de montage","ø6.9 × 40","Plastique","C4"],"110525":["Taquet d'étagère noire","ø5 × 18,5","Acier noir","B36"],"110618":["Pièce de visserie","","Acier zingué","B14"],"110646":["Pièce de visserie","","Plastique","C24"],"110912":["Pièce de visserie","","Acier zingué","B1"],"111451":["Pièce de visserie","","Acier zingué","A4"],"112573":["Pièce de visserie","","Acier zingué","A16"],"113301":["Pièce de visserie","","Plastique","B30"],"113434":["Pièce de visserie","","Acier zingué","A18"],"114254":["Pièce de visserie","","Acier zingué","A30"],"114334":["Pièce de visserie","","Acier zingué","A17"],"114594":["Pièce de visserie","","Acier zingué","B27"],"114613":["Pièce de visserie","","Acier zingué","B9"],"114670":["Pièce de visserie","","Plastique","A25 / C5"],"114929":["Pièce de visserie","","Plastique","B29"],"114996":["Pièce de visserie","","Acier zingué","B26"],"115263":["Pièce de visserie","","Acier zingué","A35"],"115311":["Pièce de visserie","","Acier zingué","A36"],"115312":["Pièce de visserie","","Acier zingué","B13"],"115339":["Pièce de visserie","","Acier zingué","C33"],"115983":["Pièce de visserie","","Plastique","C31"],"116713":["Pièce de visserie","","Plastique","C3"],"116791":["Pièce de visserie","","Acier zingué","C21"],"117434":["Pièce de visserie","","Acier zingué","A21"],"118137":["Pièce de visserie","","Acier zingué","A33"],"118331":["Goujon d'excentrique","ø6/7 × 30,3","Acier zingué","B12"],"118878":["Pièce de visserie","","Acier zingué","A40"],"119081":["Excentrique","ø15","Acier zingué","A20"],"119253":["Pièce de visserie","","Plastique","A19"],"122998":["Pièce de visserie","","Acier noir","C18"],"123026":["Pièce de visserie","","Acier zingué","B16"],"123491":["Pièce de visserie","","Acier zingué","A17"],"123492":["Pièce de visserie","","Acier zingué","B8"],"123660":["Pièce de visserie","","Acier zingué","B40"],"123786":["Pièce de visserie","","Acier zingué","B11"],"128891":["Pièce de visserie","","Plastique","C1"],"130502":["Pièce de visserie","","Plastique","C6"],"130884":["Pièce de visserie","","Acier zingué","A26"],"131372":["Taquet d'étagère","ø3,5","Plastique","B24"],"139434":["Pièce de visserie","","Acier zingué","C32"],"139435":["Pièce de visserie","","Acier zingué","C33"],"139477":["Pièce de visserie","","Plastique","B39"],"142582":["Pièce de visserie","","Acier zingué","à vérifier"],"147191":["Pièce de visserie","","Plastique","à vérifier"],"153548":["Pièce de visserie","","Acier zingué","C34"],"10005644":["Pièce de visserie","","Acier zingué","C30"],"10046940":["Pièce de visserie","","Acier zingué","B31"],"10055570":["Pièce de visserie","","Acier zingué","B25"]}; // ref: [nom, dimensions, matière, bac]
+/* Vis du mural au nom générique : on reprend le nom et la dimension relevés dans une notice par une fiche meuble (cotes des dessins PDoc). */
+(window.FICHES||[]).forEach(F=>Object.values(F.pieces||{}).forEach(p=>{const q=PARTS[p.id];if(p.genre!=="vis"||!q||q[0]!=="Pièce de visserie"||!p.nom)return;
+  PARTS[p.id]=[p.nom,q[1]||String(p.dim||"").replace(/\s*mm$/,""),q[2],q[3]];}));
+/* Même chose pour la référence de remplacement d'une couleur (ex. excentrique brun 118137 du BESTÅ brun noir) : même fonction, même nom. */
+(window.FICHES||[]).forEach(F=>(F.variantes||[]).forEach(v=>Object.entries(v.visMap||{}).forEach(([id,m])=>{const p=(F.pieces||{})[id],r=m&&m.ref,q=PARTS[r];
+  if(!p||p.genre!=="vis"||!p.nom||!r||r===id||!q||q[0]!=="Pièce de visserie")return;PARTS[r]=[p.nom,q[1]||String(p.dim||"").replace(/\s*mm$/,""),q[2],q[3]];})));
+/* Index de recherche des vis des fiches : référence (notice, couleur, compatibles) -> nom français, désignation Spartacus anglaise, cote, et meubles [fiche, couleur]. */
+const IDXV={};(window.FICHES||[]).forEach(F=>Object.values(F.pieces||{}).forEach(p=>{if(p.genre!=="vis")return;
+  const add=(r,vi)=>{const o=IDXV[r]||(IDXV[r]={t:"",F:[]});o.t+=" "+String((p.nom||"")+" "+(p.desc||"")+" "+(p.dim||"")).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");if(!o.F.some(x=>x[0]===F.ref))o.F.push([F.ref,vi]);};
+  add(p.id,0);(F.variantes||[]).forEach((v,vi)=>{const m=v.visMap&&v.visMap[p.id];if(m){add(m.ref,vi);(m.compat||[]).forEach(c=>add(c.ref,vi));}});}));
+const OUT=new Set(["100136","101065","110391","123026"]);
+const DEMO=["102509","100013","101350","115263","100092","114670"];
+const SHOW=["102509","100087","101350","100710","115263","100092"];
+const SHOP="https://www.ikea.com/fr/fr/customer-service/returns-claims/spareparts/?item=";
+/* SITE : la base Supabase dit quelles vis sont au comptoir (PARTS), dans quelle case, et lesquelles sont en rupture confirmée (OUT). */
+const LIA=window.LIAISON&&window.LIAISON.actif?window.LIAISON:null,PARTS0=JSON.parse(JSON.stringify(PARTS));
+function accorder(){if(!LIA||!LIA.appliquer(PARTS,OUT,PARTS0))return false;[DEMO,SHOW].forEach(a=>{for(let i=a.length-1;i>=0;i--)if(!PARTS[a[i]])a.splice(i,1);});
+  if(!SHOW.length)Object.keys(PARTS).slice(0,6).forEach(r=>SHOW.push(r));return true;}
+accorder();
+const ORDER=["v-splash","v-ticket","v-choix","v-ref","v-search","v-meuble","v-cat","v-part","v-ok","v-no","v-pd"];
+const S={ticket:"",ref:"",qte:1};
+/* réglages : ceux de la base quand la borne est reliée au site, sinon les valeurs par défaut */
+const regl=(k,d)=>{const L=window.LIAISON;if(!L||!L.actif||!L.param)return d;const v=L.param(k,d);return v==null?d:v;};
+const qmax=()=>Math.max(1,Math.min(12,Number(regl("qte_max",6))||6)),tkMax=()=>Math.max(1,Math.min(12,Number(regl("ticket_longueur",6))||6)),tkLettres=()=>regl("ticket_lettres",true)!==false;
+const $=id=>document.getElementById(id);
+const screen=$("screen");
+let cur="v-splash",endT=null,idleT=null,idleN=null,showT=null,showI=0;
+
+/* floating part, reused everywhere */
+function mount(host){const f=document.createElement("figure");f.className="obj";f.style.margin="0";
+  f.innerHTML='<div class="lift"><img alt=""></div><span class="floor"></span>';host.appendChild(f);return f;}
+const splashObj=mount($("splashObj")),partObj=mount($("partStage"));
+function put(f,ref,alt,then){const l=f.querySelector(".lift");l.classList.add("swap");
+  setTimeout(()=>{const i=f.querySelector("img");i.src="images/"+ref+".webp";i.alt=alt||"";requestAnimationFrame(()=>l.classList.remove("swap"));if(then)then();},260);}
+
+/* navigation */
+function go(id){
+  if(id===cur)return;setTimeout(cadrerCrops,30);
+  const fwd=ORDER.indexOf(id)>ORDER.indexOf(cur);
+  document.querySelectorAll(".view").forEach(v=>{
+    if(v.id===id){v.classList.remove("left");v.style.setProperty("--dx",fwd?"32px":"-32px");void v.offsetWidth;v.classList.add("on");}
+    else if(v.id===cur){v.style.setProperty("--dx",fwd?"-32px":"32px");v.classList.remove("on");}
+  });
+  cur=id;
+  const step={"v-ticket":1,"v-choix":2,"v-ref":2,"v-search":2,"v-meuble":2,"v-cat":2,"v-part":3}[id]||0;
+  document.querySelectorAll("#prog b").forEach((b,i)=>b.classList.toggle("on",i<step));
+  screen.classList.toggle("on-splash",id==="v-splash");
+  screen.classList.toggle("on-end",id==="v-ok"||id==="v-no"||id==="v-pd");
+  $("back").classList.toggle("off",!step);
+  $("tk").classList.toggle("off",!S.ticket||id==="v-splash");$("tkn").textContent=S.ticket;
+  document.querySelectorAll("[data-tkn]").forEach(e=>e.textContent="n° "+S.ticket);
+  if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
+  if(id==="v-splash")startShow();else clearInterval(showT);
+  if(id==="v-ok"||id==="v-no"||id==="v-pd")countdown(id);else clearInterval(endT);
+  touch();
+}
+function reset(){if(window.LANGUE)LANGUE.mettre("fr");tkMode(false);msg("ticket","Tapez le numéro imprimé sur votre ticket.");S.qte=1;S.vars={};S.cat=null;S.ticket="";S.ref="";S.q="";S.mb=null;S.pd=null;S.from=null;paintQ();paint("ticket");paint("ref");hideIdle();go("v-splash");
+  /* accueil : les vues 3D sont rendues à la tablette ; si une vue a été refusée pendant ce parcours, la page se recharge au repos */
+  setTimeout(()=>{if(cur!=="v-meuble"&&window.M3D&&M3D.liberer){M3D.liberer();S.m3d=null;}if(cur!=="v-splash")return;if(S.recharge){S.recharge=false;if(window.LIAISON&&LIAISON.actif&&LIAISON.recharger)LIAISON.recharger();else location.reload();}},900);}
+function back(){const to={"v-ticket":"v-splash","v-choix":"v-ticket","v-ref":"v-choix","v-search":"v-choix","v-meuble":S.mbFrom||"v-search","v-cat":S.catFrom||"v-search","v-part":S.from||"v-ref","v-no":S.from==="v-meuble"?"v-meuble":S.from==="v-ref"?"v-ref":"v-splash"}[cur]||"v-splash";if(to==="v-meuble")openMeuble(S.mb,S.mbFrom);else go(to);}
+
+/* end screens: visible countdown, any touch restarts it */
+function countdown(id){clearInterval(endT);let n=25;const v=$(id),fg=v.querySelector(".fg"),t=v.querySelector("[data-count]");
+  const draw=()=>{t.textContent="Retour à l'accueil dans "+n+" s";fg.style.strokeDashoffset=56.5*(1-n/25);};
+  fg.style.transition="none";draw();void fg.offsetWidth;fg.style.transition="";
+  endT=setInterval(()=>{n--;if(n<=0){clearInterval(endT);reset();return;}draw();},1000);}
+
+/* idle on input steps */
+function touch(){clearTimeout(idleT);if(["v-ticket","v-choix","v-ref","v-search","v-meuble","v-cat","v-part"].includes(cur))idleT=setTimeout(showIdle,60000);}
+function showIdle(){let n=10;$("idleN").textContent=n;$("idle").classList.add("on");clearInterval(idleN);
+  idleN=setInterval(()=>{n--;$("idleN").textContent=n;if(n<=0){clearInterval(idleN);reset();}},1000);}
+function hideIdle(){clearInterval(idleN);$("idle").classList.remove("on");touch();}
+$("idleGo").addEventListener("click",hideIdle);$("idleEnd").addEventListener("click",reset);
+screen.addEventListener("pointerdown",()=>{if(!$("idle").classList.contains("on"))touch();if(cur==="v-ok"||cur==="v-no"||cur==="v-pd")countdown(cur);},true);
+
+/* splash showcase */
+function startShow(){clearInterval(showT);const cap=$("splashCap");if(!SHOW.length)return;const n=()=>{const r=SHOW[showI++%SHOW.length];if(!PARTS[r])return;cap.style.opacity=0;
+  put(splashObj,r,"",()=>{cap.innerHTML="";const b=document.createElement("b");b.textContent=r;cap.append(b,document.createTextNode(PARTS[r][0]));cap.style.opacity=1;});};n();showT=setInterval(n,4500);}
+$("v-splash").addEventListener("click",()=>go("v-ticket"));
+$("lg").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b||!window.LANGUE)return;e.stopPropagation();LANGUE.mettre(b.dataset.l);document.querySelectorAll("#lg button").forEach(x=>x.classList.toggle("on",x===b));});
+window.addEventListener("langue",e=>{document.querySelectorAll("#lg button").forEach(x=>x.classList.toggle("on",x.dataset.l===e.detail));});
+
+/* digit display */
+const MAX={get ticket(){return tkMax();},ref:8};
+function valid(k){return k==="ticket"?S.ticket.length>0:(S.ref.length===6||S.ref.length===8);}
+function paint(k,added){const g=$("g-"+k);g.innerHTML="";const v=S[k];
+  if(!v){const p=document.createElement("span");p.className="ph";p.textContent=k==="ticket"?"247":"100 013";g.appendChild(p);}
+  [...v].forEach((c,i)=>{if(k==="ref"&&i===3){const s=document.createElement("span");s.className="gap";g.appendChild(s);}
+    const s=document.createElement("span");s.textContent=c;if(!(added&&i===v.length-1))s.style.animation="none";g.appendChild(s);});
+  const c=document.createElement("span");c.className="caret";g.appendChild(c);
+  $("d-"+k).classList.toggle("live",!!v);$("d-"+k).classList.remove("bad");
+  const ok=document.querySelector('.keys[data-k="'+k+'"] .ok');if(ok)ok.setAttribute("aria-disabled",String(!valid(k)));if(k==="ticket"){const o2=document.querySelector("#abc .ok");if(o2)o2.setAttribute("aria-disabled",String(!valid(k)));}
+  if(k==="ref")live();}
+function msg(k,t,err){const m=$("m-"+k);m.textContent=t;m.classList.toggle("err",!!err);}
+function bad(k,t){const d=$("d-"+k);d.classList.remove("bad");void d.offsetWidth;d.classList.add("bad");msg(k,t,true);}
+
+/* live match while typing */
+function live(){const m=$("match"),v=S.ref,p=PARTS[v],F=ficheArt(v);m.dataset.mb=F?F.ref:"";m.querySelector("em").textContent=F?"Voir le meuble":"Voir";
+  if(F){setPhoto(m.querySelector("img"),F,0);m.querySelector("b").textContent=F.nom+" · "+F.type;m.querySelector("small").textContent="Meuble · Réf. "+F.ref;m.classList.add("on");msg("ref","C'est un meuble : touchez-le pour voir ses pièces.");return;}
+  if(p){m.querySelector("img").removeAttribute("style");m.querySelector("img").src="images/"+v+".webp";m.querySelector("b").textContent=p[0];m.querySelector("small").textContent="Réf. "+v+(p[1]?" · "+p[1]:"");m.classList.add("on");msg("ref","Touchez la pièce ou OK pour continuer.");}
+  else{const h=horsCpt(v);if(h){const im=m.querySelector("img");im.removeAttribute("style");delete im.dataset.sec;im.src=h.img||TRANSP;m.querySelector("b").textContent=h.nom;m.querySelector("small").textContent="Réf. "+v+" · pas au comptoir";m.classList.add("on");msg("ref","Touchez la pièce ou OK pour la commander en ligne.");return;}
+    m.classList.remove("on");
+    if(v.length===8||(v.length===6&&!Object.keys(PARTS).some(r=>r.length===8&&r.startsWith(v))))msg("ref","Cette référence n'est pas dans notre base. Vérifiez-la sur la notice.",true);
+    else msg("ref",v?(6-v.length>0?"Encore "+(6-v.length)+" chiffre"+(6-v.length>1?"s":"")+".":"Continuez si votre référence a 8 chiffres."):"La pièce apparaît dès que la référence est complète.");}}
+$("match").addEventListener("click",()=>{if($("match").dataset.mb)openMeuble($("match").dataset.mb,"v-ref");else if(PARTS[S.ref])openPart("v-ref");else submit("ref");});
+
+const ICON={del:'<svg viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2h17a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H10L1.5 12z"/><path d="m14 8 8 8m0-8-8 8" stroke-linecap="round"/></svg>'};
+document.querySelectorAll(".keys").forEach(box=>{const k=box.dataset.k;
+  ["1","2","3","4","5","6","7","8","9","del","0","ok"].forEach(x=>{const b=document.createElement("button");b.type="button";
+    if(x==="del"){b.className="del";b.innerHTML=ICON.del;b.setAttribute("aria-label","Effacer");}
+    else if(x==="ok"){b.className="ok";b.textContent="OK";b.setAttribute("aria-disabled","true");}
+    else b.textContent=x;
+    b.addEventListener("pointerdown",e=>{const r=b.getBoundingClientRect(),i=document.createElement("i");i.style.left=(e.clientX-r.left-6)+"px";i.style.top=(e.clientY-r.top-6)+"px";b.appendChild(i);setTimeout(()=>i.remove(),600);});
+    b.addEventListener("click",()=>press(k,x));box.appendChild(b);});});
+/* ticket avec lettres : un bouton remplace les chiffres par les lettres (réglage ticket_lettres de la base) */
+function tkMode(v){const z=$("kzone");if(!z)return;v=!!v&&tkLettres();z.classList.toggle("lettres",v);$("tkAlt").textContent=v?"Revenir aux chiffres":"Mon ticket a une lettre";$("tkAlt").style.display=tkLettres()?"":"none";}
+(function(){const box=$("abc");"ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").concat(["del","ok"]).forEach(x=>{const b=document.createElement("button");b.type="button";
+    if(x==="del"){b.className="del";b.innerHTML=ICON.del;b.setAttribute("aria-label","Effacer");}else if(x==="ok"){b.className="ok";b.textContent="OK";b.setAttribute("aria-disabled","true");}else b.textContent=x;
+    b.addEventListener("click",()=>{press("ticket",x);touch();});box.appendChild(b);});
+  $("tkAlt").addEventListener("click",()=>{tkMode(!$("kzone").classList.contains("lettres"));touch();});})();
+function horsCpt(r){const o=!PARTS[r]&&IDXV[r];if(!o||!o.F.length)return null;const F=FI(o.F[0][0]);if(!F)return null;let nom="Pièce de visserie";
+  for(const id of Object.keys(F.pieces)){const p=F.pieces[id];if(p.genre!=="vis")continue;if(id===r||(F.variantes||[]).some(v=>v.visMap&&v.visMap[id]&&(v.visMap[id].ref===r||(v.visMap[id].compat||[]).some(c=>c.ref===r)))){nom=p.nom||nom;break;}}
+  return {nom,img:imgVis(r)};}
+function press(k,x){
+  if(x==="del"){S[k]=S[k].slice(0,-1);paint(k);if(k==="ticket")msg(k,"Tapez le numéro imprimé sur votre ticket.");return;}
+  if(x==="ok")return submit(k);
+  if(S[k].length>=MAX[k])return bad(k,k==="ticket"?MAX[k]+" caractères maximum.":"8 chiffres maximum.");
+  S[k]+=x;paint(k,true);if(k==="ticket")msg(k,"Touchez OK pour continuer.");}
+function submit(k){
+  if(k==="ticket"){if(!S.ticket)return bad(k,"Tapez le numéro de votre ticket.");go("v-choix");return;}
+  if(!S.ref)return bad(k,"Tapez la référence de votre pièce.");
+  if(ficheArt(S.ref))return openMeuble(ficheArt(S.ref).ref,"v-ref");
+  if(S.ref.length===8&&CATI[S.ref])return openCat(S.ref,"v-ref");
+  if(!PARTS[S.ref]){const h=horsCpt(S.ref);if(h){S.from="v-ref";S.pd=null;return commander(S.ref,h.nom,h.img,"● Pas au comptoir du SAV");}
+    return bad(k,"La référence "+S.ref+" n'est pas dans notre base. Vérifiez-la sur la notice.");}
+  openPart();}
+function openPart(from){S.pd=null;S.from=from||"v-ref";quantite(1);$("p-qte").style.display="";const [n,d,m]=PARTS[S.ref];
+  $("p-ref").textContent=S.ref;$("p-name").textContent=n;
+  const rows=(d?[["Dimensions",d]]:[]).concat([["Matière",m]]);{const G=new Map();fichesDe(S.ref).forEach(F=>{const k=F.nom+" "+String(F.type||"").toLowerCase(),q=String(qteDe(F,S.ref));if(!G.has(k))G.set(k,[]);if(q&&!G.get(k).includes(q))G.get(k).push(q);});
+    const L=[...G.entries()];L.slice(0,6).forEach(([k,q])=>rows.push(["Dans "+k,q.length?"× "+q.sort((a,b)=>a-b).join(" ou "):""]));if(L.length>6)rows.push(["Et dans "+(L.length-6)+" autre"+(L.length>7?"s":"")+" meuble"+(L.length>7?"s":""),""]);}specs(rows);
+  const Fm=S.from==="v-meuble"?FI(S.mb):null,rvm=Fm?(S.subDe||visRef(Fm,S.ref)):S.ref;
+  const cpm=Fm&&S.mbId?compatDe(Fm,S.mbId).filter(r=>r!==S.ref):[];
+  const al=rvm===S.ref&&cpm.length?"Pour votre "+Fm.nom+" "+VAR(Fm).couleur+", Spartacus donne aussi "+cpm.map(r=>"la "+r+(enStock(r)?" (au comptoir)":"")).join(" et ")+" : la même pièce, compatible.":rvm!==S.ref&&S.compat?"Pour votre "+Fm.nom+" "+VAR(Fm).couleur+", Spartacus donne la "+rvm+" et la "+S.ref+" : la même pièce, compatible. Le comptoir a la "+S.ref+".":rvm!==S.ref?(S.ref==="104322"?"Pour votre "+Fm.nom+" "+VAR(Fm).couleur+", la notice et Spartacus donnent la "+rvm+" : la même vis, en finition zinguée. Le comptoir a la "+S.ref+", en noir.":"Pour votre "+Fm.nom+" "+VAR(Fm).couleur+", la référence Spartacus est la "+rvm+", qui n'est pas au comptoir. Un collaborateur vous indique la marche à suivre."):fichesDe(S.ref).map(F=>F.pieces[S.ref]&&F.pieces[S.ref].alerte).find(Boolean);alerte(al||"");
+  $("b-no").textContent=S.from==="v-meuble"?"Non, revenir au meuble":"Non, autre référence";
+  stageMode(S.from==="v-meuble"&&S.mbId?S.mbId:S.ref,S.from==="v-meuble"?FI(S.mb):null);/* zone de la notice : la pièce du meuble, même si le comptoir donne une autre référence */
+  put(partObj,S.ref,"Dessin de la pièce "+S.ref);go("v-part");}
+
+/* écran « à commander » : QR vers la page Visserie d'IKEA.fr, ouverte directement sur la référence (lien ?item= vérifié le 14/12) */
+function commander(ref,nom,img,etat,plus){if(LIA)LIA.evenement("recherche",ref);$("no-ref").textContent=ref;$("no-ref2").textContent="Réf. "+ref;$("no-name").textContent=nom;const im=$("no-img");im.removeAttribute("style");delete im.dataset.sec;im.src=img||("images/"+ref+".webp");
+  $("no-etat").textContent=etat||"● Pas en stock au SAV";const pl=$("no-plus");pl.textContent=plus||"";pl.style.display=plus?"":"none";
+  const q=$("qr");q.innerHTML="";try{new QRCode(q,{text:SHOP+ref,width:164,height:164,colorDark:"#0f1c2e",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});}catch(e){q.textContent=SHOP+ref;}
+  go("v-no");}
+let envoi=false;
+$("b-yes").addEventListener("click",async()=>{if(envoi)return;const by=$("b-yes");
+  if(S.pd){if(LIA){envoi=true;by.disabled=true;const {F,id}=S.pd,p=F.pieces[id],rp=refPd(F,id),v=VAR(F);
+      const j=await LIA.aide(S.ticket,"Pièce détachée : "+p.nom+(rp?" "+rp[0]:"")+" · "+F.nom+(v?" "+v.couleur:"")+" "+F.ref);envoi=false;by.disabled=false;
+      if(!j.ok&&(j.err==="reseau"||j.err==="serveur")){alerte("Connexion impossible pour le moment. Adressez-vous à un collaborateur.");return;}}
+    return openPdResult();}
+  if(!PARTS[S.ref])return;const [n,,,bac]=PARTS[S.ref],ref=S.ref,qt=S.qte;
+  const ok=etat=>{$("ok-titre").innerHTML=etat==="warn"?"On vérifie le bac et on vous appelle.":"On l'a&nbsp;! On vous l'apporte.";$("ok-bac").textContent=bac;$("ok-name").textContent=n;$("ok-ref").textContent="Réf. "+ref+" · × "+qt;const im=$("ok-img");delete im.dataset.sec;im.removeAttribute("style");im.src="images/"+ref+".webp";go("v-ok");};
+  if(!LIA){if(!OUT.has(ref))ok("ok");else commander(ref,n);return;}
+  envoi=true;by.disabled=true;const j=await LIA.demander(S.ticket,ref,qt);envoi=false;by.disabled=false;
+  if(cur!=="v-part"||S.ref!==ref)return;                       /* le client est parti entre-temps */
+  if(!j.ok){
+    if(j.err==="inconnue"){delete PARTS[ref];commander(ref,n,null,"● Pas au comptoir du SAV");return;}
+    alerte(j.err==="deja_en_cours"?"Une demande est déjà en cours pour le ticket "+S.ticket+". Un collaborateur vous appelle.":j.err==="ticket"?"Le numéro de ticket n'est pas reconnu. Revenez en arrière et retapez-le.":"Connexion impossible pour le moment. Adressez-vous à un collaborateur.");return;}
+  if(j.etat==="ko"){OUT.add(ref);commander(ref,n);if(LIA.param("cloture_proposee",true)!==false)LIA.liberer(j.id,S.ticket);return;}
+  OUT.delete(ref);ok(j.etat);});
+$("b-no").addEventListener("click",()=>{if(S.from==="v-meuble")return openMeuble(S.mb,S.mbFrom);if(S.from==="v-cat"){go("v-cat");return;}if(S.from==="v-search"){go("v-search");return;}S.ref="";paint("ref");go("v-ref");});
+$("back").addEventListener("click",back);
+document.querySelectorAll("[data-again]").forEach(b=>b.addEventListener("click",()=>{S.ref="";paint("ref");S.pd=null;if(S.mb)openMeuble(S.mb,S.mbFrom);else go("v-ref");}));
+document.querySelectorAll("[data-home]").forEach(b=>b.addEventListener("click",reset));
+document.addEventListener("keydown",e=>{if(cur==="v-search"){if(/^[a-zA-Z0-9àâäéèêëîïôöùûüç -]$/.test(e.key))typeQ(e.key===" "?" ":e.key.toUpperCase());else if(e.key==="Backspace")typeQ("del");else if(e.key==="Escape")back();else return;e.preventDefault();return;}
+  const k=cur==="v-ticket"?"ticket":cur==="v-ref"?"ref":null;if(!k)return;
+  if(/^\d$/.test(e.key))press(k,e.key);else if(k==="ticket"&&tkLettres()&&/^[a-zA-Z]$/.test(e.key))press(k,e.key.toUpperCase());else if(e.key==="Backspace")press(k,"del");else if(e.key==="Enter")press(k,"ok");else if(e.key==="Escape")back();else return;e.preventDefault();touch();});
+
+const chip=(r,el,no)=>{const b=document.createElement("button");b.type="button";b.className="chip"+(no?" no":"");b.textContent=r;
+  b.addEventListener("click",()=>{if(!S.ticket)S.ticket="247";S.ref=r;paint("ticket");paint("ref");if(cur==="v-splash")go("v-ticket");go("v-ref");});el.appendChild(b);};
+
+
+
+/* =================== RECHERCHE PAR MEUBLE =================== */
+const FICHES=window.FICHES||[];
+const sansAcc=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const FI=ref=>FICHES.find(F=>F.ref===ref);
+/* n° d'article tapé : retrouve le meuble et sa couleur */
+const ficheArt=v=>{if(!v||v.length!==8)return null;for(const F of FICHES){const i=(F.variantes||[]).findIndex(x=>x.art===v);
+  if(i>=0){S.vars=S.vars||{};S.vars[F.ref]=i;return F;}if(F.refBrute===v)return F;}return null;};
+const fichesDe=ref=>FICHES.filter(F=>F.pieces[ref]||(F.variantes||[]).some(v=>v.visMap&&Object.values(v.visMap).some(x=>x.ref===ref)));
+const enStock=id=>!!PARTS[id];
+/* Images d'un meuble rangées dans un seul fichier (meubles/<modèle>.json : pages de notice + photos en base64), lu une fois.
+   L'hébergement limite le nombre de fichiers : un fichier par modèle au lieu d'un par image. */
+const PACKU={},PACKP={},TRANSP="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+function chargerPack(F){if(!F||!F.pack)return Promise.resolve();if(!PACKP[F.pack])PACKP[F.pack]=fetch(F.pack).then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{const U={};Object.keys(d).forEach(k=>{U[k]="data:image/webp;base64,"+d[k];});PACKU[F.pack]=U;}).catch(()=>{delete PACKP[F.pack];});return PACKP[F.pack];}
+/* chemin d'une image du meuble : morceau du paquet s'il est chargé, sinon le fichier lui-même (meubles sans paquet) */
+const IMGP=(F,path)=>{if(!path)return "";if(!F||!F.pack)return path;const k=path.slice(path.lastIndexOf("/")+1).replace(/\.webp$/,"");return (PACKU[F.pack]||{})[k]||"";};
+/* photo du meuble : photo du catalogue (planches déjà en ligne) tant que le paquet n'est pas chargé */
+function photoStyle(F){const m=CATI[F.refBrute]||((F.variantes||[]).map(v=>CATI[v.art]).find(x=>x&&x.pm));return m&&m.pm?bgPl("photos",m.pm,4,p=>"p_"+String(p).padStart(3,"0"))+";background-repeat:no-repeat":"";}
+function setPhoto(img,F,i,taille){const u=IMGP(F,F.photos[i||0]);if(u){img.src=u;img.removeAttribute("style");return;}const st=photoStyle(F);img.src=TRANSP;if(st)img.setAttribute("style",(taille||"")+st);else img.removeAttribute("style");}
+const photoTile=F=>{const u=IMGP(F,F.photos[0]);return u?'<img src="'+u+'" alt="">':'<img src="'+TRANSP+'" style="width:86%;height:86%;'+photoStyle(F)+'" alt="">';};
+/* au comptoir pour la couleur choisie : si la référence change avec la couleur (visMap), c'est elle qui compte */
+const SUBST={"104321":"104322"};/* vis absente du comptoir → vis équivalente rangée au comptoir (KALLAX : 104322 noire pour la 104321 zinguée) */
+const subDe=r=>!enStock(r)&&SUBST[r]&&enStock(SUBST[r])?SUBST[r]:null;
+/* références compatibles pour la couleur choisie : Spartacus rattache plusieurs finitions de la même pièce à l'article */
+const compatDe=(F,id)=>{const v=VAR(F),m=v&&v.visMap&&v.visMap[id];return m&&m.compat?m.compat.map(c=>c.ref):[];};
+const compatStock=(F,id)=>compatDe(F,id).find(enStock)||null;
+const murDe=(F,id)=>{const v=VAR(F),m=v&&v.visMap&&v.visMap[id],r=m?m.ref:id;return enStock(r)||!!subDe(r)||!!subDe(visRef(F,id))||!!compatStock(F,id);};
+S.vars={};
+const VAR=F=>F&&F.variantes?F.variantes[S.vars[F.ref]||0]:null;
+/* référence de la pièce détachée pour la couleur choisie : [réf, désignation Spartacus, autres codes] */
+const refPd=(F,id)=>{const v=VAR(F);return v&&v.pd&&v.pd[id]?v.pd[id]:null;};
+/* vis réelle pour la couleur choisie : table visMap de la couleur (Spartacus, article par article), ou cas KALLAX 104322 */
+const visRef=(F,id)=>{const v=VAR(F);if(!v)return id;if(v.visMap&&v.visMap[id])return v.visMap[id].ref;return id==="104322"&&v.vis?v.vis:id;};
+const qteDe=(F,ref)=>{if(F.pieces[ref])return F.pieces[ref].qte;const k=Object.keys(F.pieces).find(id=>(F.variantes||[]).some(v=>v.visMap&&v.visMap[id]&&v.visMap[id].ref===ref));return k?F.pieces[k].qte:"";};
+function varDuTexte(F,mots){if(!F.variantes)return 0;let best=0,score=0;
+  F.variantes.forEach((v,i)=>{const sc=mots.filter(w=>w.length>2&&sansAcc(v.couleur).includes(w)).length+(mots.some(w=>w.replace(/\D/g,"")===v.art)?9:0);if(sc>score){score=sc;best=i;}});return best;}
+function svgPanneau(p,ep){const num=v=>typeof v==="number"?v:parseFloat(String(v).replace("≈","").replace(",","."))||1;
+  const [a,b,c]=Object.values(p.dims).map(num),k=Math.cos(Math.PI/6),s=.5,Pj=(x,y,z)=>[(x-z)*k,(x+z)*s-y];
+  const pts=[[0,c,0],[a,c,0],[a,c,b],[0,c,b],[0,0,b],[a,0,b],[a,0,0]].map(q=>Pj(...q));
+  const xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]),mx=Math.min(...xs),my=Math.min(...ys),W=Math.max(...xs)-mx,H=Math.max(...ys)-my;
+  const f=q=>(q[0]-mx).toFixed(2)+","+(q[1]-my).toFixed(2),[t0,t1,t2,t3,f0,f1,r0]=pts;
+  return '<svg viewBox="-2 -2 '+(W+4)+' '+(H+4)+'" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><g stroke="'+p.couleur+'" stroke-width="'+(W/(ep||90))+'" stroke-linejoin="round"><polygon points="'+[t0,t1,t2,t3].map(f).join(" ")+'" fill="#fff"/><polygon points="'+[t3,t2,f1,f0].map(f).join(" ")+'" fill="#ECEBF3"/><polygon points="'+[t2,t1,r0,f1].map(f).join(" ")+'" fill="#DCDAE8"/></g></svg>';}
+const escH=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* image 3D de la pièce dans ce meuble et cette couleur (faite par le moteur 3D à l'ouverture du meuble) */
+/* vis hors comptoir : image faite par le moteur 3D, ou dessin de la notice (js/images_vis.js) */
+const imgVis=r=>(window.VIS_IMG||{})[r]||"";
+/* filet : une image de pièce qui manque est remplacée par celle de la table, jamais de carré vide */
+document.addEventListener("error",e=>{const i=e.target;if(!i||i.tagName!=="IMG"||i.dataset.sec)return;const m=/images\/([^\/.]+)\.webp/.exec(i.getAttribute("src")||"");if(!m)return;i.dataset.sec=1;const u=imgVis(m[1]);if(u)i.src=u;else i.style.visibility="hidden";},true);
+const img3d=(F,id)=>{const g=F._vg&&F._vg[S.vars[F.ref]||0];return g&&g[id]||"";};
+const vignette=(F,id)=>{const p=F.pieces[id],g=img3d(F,id);if(p.genre==="pd")return g?'<img src="'+g+'" alt="">':svgPanneau(p,60);const rv=visRef(F,id),im=enStock(rv)?rv:subDe(rv);return im?'<img src="images/'+im+'.webp" alt=""'+(g?' onerror="this.onerror=null;this.src=\''+g+'\'"':'')+'>':(g||imgVis(rv)||imgVis(id))?'<img src="'+(g||imgVis(rv)||imgVis(id))+'" alt="">':'<span style="color:#9aa4b1;font-size:20px">⚙</span>';};
+function faireVignettes(F,v){if(!v.vignettes)return;const k=S.vars[F.ref]||0;F._vg=F._vg||{};if(F._vg[k])return;setTimeout(()=>{if(F._vg[k])return;F._vg[k]=v.vignettes();if(cur==="v-meuble"&&S.mb===F.ref)renderMb();},350);}
+
+/* ----- recherche texte ----- */
+const TYPES=["Étagère","Bibliothèque","Armoire","Commode","Lit","Bureau","Table"];
+S.q="";
+/* ----- catalogue : les 2 045 meubles liés aux vis du mural (Spartacus + ikea.com + PDoc) ----- */
+let CAT=[];const CATI={},FARTS=new Set();FICHES.forEach(F=>{FARTS.add(F.refBrute);(F.variantes||[]).forEach(v=>FARTS.add(v.art));});
+fetch("data/catalogue.json").then(r=>r.json()).then(d=>{CAT=d;d.forEach(m=>{CATI[m.a]=m;});if(cur==="v-search")paintQ();}).catch(()=>{});
+/* image tirée d'une planche : [planche, colonne, ligne, lignes] */
+function bgPl(dos,pl,cols,nom){const [p,c,l,n]=pl;return 'background-image:url('+dos+'/'+nom(p)+'.webp);background-size:'+cols*100+'% auto;background-position:'+(cols>1?c/(cols-1)*100:0)+'% '+(n>1?l/(n-1)*100:0)+'%';}
+const vg=(m,px)=>m.s?'<span class="vg" style="width:'+px+'px;height:'+px+'px;'+bgPl("vign",m.s,10,p=>"planche_"+String(p).padStart(2,"0"))+'"></span>':'';
+const DICO=[["SIDE PANEL","Côté"],["TOP/BOT PANEL","Dessus / dessous"],["TOP PANEL","Dessus"],["BOTTOM PANEL","Dessous"],["BACK PANEL","Fond"],["SHELF","Tablette"],["PARTITION WALL","Séparation"],["PARTITION","Séparation"],["DRAWER FRONT","Façade de tiroir"],["DRAWER SIDE","Côté de tiroir"],["DRAWER BACK","Arrière de tiroir"],["DRAWER BOTTOM","Fond de tiroir"],["DOOR","Porte"],["PLINTH","Plinthe"],["LEG","Pied"],["RAIL","Rail"],["HEADBOARD","Tête de lit"],["FOOTBOARD","Pied de lit"],["BED SIDE","Côté de lit"],["SLATTED","Sommier à lattes"],["TABLE TOP","Plateau"],["FRAME","Cadre"],["HANDLE","Poignée"],["KNOB","Bouton"],["HINGE","Charnière"],["GLASS","Verre"],["MIRROR","Miroir"],["RAIL","Rail"]];
+function nomPd(nom){const u=(nom||"").toUpperCase();const d=DICO.find(([en])=>u.includes(en));return d?d[1]:(nom||"Pièce");}
+function svgPd(nom,ep){const m=(nom||"").match(/(\d{2,4})\s*[xX×]\s*(\d{2,4})(?:\s*[xX×]\s*(\d{1,3}))?/);if(!m)return "";const v=[+m[1],+m[2],+(m[3]||18)];return svgPanneau({dims:{a:v[0],b:v[1],c:v[2]}},ep||40);}
+function openCat(a,from){const m=CATI[a];if(!m)return;S.cat=a;S.catFrom=from||S.catFrom||"v-search";
+  $("cNom").textContent=m.n||m.r;$("cSous").textContent=[m.t,m.c,m.d].filter(Boolean).join(", ")+" · Réf. "+m.r;$("cMini").innerHTML=vg(m,50);
+  $("cPhoto").innerHTML=(m.pm?'<div class="cimg" role="img" aria-label="Photo du meuble" style="'+bgPl("photos",m.pm,4,p=>"p_"+String(p).padStart(3,"0"))+'"></div>':'<div class="cvide">Pas de photo de ce meuble sur ikea.com</div>')+'<div class="c3d">Démontage 3D : en préparation pour ce meuble</div>';
+  renderCat();go("v-cat");touch();}
+function renderCat(){const m=CATI[S.cat];let h="";const mur=(m.v||[]).filter(([r])=>enStock(r));
+  h+='<div class="mgrp" style="--c:var(--blue)"><i></i>Visserie au comptoir</div>'+(mur.length?mur.map(([r])=>'<button class="mitem" type="button" data-vis="'+r+'"><span class="th"><img src="images/'+r+'.webp" alt=""></span><span><b>'+escH(PARTS[r][0])+'</b><small>Réf. '+r+(PARTS[r][1]?' · '+escH(PARTS[r][1]):'')+'</small></span></button>').join(""):'<p class="mhint">Aucune vis de ce meuble n\'est rangée au comptoir.</p>');
+  if(m.p&&m.p.length)h+='<div class="mgrp" style="--c:#6D3FC9"><i></i>Pièces détachées du meuble</div>'+m.p.map(([r,nom,o],i)=>'<button class="mitem" type="button" data-cpd="'+i+'"><span class="th">'+svgPd(nom)+'</span><span><b>'+escH(nomPd(nom))+'</b><small>Réf. '+escH(r)+(o==="magasin"?' · créée par un magasin':'')+'</small>'+(nomPd(nom)!==nom?'<span class="mref">'+escH(nom)+'</span>':'')+'</span></button>').join("");
+  if(m.o&&m.o.length)h+='<div class="mgrp" style="--c:#c9cdd4"><i></i>Aussi dans le sachet · pas au comptoir</div>'+m.o.map(([r,dsc])=>'<div class="mitem gris"><span class="th"></span><span><b>Réf. '+escH(r)+'</b><small>'+escH(dsc)+'</small></span></div>').join("");
+  h+='<p class="mhint">'+(m.no?'Notice de montage : '+m.no+' édition'+(m.no>1?'s':'')+' enregistrée'+(m.no>1?'s':'')+'. Un collaborateur peut vous l\'imprimer.':(m.pd==="absent"?'Notice de montage : ce meuble n\'est pas dans la base des notices.':'Notice de montage : pas encore enregistrée pour ce meuble.'))+'</p>';
+  $("cBody").innerHTML=h;$("cBody").scrollTop=0;}
+$("cBody").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;touch();
+  if(b.dataset.vis){S.ref=b.dataset.vis;paint("ref");openPart("v-cat");}
+  else if(b.dataset.cpd){const m=CATI[S.cat],[r,nom]=m.p[+b.dataset.cpd];$("pd-svg").innerHTML=svgPd(nom,60);$("pd-name").textContent=nomPd(nom)+" · "+r;$("pd-meuble").textContent=[m.n,(m.t||"").toLowerCase(),m.c].filter(Boolean).join(" ");go("v-pd");}});
+function chercher(q){if(window.LANGUE)q=LANGUE.requete(q);const n=sansAcc(q).trim().replace(/\b(\d{3})[.\s](\d{3})[.\s](\d{2})\b/g,"$1$2$3");const out={meubles:[],pd:[],vis:[],cat:[]};/* réf. étiquette 802.758.87 = 80275887 */
+  if(!n){out.meubles=FICHES.slice();return out;}
+  const mots=n.split(/\s+/);
+  /* une taille tapée (60x220) doit correspondre à une taille entière du meuble, pas à un morceau de 40x60x220 */
+  const estT=w=>/^\d+x\d+(x\d+)?$/.test(w),texteMb=F=>sansAcc(F.nom+" "+F.type+" "+F.couleur+" "+F.motsCles+" "+(F.variantes||[]).map(v=>v.couleur+" "+v.art).join(" "));
+  const strict=mots.some(estT)&&FICHES.some(F=>{const t=" "+texteMb(F)+" ";return mots.every(w=>estT(w)?t.includes(" "+w+" "):t.includes(w));});
+  FICHES.forEach(F=>{const t=texteMb(F),te=" "+t+" ";if(mots.every(w=>strict&&estT(w)?te.includes(" "+w+" "):t.includes(w))){F._v=varDuTexte(F,mots);out.meubles.push(F);}
+    Object.values(F.pieces).forEach(p=>{if(p.genre!=="pd"||n.length<3)return;const tp=sansAcc(p.nom+" "+F.nom+" "+F.type),np=sansAcc(p.nom);
+      /* nom français, ou référence / désignation Spartacus (anglais) de la pièce pour une couleur */
+      if(mots.every(w=>tp.includes(w))&&mots.some(w=>np.includes(w))){out.pd.push([F,p,varDuTexte(F,mots)]);return;}
+      const vi=(F.variantes||[]).findIndex(v=>{const x=v.pd&&v.pd[p.id];if(!x)return false;const tc=sansAcc(x[0]+" "+x[1]+" "+(x[2]||[]).join(" "));
+        return mots.every(w=>tc.includes(w)||tp.includes(w))&&mots.some(w=>tc.includes(w)&&w.length>=4);});
+      if(vi>=0)out.pd.push([F,p,vi]);});});
+  /* un nombre tapé (4 chiffres ou plus) cherche aussi dans les références ; un nombre court ne sert qu'aux tailles */
+  const motOk=(w,t)=>/^\d+$/.test(w)&&w.length<4?(" "+t+" ").includes(" "+w+" ")||t.includes(w+"x")||t.includes("x"+w):t.includes(w);
+  if(n.length>=3){const deja=new Set(out.meubles),hors=[],parRef=mots.some(w=>/^\d{4,}$/.test(w));
+    Object.keys(Object.assign({},PARTS,IDXV)).forEach(r=>{const v=PARTS[r],t=sansAcc(r+" "+(v?v[0]+" "+v[1]+" "+v[2]:"")+" "+(IDXV[r]?IDXV[r].t:""));
+      if(!mots.every(w=>motOk(w,t)))return;
+      if(v)out.vis.push(r);/* au comptoir : fiche de la vis */
+      else (IDXV[r]?IDXV[r].F:[]).forEach(([fr,vi])=>{const F=FI(fr);if(F&&!deja.has(F)){deja.add(F);hors.push([F,vi]);}});});
+    /* vis pas au comptoir : les meubles qui l'utilisent, si on a tapé sa référence ou si rien d'autre ne répond */
+    if(parRef||!(out.vis.length||out.meubles.length))hors.forEach(([F,vi])=>{F._v=vi;out.meubles.push(F);});}
+  if(n.length>=2&&CAT.length){CAT.forEach(m=>{if(!FARTS.has(m.a)&&mots.every(w=>m.k.includes(w)))out.cat.push(m);});
+    out.cat.sort((x,y)=>(sansAcc(y.n||"")===mots[0])-(sansAcc(x.n||"")===mots[0])||(y.g==="O")-(x.g==="O")||(x.n||"").localeCompare(y.n||"")||(x.t||"").localeCompare(y.t||""));}
+  return out;}
+function paintQ(added){const g=$("g-q");g.innerHTML="";
+  if(!S.q){const p=document.createElement("span");p.className="ph";p.textContent="Meuble, pièce ou référence";g.appendChild(p);}
+  else[...S.q].forEach((c,i)=>{const s=document.createElement("span");s.textContent=c===" "?" ":c;if(!(added&&i===S.q.length-1))s.style.animation="none";g.appendChild(s);});
+  const c=document.createElement("span");c.className="caret";g.appendChild(c);$("d-q").classList.toggle("live",!!S.q);$("qClear").classList.toggle("on",!!S.q);
+  document.querySelectorAll("#types .type").forEach(b=>b.classList.toggle("on",sansAcc(b.dataset.t)===sansAcc(S.q)||(!!window.LANGUE&&sansAcc(LANGUE.t(b.dataset.t))===sansAcc(S.q))));
+  const r=chercher(S.q),box=$("found");let h="";
+  const n=r.meubles.length+r.pd.length+r.vis.length+r.cat.length;
+  h+='<div class="sx-count">'+(S.q?(n?n+" résultat"+(n>1?"s":"")+" pour « "+escH(S.q)+" »":""):"Meubles enregistrés")+'</div><div class="tiles">';
+  h+=r.meubles.map((F,i)=>{const v=F.variantes?F.variantes[F._v||0]:null;return '<button class="tile mb" type="button" data-mb="'+F.ref+'" data-v="'+(F._v||0)+'" style="animation-delay:'+i*.04+'s"><span class="tv">'+photoTile(F)+'</span><span class="tt"><span class="kind">Meuble</span><b>'+escH(F.nom)+'</b><small>'+escH(F.type)+', '+escH(v?v.couleur:F.couleur)+(F.variantes&&F.variantes.length>1?' · '+F.variantes.length+' couleurs':'')+'</small><small class="mono">'+(v?v.ref:F.ref)+'</small></span></button>';}).join("");
+  h+=r.cat.slice(0,40).map((m,i)=>'<button class="tile mb" type="button" data-cat="'+m.a+'" style="animation-delay:'+Math.min(i,12)*.04+'s"><span class="tv">'+vg(m,84)+'</span><span class="tt"><span class="kind">Meuble</span><b>'+escH(m.n||m.r)+'</b><small>'+escH([m.t,m.c].filter(Boolean).join(", "))+'</small><small class="mono">'+m.r+(m.d?' · '+escH(m.d):'')+'</small></span></button>').join("");
+  if(r.cat.length>40)h+='<div class="sx-plus">… et '+(r.cat.length-40)+' autres. Ajoutez la couleur ou la dimension pour affiner.</div>';
+  h+=r.pd.slice(0,6).map(([F,p,vi],i)=>{const v=(F.variantes||[])[vi],x=v&&v.pd&&v.pd[p.id];return '<button class="tile" type="button" data-pd="'+F.ref+'|'+p.id+'|'+(vi||0)+'" style="animation-delay:'+(i+r.meubles.length)*.04+'s"><span class="tv">'+svgPanneau(p,60)+'</span><span class="tt"><span class="kind pd">Pièce détachée</span><b>'+escH(p.nom)+'</b><small>'+escH(F.nom+(v?" "+v.couleur:""))+' · '+escH(p.dim)+'</small>'+(x?'<small class="mono">'+escH(x[0])+'</small>':'')+'</span></button>';}).join("");
+  h+=r.vis.slice(0,8).map((ref,i)=>'<button class="tile" type="button" data-ref="'+ref+'" style="animation-delay:'+(i+r.meubles.length+r.pd.length)*.04+'s"><span class="tv"><img src="images/'+ref+'.webp" alt=""></span><span class="tt"><span class="kind vis">Visserie</span><b>'+escH(PARTS[ref][0])+'</b><small class="mono">'+ref+(PARTS[ref][1]?' · '+escH(PARTS[ref][1]):'')+'</small></span></button>').join("");
+  h+='</div>';
+  if(S.q&&!n)h='<div class="sx-none"><b>Aucun meuble trouvé pour « '+escH(S.q)+' »</b><span>Vérifiez l\'orthographe ou la référence, essayez son type (étagère, armoire…) ou demandez à un collaborateur.</span></div>';
+  box.innerHTML=h;box.scrollTop=0;}
+$("found").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.mb){S.vars[b.dataset.mb]=+(b.dataset.v||0);openMeuble(b.dataset.mb,"v-search");}
+  else if(b.dataset.cat)openCat(b.dataset.cat,"v-search");
+  else if(b.dataset.pd){const [m,id,vi]=b.dataset.pd.split("|");S.mb=m;S.vars[m]=+(vi||0);openPd(FI(m),id,"v-search");}
+  else if(b.dataset.ref){S.ref=b.dataset.ref;paint("ref");openPart("v-search");}});
+TYPES.forEach(t=>{const b=document.createElement("button");b.type="button";b.className="type";b.dataset.t=t;b.textContent=t;b.addEventListener("click",()=>{S.q=window.LANGUE?LANGUE.t(t):t;kbShow(false);paintQ(true);touch();});$("types").appendChild(b);});
+function kbShow(v){$("kbWrap").classList.toggle("off",!v);$("v-search").classList.toggle("kb-off",!v);}
+$("kbHide").addEventListener("click",()=>{kbShow(false);touch();});
+$("d-q").addEventListener("click",()=>{kbShow(true);touch();});
+$("qClear").addEventListener("click",()=>{S.q="";kbShow(true);paintQ();touch();});
+(function(){const kb=$("kb"),rows="1234567890AZERTYUIOPQSDFGHJKLMWXCVBN".split("");
+  const add=(x,cls,html)=>{const b=document.createElement("button");b.type="button";if(cls)b.className=cls;b.innerHTML=html||x;
+    b.addEventListener("pointerdown",e=>{const r=b.getBoundingClientRect(),i=document.createElement("i");i.style.left=(e.clientX-r.left-6)+"px";i.style.top=(e.clientY-r.top-6)+"px";b.appendChild(i);setTimeout(()=>i.remove(),600);});
+    b.addEventListener("click",()=>typeQ(x));kb.appendChild(b);};
+  rows.forEach(l=>add(l));add("-","k-tir","-");add("del","k-del",ICON.del);add(" ","k-sp","Espace");})();
+function typeQ(x){kbShow(true);if(x==="del")S.q=S.q.slice(0,-1);else if(S.q.length<24)S.q+=(S.q?x.toLowerCase():x);paintQ(x!=="del");touch();}
+$("c-num").addEventListener("click",()=>{S.ref="";paint("ref");go("v-ref");});
+$("c-mb").addEventListener("click",()=>{S.q="";kbShow(true);paintQ();go("v-search");});
+
+/* ----- page du meuble : 3D + pièces + notice ----- */
+S.mb=null;S.mOng="pieces";S.mPage=null;S.mNote=null;
+function openMeuble(ref,from){const F=FI(ref);if(!F)return;if(S.mb!==ref){S.mOng="pieces";S.mPage=null;}S.mb=ref;S.mbFrom=from||S.mbFrom||"v-search";S.mNote=null;
+  $("mNom").textContent=F.nom;S.ph=0;setPhoto($("mPhoto").querySelector("img"),F,0,"width:86%;height:86%;");enteteVar(F);
+  renderMb();go("v-meuble");brancher3d(F);
+  if(F.pack&&!PACKU[F.pack])chargerPack(F).then(()=>{if(S.mb!==ref)return;setPhoto($("mPhoto").querySelector("img"),F,S.ph||0,"width:86%;height:86%;");if(S.mOng==="notice")renderMb();});}
+function enteteVar(F){const v=VAR(F);$("mSous").textContent=F.type+", "+(v?v.couleur:F.couleur)+" · Réf. "+(v?v.ref:F.ref);
+  let box=$("mVar");if(!box){box=document.createElement("div");box.id="mVar";box.className="mvar";$("mSous").insertAdjacentElement("afterend",box);}
+  if(!F.variantes){box.innerHTML="";return;}
+  box.innerHTML=F.variantes.map((x,i)=>'<button type="button" data-vi="'+i+'" class="'+(x===v?"on":"")+'" style="--sw:'+x.hex+'"><i></i>'+escH(x.couleur)+'</button>').join("");}
+document.addEventListener("click",e=>{const b=e.target.closest("#mVar [data-vi]");if(!b)return;const F=FI(S.mb);if(!F)return;
+  S.vars[F.ref]=+b.dataset.vi;enteteVar(F);renderMb();if(S.m3d&&S.m3d.teinte)S.m3d.teinte(VAR(F));if(S.m3d)faireVignettes(F,S.m3d);touch();});
+function brancher3d(F){const host=$("m3dHost");if(!window.M3D){window.addEventListener("m3d-pret",()=>{if(cur==="v-meuble")brancher3d(F);},{once:true});return;}
+  /* modèle générique : sa description (data/m3d/<notice>.json) se charge à la première ouverture du meuble */
+  if(F.modele==="generique"&&!F.m3d){if(F._m3dCharge)return;F._m3dCharge=1;fetch(F.m3dSrc).then(r=>r.json()).then(d=>{F.m3d=d;if(cur==="v-meuble"&&S.mb===F.ref)brancher3d(F);}).catch(e=>{console.error("m3d",e&&e.stack||e);F._m3dCharge=0;host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';});return;}
+  let v;try{v=M3D.vue(Object.assign({},F,{txt:{toucher:"Touchez le meuble pour le démonter",piece:"Touchez une vis ou une pièce pour voir sa référence",quoi:"Que cherchez-vous ?",monte:"Monté",demonte:"Démonté",demonter:"Démonter",remonter:"Remonter",demontage:"Démontage",
+      note:F.note3d||"Mesures réelles de chaque panneau (Spartacus). Vis placées d'après la notice. Teintes indicatives."}}),{choisir:id=>{if(id&&cur==="v-meuble")choisirMb(id);}});}
+  catch(e){/* la tablette refuse une vue 3D de plus : la liste des pièces et la notice restent utilisables */console.warn("m3d",e&&e.message||e);S.m3d=null;S.recharge=true;host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';return;}
+  if(v.el.parentNode!==host){host.innerHTML="";host.appendChild(v.el);}
+  S.m3d=v;if(v.teinte)v.teinte(VAR(F));sync3d();faireVignettes(F,v);}
+/* la carte graphique a lâché la vue 3D du meuble affiché : on la refait (3 essais par minute au plus) */
+let perdus=[];window.addEventListener("m3d-perdu",e=>{if(cur!=="v-meuble"||!S.mb||e.detail!==S.mb)return;const m=Date.now();perdus=perdus.filter(x=>m-x<60000);perdus.push(m);const F=FI(S.mb),host=$("m3dHost");
+  if(perdus.length>3){host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';return;}host.innerHTML='<div class="wait">Chargement du meuble…</div>';setTimeout(()=>{if(cur==="v-meuble"&&S.mb===F.ref)brancher3d(F);},300);});
+function sync3d(){const F=FI(S.mb);if(S.m3d&&F)S.m3d.sync(null,S.mOng==="notice"&&S.mPage?F.pages[S.mPage].pieces:null);}
+function choisirMb(id){const F=FI(S.mb),p=F.pieces[id];S.subDe=null;S.compat=false;S.mbId=p?id:null;if(!p){if(enStock(id)){touch();S.ref=id;paint("ref");return openPart("v-meuble");}return;}touch();
+  if(p.genre==="pd")return openPd(F,id,"v-meuble");
+  const rv=visRef(F,id);if(enStock(rv)){S.ref=rv;paint("ref");return openPart("v-meuble");}
+  if(subDe(rv)){S.ref=subDe(rv);S.subDe=rv;paint("ref");return openPart("v-meuble");}
+  if(compatStock(F,id)){S.ref=compatStock(F,id);S.subDe=rv;S.compat=true;paint("ref");return openPart("v-meuble");}
+  if(enStock(id)){S.ref=id;paint("ref");return openPart("v-meuble");}
+  if(id==="100001"&&noteHors(F,id).includes("mlien")){S.mNote=id;S.mOng="pieces";renderMb();const el=$("mBody").querySelector('[data-id="'+id+'"]');if(el)$("mBody").scrollTo({top:el.offsetTop-$("mBody").clientHeight/2,behavior:"smooth"});return;}
+  {const cp=compatDe(F,id).filter(r=>r!==rv),v=VAR(F);S.ref=rv;S.from="v-meuble";
+    commander(rv,p.nom,img3d(F,id)||imgVis(rv)||imgVis(id),"● Pas au comptoir du SAV",cp.length?"Pour votre "+F.nom+(v?" "+v.couleur:"")+", Spartacus donne aussi la "+cp.join(" et la ")+" : la même pièce, compatible.":"");}}
+function ligneMb(F,id){const p=F.pieces[id],vis=p.genre==="vis";
+  const rp=!vis?refPd(F,id):null,rv=vis?visRef(F,id):id,sb=vis?subDe(rv):null,kal=!!sb,cp=vis?compatDe(F,id):[],cs=vis&&!enStock(rv)&&!kal?compatStock(F,id):null,ok=!vis||enStock(rv)||kal||!!cs;
+  const nom=vis&&enStock(rv)?PARTS[rv][0]:vis&&cs?PARTS[cs][0]:p.nom,sous=vis?"Réf. "+rv+(kal?" · au comptoir en noir : "+sb:cs?" · au comptoir, compatible : "+cs:rv!==id&&!enStock(rv)?" · pas au comptoir":(enStock(rv)&&PARTS[rv][1]?" · "+PARTS[rv][1]:""))+(cp.length&&!cs?" · compatible aussi : "+cp.join(", "):""):p.dim+" · "+(rp?"Réf. "+rp[0]:"sans référence pour cette couleur");
+  return '<button class="mitem'+(ok?"":" gris")+'" type="button" data-id="'+id+'" style="--c:'+p.couleur+'"><span class="th">'+vignette(F,id)+'</span><span><b>'+escH(nom)+'</b><small>'+escH(sous)+'</small>'+'</span><span class="q">×'+escH(p.qte)+'</span></button>'+
+    (S.mNote===id?'<div class="mnote">'+noteHors(F,id)+'</div>':"");}
+/* pièce du sachet absente du comptoir : la clé a un équivalent au comptoir pour certaines couleurs (Spartacus) */
+function noteHors(F,id){const v=VAR(F);
+  if(id==="100001"&&v&&v.cle&&v.cle.includes("100092")&&enStock("100092"))return 'Pas au comptoir. Pour votre '+escH(F.nom)+' '+escH(v.couleur)+', Spartacus donne la clé 100092 : même clé de 4 mm, plus longue. Elle est au comptoir. <button class="mlien" type="button" data-id="100092">Voir la 100092</button>';
+  const cp=compatDe(F,id);if(cp.length)return "Pas rangée au comptoir. Pour votre "+escH(F.nom)+(v?" "+escH(v.couleur):"")+", Spartacus donne aussi la "+cp.join(" et la ")+" : la même pièce, compatible, pas au comptoir non plus. Touchez la pièce pour la commander gratuitement sur IKEA.fr.";
+  return "Pas rangée au comptoir. Touchez la pièce pour la commander gratuitement sur IKEA.fr.";}
+function zonesMb(F,pg){const L=(F.zones[pg]||[]).map(([id,x,y])=>{const p=F.pieces[id]||{nom:id,genre:"vis",couleur:"#9aa4b1"};const vive=p.genre==="pd"||murDe(F,id);return {id,p,x,y,vive,c:vive?(p.couleur&&p.couleur.toUpperCase()!=="#9A9A9A"?p.couleur:"#0058A3"):"#9aa4b1"};});
+  const ordre=[...new Map(L.map(z=>[z.id,z])).values()].sort((a,b)=>b.vive-a.vive);ordre.forEach((z,i)=>{z.n=i+1;});L.forEach(z=>{z.n=ordre.find(o=>o.id===z.id).n;});return {L,ordre};}
+function renderMb(){const F=FI(S.mb),ids=Object.keys(F.pieces),b=$("mBody");
+  document.querySelectorAll("#mSeg button").forEach(x=>x.classList.toggle("on",x.dataset.o===S.mOng));
+  if(S.mOng==="pieces"){const vis=ids.filter(i=>F.pieces[i].genre==="vis");
+    b.innerHTML='<div class="mgrp" style="--c:var(--blue)"><i></i>Visserie au comptoir</div>'+vis.filter(i=>murDe(F,i)).map(i=>ligneMb(F,i)).join("")+
+      '<div class="mgrp" style="--c:#6D3FC9"><i></i>Pièces détachées du meuble</div>'+ids.filter(i=>F.pieces[i].genre==="pd").map(i=>ligneMb(F,i)).join("")+
+      '<div class="mgrp" style="--c:#c9cdd4"><i></i>Aussi dans le sachet · pas au comptoir</div>'+vis.filter(i=>!murDe(F,i)).map(i=>ligneMb(F,i)).join("")+
+      '<p class="mhint">Chaque panneau a sa référence Spartacus, différente selon la couleur du meuble. Les mesures, elles, sont les mêmes.</p><p class="mhint">'+escH(F.hint3d||"Meuble 3D : mesures réelles de chaque panneau (Spartacus) ; position des vis d'après la notice.")+'</p>';}
+  else{if(!S.mPage)S.mPage=Object.keys(F.pages)[0];const {L,ordre}=zonesMb(F,S.mPage);
+    b.innerHTML='<div class="mrail">'+Object.keys(F.pages).map(id=>'<button type="button" class="'+(id===S.mPage?"on":"")+'" data-pg="'+id+'"><img src="'+IMGP(F,F.base+id+'.webp')+'" alt=""><small>'+escH(F.pages[id].court)+'</small></button>').join("")+'</div>'+
+      '<div class="mpage" id="mPage"><img src="'+IMGP(F,F.base+S.mPage+'.webp')+'" alt=""Notice, '+escH(F.pages[S.mPage].titre)+'"><svg class="traits"></svg>'+
+      L.map((z,i)=>'<button class="pin" type="button" data-id="'+z.id+'" data-i="'+i+'" style="left:'+z.x*100+'%;top:'+z.y*100+'%;--c:'+z.c+'">'+z.n+'</button>').join("")+'</div>'+
+      '<div class="mleg">'+ordre.map(z=>'<button type="button" class="'+(z.vive?"":"gris")+'" data-id="'+z.id+'" style="--c:'+z.c+'"><span class="num">'+z.n+'</span>'+escH(z.p.genre==="vis"&&enStock(z.id)?PARTS[z.id][0]:z.p.nom)+'<em>'+(z.p.genre==="vis"?z.id:"pièce détachée")+'</em></button>').join("")+'</div>'+
+      (S.mNote?'<div class="mnote" style="margin-left:8px">'+noteHors(F,S.mNote)+'</div>':"")+
+      '<p class="mhint">Touchez un numéro sur la notice ou dans la liste.</p>';
+    const img=$("mPage").querySelector("img");if(img.complete)placerPins();else img.addEventListener("load",placerPins,{once:true});}
+  sync3d();}
+function placerPins(){const pg=$("mPage"),F=FI(S.mb);if(!pg||!F)return;const W=pg.clientWidth,H=pg.clientHeight;if(!W||!H)return;
+  const {L}=zonesMb(F,S.mPage),pris=[],anc=L.map(z=>[z.x*W,z.y*H]),R=13,M=R+4,ang=[-135,-45,-90,180,0,-160,-20,135,45,90];let svg="";
+  L.forEach((z,i)=>{const [ax,ay]=anc[i];let best=null;
+    essai:for(const d of [30,46,64,84])for(const a of ang){const r=a*Math.PI/180,x=ax+Math.cos(r)*d,y=ay+Math.sin(r)*d;
+      if(x<M||x>W-M||y<M||y>H-M)continue;if(pris.some(([px,py])=>Math.hypot(px-x,py-y)<2*R+6))continue;
+      if(anc.some(([qx,qy],j)=>j!==i&&Math.hypot(qx-x,qy-y)<R+8))continue;best=[x,y];break essai;}
+    if(!best)best=[ax,ay];pris.push(best);const b=pg.querySelector('.pin[data-i="'+i+'"]');b.style.left=best[0]+"px";b.style.top=best[1]+"px";
+    const c=z.vive?z.p.couleur:"#9aa4b1",dx=best[0]-ax,dy=best[1]-ay,l=Math.hypot(dx,dy)||1;
+    svg+='<g style="--c:'+c+'"><line x1="'+ax+'" y1="'+ay+'" x2="'+(best[0]-dx/l*R)+'" y2="'+(best[1]-dy/l*R)+'"/><circle cx="'+ax+'" cy="'+ay+'" r="3.2"/></g>';});
+  pg.querySelector(".traits").innerHTML=svg;}
+window.addEventListener("resize",()=>{if(cur==="v-meuble"&&S.mOng==="notice")placerPins();});
+$("mSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.mOng=b.dataset.o;S.mNote=null;renderMb();touch();});
+$("mBody").addEventListener("click",e=>{const pg=e.target.closest("[data-pg]");if(pg){S.mPage=pg.dataset.pg;S.mNote=null;renderMb();touch();return;}
+  const it=e.target.closest("[data-id]");if(it)choisirMb(it.dataset.id);});
+$("mPhoto").addEventListener("click",()=>{const F=FI(S.mb);if(!F.photos.length)return;S.ph=((S.ph||0)+1)%F.photos.length;setPhoto($("mPhoto").querySelector("img"),F,S.ph,"width:86%;height:86%;");});
+
+/* ----- fiche : la pièce ou la notice zoomée ----- */
+const stage=$("partStage");
+stage.insertAdjacentHTML("beforeend",'<div class="zoomv" id="zoomv"><i></i><span id="zoomLbl"></span></div><div class="seg" id="pSeg"><button type="button" data-v="p" class="on">Pièce</button><button type="button" data-v="n">Notice</button></div>');
+function stageMode(id,F){const fs=F?[F]:fichesDe(id),seg=$("pSeg");let z=null,Fz=null,pg=null;
+  for(const f of fs){for(const p of (f.pieces[id]&&f.pieces[id].pages)||[]){const zz=(f.zones[p]||[]).find(x=>x[0]===id);if(zz&&p!=="n-10"){z=zz;Fz=f;pg=p;break;}}if(z)break;
+    if(!z){const p0=Object.keys(f.zones).find(p=>(f.zones[p]||[]).some(x=>x[0]===id));if(p0){Fz=f;pg=p0;z=f.zones[p0].find(x=>x[0]===id);}}}
+  seg.style.display=z?"":"none";stage.classList.remove("notice");seg.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.v==="p"));
+  if(!z)return;const zv=$("zoomv");zv.style.setProperty("--c",(Fz.pieces[id]||{}).couleur||"#0058A3");const uz=IMGP(Fz,Fz.base+pg+".webp");if(uz)zv.style.backgroundImage="url("+uz+")";else{zv.style.backgroundImage="";chargerPack(Fz).then(()=>{const u2=IMGP(Fz,Fz.base+pg+".webp");if(u2)zv.style.backgroundImage="url("+u2+")";});}zv.dataset.x=z[1];zv.dataset.y=z[2];
+  $("zoomLbl").textContent="Notice "+Fz.nom+" · "+Fz.pages[pg].titre;}
+function cadrerZoom(){const zv=$("zoomv"),Wc=zv.clientWidth,Hc=zv.clientHeight,Sx=2.3,BW=Wc*Sx,BH=BW*1075/758;
+  zv.style.backgroundSize=BW+"px "+BH+"px";zv.style.backgroundPosition=(Wc/2-(+zv.dataset.x)*BW)+"px "+(Hc/2-(+zv.dataset.y)*BH)+"px";}
+$("pSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const n=b.dataset.v==="n";stage.classList.toggle("notice",n);
+  $("pSeg").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));if(n)cadrerZoom();touch();});
+function quantite(n){const m=qmax();S.qte=Math.max(1,Math.min(m,n));$("q-n").textContent=S.qte;$("q-moins").disabled=S.qte<=1;$("q-plus").disabled=S.qte>=m;}
+$("q-moins").addEventListener("click",()=>{quantite(S.qte-1);touch();});$("q-plus").addEventListener("click",()=>{quantite(S.qte+1);touch();});
+function specs(rows){const dl=$("p-spec");dl.innerHTML="";rows.forEach(([a,b])=>{const r=document.createElement("div"),t=document.createElement("dt"),v=document.createElement("dd");t.textContent=a;v.textContent=b;r.append(t,v);dl.append(r);});}
+function putSrc(f,src,alt){const l=f.querySelector(".lift");l.classList.add("swap");setTimeout(()=>{const i=f.querySelector("img");i.src=src;i.alt=alt||"";requestAnimationFrame(()=>l.classList.remove("swap"));},260);}
+function alerte(t){const a=$("p-alerte");a.textContent=t||"";a.style.display=t?"":"none";}
+function openPd(F,id,from){const p=F.pieces[id];$("p-qte").style.display="none";S.qte=1;S.pd={F,id};S.from=from;S.mb=F.ref;
+  $("p-ref").textContent=F.nom;$("p-name").textContent=p.nom;
+  const v=VAR(F),rp=refPd(F,id);
+  specs([["Référence",rp?rp[0]:"aucune pour cette couleur"],["Désignation Spartacus",rp?rp[1]:"—"],["Dimensions",p.dim],["Couleur",v?v.couleur:F.couleur],["Dans "+F.nom,"× "+p.qte]]);
+  /* alerte décidée pièce par pièce : code C = référence IKEA ; code N = créée par un magasin ; pas de code = rien dans Spartacus */
+  alerte(!v?"":v.statut==="aucune"?"Spartacus n'a pas de référence de panneau pour la couleur « "+v.couleur+" ». Un collaborateur vous indique la marche à suivre.":
+    !rp?"Spartacus n'a pas de référence pour cette pièce en « "+v.couleur+" ». Un collaborateur vous indique la marche à suivre.":
+    /^N/.test(rp[0])?"Référence créée par un magasin IKEA : un collaborateur la vérifie avec vous."+((rp[2]&&rp[2].length)?" Autres codes Spartacus pour cette pièce : "+rp[2].join(" ; ")+".":""):"");
+  $("b-no").textContent="Non, revenir au meuble";
+  putSrc(partObj,img3d(F,id)||"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svgPanneau(p,70)),p.nom);stageMode(id,F);go("v-part");}
+function openPdResult(){const {F,id}=S.pd,p=F.pieces[id],rp=refPd(F,id),v=VAR(F);$("pd-svg").innerHTML=img3d(F,id)?'<img src="'+img3d(F,id)+'" alt="" style="width:100%;height:100%;object-fit:contain">':svgPanneau(p,60);$("pd-name").textContent=p.nom+(rp?" · "+rp[0]:"");$("pd-meuble").textContent=F.nom+" "+F.type.toLowerCase()+(v?" "+v.couleur:"")+" · "+p.dim;go("v-pd");}
+
+
+function cadrerCrops(){document.querySelectorAll(".ncrop").forEach(el=>{const W=el.clientWidth,H=el.clientHeight;if(!W)return;const z=+el.dataset.z,BW=W*z,BH=BW*1075/758,x=+el.dataset.x,y=+el.dataset.y;
+  el.style.backgroundImage="url(meubles/kallax/n-10.webp)";el.style.backgroundSize=BW+"px "+BH+"px";el.style.backgroundPosition=(W/2-x*BW)+"px "+(H/2-y*BH)+"px";
+  const r=el.querySelector(".anneau");if(r){const rw=Math.max(22,.06*BW),rh=Math.max(34,.075*BH);r.style.width=rw+"px";r.style.height=rh+"px";r.style.margin=(-rh/2)+"px 0 0 "+(-rw/2)+"px";r.style.left=(W/2+(+el.dataset.rx-x)*BW)+"px";r.style.top=(H/2+(+el.dataset.ry-y)*BH)+"px";}});}
+window.addEventListener("resize",cadrerCrops);
+paint("ticket");paint("ref");paintQ();startShow();cadrerCrops();setTimeout(cadrerCrops,300);
+/* SITE : liaison avec la base */
+if(LIA){
+  const hl=$("horsligne");LIA.surEnLigne(v=>hl.classList.toggle("on",!v));
+  let tCat=0,tPage=Date.now();
+  const maj=()=>LIA.rafraichir().then(ch=>{if(ch||!LIA.bilan){accorder();if(cur==="v-splash"){showI=0;startShow();}}});
+  maj();
+  setInterval(()=>{if(cur!=="v-splash"||document.visibilityState!=="visible")return;const m=Date.now();
+    if(m-tPage>3600000){tPage=m;LIA.recharger();return;}
+    if(m-tCat>60000){tCat=m;maj();}},5000);
+  /* sortie du mode borne : 5 appuis rapides sur « Visserie SAV », puis un code collaborateur ou responsable */
+  let taps=[];const sx=$("sortie"),sc=$("sortieCode"),sm=$("sortieMsg");
+  document.querySelector(".top .mark").addEventListener("click",e=>{e.stopPropagation();const m=Date.now();taps=taps.filter(x=>m-x<3000);taps.push(m);if(taps.length<5)return;taps=[];sc.value="";sm.textContent="";sx.classList.add("on");setTimeout(()=>sc.focus(),50);});
+  $("sortieNon").addEventListener("click",()=>sx.classList.remove("on"));
+  const quitter=async()=>{if(!sc.value.trim())return;sm.textContent="Vérification…";const j=await LIA.quitter(sc.value);if(!j.ok){sm.textContent=j.msg||"Code refusé.";sc.value="";}};
+  $("sortieOui").addEventListener("click",quitter);sc.addEventListener("keydown",e=>{e.stopPropagation();if(e.key==="Enter")quitter();});
+}
+}
+</script>
+</body>
+</html>

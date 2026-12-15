@@ -1,0 +1,1703 @@
+{
+ "notice": "AA-938696-12",
+ "titre": "KOMPLEMENT tiroir (profondeur 35)",
+ "sources": {
+  "cotes": "dessins PDoc 846102 (ensemble), 846100 (côté), 846103 (façade), 846098 (arrière), 846099 (fond), 2497773/2497770/2496922/2496934 (façade verre), 2497776/2586538/2497088/2497071 (façade encadrée)",
+  "montage": "notice AA-938696-12, étapes 1 à 9"
+ },
+ "params": {
+  "L": 67.75,
+  "SL": 32.5,
+  "SLD": 32.4,
+  "fr": 0
+ },
+ "calc": {
+  "P": "SL+1.6",
+  "zi": "P/2-1.6",
+  "zf": "P/2-0.8",
+  "xo": "L/2-0.15",
+  "xsc": "L/2-0.75",
+  "xi": "L/2-1.35",
+  "Lb": "L-2.7",
+  "Lbot": "L-19.2",
+  "Db": "SL-0.9",
+  "zs": "(zi-P/2)/2",
+  "zb": "-P/2+1.4",
+  "zbot": "zi+0.62-Db/2",
+  "y0": 1.0,
+  "yg1": "y0+4.05",
+  "yd": "y0+8.85",
+  "yg2": "y0+13.65",
+  "zc": "zf-SLD/2",
+  "std": "fr==0 ? 1 : 0",
+  "verre": "fr==1 ? 1 : 0",
+  "enc": "fr==2 ? 1 : 0"
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 2 dispositifs de blocage sous les coulisses",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les 2 équerres et sortir le tiroir de ses coulisses",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Dévisser les 2 coulisses du caisson (4 vis)",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer les 4 chevilles de montage des côtés",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer le panneau arrière (le basculer hors du fond)",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Desserrer et retirer les 4 excentriques",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 2 côtés et les 2 tourillons",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Sortir le fond de la rainure de la façade",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 4 goujons de la façade",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "facade",
+   "id": "pd-facade",
+   "nom": "Façade (standard)",
+   "si": "std",
+   "dims": [
+    "L",
+    16,
+    1.6
+   ],
+   "pos": [
+    0,
+    "y0+8",
+    "zf"
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       "-1*(L/2-0.75)",
+       "-3.95",
+       -0.8
+      ],
+      [
+       "-1*(L/2-0.75)",
+       "5.65",
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       "-3.95",
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       "5.65",
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "-1*(L/2-0.75)",
+       0.85,
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       0.85,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "AA-846103-7 : L x 160 x 16, trous en bout à 7,5 du bout, y 40,5 / 88,5 / 136,5",
+   "demontage": {
+    "etape": 9
+   }
+  },
+  {
+   "cle": "facade",
+   "id": "pd-facade",
+   "nom": "Façade avec verre : cadre",
+   "si": "verre",
+   "forme": "profil",
+   "pos": [
+    0,
+    "y0",
+    "zf"
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.6,
+    "points": [
+     [
+      "-L/2",
+      0
+     ],
+     [
+      "L/2",
+      0
+     ],
+     [
+      "L/2",
+      15.9
+     ],
+     [
+      "L/2-3.5",
+      15.9
+     ],
+     [
+      "L/2-3.5",
+      3.5
+     ],
+     [
+      "-L/2+3.5",
+      3.5
+     ],
+     [
+      "-L/2+3.5",
+      15.9
+     ],
+     [
+      "-L/2",
+      15.9
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       "-1*(L/2-0.75)",
+       4.05,
+       -0.8
+      ],
+      [
+       "-1*(L/2-0.75)",
+       13.65,
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       4.05,
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       13.65,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "-1*(L/2-0.75)",
+       8.85,
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       8.85,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2497773-1 : montants 35 x 159 x 16, traverse basse 35 x L x 16 (AA-2496922-2) ; les 3 profils sont assemblés d'usine (pièce unique ici)",
+   "demontage": {
+    "etape": 9
+   }
+  },
+  {
+   "cle": "verre",
+   "id": "pd-verre",
+   "nom": "Verre de la façade",
+   "si": "verre",
+   "dims": [
+    "L-5.05",
+    13.5,
+    0.4
+   ],
+   "pos": [
+    0,
+    "y0+2.5+6.75",
+    "zf"
+   ],
+   "matiere": "verre",
+   "dans": [
+    "facade"
+   ],
+   "note": "AA-2496934-1 : (L-50,5) x 135 x 4, logé dans la rainure de 10 mm du cadre (AA-2497773-1)",
+   "demontage": {
+    "etape": 9
+   }
+  },
+  {
+   "cle": "facade",
+   "id": "pd-facade",
+   "nom": "Façade encadrée : cadre",
+   "si": "enc",
+   "forme": "profil",
+   "pos": [
+    0,
+    "y0",
+    "zf"
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.6,
+    "points": [
+     [
+      "-L/2",
+      0
+     ],
+     [
+      "L/2",
+      0
+     ],
+     [
+      "L/2",
+      16
+     ],
+     [
+      "-L/2",
+      16
+     ],
+     [
+      "-L/2",
+      8.0
+     ],
+     [
+      "-L/2+3.6",
+      8.0
+     ],
+     [
+      "-L/2+3.6",
+      11.7
+     ],
+     [
+      "L/2-3.6",
+      11.7
+     ],
+     [
+      "L/2-3.6",
+      4.3
+     ],
+     [
+      "-L/2+3.6",
+      4.3
+     ],
+     [
+      "-L/2+3.6",
+      8.0
+     ],
+     [
+      "-L/2",
+      8.0
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       "-1*(L/2-0.75)",
+       4.05,
+       -0.8
+      ],
+      [
+       "-1*(L/2-0.75)",
+       13.65,
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       4.05,
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       13.65,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "-1*(L/2-0.75)",
+       8.85,
+       -0.8
+      ],
+      [
+       "1*(L/2-0.75)",
+       8.85,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2497776-1 : montants 36 (AA-2497770-1), traverses 43 (AA-2586538-1, AA-2497088-1), assemblés d'usine (pièce unique ici)",
+   "demontage": {
+    "etape": 9
+   }
+  },
+  {
+   "cle": "panneau",
+   "id": "pd-panneau-cadre",
+   "nom": "Panneau central de la façade encadrée",
+   "si": "enc",
+   "dims": [
+    "L-7.3",
+    8.7,
+    0.4
+   ],
+   "pos": [
+    0,
+    "y0+8",
+    "zf-0.14"
+   ],
+   "fil": "x",
+   "dans": [
+    "facade"
+   ],
+   "note": "AA-2497071-1 : (L-73) x 87 x 4 ; rainure à 7 mm de la face avant (AA-2586538-1, coupe A-A)",
+   "demontage": {
+    "etape": 9
+   }
+  },
+  {
+   "cle": "coteG",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    1.2,
+    15.7,
+    "SL"
+   ],
+   "pos": [
+    "-xsc",
+    "y0+7.85",
+    "zs"
+   ],
+   "fil": "z",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.375,
+     "pts": [
+      [
+       0,
+       "yg1-(y0+7.85)",
+       "SL/2"
+      ],
+      [
+       0,
+       "yg2-(y0+7.85)",
+       "SL/2"
+      ]
+     ]
+    },
+    {
+     "normale": "+z",
+     "r": 0.4,
+     "pts": [
+      [
+       0,
+       "yd-(y0+7.85)",
+       "SL/2"
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.6,
+       "yg1-(y0+7.85)",
+       "(zi-3.4)-zs"
+      ],
+      [
+       0.6,
+       "yg2-(y0+7.85)",
+       "(zi-3.4)-zs"
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.35,
+     "pts": [
+      [
+       -0.6,
+       "y0+3.2-(y0+7.85)",
+       "zb-zs"
+      ],
+      [
+       -0.6,
+       "y0+12.8-(y0+7.85)",
+       "zb-zs"
+      ]
+     ]
+    }
+   ],
+   "note": "AA-846100-20 : L 325 x 157 x 12 ; rainure du fond 9,1 -> 15,5 ; décalé de 1,5 mm de l'extrémité de la façade (déduit : trou de façade à 7,5 du bout, côté 12)",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     -16,
+     0,
+     -10
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "cle": "coteD",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    1.2,
+    15.7,
+    "SL"
+   ],
+   "pos": [
+    "xsc",
+    "y0+7.85",
+    "zs"
+   ],
+   "fil": "z",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.375,
+     "pts": [
+      [
+       0,
+       "yg1-(y0+7.85)",
+       "SL/2"
+      ],
+      [
+       0,
+       "yg2-(y0+7.85)",
+       "SL/2"
+      ]
+     ]
+    },
+    {
+     "normale": "+z",
+     "r": 0.4,
+     "pts": [
+      [
+       0,
+       "yd-(y0+7.85)",
+       "SL/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.6,
+       "yg1-(y0+7.85)",
+       "(zi-3.4)-zs"
+      ],
+      [
+       -0.6,
+       "yg2-(y0+7.85)",
+       "(zi-3.4)-zs"
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.35,
+     "pts": [
+      [
+       0.6,
+       "y0+3.2-(y0+7.85)",
+       "zb-zs"
+      ],
+      [
+       0.6,
+       "y0+12.8-(y0+7.85)",
+       "zb-zs"
+      ]
+     ]
+    }
+   ],
+   "note": "AA-846100-20 : L 325 x 157 x 12 ; rainure du fond 9,1 -> 15,5 ; décalé de 1,5 mm de l'extrémité de la façade (déduit : trou de façade à 7,5 du bout, côté 12)",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     16,
+     0,
+     -10
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "cle": "arriere",
+   "id": "pd-arriere",
+   "nom": "Arrière",
+   "forme": "profil",
+   "pos": [
+    0,
+    "y0",
+    "zb"
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 1.2,
+    "points": [
+     [
+      "-Lb/2+1.8",
+      0
+     ],
+     [
+      "Lb/2-1.8",
+      0
+     ],
+     [
+      "Lb/2-1.8",
+      0.85
+     ],
+     [
+      "Lb/2",
+      0.85
+     ],
+     [
+      "Lb/2",
+      15.7
+     ],
+     [
+      "-Lb/2",
+      15.7
+     ],
+     [
+      "-Lb/2",
+      0.85
+     ],
+     [
+      "-Lb/2+1.8",
+      0.85
+     ]
+    ]
+   },
+   "note": "AA-846098-10 : (L-27) x 157 x 12, découpes d'angle 18 x 8,5 (détail B) ; l'arrière est à 8 mm du bout des côtés (trou ø7 des côtés à 14 du bout)",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.2,
+    "depl": [
+     0,
+     10,
+     -12
+    ]
+   }
+  },
+  {
+   "cle": "fond",
+   "id": "pd-fond",
+   "nom": "Fond",
+   "dims": [
+    "Lbot",
+    0.6,
+    "Db"
+   ],
+   "pos": [
+    0,
+    "y0+1.21",
+    "zbot"
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "coteG",
+    "coteD",
+    "facade",
+    "arriere"
+   ],
+   "note": "AA-846099-8 : (L-19,2) x 316 x 6 ; rainure des côtés 9,1 -> 15,5 au-dessus du bas ; engagement dans la façade déduit du dessin AA-846103-7 (6,2)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 0.8,
+    "depl": [
+     0,
+     4,
+     -16
+    ]
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*(L/2-0.75)",
+    "yg1",
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "facade",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.6,
+    "depl": [
+     -1.5,
+     -2.5,
+     -10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*(L/2-0.75)",
+    "yg2",
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "facade",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.6,
+    "depl": [
+     -1.5,
+     3,
+     -10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*(L/2-0.75)",
+    "yg1",
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "facade",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.6,
+    "depl": [
+     1.5,
+     -2.5,
+     -10
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*(L/2-0.75)",
+    "yg2",
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "facade",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.6,
+    "depl": [
+     1.5,
+     3,
+     -10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    "-1*(L/2-0.75)",
+    "yd",
+    "zi-0.3"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "facade",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.9,
+    "depl": [
+     -4,
+     0,
+     -12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    "1*(L/2-0.75)",
+    "yd",
+    "zi-0.3"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "facade",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.9,
+    "depl": [
+     4,
+     0,
+     -12
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "117434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    "-1*xi",
+    "yg1",
+    "zi-3.4"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     4,
+     7,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "117434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    "-1*xi",
+    "yg2",
+    "zi-3.4"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     4,
+     4,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "117434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    "1*xi",
+    "yg1",
+    "zi-3.4"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -4,
+     7,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "117434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    "1*xi",
+    "yg2",
+    "zi-3.4"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -4,
+     4,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110519",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "pos": [
+    "-1*xo",
+    "y0+3.2",
+    "zb"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.4,
+    "depl": [
+     -3,
+     2,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110519",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "pos": [
+    "-1*xo",
+    "y0+12.8",
+    "zb"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.4,
+    "depl": [
+     -3,
+     0,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110519",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "pos": [
+    "1*xo",
+    "y0+3.2",
+    "zb"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.4,
+    "depl": [
+     3,
+     2,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "110519",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "pos": [
+    "1*xo",
+    "y0+12.8",
+    "zb"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.4,
+    "depl": [
+     3,
+     0,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "cle": "coulG",
+   "id": "130780",
+   "type": "assemblage",
+   "nom": "Coulisse gauche",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.92,
+      3.0,
+      "SLD"
+     ],
+     "pos": [
+      -0.54,
+      0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.6,
+      0.15,
+      "SLD-2"
+     ],
+     "pos": [
+      1.3,
+      1.725,
+      -1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.7,
+      0.6
+     ],
+     "pos": [
+      0.46,
+      -0.1,
+      "SLD/2-0.3"
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      0.0,
+      -0.6,
+      "zi-4.7-zc"
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "pos": [
+    "-1*xo",
+    "y0",
+    "zc"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "note": "forme d'après le dessin p. 3 ; longueur L=324 (désignation Spartacus) ; hauteur 4,6 d'après COVER SLIDE 46 ; saillie hors tout 1,65 par côté d'après la photo cotée (71,1 cm)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.0,
+    "depl": [
+     -4.5,
+     -9,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "cle": "coulD",
+   "id": "130779",
+   "type": "assemblage",
+   "nom": "Coulisse droite",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.92,
+      3.0,
+      "SLD"
+     ],
+     "pos": [
+      0.54,
+      0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.6,
+      0.15,
+      "SLD-2"
+     ],
+     "pos": [
+      -1.3,
+      1.725,
+      -1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.7,
+      0.6
+     ],
+     "pos": [
+      -0.46,
+      -0.1,
+      "SLD/2-0.3"
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      -0.0,
+      -0.6,
+      "zi-4.7-zc"
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "pos": [
+    "1*xo",
+    "y0",
+    "zc"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "note": "forme d'après le dessin p. 3 ; longueur L=324 (désignation Spartacus) ; hauteur 4,6 d'après COVER SLIDE 46 ; saillie hors tout 1,65 par côté d'après la photo cotée (71,1 cm)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.0,
+    "depl": [
+     4.5,
+     -9,
+     0
+    ],
+    "echelle": 1,
+    "etiquette": true
+   }
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "-1*(xo+2.3)",
+    "y0+1.5",
+    "zf-2.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coulG",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     3,
+     3,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "-1*(xo+2.3)",
+    "y0+1.5",
+    "zf-9"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coulG",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     3,
+     6,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "1*(xo+2.3)",
+    "y0+1.5",
+    "zf-2.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coulD",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     -3,
+     3,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "1*(xo+2.3)",
+    "y0+1.5",
+    "zf-9"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coulD",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     -3,
+     6,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "195225",
+   "type": "assemblage",
+   "nom": "Équerre de blocage",
+   "pos": [
+    "-1*xsc",
+    "y0-0.04",
+    "zi-3.1"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.08,
+      4.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      -1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "plaque 48 x 12 x 0,8 (désignation Spartacus BRACKET 48x12x0.8) ; 2 trous espacés de 32 mm = trous du dessous du côté (AA-846100-20, 15 et 47 du bout)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.6,
+    "depl": [
+     -1.0,
+     -3.5,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "195225",
+   "type": "assemblage",
+   "nom": "Équerre de blocage",
+   "pos": [
+    "1*xsc",
+    "y0-0.04",
+    "zi-3.1"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.08,
+      4.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      -1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "plaque 48 x 12 x 0,8 (désignation Spartacus BRACKET 48x12x0.8) ; 2 trous espacés de 32 mm = trous du dessous du côté (AA-846100-20, 15 et 47 du bout)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.6,
+    "depl": [
+     1.0,
+     -3.5,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "110670",
+   "type": "assemblage",
+   "nom": "Dispositif de blocage",
+   "pos": [
+    "-1*xsc",
+    "y0-1.0",
+    "zi-1.5"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.35,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.25,
+      3.2
+     ],
+     "pos": [
+      0,
+      0.5,
+      1.1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    }
+   ],
+   "note": "forme d'après le dessin p. 3 et p. 12 (tige filetée + aile de manœuvre) ; longueur de tige non cotée",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.9,
+    "tours": 4,
+    "depl": [
+     -5,
+     -4,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110670",
+   "type": "assemblage",
+   "nom": "Dispositif de blocage",
+   "pos": [
+    "1*xsc",
+    "y0-1.0",
+    "zi-1.5"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.35,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.25,
+      3.2
+     ],
+     "pos": [
+      0,
+      0.5,
+      1.1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    }
+   ],
+   "note": "forme d'après le dessin p. 3 et p. 12 (tige filetée + aile de manœuvre) ; longueur de tige non cotée",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.9,
+    "tours": 4,
+    "depl": [
+     5,
+     -4,
+     6
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  }
+ ]
+}

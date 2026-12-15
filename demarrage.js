@@ -34,6 +34,10 @@ document.addEventListener('visibilitychange', () => { if (S.ecran === 'borne' ||
 
 async function entrer() {
   S.form = {};
+  if (S.role === 'borne' && !/[?&]classique\b/.test(location.search)) {
+    // nouvelle borne client (recherche par meuble, 3D) : même session, page borne/ ; l'ancienne reste disponible avec ?classique
+    location.replace('borne/'); return;
+  }
   if (S.role === 'borne') {
     S.k = borneNeuve(); S.ecran = 'borne';
     Veille.dernier = Date.now(); Veille.cat = Date.now();

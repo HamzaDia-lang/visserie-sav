@@ -1,0 +1,1706 @@
+{
+ "notice": "AA-2731126-1",
+ "titre": "KALLAX étagère 42x41",
+ "sources": {
+  "cotes": "dessins PDoc 2247569 (ensemble), 2247599 (côté), 923600 (dessus/dessous)",
+  "montage": "notice AA-2731126, étapes 1 à 3 (vis), puis fixation murale : étapes 4 à 7"
+ },
+ "params": {
+  "coul": 0
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 2 capuchons des équerres",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Décrocher les 2 plaques d'accrochage des vis du mur",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Dévisser les 2 équerres de fixation murale (2 vis chacune)",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Dévisser les 8 vis d'assemblage avec la clé",
+   "notice": "étapes 1 à 3"
+  },
+  {
+   "titre": "Retirer le dessus",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer le côté droit",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Séparer le côté gauche et le dessous",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "coteG",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    3.7,
+    33.6,
+    38.9
+   ],
+   "pos": [
+    -18.799999999999997,
+    20.5,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -34,
+     0,
+     0
+    ]
+   },
+   "note": "389 x 336 x 37 (dessin 2247599) ; posé entre le dessus et le dessous, à 37 mm du bord"
+  },
+  {
+   "cle": "coteD",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    3.7,
+    33.6,
+    38.9
+   ],
+   "pos": [
+    18.799999999999997,
+    20.5,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     34,
+     0,
+     0
+    ]
+   },
+   "note": "389 x 336 x 37 (dessin 2247599) ; posé entre le dessus et le dessous, à 37 mm du bord"
+  },
+  {
+   "cle": "haut",
+   "id": "pd-haut-bas",
+   "nom": "Dessus",
+   "dims": [
+    41.3,
+    3.7,
+    39.2
+   ],
+   "pos": [
+    0,
+    39.150000000000006,
+    0
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.35,
+     "pts": [
+      [
+       -18.65,
+       1.85,
+       -17.6
+      ],
+      [
+       -18.65,
+       1.85,
+       17.6
+      ],
+      [
+       18.65,
+       1.85,
+       -17.6
+      ],
+      [
+       18.65,
+       1.85,
+       17.6
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     30,
+     0
+    ]
+   },
+   "note": "413 x 392 x 37 ; 4 trous ø7 traversants à 20 mm des bords (dessin 923600)"
+  },
+  {
+   "cle": "bas",
+   "id": "pd-haut-bas",
+   "nom": "Dessous",
+   "dims": [
+    41.3,
+    3.7,
+    39.2
+   ],
+   "pos": [
+    0,
+    1.85,
+    0
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.35,
+     "pts": [
+      [
+       -18.65,
+       -1.85,
+       -17.6
+      ],
+      [
+       -18.65,
+       -1.85,
+       17.6
+      ],
+      [
+       18.65,
+       -1.85,
+       -17.6
+      ],
+      [
+       18.65,
+       -1.85,
+       17.6
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0,
+     0,
+     54
+    ]
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    37.50000000000001,
+    -17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    37.50000000000001,
+    -17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir"
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    37.50000000000001,
+    17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    37.50000000000001,
+    17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir"
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    37.50000000000001,
+    -17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    37.50000000000001,
+    -17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir"
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    37.50000000000001,
+    17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    37.50000000000001,
+    17.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "ancre": "haut",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir",
+   "etiquette": true
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    3.5,
+    -17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    3.5,
+    -17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir"
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    3.5,
+    17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -18.65,
+    3.5,
+    17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     -9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir"
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    3.5,
+    -17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    3.5,
+    -17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir"
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    3.5,
+    17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul<2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    18.65,
+    3.5,
+    17.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "ancre": "bas",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8.5,
+    "depl": [
+     9,
+     -1,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "matiere": "noir"
+  },
+  {
+   "id": "115754",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     -26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==0"
+  },
+  {
+   "id": "118673",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     -26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==1",
+   "couleur": "#D9C7A3"
+  },
+  {
+   "id": "118225",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     -26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==2"
+  },
+  {
+   "id": "123773",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     -26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==3",
+   "couleur": "#CBBFA8"
+  },
+  {
+   "id": "103693",
+   "nom": "Plaque d'accrochage",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -14.45,
+    35.2,
+    -19.21
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.1,
+      3.0,
+      0.18
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.2,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     -20.2,
+     18.8,
+     54.21
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 30 x 21 mm à trou de serrure (Spartacus WASHER LOCK SUSP 30X21) ; épaisseur 1,8 mm du dessin d'ensemble"
+  },
+  {
+   "id": "115753",
+   "nom": "Équerre de fixation murale",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -14.45,
+    35.2,
+    -19.375
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.025,
+      1.5250000000000001
+     ],
+     "dims": [
+      4.5,
+      0.15,
+      3.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.5,
+      4.2,
+      0.15
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -18.2,
+     13.8,
+     57.375
+    ],
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "45 x 42 x 32, t 1,5 (dessin d'ensemble) ; une aile à 4 trous ovales sous le dessus, l'autre à grand trou contre le mur"
+  },
+  {
+   "id": "100372",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -15.649999999999999,
+    38.00000000000001,
+    -17.65
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.4,
+    "depl": [
+     -18.6,
+     2.4,
+     55.65
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "100372",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -13.25,
+    38.00000000000001,
+    -17.65
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.4,
+    "depl": [
+     -17.8,
+     2.4,
+     55.65
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "115754",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==0",
+   "etiquette": true
+  },
+  {
+   "id": "118673",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==1",
+   "couleur": "#D9C7A3",
+   "etiquette": true
+  },
+  {
+   "id": "118225",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==2",
+   "etiquette": true
+  },
+  {
+   "id": "123773",
+   "nom": "Capuchon d'équerre",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    14.45,
+    35.00000000000001,
+    -18.999999999999996
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.35,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      1.5499999999999998
+     ],
+     "dims": [
+      4.35,
+      0.2,
+      3.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     26.2,
+     27.0,
+     57.0
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Désignation Spartacus 43,5 x 33 x 46 mm : capuchon en L (dos 43,5 x 46, retour 33) ; forme : notice p. 11",
+   "si": "coul==3",
+   "couleur": "#CBBFA8",
+   "etiquette": true
+  },
+  {
+   "id": "103693",
+   "nom": "Plaque d'accrochage",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    14.45,
+    35.2,
+    -19.21
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.1,
+      3.0,
+      0.18
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.2,
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     20.2,
+     18.8,
+     54.21
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 30 x 21 mm à trou de serrure (Spartacus WASHER LOCK SUSP 30X21) ; épaisseur 1,8 mm du dessin d'ensemble",
+   "etiquette": true
+  },
+  {
+   "id": "115753",
+   "nom": "Équerre de fixation murale",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    14.45,
+    35.2,
+    -19.375
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.025,
+      1.5250000000000001
+     ],
+     "dims": [
+      4.5,
+      0.15,
+      3.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.5,
+      4.2,
+      0.15
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     18.2,
+     13.8,
+     57.375
+    ],
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "45 x 42 x 32, t 1,5 (dessin d'ensemble) ; une aile à 4 trous ovales sous le dessus, l'autre à grand trou contre le mur",
+   "etiquette": true
+  },
+  {
+   "id": "100372",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    13.25,
+    38.00000000000001,
+    -17.65
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.4,
+    "depl": [
+     17.8,
+     2.4,
+     55.65
+    ],
+    "echelle": 3.0
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100372",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.649999999999999,
+    38.00000000000001,
+    -17.65
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.4,
+    "depl": [
+     18.6,
+     2.4,
+     55.65
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "100001",
+   "nom": "Clé à six pans",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    26,
+    0.0,
+    24
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 0.4,
+     "len": 6.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      3.0,
+      0,
+      1.25
+     ],
+     "d": 0.4,
+     "len": 2.5,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -3.0,
+      0,
+      -1.25
+     ],
+     "d": 0.4,
+     "len": 2.5,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 0.01,
+    "depl": [
+     6,
+     40,
+     10
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé en Z (p. 10) ; longueur non cotée, proportions du dessin",
+   "outil": true
+  }
+ ]
+}

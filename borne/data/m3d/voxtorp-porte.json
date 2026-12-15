@@ -1,0 +1,476 @@
+{
+ "notice": "AA-2395142-3",
+ "titre": "VOXTORP porte de cuisine METOD",
+ "sources": {
+  "cotes": "dessins PDoc 2169620-7 (portes hautes) et 2169621-11 (portes basses)",
+  "montage": "notice AA-2395142-3, étapes 1 et 2"
+ },
+ "params": {
+  "L": 39.6,
+  "H": 79.7,
+  "P": 2.1
+ },
+ "calc": {
+  "nh": "(H>110 || (H>90 && L>50)) ? 3 : 2"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les cache-trous ø35 des trous de charnière du côté libre",
+   "notice": "étape 2 (puis étape 1 à l'envers : remettre les cache-trous côté charnières)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "porte",
+   "id": "pd-porte",
+   "nom": "Porte VOXTORP",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "profil": {
+    "plan": "zy",
+    "ep": "L",
+    "points": [
+     [
+      -1.05,
+      0
+     ],
+     [
+      1.05,
+      0
+     ],
+     [
+      1.05,
+      "H-2.7"
+     ],
+     {
+      "q": [
+       1.05,
+       "H-2.5",
+       0.85,
+       "H-2.5"
+      ]
+     },
+     {
+      "q": [
+       0.71,
+       "H-2.5",
+       0.65,
+       "H-2.7"
+      ]
+     },
+     {
+      "q": [
+       0.45,
+       "H-3.31",
+       0.05,
+       "H-3.31"
+      ]
+     },
+     {
+      "q": [
+       -0.54,
+       "H-3.31",
+       -0.54,
+       "H-2.71"
+      ]
+     },
+     [
+      -0.54,
+      "H-0.25"
+     ],
+     {
+      "q": [
+       -0.54,
+       "H",
+       -0.79,
+       "H"
+      ]
+     },
+     [
+      -1.05,
+      "H"
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "-1*(L/2-2.25)",
+       "4.85",
+       -1.05
+      ],
+      [
+       "-1*(L/2-2.25)",
+       "H-9.85",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "-1*(L/2-2.25)-(-1)*0.95",
+       "4.85-2.25",
+       -1.05
+      ],
+      [
+       "-1*(L/2-2.25)-(-1)*0.95",
+       "4.85+2.25",
+       -1.05
+      ],
+      [
+       "-1*(L/2-2.25)-(-1)*0.95",
+       "H-9.85-2.25",
+       -1.05
+      ],
+      [
+       "-1*(L/2-2.25)-(-1)*0.95",
+       "H-9.85+2.25",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "si": "nh==3",
+     "pts": [
+      [
+       "-1*(L/2-2.25)",
+       "H/2",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "si": "nh==3",
+     "pts": [
+      [
+       "-1*(L/2-2.25)-(-1)*0.95",
+       "H/2-2.25",
+       -1.05
+      ],
+      [
+       "-1*(L/2-2.25)-(-1)*0.95",
+       "H/2+2.25",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "1*(L/2-2.25)",
+       "4.85",
+       -1.05
+      ],
+      [
+       "1*(L/2-2.25)",
+       "H-9.85",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "1*(L/2-2.25)-(1)*0.95",
+       "4.85-2.25",
+       -1.05
+      ],
+      [
+       "1*(L/2-2.25)-(1)*0.95",
+       "4.85+2.25",
+       -1.05
+      ],
+      [
+       "1*(L/2-2.25)-(1)*0.95",
+       "H-9.85-2.25",
+       -1.05
+      ],
+      [
+       "1*(L/2-2.25)-(1)*0.95",
+       "H-9.85+2.25",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "si": "nh==3",
+     "pts": [
+      [
+       "1*(L/2-2.25)",
+       "H/2",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "si": "nh==3",
+     "pts": [
+      [
+       "1*(L/2-2.25)-(1)*0.95",
+       "H/2-2.25",
+       -1.05
+      ],
+      [
+       "1*(L/2-2.25)-(1)*0.95",
+       "H/2+2.25",
+       -1.05
+      ]
+     ]
+    }
+   ],
+   "note": "Épaisseur 21 + foil (dessins 2169620-7 p.2 et 2169621-11 p.2) ; gorge de préhension en haut : coupe E-E / A-A ; trous de charnière sur la face arrière : détail AG / E. Épaisseur du foil non cotée : ignorée."
+  },
+  {
+   "cle": "capB",
+   "id": "128891",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "ancre": "porte",
+   "pos": [
+    "-1*(L/2-2.25)",
+    "4.85",
+    -1.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou « Mickey » ø35 à clipser (Spartacus COVER CAP ø35 SNAP IN PP WHB). Plug ø35 et ears sur les ø8 à 22,5 mm / 9,5 mm : dessins PDoc. Épaisseurs et ø de la plaque : proportions de l'image p.2 de la notice (non cotées).",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -17.25,
+     0,
+     -3
+    ]
+   }
+  },
+  {
+   "cle": "capH",
+   "id": "128891",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "ancre": "porte",
+   "pos": [
+    "-1*(L/2-2.25)",
+    "H-9.85",
+    -1.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou « Mickey » ø35 à clipser (Spartacus COVER CAP ø35 SNAP IN PP WHB). Plug ø35 et ears sur les ø8 à 22,5 mm / 9,5 mm : dessins PDoc. Épaisseurs et ø de la plaque : proportions de l'image p.2 de la notice (non cotées).",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -17.25,
+     0,
+     -3
+    ]
+   }
+  },
+  {
+   "cle": "capM",
+   "id": "128891",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "ancre": "porte",
+   "pos": [
+    "-1*(L/2-2.25)",
+    "H/2",
+    -1.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou « Mickey » ø35 à clipser (Spartacus COVER CAP ø35 SNAP IN PP WHB). Plug ø35 et ears sur les ø8 à 22,5 mm / 9,5 mm : dessins PDoc. Épaisseurs et ø de la plaque : proportions de l'image p.2 de la notice (non cotées).",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -17.25,
+     0,
+     -3
+    ]
+   },
+   "si": "nh==3"
+  }
+ ]
+}

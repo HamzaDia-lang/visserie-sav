@@ -1,0 +1,6868 @@
+{
+ "notice": "AA-2629204-2",
+ "titre": "HAVSTA cadre de lit",
+ "sources": {
+  "cotes": "dessins PDoc AA-2584385 (ensemble et tableau des largeurs), pieds AA-2584378 / AA-2584382, traverses AA-2584390 / 2584375 / 2584379 / 2584389, barreaux AA-2584383 / 2584381, côté AA-2584386 / AA-2628861, panneaux AA-2584393 / AA-2584388",
+  "montage": "notice AA-2629204-2, étapes 1 à 20 (étapes 21 et 22 : lattes vendues séparément)"
+ },
+ "params": {
+  "W": 167.3
+ },
+ "calc": {
+  "S": "W-8.8",
+  "xc": "W/2-2.2",
+  "C2": "W/2-3.45",
+  "xrf": "C2-3.1",
+  "zi": 100.5,
+  "zl": 99.55,
+  "zh": 101.75,
+  "N": "W<150 ? 14 : (W<170 ? 16 : 18)",
+  "Bh": "W<150 ? 9.85 : (W<170 ? 10.25 : 10.125)",
+  "dd": "W<170 ? 0 : 0.525",
+  "sb": "-S/2+Bh+1.6-4.6",
+  "dxa": "xrf-3.8",
+  "dza": "zi-22.4",
+  "SL": "Math.hypot(dxa,dza)"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 2 pointes en haut de la tête de lit",
+   "notice": "étape 20 (p. 18)"
+  },
+  {
+   "titre": "Retirer les 3 bandes de feutre de la poutre centrale",
+   "notice": "étape 19 (p. 17)"
+  },
+  {
+   "titre": "Retirer les 6 bandes de feutre des rails latéraux",
+   "notice": "étape 18 (p. 17)"
+  },
+  {
+   "titre": "Retirer les 2 supports de lattes de la poutre",
+   "notice": "étape 17 (p. 16)"
+  },
+  {
+   "titre": "Retirer les 4 supports de lattes des côtés",
+   "notice": "étape 16 (p. 16)"
+  },
+  {
+   "titre": "Dévisser les 12 petites vis et décrocher les 4 barres croisées",
+   "notice": "étape 15 (p. 15)"
+  },
+  {
+   "titre": "Soulever la poutre centrale hors de ses supports",
+   "notice": "étape 14 (p. 15)"
+  },
+  {
+   "titre": "Dévisser les 2 supports de poutre (tête et pied de lit)",
+   "notice": "étape 13 (p. 14)"
+  },
+  {
+   "titre": "Dévisser les 12 vis des rails latéraux (clé 4 mm)",
+   "notice": "étape 12 (p. 13)"
+  },
+  {
+   "titre": "Dévisser les 4 équerres et leurs vis (clé 4 mm)",
+   "notice": "étape 11 (p. 12)"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer le pied de lit",
+   "notice": "étape 10 (p. 11)"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer le 2e côté",
+   "notice": "étape 9 (p. 10)"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer le 1er côté",
+   "notice": "étape 8 (p. 9)"
+  },
+  {
+   "titre": "Retirer les 8 excentriques des côtés",
+   "notice": "étape 7 (p. 8)"
+  },
+  {
+   "titre": "Retirer les 8 tourillons des côtés",
+   "notice": "étape 6 (p. 7)"
+  },
+  {
+   "titre": "Dévisser les 8 goujons des pieds (pour les côtés)",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Retirer les 4 embouts sous les pieds",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Desserrer les 4 excentriques et retirer les 2 pieds de la tête de lit",
+   "notice": "étape 3 (p. 6)"
+  },
+  {
+   "titre": "Dévisser les 4 goujons des pieds de la tête de lit",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 4 tourillons du bas de la tête de lit",
+   "notice": "étape 1 (p. 5)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "lh-1",
+   "id": "pd-pied-tete",
+   "nom": "Pied de tête de lit",
+   "dims": [
+    4.4,
+    114.0,
+    4.4
+   ],
+   "pos": [
+    "-1*xc",
+    57.5,
+    "-zh"
+   ],
+   "fil": "y",
+   "dans": [
+    "hb_low",
+    "hb_top"
+   ],
+   "demontage": {
+    "etape": 18,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -16,
+     0,
+     -6
+    ]
+   },
+   "note": "Pied 44 x 44, longueur 1140 (dessin AA-2584378), 5 mm d'embout dessous"
+  },
+  {
+   "cle": "lh1",
+   "id": "pd-pied-tete",
+   "nom": "Pied de tête de lit",
+   "dims": [
+    4.4,
+    114.0,
+    4.4
+   ],
+   "pos": [
+    "1*xc",
+    57.5,
+    "-zh"
+   ],
+   "fil": "y",
+   "dans": [
+    "hb_low",
+    "hb_top"
+   ],
+   "demontage": {
+    "etape": 18,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     16,
+     0,
+     -6
+    ]
+   },
+   "note": "Pied 44 x 44, longueur 1140 (dessin AA-2584378), 5 mm d'embout dessous"
+  },
+  {
+   "cle": "hb_low",
+   "id": "pd-tete-bas",
+   "nom": "Tête de lit, traverse basse",
+   "dims": [
+    "S",
+    16.0,
+    2.5
+   ],
+   "pos": [
+    0,
+    28.5,
+    "-zh"
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     -14
+    ]
+   },
+   "note": "Traverse 160 x 25, longueur 1385 / 1585 / 1785 (dessin AA-2584390) ; dessous à 200 mm du bas des pieds (cote 200 du dessin AA-2584385) ; panneau prémonté avec la traverse haute et les barreaux"
+  },
+  {
+   "cle": "hb_top",
+   "id": "pd-tete-haut",
+   "nom": "Tête de lit, traverse haute",
+   "dims": [
+    "S+9.2",
+    4.4,
+    4.4
+   ],
+   "pos": [
+    0,
+    112.3,
+    "-zh"
+   ],
+   "fil": "x",
+   "suit": "hb_low",
+   "dans": [
+    "lh-1",
+    "lh1"
+   ],
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Traverse haute 44 x 44, longueur 1477 / 1677 / 1877 avec tenons dans les pieds (dessin AA-2584379) ; affleure le haut des pieds"
+  },
+  {
+   "cle": "fb_low",
+   "id": "pd-bout-bas",
+   "nom": "Pied de lit, traverse basse",
+   "dims": [
+    "S",
+    16.0,
+    2.5
+   ],
+   "pos": [
+    0,
+    28.5,
+    "zh"
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     6
+    ]
+   },
+   "note": "Traverse 160 x 25 (dessin AA-2584375), dessous à 200 mm du bas des pieds (trous à 22 / 32 mm et pieds A = 222 / 232, dessin AA-2584382) ; panneau livré monté avec ses pieds"
+  },
+  {
+   "cle": "fb_top",
+   "id": "pd-bout-haut",
+   "nom": "Pied de lit, traverse haute",
+   "dims": [
+    "S+9.2",
+    4.4,
+    4.4
+   ],
+   "pos": [
+    0,
+    78.3,
+    "zh"
+   ],
+   "fil": "x",
+   "suit": "fb_low",
+   "dans": [
+    "lf-1",
+    "lf1"
+   ],
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Traverse haute 44 x 44 (dessin AA-2584389)"
+  },
+  {
+   "cle": "lf-1",
+   "id": "pd-pied-bout",
+   "nom": "Pied du pied de lit",
+   "dims": [
+    4.4,
+    80.0,
+    4.4
+   ],
+   "pos": [
+    "-1*xc",
+    40.5,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "dans": [
+    "fb_low",
+    "fb_top"
+   ],
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Pied 44 x 44, longueur 800 (dessin AA-2584382), 5 mm d'embout dessous"
+  },
+  {
+   "cle": "lf1",
+   "id": "pd-pied-bout",
+   "nom": "Pied du pied de lit",
+   "dims": [
+    4.4,
+    80.0,
+    4.4
+   ],
+   "pos": [
+    "1*xc",
+    40.5,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "dans": [
+    "fb_low",
+    "fb_top"
+   ],
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Pied 44 x 44, longueur 800 (dessin AA-2584382), 5 mm d'embout dessous"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 0*9.6 + (0>=1 ? dd : 0) + (0>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>0",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 1*9.6 + (1>=1 ? dd : 0) + (1>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>1",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 2*9.6 + (2>=1 ? dd : 0) + (2>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>2",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 3*9.6 + (3>=1 ? dd : 0) + (3>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>3",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 4*9.6 + (4>=1 ? dd : 0) + (4>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>4",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 5*9.6 + (5>=1 ? dd : 0) + (5>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>5",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 6*9.6 + (6>=1 ? dd : 0) + (6>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>6",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 7*9.6 + (7>=1 ? dd : 0) + (7>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>7",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 8*9.6 + (8>=1 ? dd : 0) + (8>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>8",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 9*9.6 + (9>=1 ? dd : 0) + (9>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>9",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 10*9.6 + (10>=1 ? dd : 0) + (10>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>10",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 11*9.6 + (11>=1 ? dd : 0) + (11>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>11",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 12*9.6 + (12>=1 ? dd : 0) + (12>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>12",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 13*9.6 + (13>=1 ? dd : 0) + (13>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>13",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 14*9.6 + (14>=1 ? dd : 0) + (14>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>14",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 15*9.6 + (15>=1 ? dd : 0) + (15>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>15",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 16*9.6 + (16>=1 ? dd : 0) + (16>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>16",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-tete-barreau",
+   "nom": "Tête de lit, barreau",
+   "dims": [
+    6.0,
+    73.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 17*9.6 + (17>=1 ? dd : 0) + (17>=N-1 ? dd : 0)",
+    73.3,
+    "-zh"
+   ],
+   "fil": "y",
+   "suit": "hb_low",
+   "si": "N>17",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0
+   },
+   "note": "Barreau 734 x 60 x 14 (dessin AA-2584383) ; 14 / 16 / 18 barreaux selon la largeur, pas de 96 mm (trous des traverses)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 0*9.6 + (0>=1 ? dd : 0) + (0>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>0",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 1*9.6 + (1>=1 ? dd : 0) + (1>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>1",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 2*9.6 + (2>=1 ? dd : 0) + (2>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>2",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 3*9.6 + (3>=1 ? dd : 0) + (3>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>3",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 4*9.6 + (4>=1 ? dd : 0) + (4>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>4",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 5*9.6 + (5>=1 ? dd : 0) + (5>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>5",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 6*9.6 + (6>=1 ? dd : 0) + (6>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>6",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 7*9.6 + (7>=1 ? dd : 0) + (7>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>7",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 8*9.6 + (8>=1 ? dd : 0) + (8>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>8",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 9*9.6 + (9>=1 ? dd : 0) + (9>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>9",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 10*9.6 + (10>=1 ? dd : 0) + (10>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>10",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 11*9.6 + (11>=1 ? dd : 0) + (11>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>11",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 12*9.6 + (12>=1 ? dd : 0) + (12>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>12",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 13*9.6 + (13>=1 ? dd : 0) + (13>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>13",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 14*9.6 + (14>=1 ? dd : 0) + (14>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>14",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 15*9.6 + (15>=1 ? dd : 0) + (15>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>15",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 16*9.6 + (16>=1 ? dd : 0) + (16>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>16",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "id": "pd-bout-barreau",
+   "nom": "Pied de lit, barreau",
+   "dims": [
+    6.0,
+    39.4,
+    1.4
+   ],
+   "pos": [
+    "sb + 17*9.6 + (17>=1 ? dd : 0) + (17>=N-1 ? dd : 0)",
+    56.3,
+    "zh"
+   ],
+   "fil": "y",
+   "suit": "fb_low",
+   "si": "N>17",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "note": "Barreau 394 x 60 x 14 (dessin AA-2584381), même nombre que la tête (tableau du dessin AA-2584388)"
+  },
+  {
+   "cle": "bedL",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    2.5,
+    16.0,
+    199.1
+   ],
+   "pos": [
+    "-1*xc",
+    28.5,
+    0
+   ],
+   "fil": "z",
+   "dans": [
+    "lh-1",
+    "lh1",
+    "lf-1",
+    "lf1"
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7,
+    "depl": [
+     -22,
+     0,
+     26
+    ]
+   },
+   "note": "Côté 1991 x 160 x 25 (dessin AA-2584386) ; entre les pieds ; face intérieure à 802 mm de l'axe (cote C du dessin AA-2584385)"
+  },
+  {
+   "cle": "bedLR",
+   "id": "pd-rail",
+   "nom": "Côté gauche, rail porte-lattes",
+   "dims": [
+    3.1,
+    2.9,
+    197.0
+   ],
+   "pos": [
+    "-1*(C2-1.55)",
+    23.9,
+    0
+   ],
+   "fil": "z",
+   "suit": "bedL",
+   "matiere": "bois_brut",
+   "couleur": "#B9B4AA",
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7
+   },
+   "note": "Rail SÖRLANDET 1970 ; le dessus est à 112 mm sous le haut du côté (dessin AA-2628861) ; section 31 x 29 mm mesurée à l'échelle du dessin, non cotée"
+  },
+  {
+   "cle": "bedR",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    2.5,
+    16.0,
+    199.1
+   ],
+   "pos": [
+    "1*xc",
+    28.5,
+    0
+   ],
+   "fil": "z",
+   "dans": [
+    "lh-1",
+    "lh1",
+    "lf-1",
+    "lf1"
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7,
+    "depl": [
+     22,
+     0,
+     26
+    ]
+   },
+   "note": "Côté 1991 x 160 x 25 (dessin AA-2584386) ; entre les pieds ; face intérieure à 802 mm de l'axe (cote C du dessin AA-2584385)"
+  },
+  {
+   "cle": "bedRR",
+   "id": "pd-rail",
+   "nom": "Côté droit, rail porte-lattes",
+   "dims": [
+    3.1,
+    2.9,
+    197.0
+   ],
+   "pos": [
+    "1*(C2-1.55)",
+    23.9,
+    0
+   ],
+   "fil": "z",
+   "suit": "bedR",
+   "matiere": "bois_brut",
+   "couleur": "#B9B4AA",
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7
+   },
+   "note": "Rail SÖRLANDET 1970 ; le dessus est à 112 mm sous le haut du côté (dessin AA-2628861) ; section 31 x 29 mm mesurée à l'échelle du dessin, non cotée"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*(S/2)",
+    24.7,
+    "-zh"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "lh-1",
+   "demontage": {
+    "etape": 19,
+    "sortie": 4.6,
+    "depl": [
+     -10,
+     12,
+     -8
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le pied (écrou noyé), reçu par le trou ø9 de la traverse (dessins AA-2584378 / AA-2584390) ; hauteur : trous à 32 / 96 mm (bout droit) ou 42 / 106 mm (bout gauche) du dessous de la traverse"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*(S/2)",
+    31.1,
+    "-zh"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "lh-1",
+   "demontage": {
+    "etape": 19,
+    "sortie": 4.6,
+    "depl": [
+     -10,
+     12,
+     -8
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le pied (écrou noyé), reçu par le trou ø9 de la traverse (dessins AA-2584378 / AA-2584390) ; hauteur : trous à 32 / 96 mm (bout droit) ou 42 / 106 mm (bout gauche) du dessous de la traverse"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*(S/2-0.8)",
+    27.9,
+    "-zh"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hb_low",
+   "demontage": {
+    "etape": 20,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -10
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout de la traverse (ø10 x 28, dessin AA-2584390), 12 mm dans le pied (ø10 x 14, dessin AA-2584378)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*(S/2-0.8)",
+    34.3,
+    "-zh"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hb_low",
+   "demontage": {
+    "etape": 20,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -10
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout de la traverse (ø10 x 28, dessin AA-2584390), 12 mm dans le pied (ø10 x 14, dessin AA-2584378)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*(S/2-5.5)",
+    24.7,
+    "-zh+1.25"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hb_low",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -6,
+     14,
+     12
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 dans la face intérieure de la traverse, à 55 mm du bout (dessin AA-2584390), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*(S/2-5.5)",
+    31.1,
+    "-zh+1.25"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hb_low",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -6,
+     14,
+     12
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 dans la face intérieure de la traverse, à 55 mm du bout (dessin AA-2584390), en face du goujon"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*(S/2)",
+    23.7,
+    "-zh"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "lh1",
+   "demontage": {
+    "etape": 19,
+    "sortie": 4.6,
+    "depl": [
+     10,
+     12,
+     -8
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le pied (écrou noyé), reçu par le trou ø9 de la traverse (dessins AA-2584378 / AA-2584390) ; hauteur : trous à 32 / 96 mm (bout droit) ou 42 / 106 mm (bout gauche) du dessous de la traverse"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*(S/2)",
+    30.1,
+    "-zh"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "lh1",
+   "demontage": {
+    "etape": 19,
+    "sortie": 4.6,
+    "depl": [
+     10,
+     12,
+     -8
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le pied (écrou noyé), reçu par le trou ø9 de la traverse (dessins AA-2584378 / AA-2584390) ; hauteur : trous à 32 / 96 mm (bout droit) ou 42 / 106 mm (bout gauche) du dessous de la traverse"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*(S/2-0.8)",
+    26.9,
+    "-zh"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hb_low",
+   "demontage": {
+    "etape": 20,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -10
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout de la traverse (ø10 x 28, dessin AA-2584390), 12 mm dans le pied (ø10 x 14, dessin AA-2584378)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*(S/2-0.8)",
+    33.3,
+    "-zh"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hb_low",
+   "demontage": {
+    "etape": 20,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -10
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout de la traverse (ø10 x 28, dessin AA-2584390), 12 mm dans le pied (ø10 x 14, dessin AA-2584378)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*(S/2-5.5)",
+    23.7,
+    "-zh+1.25"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hb_low",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     6,
+     14,
+     12
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 dans la face intérieure de la traverse, à 55 mm du bout (dessin AA-2584390), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*(S/2-5.5)",
+    30.1,
+    "-zh+1.25"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hb_low",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     6,
+     14,
+     12
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 dans la face intérieure de la traverse, à 55 mm du bout (dessin AA-2584390), en face du goujon"
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xc",
+    0.25,
+    "-1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     -8,
+     -3,
+     -8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT et dessin AA-2584385) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "lh-1"
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xc",
+    0.25,
+    "1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     -8,
+     -3,
+     8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT et dessin AA-2584385) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "lf-1"
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xc",
+    0.25,
+    "-1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -3,
+     -8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT et dessin AA-2584385) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "lh1"
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xc",
+    0.25,
+    "1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -3,
+     8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT et dessin AA-2584385) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "lf1",
+   "etiquette": true
+  },
+  {
+   "id": "10049370",
+   "nom": "Pointe en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "pos": [
+    "-1*xc",
+    112.5,
+    "-zh"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     12,
+     -6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Pointe ø8 x 40 (Spartacus WOOD DOWEL ø8x40 BIR/BEE WP), enfoncée au marteau dans le trou ø8 x 41 du haut du pied (dessin AA-2584378) à travers le tenon de la traverse haute"
+  },
+  {
+   "id": "10049370",
+   "nom": "Pointe en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "pos": [
+    "1*xc",
+    112.5,
+    "-zh"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     12,
+     -6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Pointe ø8 x 40 (Spartacus WOOD DOWEL ø8x40 BIR/BEE WP), enfoncée au marteau dans le trou ø8 x 41 du haut du pied (dessin AA-2584378) à travers le tenon de la traverse haute"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xc",
+    23.7,
+    "-1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "lh-1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     -12,
+     10,
+     10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xc",
+    30.1,
+    "-1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "lh-1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     -12,
+     10,
+     10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xc",
+    26.9,
+    "-1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bedL",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xc",
+    33.3,
+    "-1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bedL",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*C2",
+    23.7,
+    "-1*(zl-5.5)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     10,
+     14,
+     -2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*C2",
+    30.1,
+    "-1*(zl-5.5)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     10,
+     14,
+     -2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xc",
+    23.7,
+    "1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "lf-1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     -12,
+     10,
+     -10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xc",
+    30.1,
+    "1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "lf-1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     -12,
+     10,
+     -10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xc",
+    26.9,
+    "1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bedL",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xc",
+    33.3,
+    "1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bedL",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*C2",
+    23.7,
+    "1*(zl-5.5)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     10,
+     14,
+     2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*C2",
+    30.1,
+    "1*(zl-5.5)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     10,
+     14,
+     2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xc",
+    23.7,
+    "-1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "lh1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     12,
+     10,
+     10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xc",
+    30.1,
+    "-1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "lh1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     12,
+     10,
+     10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xc",
+    26.9,
+    "-1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bedR",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xc",
+    33.3,
+    "-1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bedR",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*C2",
+    23.7,
+    "-1*(zl-5.5)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -10,
+     14,
+     -2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*C2",
+    30.1,
+    "-1*(zl-5.5)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -10,
+     14,
+     -2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xc",
+    23.7,
+    "1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "lf1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     12,
+     10,
+     -10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xc",
+    30.1,
+    "1*zl"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "lf1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 4.6,
+    "depl": [
+     12,
+     10,
+     -10
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 vissé dans la face intérieure du pied (écrou noyé), reçu par le trou ø9 x 55 du bout du côté (dessins AA-2584378 / AA-2584382 / AA-2584386)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xc",
+    26.9,
+    "1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bedR",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xc",
+    33.3,
+    "1*(zl-0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bedR",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "note": "Tourillon ø10 x 40 : 28 mm dans le bout du côté (ø10 x 28, dessin AA-2584386), 12 mm dans le pied"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*C2",
+    23.7,
+    "1*(zl-5.5)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -10,
+     14,
+     2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*C2",
+    30.1,
+    "1*(zl-5.5)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 14,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -10,
+     14,
+     2
+    ],
+    "echelle": 1.6
+   },
+   "note": "Excentrique ø35 x 20 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2584386), en face du goujon"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    23.9,
+    -89.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     22,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    23.9,
+    -80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     28,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    23.9,
+    -54.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     22,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    23.9,
+    54.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     28,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    23.9,
+    80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     22,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    23.9,
+    89.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     28,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    23.9,
+    -89.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     22,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    23.9,
+    -80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     28,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    23.9,
+    -54.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     22,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    23.9,
+    54.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     28,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    23.9,
+    80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     22,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    23.9,
+    89.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     28,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 9
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour barre",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-1*xrf",
+    22.5,
+    -19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     20,
+     -0.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; contre le tube, vis aux trous 4 et 5 (z = ±192 mm) ; hauteur du pied estimée",
+   "estime": true
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xrf-0.1)",
+    23.9,
+    -19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     34,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 10
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour barre",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-1*xrf",
+    22.5,
+    19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     20,
+     0.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; contre le tube, vis aux trous 4 et 5 (z = ±192 mm) ; hauteur du pied estimée",
+   "estime": true
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xrf-0.1)",
+    23.9,
+    19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -6,
+     34,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 10
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour barre",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "1*xrf",
+    22.5,
+    -19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     20,
+     -0.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; contre le tube, vis aux trous 4 et 5 (z = ±192 mm) ; hauteur du pied estimée",
+   "estime": true
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xrf-0.1)",
+    23.9,
+    -19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     34,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 10
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour barre",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "1*xrf",
+    22.5,
+    19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     20,
+     0.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; contre le tube, vis aux trous 4 et 5 (z = ±192 mm) ; hauteur du pied estimée",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xrf-0.1)",
+    23.9,
+    19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     6,
+     34,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 10
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée (tube de 31 mm + 21 mm de perçage du côté, dessins AA-2628861 / AA-2584386) ; trous du côté à 99,5 / 195,5 / 451,5 / 803,5 mm du bout, rangée basse à 34 mm du dessous"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-1*(3.1+(xrf-0.7))/2",
+    21.5,
+    "-1*((zi-3.2)+19.2)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos((Math.atan2(-1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)",
+      0,
+      "-(-0.18)*SL*Math.sin((Math.atan2(-1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,-1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos((Math.atan2(-1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)",
+      0.14,
+      "-(0.27)*SL*Math.sin((Math.atan2(-1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,-1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -4,
+     18,
+     -4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST et dessin AA-2584385) ; largeur 16 mm et épaisseur 1,5 mm estimées d'après la notice p. 4 ; les 2 extrémités vont du pied de la poutre à l'équerre du côté (notice p. 15)",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*3.1",
+    20.45,
+    "-1*(zi-3.2)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     26,
+     -10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xrf-0.7)",
+    22.6,
+    "-1*19.2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     8,
+     26,
+     -10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(3.1+0.59*(xrf-3.8))",
+    21.6,
+    "-1*((zi-3.2)-0.59*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     0,
+     28,
+     -4
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "1*(3.1+(xrf-0.7))/2",
+    21.5,
+    "-1*((zi-3.2)+19.2)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos((Math.atan2(-1*dza,1*dxa)*180/Math.PI)*Math.PI/180)",
+      0,
+      "-(-0.18)*SL*Math.sin((Math.atan2(-1*dza,1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos((Math.atan2(-1*dza,1*dxa)*180/Math.PI)*Math.PI/180)",
+      0.14,
+      "-(0.27)*SL*Math.sin((Math.atan2(-1*dza,1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     4,
+     18,
+     -4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST et dessin AA-2584385) ; largeur 16 mm et épaisseur 1,5 mm estimées d'après la notice p. 4 ; les 2 extrémités vont du pied de la poutre à l'équerre du côté (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*3.1",
+    20.45,
+    "-1*(zi-3.2)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     8,
+     26,
+     -10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xrf-0.7)",
+    22.6,
+    "-1*19.2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     26,
+     -10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(3.1+0.59*(xrf-3.8))",
+    21.6,
+    "-1*((zi-3.2)-0.59*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     0,
+     28,
+     -4
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-1*(3.1+(xrf-0.7))/2",
+    21.5,
+    "1*((zi-3.2)+19.2)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos((Math.atan2(1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)",
+      0,
+      "-(-0.18)*SL*Math.sin((Math.atan2(1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,-1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos((Math.atan2(1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)",
+      0.14,
+      "-(0.27)*SL*Math.sin((Math.atan2(1*dza,-1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,-1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -4,
+     18,
+     4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST et dessin AA-2584385) ; largeur 16 mm et épaisseur 1,5 mm estimées d'après la notice p. 4 ; les 2 extrémités vont du pied de la poutre à l'équerre du côté (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*3.1",
+    20.45,
+    "1*(zi-3.2)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     26,
+     10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xrf-0.7)",
+    22.6,
+    "1*19.2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     8,
+     26,
+     10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(3.1+0.59*(xrf-3.8))",
+    21.6,
+    "1*((zi-3.2)-0.59*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     0,
+     28,
+     4
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "1*(3.1+(xrf-0.7))/2",
+    21.5,
+    "1*((zi-3.2)+19.2)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos((Math.atan2(1*dza,1*dxa)*180/Math.PI)*Math.PI/180)",
+      0,
+      "-(-0.18)*SL*Math.sin((Math.atan2(1*dza,1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos((Math.atan2(1*dza,1*dxa)*180/Math.PI)*Math.PI/180)",
+      0.14,
+      "-(0.27)*SL*Math.sin((Math.atan2(1*dza,1*dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,1*dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     4,
+     18,
+     4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST et dessin AA-2584385) ; largeur 16 mm et épaisseur 1,5 mm estimées d'après la notice p. 4 ; les 2 extrémités vont du pied de la poutre à l'équerre du côté (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*3.1",
+    20.45,
+    "1*(zi-3.2)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     8,
+     26,
+     10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xrf-0.7)",
+    22.6,
+    "1*19.2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     26,
+     10
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(3.1+0.59*(xrf-3.8))",
+    21.6,
+    "1*((zi-3.2)-0.59*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     0,
+     28,
+     4
+    ],
+    "echelle": 3.2,
+    "etape": 6
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 4 au pied de la poutre, 4 aux équerres, 4 sur les fentes des barres (notice p. 15)",
+   "estime": true
+  },
+  {
+   "id": "10127809",
+   "nom": "Support de poutre",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    0,
+    20.3,
+    "-1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.075,
+      2.5
+     ],
+     "dims": [
+      4.6,
+      0.15,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.225,
+      1.5,
+      2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.225,
+      1.5,
+      2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.5,
+      2.53,
+      0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.5,
+      2.53,
+      0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.1,
+      0.075,
+      3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.1,
+      0.075,
+      3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -3.5,
+      4.5,
+      0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      3.5,
+      4.5,
+      0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     14,
+     8
+    ],
+    "echelle": 1.7
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Étrier tôle 1,4 mm (Spartacus BRACKET MPL 43 96X50.6 T=1.4) : 43 mm de largeur intérieure, 96 mm d'une patte à l'autre ; vis dans les trous du dessin des traverses (à ±35 mm, 43 mm du dessous) ; hauteur des ailes et du fond estimées",
+   "estime": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*3.5",
+    24.8,
+    "-1*(zi+0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.6,
+    "depl": [
+     -10,
+     14,
+     8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans le trou des traverses basses (4 trous ø5 x 18 à ±35 mm, dessin AA-2584390 ; rangée basse choisie, la notice ne dit pas laquelle)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*3.5",
+    24.8,
+    "-1*(zi+0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.6,
+    "depl": [
+     10,
+     14,
+     8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans le trou des traverses basses (4 trous ø5 x 18 à ±35 mm, dessin AA-2584390 ; rangée basse choisie, la notice ne dit pas laquelle)"
+  },
+  {
+   "id": "10127809",
+   "nom": "Support de poutre",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    0,
+    20.3,
+    "1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.075,
+      -2.5
+     ],
+     "dims": [
+      4.6,
+      0.15,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.225,
+      1.5,
+      -2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.225,
+      1.5,
+      -2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.5,
+      2.53,
+      -0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.5,
+      2.53,
+      -0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.1,
+      0.075,
+      -3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.1,
+      0.075,
+      -3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -3.5,
+      4.5,
+      -0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      3.5,
+      4.5,
+      -0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     14,
+     -8
+    ],
+    "echelle": 1.7
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Étrier tôle 1,4 mm (Spartacus BRACKET MPL 43 96X50.6 T=1.4) : 43 mm de largeur intérieure, 96 mm d'une patte à l'autre ; vis dans les trous du dessin des traverses (à ±35 mm, 43 mm du dessous) ; hauteur des ailes et du fond estimées",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*3.5",
+    24.8,
+    "1*(zi+0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.6,
+    "depl": [
+     -10,
+     14,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans le trou des traverses basses (4 trous ø5 x 18 à ±35 mm, dessin AA-2584390 ; rangée basse choisie, la notice ne dit pas laquelle)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*3.5",
+    24.8,
+    "1*(zi+0.8)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.6,
+    "depl": [
+     10,
+     14,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans le trou des traverses basses (4 trous ø5 x 18 à ±35 mm, dessin AA-2584390 ; rangée basse choisie, la notice ne dit pas laquelle)"
+  },
+  {
+   "cle": "beam",
+   "id": "pd-poutre",
+   "nom": "Poutre centrale",
+   "dims": [
+    4.2,
+    6.0,
+    200.8
+   ],
+   "pos": [
+    0,
+    23.4,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_brut",
+   "couleur": "#B9B4AA",
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     0,
+     30,
+     0
+    ]
+   },
+   "note": "Poutre capitonnée 42 x 60 x 2008 (nomenclature du dessin AA-2584385) ; hauteur de pose estimée (non cotée), posée dans les supports"
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*(C2-1.55)",
+    25.45,
+    "-1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     22,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 3 ; position le long du rail non donnée",
+   "estime": true
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*(C2-1.55)",
+    25.45,
+    "1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     22,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 3 ; position le long du rail non donnée",
+   "estime": true
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*(C2-1.55)",
+    25.45,
+    "-1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     22,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 3 ; position le long du rail non donnée",
+   "estime": true
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*(C2-1.55)",
+    25.45,
+    "1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     22,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 3 ; position le long du rail non donnée",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10096501",
+   "nom": "Support de lattes (poutre)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    0,
+    26.4,
+    "-1*(zi-3.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "dims": [
+      4.25,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      -0.85
+     ],
+     "dims": [
+      4.25,
+      0.8,
+      0.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0.85
+     ],
+     "dims": [
+      4.25,
+      0.8,
+      0.25
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.3,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.3,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     16,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 42,5 x 19,5 mm, 2 ergots (Spartacus HOLD SLAT 42,5X19,5 BL1 C2PIN), noir ; forme d'après notice p. 3 ; position sur la poutre non donnée",
+   "estime": true
+  },
+  {
+   "id": "10096501",
+   "nom": "Support de lattes (poutre)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    0,
+    26.4,
+    "1*(zi-3.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "dims": [
+      4.25,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      -0.85
+     ],
+     "dims": [
+      4.25,
+      0.8,
+      0.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0.85
+     ],
+     "dims": [
+      4.25,
+      0.8,
+      0.25
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.3,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.3,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     16,
+     8
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 42,5 x 19,5 mm, 2 ergots (Spartacus HOLD SLAT 42,5X19,5 BL1 C2PIN), noir ; forme d'après notice p. 3 ; position sur la poutre non donnée",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10139631",
+   "nom": "Bande de feutre (poutre)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    0,
+    26.46,
+    -60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.12,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     34,
+     0
+    ],
+    "echelle": 1.0,
+    "ligne": true
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 42 x 1,2 mm (Spartacus SET FELT PAD 1PC 595x42x1.2 GR) ; 3 bandes bout à bout sur la poutre (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true
+  },
+  {
+   "id": "10139631",
+   "nom": "Bande de feutre (poutre)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    0,
+    26.46,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.12,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     34,
+     0
+    ],
+    "echelle": 1.0,
+    "ligne": true
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 42 x 1,2 mm (Spartacus SET FELT PAD 1PC 595x42x1.2 GR) ; 3 bandes bout à bout sur la poutre (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true
+  },
+  {
+   "id": "10139631",
+   "nom": "Bande de feutre (poutre)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    0,
+    26.46,
+    60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.12,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     34,
+     0
+    ],
+    "echelle": 1.0,
+    "ligne": true
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 42 x 1,2 mm (Spartacus SET FELT PAD 1PC 595x42x1.2 GR) ; 3 bandes bout à bout sur la poutre (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (rail)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "-1*(C2-1.55)",
+    25.4,
+    -60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     40,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) ; 3 bandes par rail (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (rail)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "-1*(C2-1.55)",
+    25.4,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     40,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) ; 3 bandes par rail (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (rail)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "-1*(C2-1.55)",
+    25.4,
+    60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     40,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) ; 3 bandes par rail (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (rail)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "1*(C2-1.55)",
+    25.4,
+    -60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     40,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) ; 3 bandes par rail (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (rail)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "1*(C2-1.55)",
+    25.4,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     40,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) ; 3 bandes par rail (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (rail)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "1*(C2-1.55)",
+    25.4,
+    60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     40,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) ; 3 bandes par rail (notice p. 17), position estimée",
+   "couleur": "#8E9195",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "100001",
+   "nom": "Clé à six pans 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -100,
+    1.5,
+    20
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "d": 0.4,
+     "len": 4.8
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.5,
+      4.8,
+      0
+     ],
+     "d": 0.4,
+     "len": 3.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "echelle": 1.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 4 mm, bras long 48 mm (Spartacus KEY HEXAGON 4MM SSH L48 ZN) ; bras court estimé d'après la notice p. 3",
+   "outil": true
+  },
+  {
+   "id": "100049",
+   "nom": "Clé à six pans 6 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -100,
+    1.5,
+    40
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.3,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.75,
+      8.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 3.5,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 1.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 6 mm, bras long 86 mm (Spartacus KEY HEXAGON 6MM LSH L86 ZN) ; bras court estimé d'après la notice p. 3",
+   "outil": true
+  }
+ ]
+}

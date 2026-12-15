@@ -1,0 +1,3904 @@
+{
+ "notice": "AA-2174072-9",
+ "titre": "PAX caisson d'armoire (nouvelle version)",
+ "sources": {
+  "cotes": "dessins PDoc 2545567 (ensemble), 2545562/2562164/2651268/2651355 (côtés), 2545561 (fond), 2545570/2562168/2560781 (dessus), 2545566 (dessous), 2560355 (plinthe avant), 2545572 (plinthe arrière), 2169267/2202195/1479920/2201053 (chevilles à coin)",
+  "montage": "notice AA-2174072-9, étapes 1 à 21 et encadré page 23"
+ },
+ "params": {
+  "L": 99.75,
+  "H": 236.4,
+  "P": 58
+ },
+ "calc": {
+  "ec": 1.8,
+  "Li": "L-2*ec",
+  "xi": "Li/2",
+  "xs": "Li/2+ec/2",
+  "g58": "P>50 ? 1 : 0",
+  "gr": "H>220 ? 1 : 0",
+  "hp": 7.95,
+  "zt0": "-P/2+0.3",
+  "zt1": "P/2-0.25",
+  "dt": "zt1-zt0",
+  "zct": "(zt0+zt1)/2",
+  "yT": "H-ec/2",
+  "yB": "hp+ec/2",
+  "zF": "P/2-3.34",
+  "zR": "-P/2+1.66",
+  "zdA": "P/2-2.8",
+  "zdB": "g58 ? P/2-32.8 : P/2-17.8",
+  "zpf": "-P/2+0.25+0.9",
+  "hb": "H-6.7",
+  "yb": "(H+6.7)/2",
+  "xb": "xi-3.06",
+  "xh": "xi-0.625",
+  "yBr": "H-4.15",
+  "zBr": "-P/2+0.25+1.8",
+  "ys1": "H-4.6-3.2*4",
+  "ys2": "H-4.6-3.2*((gr ? 70 : 59)-5)"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les vis et douilles d'assemblage de deux caissons (encadré page 23)",
+   "notice": "page 23 (information)"
+  },
+  {
+   "titre": "Retirer le panneau du bas",
+   "notice": "étape 21"
+  },
+  {
+   "titre": "Retirer les caches des équerres",
+   "notice": "étape 20"
+  },
+  {
+   "titre": "Retirer les rondelles",
+   "notice": "étape 19"
+  },
+  {
+   "titre": "Dévisser les entretoises",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Retirer les chevilles en bois",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer la clé hexagonale du pied",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer les deux fixations du dessus",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Abaisser puis retirer les équerres",
+   "notice": "étapes 14, 12 et 11"
+  },
+  {
+   "titre": "Retirer le panneau du haut",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Retirer les deux fixations de la plinthe arrière",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les deux butées de la plinthe avant",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer la plinthe avant",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer la plinthe arrière",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer les deux butées des pieds arrière",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer les quatre pieds",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Séparer les côtés du fond",
+   "notice": "étapes 4 et 3"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "coteG",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    "ec",
+    "H",
+    "P"
+   ],
+   "pos": [
+    "-1*xs",
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       "ec/2",
+       "H/2-4.6",
+       "-P/2+(g58 ? 2.8 : 2.7)"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       "ec/2",
+       "H/2-4.6",
+       "-P/2+(g58 ? 2.8 : 2.7)"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 59
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "g58 && gr",
+     "grille": {
+      "depart": [
+       "ec/2",
+       "H/2-4.6",
+       "-P/2+25.2"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "g58 && !gr",
+     "grille": {
+      "depart": [
+       "ec/2",
+       "H/2-4.6",
+       "-P/2+25.2"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 59
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       "ec/2",
+       "H/2-4.6",
+       "P/2-2.8"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       "ec/2",
+       "H/2-4.6",
+       "P/2-2.8"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 59
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.45,
+     "pts": [
+      [
+       "ec/2",
+       "H/2-ec/2",
+       "zdA"
+      ],
+      [
+       "ec/2",
+       "H/2-ec/2",
+       "zdB"
+      ],
+      [
+       "ec/2",
+       "-H/2+2.95",
+       "zR"
+      ],
+      [
+       "ec/2",
+       "-H/2+6.15",
+       "zR"
+      ],
+      [
+       "ec/2",
+       "-H/2+2.95",
+       "zF"
+      ],
+      [
+       "ec/2",
+       "-H/2+6.15",
+       "zF"
+      ]
+     ]
+    }
+   ],
+   "note": "18 mm ; profondeur P 580 ou 355 ; trous Ø5 pas 32 ; trous-clés AA-2202195 en haut, AA-2169267 en bas (dessins côté)",
+   "demontage": {
+    "etape": 17,
+    "depl": [
+     -45,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "coteD",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    "ec",
+    "H",
+    "P"
+   ],
+   "pos": [
+    "1*xs",
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       "-ec/2",
+       "H/2-4.6",
+       "-P/2+(g58 ? 2.8 : 2.7)"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       "-ec/2",
+       "H/2-4.6",
+       "-P/2+(g58 ? 2.8 : 2.7)"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 59
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "g58 && gr",
+     "grille": {
+      "depart": [
+       "-ec/2",
+       "H/2-4.6",
+       "-P/2+25.2"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "g58 && !gr",
+     "grille": {
+      "depart": [
+       "-ec/2",
+       "H/2-4.6",
+       "-P/2+25.2"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 59
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       "-ec/2",
+       "H/2-4.6",
+       "P/2-2.8"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       "-ec/2",
+       "H/2-4.6",
+       "P/2-2.8"
+      ],
+      "pas": [
+       0,
+       -3.2,
+       0
+      ],
+      "n": 59
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.45,
+     "pts": [
+      [
+       "-ec/2",
+       "H/2-ec/2",
+       "zdA"
+      ],
+      [
+       "-ec/2",
+       "H/2-ec/2",
+       "zdB"
+      ],
+      [
+       "-ec/2",
+       "-H/2+2.95",
+       "zR"
+      ],
+      [
+       "-ec/2",
+       "-H/2+6.15",
+       "zR"
+      ],
+      [
+       "-ec/2",
+       "-H/2+2.95",
+       "zF"
+      ],
+      [
+       "-ec/2",
+       "-H/2+6.15",
+       "zF"
+      ]
+     ]
+    }
+   ],
+   "note": "18 mm ; profondeur P 580 ou 355 ; trous Ø5 pas 32 ; trous-clés AA-2202195 en haut, AA-2169267 en bas (dessins côté)",
+   "demontage": {
+    "etape": 17,
+    "depl": [
+     45,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "fond",
+   "id": "pd-fond",
+   "nom": "Fond (deux volets pliés, collé aux côtés)",
+   "dims": [
+    "Li",
+    "hb",
+    0.25
+   ],
+   "pos": [
+    0,
+    "yb",
+    "-P/2+0.125"
+   ],
+   "fil": "y",
+   "note": "dessin 2545561 : H 2297 (pour 2364) ; épaisseur 2,5 ; le pli central n'est pas dessiné ; livré collé aux côtés (2545568)",
+   "demontage": {
+    "etape": 17,
+    "depl": [
+     0,
+     0,
+     -40
+    ]
+   }
+  },
+  {
+   "cle": "dessus",
+   "id": "pd-dessus",
+   "nom": "Panneau du haut (cheville à coin préinstallées)",
+   "dims": [
+    "Li",
+    "ec",
+    "dt"
+   ],
+   "pos": [
+    0,
+    "yT",
+    "zct"
+   ],
+   "fil": "x",
+   "note": "961,5 x 574,5 x 18 (58) ou 349,5 (35) ; avant à 0,25 cm du bord avant des côtés, arrière à 0,3 cm du fond : déduit de 580-574,5 et des cotes 25,5 / 2,5 des dessins",
+   "demontage": {
+    "etape": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "dessous",
+   "id": "pd-dessous",
+   "nom": "Panneau du bas",
+   "dims": [
+    "Li",
+    "ec",
+    "dt"
+   ],
+   "pos": [
+    0,
+    "yB",
+    "zct"
+   ],
+   "fil": "x",
+   "note": "961,5 x 574,5 x 18 ; posé sur les pieds et la plinthe : hauteur 7,95 cm déduite (pieds, plinthe avant) ; position en profondeur supposée identique au dessus ; échancrures 12,5 x 31,5 du dessin non reproduites",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     0,
+     30,
+     62
+    ]
+   }
+  },
+  {
+   "cle": "plAv",
+   "id": "pd-plinthe-avant",
+   "nom": "Plinthe avant (4 chevilles à coin préinstallées)",
+   "dims": [
+    "Li",
+    6.8,
+    1.8
+   ],
+   "pos": [
+    0,
+    "1.15+3.4",
+    "zF"
+   ],
+   "fil": "x",
+   "note": "L 961,5 x 68 x 18 ; chevilles à 18 et 50 mm du bas (dessin 2560355) en face des trous-clés à 29,5 et 61,5 mm : bas de plinthe à 1,15 cm du sol",
+   "demontage": {
+    "etape": 13,
+    "depl": [
+     0,
+     -2,
+     72
+    ]
+   }
+  },
+  {
+   "cle": "plAr",
+   "id": "pd-plinthe-arriere",
+   "nom": "Plinthe arrière",
+   "dims": [
+    "Li-5.25",
+    5.65,
+    1.8
+   ],
+   "pos": [
+    0,
+    "1.15+2.825",
+    "zpf"
+   ],
+   "fil": "x",
+   "note": "L 909 x 56,5 x 18 (dessin 2545572) ; contre le fond ; hauteur au sol 1,15 cm supposée comme la plinthe avant (non cotée)",
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     0,
+     -2,
+     40
+    ]
+   }
+  },
+  {
+   "id": "142059",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.7,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "-1*xi",
+    "yT",
+    "zdA"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dessus",
+   "note": "cheville à coin D11x35 (dessus, avant) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 10,
+    "ligne": false,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10054641",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.9,
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "-1*xi",
+    "yT",
+    "zdB"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dessus",
+   "note": "cheville à coin D11x25 (dessus, arrière) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 10,
+    "ligne": false,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "142059",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.7,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "-1*xi",
+    "1.15+1.8",
+    "zF"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "plAv",
+   "note": "cheville à coin D11x35 (plinthe avant) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 13,
+    "ligne": false,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "142059",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.7,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "-1*xi",
+    "1.15+5.0",
+    "zF"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "plAv",
+   "note": "cheville à coin D11x35 (plinthe avant) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 13,
+    "ligne": false,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "142059",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.7,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "1*xi",
+    "yT",
+    "zdA"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "dessus",
+   "note": "cheville à coin D11x35 (dessus, avant) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 10,
+    "ligne": false,
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10054641",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.9,
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "1*xi",
+    "yT",
+    "zdB"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "dessus",
+   "note": "cheville à coin D11x25 (dessus, arrière) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 10,
+    "ligne": false,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "142059",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.7,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "1*xi",
+    "1.15+1.8",
+    "zF"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "plAv",
+   "note": "cheville à coin D11x35 (plinthe avant) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 13,
+    "ligne": false,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "142059",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.045,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.085,
+     "pos": [
+      0,
+      0.1325,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 0.09,
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.7,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "couleur": "#B7B9BC"
+    }
+   ],
+   "pos": [
+    "1*xi",
+    "1.15+5.0",
+    "zF"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "plAv",
+   "note": "cheville à coin D11x35 (plinthe avant) : tête ø11 à gorge dépassant de 2,65 mm, corps dans le chant (perçage 27 ou 19 mm)",
+   "demontage": {
+    "etape": 13,
+    "ligne": false,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10108698",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      6.6,
+      6.4
+     ],
+     "pos": [
+      -0.45,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      0.1,
+      0.3,
+      3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      0.1,
+      0.3,
+      -3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.25
+     ],
+     "pos": [
+      0.1,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.7,
+      6.4
+     ],
+     "pos": [
+      0,
+      3.625,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.35,
+      6.4
+     ],
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.05,
+     "pos": [
+      0,
+      3.99,
+      0
+     ],
+     "couleur": "#55585C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 2.6,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      -3.775,
+      0
+     ],
+     "couleur": "#8E9297",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      -0.8,
+      -1.025,
+      -1.84
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      -0.8,
+      2.175,
+      -1.84
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "pos": [
+    "-1*xh",
+    "hp/2",
+    "-P/2+3.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "pied réglable ; dimensions estimées (pas de dessin PDoc) : 1,25 x 7,95 x 6,4 ; ø11 de la désignation ; forme d'après la page 6",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.5,
+    "depl": [
+     "(-75)-(-1*xh)",
+     "(hp/2)-(hp/2)",
+     "(-P/2+3.5)-(-P/2+3.5)"
+    ],
+    "echelle": 2.2,
+    "tours": 3
+   }
+  },
+  {
+   "id": "10108698",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      6.6,
+      6.4
+     ],
+     "pos": [
+      -0.45,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      0.1,
+      0.3,
+      3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      0.1,
+      0.3,
+      -3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.25
+     ],
+     "pos": [
+      0.1,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.7,
+      6.4
+     ],
+     "pos": [
+      0,
+      3.625,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.35,
+      6.4
+     ],
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.05,
+     "pos": [
+      0,
+      3.99,
+      0
+     ],
+     "couleur": "#55585C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 2.6,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      -3.775,
+      0
+     ],
+     "couleur": "#8E9297",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      -0.8,
+      -1.025,
+      0.16
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      -0.8,
+      2.175,
+      0.16
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "pos": [
+    "-1*xh",
+    "hp/2",
+    "P/2-3.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "pied réglable ; dimensions estimées (pas de dessin PDoc) : 1,25 x 7,95 x 6,4 ; ø11 de la désignation ; forme d'après la page 6",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.5,
+    "depl": [
+     "(-75)-(-1*xh)",
+     "(hp/2)-(hp/2)",
+     "(P/2-3.5)-(P/2-3.5)"
+    ],
+    "echelle": 2.2,
+    "tours": 3
+   }
+  },
+  {
+   "id": "10108698",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      6.6,
+      6.4
+     ],
+     "pos": [
+      0.45,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      -0.1,
+      0.3,
+      3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      -0.1,
+      0.3,
+      -3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.25
+     ],
+     "pos": [
+      -0.1,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.7,
+      6.4
+     ],
+     "pos": [
+      0,
+      3.625,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.35,
+      6.4
+     ],
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.05,
+     "pos": [
+      0,
+      3.99,
+      0
+     ],
+     "couleur": "#55585C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 2.6,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      -3.775,
+      0
+     ],
+     "couleur": "#8E9297",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0.8,
+      -1.025,
+      -1.84
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0.8,
+      2.175,
+      -1.84
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "pos": [
+    "1*xh",
+    "hp/2",
+    "-P/2+3.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "pied réglable ; dimensions estimées (pas de dessin PDoc) : 1,25 x 7,95 x 6,4 ; ø11 de la désignation ; forme d'après la page 6",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.5,
+    "depl": [
+     "(75)-(1*xh)",
+     "(hp/2)-(hp/2)",
+     "(-P/2+3.5)-(-P/2+3.5)"
+    ],
+    "echelle": 2.2,
+    "tours": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10108698",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      6.6,
+      6.4
+     ],
+     "pos": [
+      0.45,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      -0.1,
+      0.3,
+      3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.3
+     ],
+     "pos": [
+      -0.1,
+      0.3,
+      -3.05
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      6.6,
+      0.25
+     ],
+     "pos": [
+      -0.1,
+      0.3,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.7,
+      6.4
+     ],
+     "pos": [
+      0,
+      3.625,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.25,
+      0.35,
+      6.4
+     ],
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.05,
+     "pos": [
+      0,
+      3.99,
+      0
+     ],
+     "couleur": "#55585C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 2.6,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      -3.775,
+      0
+     ],
+     "couleur": "#8E9297",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0.8,
+      -1.025,
+      0.16
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0.8,
+      2.175,
+      0.16
+     ],
+     "couleur": "#C9CDD2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "pos": [
+    "1*xh",
+    "hp/2",
+    "P/2-3.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "pied réglable ; dimensions estimées (pas de dessin PDoc) : 1,25 x 7,95 x 6,4 ; ø11 de la désignation ; forme d'après la page 6",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.5,
+    "depl": [
+     "(75)-(1*xh)",
+     "(hp/2)-(hp/2)",
+     "(P/2-3.5)-(P/2-3.5)"
+    ],
+    "echelle": 2.2,
+    "tours": 3
+   }
+  },
+  {
+   "id": "10042526",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      5.9,
+      1.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      0.25,
+      1.2
+     ],
+     "pos": [
+      0.4,
+      2.95,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.5,
+     "pos": [
+      -0.4,
+      1.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.5,
+     "pos": [
+      -0.4,
+      -1.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "pos": [
+    "-1*(xi-1.25-0.5)",
+    4.55,
+    "-P/2+1.9"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "butée L 59 mm (désignation STOP L59 CC32 PP BL1, noir) ; épaisseur et profondeur estimées",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     "(-60)-(-1*(xi-1.25-0.5))",
+     17.45,
+     "(-22)-(-P/2+1.9)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10042526",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      5.9,
+      1.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      0.25,
+      1.2
+     ],
+     "pos": [
+      -0.4,
+      2.95,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.5,
+     "pos": [
+      0.4,
+      1.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.5,
+     "pos": [
+      0.4,
+      -1.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "pos": [
+    "1*(xi-1.25-0.5)",
+    4.55,
+    "-P/2+1.9"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "butée L 59 mm (désignation STOP L59 CC32 PP BL1, noir) ; épaisseur et profondeur estimées",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     "(60)-(1*(xi-1.25-0.5))",
+     17.45,
+     "(-22)-(-P/2+1.9)"
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10120505",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.95,
+      3.43
+     ],
+     "pos": [
+      0.72,
+      0,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.64,
+      0.2,
+      3.43
+     ],
+     "pos": [
+      0,
+      0.875,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.15,
+      2.6
+     ],
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "couleur": "#AEB2B7",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.8,
+      3.43
+     ],
+     "pos": [
+      -0.72,
+      0.5,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    }
+   ],
+   "pos": [
+    "-1*(xi-1.25-0.82)",
+    "hp-1.0",
+    "P/2-3.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "butée 34,3 x 16,4 x 19,5 mm (STOP POM NAT) ; forme d'après la page 6, orientation estimée",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.0,
+    "depl": [
+     "(-60)-(-1*(xi-1.25-0.82))",
+     "(22)-(hp-1.0)",
+     "(18)-(P/2-3.5)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10120505",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.95,
+      3.43
+     ],
+     "pos": [
+      -0.72,
+      0,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.64,
+      0.2,
+      3.43
+     ],
+     "pos": [
+      0,
+      0.875,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.15,
+      2.6
+     ],
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "couleur": "#AEB2B7",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.8,
+      3.43
+     ],
+     "pos": [
+      0.72,
+      0.5,
+      0
+     ],
+     "couleur": "#C9CDD2",
+     "arrondi": 0.03
+    }
+   ],
+   "pos": [
+    "1*(xi-1.25-0.82)",
+    "hp-1.0",
+    "P/2-3.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "butée 34,3 x 16,4 x 19,5 mm (STOP POM NAT) ; forme d'après la page 6, orientation estimée",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.0,
+    "depl": [
+     "(60)-(1*(xi-1.25-0.82))",
+     "(22)-(hp-1.0)",
+     "(18)-(P/2-3.5)"
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10046278",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.63,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.775
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.63,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      -0.775
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.63,
+      0.2,
+      1.75
+     ],
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.3,
+      0.9
+     ],
+     "pos": [
+      0,
+      1.15,
+      0.2
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.05
+    }
+   ],
+   "pos": [
+    "-1*10.38",
+    "6.8+0.2",
+    "zpf"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "fixation plinthe arrière 26,3 x 17,5 x 20 mm (HOLD BACK PLINTH BL, noir) ; étrier en C posé sur le chant de la plinthe ; à ±10,38 cm du pli (trous Ø15 du fond, dessin 2545561)",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.2,
+    "depl": [
+     "(-60)-(-1*10.38)",
+     "(42)-(6.8+0.2)",
+     "(-22)-(zpf)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10046278",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.63,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.775
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.63,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      -0.775
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.63,
+      0.2,
+      1.75
+     ],
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.3,
+      0.9
+     ],
+     "pos": [
+      0,
+      1.15,
+      0.2
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.05
+    }
+   ],
+   "pos": [
+    "1*10.38",
+    "6.8+0.2",
+    "zpf"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "fixation plinthe arrière 26,3 x 17,5 x 20 mm (HOLD BACK PLINTH BL, noir) ; étrier en C posé sur le chant de la plinthe ; à ±10,38 cm du pli (trous Ø15 du fond, dessin 2545561)",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.2,
+    "depl": [
+     "(60)-(1*10.38)",
+     "(42)-(6.8+0.2)",
+     "(-22)-(zpf)"
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "cle": "eqG",
+   "id": "10042612",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.7,
+      6.0,
+      0.3
+     ],
+     "pos": [
+      0,
+      0,
+      0.15
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      6.0,
+      3.6
+     ],
+     "pos": [
+      -2.2,
+      0,
+      1.8
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      0.25,
+      3.0
+     ],
+     "pos": [
+      0.3,
+      2.875,
+      1.5
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.8,
+     "pos": [
+      0.3,
+      3.5,
+      2.2
+     ],
+     "couleur": "#F4F4F1"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0.3,
+      3.3,
+      2.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0.3,
+      3.6,
+      2.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.45,
+     "pos": [
+      0.71,
+      -0.65,
+      0.4
+     ],
+     "couleur": "#F4F4F1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.32,
+     "pos": [
+      0.71,
+      -0.65,
+      0.16
+     ],
+     "couleur": "#6A6E72",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "pos": [
+    "-1*(xi-2.35)",
+    "H-1.8-3.0",
+    "-P/2+0.25"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "nom": "Équerre gauche (L)",
+   "note": "équerre de fixation 47 x 36 mm (désignation BRACKET ANCH ADJ 47x36 WHB, blanc) ; hauteur de plaque 6 cm estimée ; trou Ø25 du fond à ±(Li/2-3,06) et 5,45 cm sous le haut (dessin 2545561)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 9,
+    "sortie": 0.8,
+    "depl": [
+     "(-62)-(-1*(xi-2.35))",
+     "(H-14)-(H-1.8-3.0)",
+     "(50)-(-P/2+0.25)"
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "10042610",
+   "type": "assemblage",
+   "ancre": "eqG",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    "-1*(xi-2.35)",
+    "H-1.85-2.75",
+    "-P/2+0.25+2.2"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      4.1,
+      2.77
+     ],
+     "pos": [
+      0,
+      -0.7,
+      0
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.77,
+     "len": 4.0,
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "note": "cache 55 x 40 x 27,7 mm (dessin 2545567 pos. 6, COVER ANCH WHB blanc) ; clipsé devant l'équerre ; profil simplifié",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     "(-62)-(-1*(xi-2.35))",
+     "(H+4)-(H-1.85-2.75)",
+     "(60)-(-P/2+0.25+2.2)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10046275",
+   "type": "assemblage",
+   "ancre": "eqG",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    "-1*xb",
+    "H-5.45",
+    "-P/2+3.85-1.4"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.58,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.25,
+      0
+     ],
+     "couleur": "#2B2D30"
+    },
+    {
+     "forme": "tore",
+     "d": 1.1,
+     "e": 0.2,
+     "pos": [
+      0,
+      1.41,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 2.5,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "note": "entretoise ø15,8 x 28 mm (SPACER ANCH ADJ PA BL1, noire) : collerette + corps fileté qui tourne ; rentrée au maximum (22 mm de saillie permis)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.2,
+    "tours": 3,
+    "depl": [
+     "(-62)-(-1*xb)",
+     "(H-48)-(H-5.45)",
+     "(60)-(-P/2+3.85-1.4)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100823",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.1,
+   "pos": [
+    "-1*xb",
+    "H-5.45",
+    "-P/2+3.9"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqG",
+   "note": "rondelle ø5/16 x 1 mm sur l'entretoise (étape 19) ; la vis de mur n'est pas fournie, donc non dessinée",
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "sortie": 1.2,
+    "depl": [
+     "(-62)-(-1*xb)",
+     "(H-58)-(H-5.45)",
+     "(62)-(-P/2+3.9)"
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "cle": "eqD",
+   "id": "10042625",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.7,
+      6.0,
+      0.3
+     ],
+     "pos": [
+      0,
+      0,
+      0.15
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      6.0,
+      3.6
+     ],
+     "pos": [
+      2.2,
+      0,
+      1.8
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      0.25,
+      3.0
+     ],
+     "pos": [
+      -0.3,
+      2.875,
+      1.5
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.8,
+     "pos": [
+      -0.3,
+      3.5,
+      2.2
+     ],
+     "couleur": "#F4F4F1"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      -0.3,
+      3.3,
+      2.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      -0.3,
+      3.6,
+      2.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.45,
+     "pos": [
+      -0.71,
+      -0.65,
+      0.4
+     ],
+     "couleur": "#F4F4F1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.32,
+     "pos": [
+      -0.71,
+      -0.65,
+      0.16
+     ],
+     "couleur": "#6A6E72",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "pos": [
+    "1*(xi-2.35)",
+    "H-1.8-3.0",
+    "-P/2+0.25"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "nom": "Équerre droite (R)",
+   "note": "équerre de fixation 47 x 36 mm (désignation BRACKET ANCH ADJ 47x36 WHB, blanc) ; hauteur de plaque 6 cm estimée ; trou Ø25 du fond à ±(Li/2-3,06) et 5,45 cm sous le haut (dessin 2545561)",
+   "etiquette": true,
+   "demontage": {
+    "etape": 9,
+    "sortie": 0.8,
+    "depl": [
+     "(62)-(1*(xi-2.35))",
+     "(H-14)-(H-1.8-3.0)",
+     "(50)-(-P/2+0.25)"
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "10042610",
+   "type": "assemblage",
+   "ancre": "eqD",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    "1*(xi-2.35)",
+    "H-1.85-2.75",
+    "-P/2+0.25+2.2"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      4.1,
+      2.77
+     ],
+     "pos": [
+      0,
+      -0.7,
+      0
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.77,
+     "len": 4.0,
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "note": "cache 55 x 40 x 27,7 mm (dessin 2545567 pos. 6, COVER ANCH WHB blanc) ; clipsé devant l'équerre ; profil simplifié",
+   "etiquette": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     "(62)-(1*(xi-2.35))",
+     "(H+4)-(H-1.85-2.75)",
+     "(60)-(-P/2+0.25+2.2)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10046275",
+   "type": "assemblage",
+   "ancre": "eqD",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    "1*xb",
+    "H-5.45",
+    "-P/2+3.85-1.4"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.58,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.25,
+      0
+     ],
+     "couleur": "#2B2D30"
+    },
+    {
+     "forme": "tore",
+     "d": 1.1,
+     "e": 0.2,
+     "pos": [
+      0,
+      1.41,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 2.5,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.14,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "note": "entretoise ø15,8 x 28 mm (SPACER ANCH ADJ PA BL1, noire) : collerette + corps fileté qui tourne ; rentrée au maximum (22 mm de saillie permis)",
+   "etiquette": true,
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.2,
+    "tours": 3,
+    "depl": [
+     "(62)-(1*xb)",
+     "(H-48)-(H-5.45)",
+     "(60)-(-P/2+3.85-1.4)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100823",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.1,
+   "pos": [
+    "1*xb",
+    "H-5.45",
+    "-P/2+3.9"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqD",
+   "note": "rondelle ø5/16 x 1 mm sur l'entretoise (étape 19) ; la vis de mur n'est pas fournie, donc non dessinée",
+   "etiquette": true,
+   "demontage": {
+    "etape": 4,
+    "sortie": 1.2,
+    "depl": [
+     "(62)-(1*xb)",
+     "(H-58)-(H-5.45)",
+     "(62)-(-P/2+3.9)"
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10042543",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      2.3,
+      0.25
+     ],
+     "pos": [
+      0,
+      -0.45,
+      -0.77
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      0.25,
+      1.8
+     ],
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.9,
+     "pos": [
+      0,
+      1.1,
+      0.2
+     ],
+     "couleur": "#F4F4F1"
+    },
+    {
+     "forme": "tore",
+     "d": 0.85,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 0.85,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.2,
+      0.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      1.5,
+      0.2
+     ],
+     "couleur": "#F4F4F1",
+     "d2": 0.2
+    }
+   ],
+   "pos": [
+    "-1*13.88",
+    "H-2.85",
+    "-P/2+0.25+0.9"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "ancre": "dessus",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "fixation du dessus 38 x 18 x 31 mm (HOLD BACK TOP WHB, blanc) ; à ±13,88 cm du pli = trous Ø13 du fond et Ø6,2 du dessus (2545561, 2545570) ; forme d'après la page 6",
+   "etiquette": false,
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.5,
+    "depl": [
+     "(-62)-(-1*13.88)",
+     "(H-32)-(H-2.85)",
+     "(50)-(-P/2+0.25+0.9)"
+    ],
+    "echelle": 3.5
+   }
+  },
+  {
+   "id": "10042543",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      2.3,
+      0.25
+     ],
+     "pos": [
+      0,
+      -0.45,
+      -0.77
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      0.25,
+      1.8
+     ],
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "couleur": "#F4F4F1",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.9,
+     "pos": [
+      0,
+      1.1,
+      0.2
+     ],
+     "couleur": "#F4F4F1"
+    },
+    {
+     "forme": "tore",
+     "d": 0.85,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 0.85,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.2,
+      0.2
+     ],
+     "couleur": "#F4F4F1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      1.5,
+      0.2
+     ],
+     "couleur": "#F4F4F1",
+     "d2": 0.2
+    }
+   ],
+   "pos": [
+    "1*13.88",
+    "H-2.85",
+    "-P/2+0.25+0.9"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "ancre": "dessus",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "fixation du dessus 38 x 18 x 31 mm (HOLD BACK TOP WHB, blanc) ; à ±13,88 cm du pli = trous Ø13 du fond et Ø6,2 du dessus (2545561, 2545570) ; forme d'après la page 6",
+   "etiquette": true,
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.5,
+    "depl": [
+     "(62)-(1*13.88)",
+     "(H-32)-(H-2.85)",
+     "(50)-(-P/2+0.25+0.9)"
+    ],
+    "echelle": 3.5
+   }
+  },
+  {
+   "id": "10094315",
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    "xh",
+    "hp+2.0",
+    "P/2-3.5"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 6.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 2.4,
+     "pos": [
+      1.05,
+      3.3,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "sphere",
+     "d": 0.3,
+     "pos": [
+      0,
+      3.3,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "note": "clé hexagonale 3 mm en L (L66 d'après Spartacus 10094315 ; branche courte estimée) ; emplacement dans le pied non précisé par la notice (étape 16)",
+   "etiquette": true,
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.0,
+    "depl": [
+     "(62)-(xh)",
+     "(50)-(hp+2.0)",
+     "(0)-(P/2-3.5)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101349",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 2.5,
+   "pos": [
+    "-1*xh",
+    "hp",
+    "zt0+3.15"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "tourillon ø8 x 25 dans le dessus du pied arrière et dans le trou Ø9 x 11 du panneau du bas, à 31,5 mm du bord arrière et 12,5 mm du côté (dessin 2545566)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.5,
+    "depl": [
+     "(-60)-(-1*xh)",
+     "(42)-(hp)",
+     "(18)-(zt0+3.15)"
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101349",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 2.5,
+   "pos": [
+    "1*xh",
+    "hp",
+    "zt0+3.15"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "tourillon ø8 x 25 dans le dessus du pied arrière et dans le trou Ø9 x 11 du panneau du bas, à 31,5 mm du bord arrière et 12,5 mm du côté (dessin 2545566)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.5,
+    "depl": [
+     "(60)-(1*xh)",
+     "(42)-(hp)",
+     "(18)-(zt0+3.15)"
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100644",
+   "type": "cheville",
+   "d": 0.49,
+   "len": 2.5,
+   "pos": [
+    "xi+1.8",
+    "ys1",
+    "P/2-2.8"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "matiere": "acier",
+   "note": "douille M4x25 ø4,9/10 dans un trou Ø5 du côté (trou n° 5 depuis le haut ou le bas, encadré page 23) ; emplacement exact non précisé",
+   "etiquette": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.0,
+    "depl": [
+     14,
+     0,
+     14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100402",
+   "type": "vis",
+   "len": 1.8,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    "xi+1.8-0.9+0.9",
+    "ys1",
+    "P/2-2.8"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "note": "vis M4x18 dans la douille ; emplacement supposé (encadré page 23)",
+   "etiquette": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.8,
+    "depl": [
+     26,
+     0,
+     14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100644",
+   "type": "cheville",
+   "d": 0.49,
+   "len": 2.5,
+   "pos": [
+    "xi+1.8",
+    "ys2",
+    "P/2-2.8"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "matiere": "acier",
+   "note": "douille M4x25 ø4,9/10 dans un trou Ø5 du côté (trou n° 5 depuis le haut ou le bas, encadré page 23) ; emplacement exact non précisé",
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.0,
+    "depl": [
+     14,
+     0,
+     14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100402",
+   "type": "vis",
+   "len": 1.8,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    "xi+1.8-0.9+0.9",
+    "ys2",
+    "P/2-2.8"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "coteD",
+   "note": "vis M4x18 dans la douille ; emplacement supposé (encadré page 23)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.8,
+    "depl": [
+     26,
+     0,
+     14
+    ],
+    "echelle": 3
+   }
+  }
+ ]
+}

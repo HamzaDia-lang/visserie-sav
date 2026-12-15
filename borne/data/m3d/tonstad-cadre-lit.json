@@ -1,0 +1,5688 @@
+{
+ "notice": "AA-2557795-1",
+ "titre": "TONSTAD cadre de lit",
+ "sources": {
+  "cotes": "dessins PDoc AA-2529885 (ensemble), pieds AA-2529880 / AA-2529891, panneaux AA-2529884 / AA-2529886 / AA-2529887, côté AA-2529881 ; version blanc cassé : AA-2536588 et suivants (mêmes pieds, panneaux 22 mm)",
+  "montage": "notice AA-2557795-1, étapes 1 à 21 (étape 22 : lattes vendues séparément, non modélisées)"
+ },
+ "params": {
+  "W": 149.2
+ },
+ "calc": {
+  "xs": "W/2-2.75",
+  "xi": "W/2-4",
+  "xp": "W/2-5.2",
+  "xe": "xp-5.5"
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 8 supports de lattes",
+   "notice": "étape 21 (p. 21)"
+  },
+  {
+   "titre": "Dévisser les 4 petites vis de la poutre et des barres",
+   "notice": "étape 20 (p. 20)"
+  },
+  {
+   "titre": "Décrocher les 2 barres de renfort",
+   "notice": "étape 19 (p. 19)"
+  },
+  {
+   "titre": "Décrocher la poutre centrale des 2 plaques",
+   "notice": "étape 18 (p. 18)"
+  },
+  {
+   "titre": "Retirer la pince et séparer les 2 morceaux de poutre",
+   "notice": "étape 17 (p. 17)"
+  },
+  {
+   "titre": "Dévisser les 2 plaques de fixation de la poutre",
+   "notice": "étape 16 (p. 16)"
+  },
+  {
+   "titre": "Dévisser les 2 profilés le long des côtés",
+   "notice": "étape 15 (p. 15)"
+  },
+  {
+   "titre": "Dévisser les 4 équerres d'angle (8 vis)",
+   "notice": "étape 14 (p. 14)"
+  },
+  {
+   "titre": "Séparer le pied de lit des côtés",
+   "notice": "étape 13 (p. 13)"
+  },
+  {
+   "titre": "Séparer les 2 côtés de la tête de lit",
+   "notice": "étape 12 (p. 12)"
+  },
+  {
+   "titre": "Desserrer et retirer les 8 excentriques des côtés",
+   "notice": "étape 11 (p. 11)"
+  },
+  {
+   "titre": "Retirer les 12 tourillons des côtés",
+   "notice": "étape 10 (p. 11)"
+  },
+  {
+   "titre": "Dévisser les 8 goujons des pieds (pour les côtés)",
+   "notice": "étape 9 (p. 10)"
+  },
+  {
+   "titre": "Retirer les 8 caches des excentriques de la tête de lit",
+   "notice": "étape 8 (p. 10)"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer les 2 pieds du pied de lit",
+   "notice": "étape 7 (p. 9)"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer le 2e pied de la tête de lit",
+   "notice": "étape 6 (p. 8)"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer le 1er pied de la tête de lit",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Retirer les 12 excentriques des panneaux",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 14 tourillons en bois des panneaux",
+   "notice": "étape 3 (p. 6)"
+  },
+  {
+   "titre": "Dévisser les 12 goujons des pieds",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 4 embouts sous les pieds",
+   "notice": "étape 1 (p. 5)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "leg_h-1",
+   "id": "pd-pied-tete",
+   "nom": "Pied de tête de lit",
+   "forme": "cylindre",
+   "r": 2.75,
+   "h": 116.0,
+   "axe": "y",
+   "pos": [
+    "-1*xs",
+    58.5,
+    -101.75
+   ],
+   "fil": "y",
+   "dans": [
+    "hbot",
+    "htop"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 6,
+    "depl": [
+     -26,
+     0,
+     -8
+    ],
+    "dir": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "note": "Pied rond ø55, longueur 1160 (+ embout 5), méplat côté panneaux (dessin AA-2529880)"
+  },
+  {
+   "cle": "leg_h1",
+   "id": "pd-pied-tete",
+   "nom": "Pied de tête de lit",
+   "forme": "cylindre",
+   "r": 2.75,
+   "h": 116.0,
+   "axe": "y",
+   "pos": [
+    "1*xs",
+    58.5,
+    -101.75
+   ],
+   "fil": "y",
+   "dans": [
+    "hbot",
+    "htop"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6,
+    "depl": [
+     26,
+     0,
+     -8
+    ],
+    "dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "note": "Pied rond ø55, longueur 1160 (+ embout 5), méplat côté panneaux (dessin AA-2529880)"
+  },
+  {
+   "cle": "hbot",
+   "id": "pd-tete-bas",
+   "nom": "Tête de lit, panneau bas",
+   "dims": [
+    "2*xp",
+    23,
+    2.5
+   ],
+   "pos": [
+    0,
+    34.5,
+    -101.75
+   ],
+   "fil": "x",
+   "dans": [
+    "leg_h-1",
+    "leg_h1"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     -30
+    ],
+    "dir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "note": "Dessin AA-2529884 : largeur 1388 (140) / 1588 (160) x 230 x 25 ; hauteur y 23 à 46 d'après la cote 230 de AA-2529885"
+  },
+  {
+   "cle": "htop",
+   "id": "pd-tete-haut",
+   "nom": "Tête de lit, panneau haut",
+   "dims": [
+    "2*xp",
+    63.5,
+    2.5
+   ],
+   "pos": [
+    0,
+    83.75,
+    -101.75
+   ],
+   "fil": "x",
+   "dans": [
+    "leg_h-1",
+    "leg_h1"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 0,
+    "depl": [
+     0,
+     40,
+     -30
+    ],
+    "dir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "note": "Dessin AA-2529887 : largeur 1388 / 1588 x 635 x 25 ; de y 52 à 115,5 (excentriques à 93,5 mm du bas, pieds AA-2529880)"
+  },
+  {
+   "cle": "foot",
+   "id": "pd-bout",
+   "nom": "Pied de lit, panneau",
+   "dims": [
+    "2*xp",
+    23,
+    2.5
+   ],
+   "pos": [
+    0,
+    34.5,
+    101.75
+   ],
+   "fil": "x",
+   "dans": [
+    "leg_f-1",
+    "leg_f1"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     60
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "note": "Dessin AA-2529886 : largeur 1388 / 1588 x 230 x 25 ; hauteur y 23 à 46"
+  },
+  {
+   "cle": "leg_f-1",
+   "id": "pd-pied-bout",
+   "nom": "Pied de pied de lit",
+   "forme": "cylindre",
+   "r": 2.75,
+   "h": 46.5,
+   "axe": "y",
+   "pos": [
+    "-1*xs",
+    23.75,
+    101.75
+   ],
+   "fil": "y",
+   "dans": [
+    "foot"
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 15,
+    "sortie": 6,
+    "depl": [
+     -26,
+     0,
+     8
+    ],
+    "dir": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "note": "Pied rond ø55, longueur 465 (+ embout 5), méplat côté panneau (dessin AA-2529891)"
+  },
+  {
+   "cle": "leg_f1",
+   "id": "pd-pied-bout",
+   "nom": "Pied de pied de lit",
+   "forme": "cylindre",
+   "r": 2.75,
+   "h": 46.5,
+   "axe": "y",
+   "pos": [
+    "1*xs",
+    23.75,
+    101.75
+   ],
+   "fil": "y",
+   "dans": [
+    "foot"
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 15,
+    "sortie": 6,
+    "depl": [
+     26,
+     0,
+     8
+    ],
+    "dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "note": "Pied rond ø55, longueur 465 (+ embout 5), méplat côté panneau (dessin AA-2529891)"
+  },
+  {
+   "cle": "side-1",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    2.5,
+    23,
+    198.6
+   ],
+   "pos": [
+    "-1*xs",
+    34.5,
+    0
+   ],
+   "fil": "z",
+   "dans": [
+    "leg_h-1",
+    "leg_h1",
+    "leg_f-1",
+    "leg_f1"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     -30,
+     0,
+     45
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "note": "Dessin AA-2529881 : 1986 x 230 x 25, de y 23 à 46 ; 2 excentriques ø35 à 55 mm de chaque bout"
+  },
+  {
+   "cle": "side1",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    2.5,
+    23,
+    198.6
+   ],
+   "pos": [
+    "1*xs",
+    34.5,
+    0
+   ],
+   "fil": "z",
+   "dans": [
+    "leg_h-1",
+    "leg_h1",
+    "leg_f-1",
+    "leg_f1"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     30,
+     0,
+     45
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "note": "Dessin AA-2529881 : 1986 x 230 x 25, de y 23 à 46 ; 2 excentriques ø35 à 55 mm de chaque bout"
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xs",
+    0.5,
+    -101.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.6,
+    "depl": [
+     -8,
+     -3,
+     -8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT, dessin AA-2529885) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "leg_h-1",
+   "etiquette": true
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xs",
+    0.5,
+    101.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.6,
+    "depl": [
+     -8,
+     -3,
+     8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT, dessin AA-2529885) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "leg_f-1"
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xs",
+    0.5,
+    -101.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -3,
+     -8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT, dessin AA-2529885) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "leg_h1"
+  },
+  {
+   "id": "10055814",
+   "nom": "Embout de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xs",
+    0.5,
+    101.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.5,
+     "len": 0.5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "d": 0.84,
+     "len": 1.5
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -3,
+     8
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Disque ø35 x 5 avec pion ø8,4 x 15 (Spartacus FOOT INS P ø35x5 TPE NAT, dessin AA-2529885) ; couleur d'après la désignation Spartacus (NAT)",
+   "couleur": "#C9C0AE",
+   "suit": "leg_f1"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xp",
+    61.35,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "leg_h-1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)",
+   "etiquette": true
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xp",
+    106.15,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "leg_h-1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xp",
+    29.1,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "leg_h-1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xp",
+    41.9,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "leg_h-1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xp",
+    29.1,
+    101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "leg_f-1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xp",
+    41.9,
+    101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "leg_f-1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xp",
+    61.35,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "leg_h1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xp",
+    106.15,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "leg_h1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xp",
+    29.1,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "leg_h1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xp",
+    41.9,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "leg_h1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xp",
+    29.1,
+    101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "leg_f1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xp",
+    41.9,
+    101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "leg_f1",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans le méplat du pied, à la hauteur de l'excentrique du panneau (dessins des pieds AA-2529880 et AA-2529891)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xs",
+    27.5,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "leg_h-1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xs",
+    40.3,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "leg_h-1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xs",
+    27.5,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "leg_f-1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "-1*xs",
+    40.3,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "leg_f-1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     -14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xs",
+    27.5,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "leg_h1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xs",
+    40.3,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "leg_h1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xs",
+    27.5,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "leg_f1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.4,
+   "d": 0.85,
+   "pos": [
+    "1*xs",
+    40.3,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "leg_f1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4.6,
+    "depl": [
+     14,
+     10,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "note": "Goujon M8 x 11 dans le méplat du pied, vers le côté (y 27,5 et 40,3 : 270 et 398 mm au-dessus du bas du pied de tête, 67 et 195 mm sous le haut du pied de lit)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xp",
+    70.95,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau haut de tête (3 par bout, dessin AA-2529887)",
+   "etiquette": true
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xp",
+    83.75,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau haut de tête (3 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xp",
+    96.55,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau haut de tête (3 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xp",
+    25.9,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau bas de tête (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529880)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xp",
+    25.9,
+    101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     16,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau de pied de lit (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529891)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xp",
+    38.7,
+    -101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau bas de tête (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529880)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xp",
+    38.7,
+    101.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     16,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau de pied de lit (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529891)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xs",
+    30.7,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "side-1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xs",
+    37.1,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "side-1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xs",
+    43.5,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "side-1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xs",
+    30.7,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "side-1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xs",
+    37.1,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "side-1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "-1*xs",
+    43.5,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "side-1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xp",
+    70.95,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau haut de tête (3 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xp",
+    83.75,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau haut de tête (3 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xp",
+    96.55,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau haut de tête (3 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xp",
+    25.9,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau bas de tête (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529880)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xp",
+    25.9,
+    101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     16,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau de pied de lit (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529891)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xp",
+    38.7,
+    -101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     16,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau bas de tête (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529880)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xp",
+    38.7,
+    101.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     16,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du panneau de pied de lit (2 par bout, 128 mm d'écart ; hauteur d'après les trous du pied AA-2529891)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xs",
+    30.7,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "side1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xs",
+    37.1,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "side1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xs",
+    43.5,
+    -99.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "side1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xs",
+    30.7,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "side1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xs",
+    37.1,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "side1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "101357",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 3.0,
+   "pos": [
+    "1*xs",
+    43.5,
+    99.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "side1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Tourillon ø10 x 30 dans le bout du côté (3 par bout, 64 mm d'écart, dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xe",
+    61.35,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "htop",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau haut de tête (2 par bout, dessin AA-2529887)",
+   "etiquette": true
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xe",
+    106.15,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "htop",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau haut de tête (2 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xe",
+    29.1,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hbot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau bas de tête (2 par bout, dessin AA-2529884)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xe",
+    29.1,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du panneau de pied de lit (2 par bout, dessin AA-2529886)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xe",
+    41.9,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hbot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau bas de tête (2 par bout, dessin AA-2529884)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xe",
+    41.9,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du panneau de pied de lit (2 par bout, dessin AA-2529886)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    27.5,
+    -93.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "side-1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     12,
+     12,
+     -4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    40.3,
+    -93.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "side-1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     12,
+     12,
+     -4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    27.5,
+    93.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "side-1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     12,
+     12,
+     4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    40.3,
+    93.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "side-1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     12,
+     12,
+     4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xe",
+    61.35,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "htop",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau haut de tête (2 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xe",
+    106.15,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "htop",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau haut de tête (2 par bout, dessin AA-2529887)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xe",
+    29.1,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hbot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau bas de tête (2 par bout, dessin AA-2529884)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xe",
+    29.1,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du panneau de pied de lit (2 par bout, dessin AA-2529886)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xe",
+    41.9,
+    -103.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hbot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face arrière du panneau bas de tête (2 par bout, dessin AA-2529884)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xe",
+    41.9,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     12,
+     -14
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du panneau de pied de lit (2 par bout, dessin AA-2529886)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    27.5,
+    -93.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "side1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     -12,
+     12,
+     -4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    40.3,
+    -93.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "side1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     -12,
+     12,
+     -4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    27.5,
+    93.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "side1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     -12,
+     12,
+     4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    40.3,
+    93.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "side1",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     -12,
+     12,
+     4
+    ],
+    "echelle": 1.6,
+    "tours": 1
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout (dessin AA-2529881)"
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xe",
+    61.35,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "htop",
+   "etiquette": true
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xe",
+    106.15,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "htop"
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xe",
+    29.1,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "hbot"
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*xe",
+    41.9,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "hbot"
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xe",
+    61.35,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "htop"
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xe",
+    106.15,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "htop"
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xe",
+    29.1,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "hbot"
+  },
+  {
+   "id": "10093445",
+   "nom": "Cache d'excentrique",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*xe",
+    41.9,
+    -103.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 3.6,
+     "len": 0.25,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "teinte": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     12,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Cache plastique ø39 sur l'excentrique ; couleur du meuble d'après la désignation Spartacus (BEI2) ; forme d'après la notice p. 10",
+   "teinte": true,
+   "suit": "hbot"
+  },
+  {
+   "id": "100049",
+   "nom": "Clé à six pans 6 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -90,
+    1.0,
+    70
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.3,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.75,
+      8.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 3.5,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "echelle": 1.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 6 mm (Spartacus KEY HEXAGON 6MM LSH L86 ZN) ; bras court estimé d'après la notice p. 3",
+   "outil": true
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xi-4.25)",
+    43.8,
+    -96.25
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      3.0,
+      0.2
+     ],
+     "rot": [
+      0,
+      -135,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -4.15,
+      0,
+      6.25
+     ],
+     "dims": [
+      0.2,
+      3.0,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      6.25,
+      0,
+      -4.15
+     ],
+     "dims": [
+      4.0,
+      3.0,
+      0.2
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     18,
+     -10
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre L=200 à 135° : partie en biais de 12 cm et 2 pattes de 4 cm, vis dans le côté et dans le panneau de tête ou de pied (notice p. 14 ; hauteur et largeur 3 cm estimées, non cotées)",
+   "cle": "cb-1-1",
+   "etiquette": true,
+   "estime": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.75)",
+    43.8,
+    -90.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cb-1-1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     10,
+     24,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le côté (patte de l'équerre)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-10.5)",
+    43.8,
+    -101.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cb-1-1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     6,
+     24,
+     10
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le panneau de tête ou de pied (patte de l'équerre)"
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xi-4.25)",
+    43.8,
+    96.25
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      3.0,
+      0.2
+     ],
+     "rot": [
+      0,
+      135,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -4.15,
+      0,
+      -6.25
+     ],
+     "dims": [
+      0.2,
+      3.0,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      6.25,
+      0,
+      4.15
+     ],
+     "dims": [
+      4.0,
+      3.0,
+      0.2
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     18,
+     10
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre L=200 à 135° : partie en biais de 12 cm et 2 pattes de 4 cm, vis dans le côté et dans le panneau de tête ou de pied (notice p. 14 ; hauteur et largeur 3 cm estimées, non cotées)",
+   "cle": "cb-11",
+   "estime": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.75)",
+    43.8,
+    90.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cb-11",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     10,
+     24,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le côté (patte de l'équerre)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-10.5)",
+    43.8,
+    101.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cb-11",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     6,
+     24,
+     -10
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le panneau de tête ou de pied (patte de l'équerre)"
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xi-4.25)",
+    43.8,
+    -96.25
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      3.0,
+      0.2
+     ],
+     "rot": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      4.15,
+      0,
+      6.25
+     ],
+     "dims": [
+      0.2,
+      3.0,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -6.25,
+      0,
+      -4.15
+     ],
+     "dims": [
+      4.0,
+      3.0,
+      0.2
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     18,
+     -10
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre L=200 à 135° : partie en biais de 12 cm et 2 pattes de 4 cm, vis dans le côté et dans le panneau de tête ou de pied (notice p. 14 ; hauteur et largeur 3 cm estimées, non cotées)",
+   "cle": "cb1-1",
+   "estime": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.75)",
+    43.8,
+    -90.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cb1-1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     -10,
+     24,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le côté (patte de l'équerre)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-10.5)",
+    43.8,
+    -101.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cb1-1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     -6,
+     24,
+     10
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le panneau de tête ou de pied (patte de l'équerre)"
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xi-4.25)",
+    43.8,
+    96.25
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      3.0,
+      0.2
+     ],
+     "rot": [
+      0,
+      45,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      4.15,
+      0,
+      -6.25
+     ],
+     "dims": [
+      0.2,
+      3.0,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -6.25,
+      0,
+      4.15
+     ],
+     "dims": [
+      4.0,
+      3.0,
+      0.2
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     18,
+     10
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre L=200 à 135° : partie en biais de 12 cm et 2 pattes de 4 cm, vis dans le côté et dans le panneau de tête ou de pied (notice p. 14 ; hauteur et largeur 3 cm estimées, non cotées)",
+   "cle": "cb11",
+   "estime": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.75)",
+    43.8,
+    90.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cb11",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     -10,
+     24,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le côté (patte de l'équerre)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-10.5)",
+    43.8,
+    101.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cb11",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "depl": [
+     -6,
+     24,
+     -10
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 dans le panneau de tête ou de pied (patte de l'équerre)"
+  },
+  {
+   "cle": "pro-1",
+   "id": "10058751",
+   "nom": "Profilé latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 197,
+    "points": [
+     [
+      "-1*xi",
+      34.6
+     ],
+     [
+      "-1*(xi-0.3)",
+      34.6
+     ],
+     [
+      "-1*(xi-0.3)",
+      31.5
+     ],
+     [
+      "-1*(xi-3.4)",
+      31.5
+     ],
+     [
+      "-1*(xi-3.4)",
+      31.2
+     ],
+     [
+      "-1*xi",
+      31.2
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3,
+    "depl": [
+     -22,
+     26,
+     0
+    ],
+    "echelle": 1.0,
+    "dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "note": "Profilé galvanisé L=1970, section 34 x 34 (Spartacus PROF LSH L=1970 34X34 GALV) : aile verticale contre le côté, aile horizontale vers l'intérieur ; épaisseur 3 mm estimée ; hauteur : 1re des 3 options de la notice p. 15 (matelas épais)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    -87.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     18,
+     -10.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    -62.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     22,
+     -7.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    -37.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     18,
+     -4.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    -12.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     22,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    12.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     18,
+     1.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    37.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     22,
+     4.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    62.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     18,
+     7.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi+0.7)",
+    32.9,
+    87.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     22,
+     10.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "cle": "pro1",
+   "id": "10058751",
+   "nom": "Profilé latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 197,
+    "points": [
+     [
+      "1*xi",
+      34.6
+     ],
+     [
+      "1*(xi-0.3)",
+      34.6
+     ],
+     [
+      "1*(xi-0.3)",
+      31.5
+     ],
+     [
+      "1*(xi-3.4)",
+      31.5
+     ],
+     [
+      "1*(xi-3.4)",
+      31.2
+     ],
+     [
+      "1*xi",
+      31.2
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3,
+    "depl": [
+     22,
+     26,
+     0
+    ],
+    "echelle": 1.0,
+    "dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "note": "Profilé galvanisé L=1970, section 34 x 34 (Spartacus PROF LSH L=1970 34X34 GALV) : aile verticale contre le côté, aile horizontale vers l'intérieur ; épaisseur 3 mm estimée ; hauteur : 1re des 3 options de la notice p. 15 (matelas épais)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    -87.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     18,
+     -10.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    -62.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     22,
+     -7.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    -37.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     18,
+     -4.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    -12.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     22,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    12.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     18,
+     1.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    37.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     22,
+     4.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    62.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     18,
+     7.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(xi+0.7)",
+    32.9,
+    87.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     22,
+     10.5
+    ],
+    "echelle": 2.2
+   },
+   "note": "Vis ø6,6 x 19 du profilé dans le côté (16 au total, notice p. 15)"
+  },
+  {
+   "id": "139301",
+   "nom": "Plaque de fixation de la poutre",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    0,
+    29.4,
+    -100.4
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      8.0,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.45,
+      0.6
+     ],
+     "dims": [
+      6.0,
+      0.3,
+      1.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     16,
+     16
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 80/100 x 46 x 2 (Spartacus MOUNT.PLATE) sur la face intérieure du panneau de tête ou de pied ; forme d'après la notice p. 16 ; hauteur : 1re des 3 options",
+   "cle": "pl-1",
+   "etiquette": true,
+   "estime": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*3.0",
+    29.4,
+    -101.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pl-1",
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     20,
+     8
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 de la plaque dans le panneau (notice p. 16)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*3.0",
+    29.4,
+    -101.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pl-1",
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     20,
+     8
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 de la plaque dans le panneau (notice p. 16)"
+  },
+  {
+   "id": "139301",
+   "nom": "Plaque de fixation de la poutre",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    0,
+    29.4,
+    100.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      8.0,
+      4.6,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.45,
+      -0.6
+     ],
+     "dims": [
+      6.0,
+      0.3,
+      1.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     16,
+     -16
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 80/100 x 46 x 2 (Spartacus MOUNT.PLATE) sur la face intérieure du panneau de tête ou de pied ; forme d'après la notice p. 16 ; hauteur : 1re des 3 options",
+   "cle": "pl1",
+   "estime": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*3.0",
+    29.4,
+    101.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pl1",
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     20,
+     -8
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 de la plaque dans le panneau (notice p. 16)"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête bombée",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*3.0",
+    29.4,
+    101.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pl1",
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     20,
+     -8
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis ø6,6 x 19 de la plaque dans le panneau (notice p. 16)"
+  },
+  {
+   "cle": "beamB",
+   "id": "pd-poutre",
+   "nom": "Poutre centrale",
+   "dims": [
+    6.8,
+    4.0,
+    123.8
+   ],
+   "pos": [
+    0,
+    29.4,
+    37.4
+   ],
+   "matiere": "zinc",
+   "fil": "z",
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     22,
+     28
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "note": "Poutre en 2 morceaux emboîtés (notice p. 17-18) ; section 68 x 40 et longueur estimées d'après la notice, non cotées au dessin",
+   "estime": true
+  },
+  {
+   "cle": "beamH",
+   "id": "pd-poutre",
+   "nom": "Poutre centrale, morceau côté tête",
+   "dims": [
+    6.0,
+    3.6,
+    74.8
+   ],
+   "pos": [
+    0,
+    29.4,
+    -61.9
+   ],
+   "matiere": "zinc",
+   "fil": "z",
+   "partie": true,
+   "suit": "beamB",
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     -34
+    ],
+    "dir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "note": "Second morceau de la poutre, glisse dans le premier ; section estimée",
+   "estime": true
+  },
+  {
+   "id": "124402",
+   "nom": "Pince de poutre",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    0,
+    29.299999999999997,
+    -24.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "dims": [
+      7.9,
+      0.3,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.8,
+      -0.25,
+      0
+     ],
+     "dims": [
+      0.3,
+      5.3,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.8,
+      -0.25,
+      0
+     ],
+     "dims": [
+      0.3,
+      5.3,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.85,
+      -2.75,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.3,
+      4.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.85,
+      -2.75,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.3,
+      4.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     20,
+     -12
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pince 79,2 x 63,7 x 40 (Spartacus CLAMP FOR BEAM) autour de la jonction des 2 morceaux ; forme d'après la notice p. 4 et 17",
+   "cle": "clamp",
+   "suit": "beamB",
+   "etiquette": true,
+   "estime": true
+  },
+  {
+   "id": "124401",
+   "nom": "Barre de renfort réglable",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(3.96+33.0)",
+    31.65,
+    -24.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      16.5,
+      0,
+      0
+     ],
+     "dims": [
+      33.0,
+      0.3,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -16.5,
+      0,
+      0
+     ],
+     "dims": [
+      33.0,
+      0.3,
+      2.6
+     ],
+     "couleur": "#B9BEC5"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "depl": [
+     -14,
+     24,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre réglable L = 638-930 (Spartacus BRACE BED ADJ), droite (pas en V), accrochée à la pince et posée sur le profilé (notice p. 19) ; largeur 30 mm estimée",
+   "cle": "bar-1",
+   "etiquette": true,
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    "-1*68.5",
+    31.5,
+    -24.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bar-1",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -6,
+     22,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M4 x 6 (Spartacus SCREW TRILOBE) : barre de renfort sur le profilé (notice p. 20)"
+  },
+  {
+   "id": "124401",
+   "nom": "Barre de renfort réglable",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(3.96+33.0)",
+    31.65,
+    -24.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -16.5,
+      0,
+      0
+     ],
+     "dims": [
+      33.0,
+      0.3,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      16.5,
+      0,
+      0
+     ],
+     "dims": [
+      33.0,
+      0.3,
+      2.6
+     ],
+     "couleur": "#B9BEC5"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "depl": [
+     14,
+     24,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre réglable L = 638-930 (Spartacus BRACE BED ADJ), droite (pas en V), accrochée à la pince et posée sur le profilé (notice p. 19) ; largeur 30 mm estimée",
+   "cle": "bar1",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    "1*68.5",
+    31.5,
+    -24.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bar1",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     6,
+     22,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M4 x 6 (Spartacus SCREW TRILOBE) : barre de renfort sur le profilé (notice p. 20)"
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    0,
+    31.1,
+    -99.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "beamH",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     0,
+     22,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M4 x 6 en bout de poutre, sur la plaque (notice p. 20)"
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    0,
+    31.1,
+    99.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "beamB",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     0,
+     22,
+     8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M4 x 6 en bout de poutre, sur la plaque (notice p. 20)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*(xi-1.9)",
+    31.799999999999997,
+    -96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "pro-1",
+   "etiquette": true
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-1.9)",
+    31.499999999999993,
+    -96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     22,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*(xi-1.9)",
+    31.799999999999997,
+    96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "pro-1"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-1.9)",
+    31.499999999999993,
+    96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pro-1",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     22,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*(xi-1.9)",
+    31.799999999999997,
+    -96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "pro1"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-1.9)",
+    31.499999999999993,
+    -96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     22,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*(xi-1.9)",
+    31.799999999999997,
+    96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "pro1"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-1.9)",
+    31.499999999999993,
+    96.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pro1",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     22,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*2.5",
+    31.699999999999996,
+    -98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "beamH"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "-1*2.5",
+    31.399999999999995,
+    -98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "beamH",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     22,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*2.5",
+    31.699999999999996,
+    98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "beamB"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "-1*2.5",
+    31.399999999999995,
+    98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "beamB",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     22,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*2.5",
+    31.699999999999996,
+    -98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "beamH"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "1*2.5",
+    31.399999999999995,
+    -98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "beamH",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     22,
+     -6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de latte",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*2.5",
+    31.699999999999996,
+    98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support de latte M6 x 19,5 (Spartacus HOLD SLAT BL1) qui retient les lattes (vendues séparément) ; forme et position d'après la notice p. 21",
+   "suit": "beamB"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    "1*2.5",
+    31.399999999999995,
+    98.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "beamB",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     22,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Vis M6 x 12 du support de latte (notice p. 21)"
+  }
+ ]
+}

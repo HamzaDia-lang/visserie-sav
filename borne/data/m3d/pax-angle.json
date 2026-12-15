@@ -1,0 +1,5528 @@
+{
+ "notice": "AA-2658852",
+ "titre": "PAX élément d'angle avec 4 tablettes",
+ "sources": {
+  "cotes": "dessins PDoc AA-1894288-4 (ensemble), AA-1893451-4 (côté), AA-1894146-14 (cloison), AA-1893878-4 (haut et bas), AA-243797-12 (fond), AA-243777-6 (tablette), AA-1894134-4 (plinthe), AA-1893821-5 (traverse)",
+  "montage": "notice AA-2658852 (44 pages, branche plafond haut, étapes 1 à 42) ; AA-2658909 est la même notice en miroir (cloison à gauche)"
+ },
+ "params": {
+  "L": 52.45,
+  "H": 236.4,
+  "P": 58
+ },
+ "calc": {
+  "gr": "H>220 ? 1 : 0",
+  "k1": "gr ? 16 : 14",
+  "k2": "gr ? 29 : 25",
+  "k3": "gr ? 42 : 37",
+  "k4": "gr ? 55 : 48",
+  "yt1": "4.6+3.2*k1+1.5",
+  "yt2": "4.6+3.2*k2+1.5",
+  "yt3": "4.6+3.2*k3+1.5",
+  "yt4": "4.6+3.2*k4+1.5",
+  "yp1": "4.6+3.2*k1",
+  "yp2": "4.6+3.2*k2",
+  "yp3": "4.6+3.2*k3",
+  "yp4": "4.6+3.2*k4",
+  "ycP": "(H+6.95)/2",
+  "hP": "H-10.55",
+  "ny0": "12",
+  "ndy": "(H-6-ny0)/17",
+  "yb": "H-9"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 4 tablettes",
+   "notice": "étape 42"
+  },
+  {
+   "titre": "Retirer les 16 taquets de tablette",
+   "notice": "étape 42"
+  },
+  {
+   "titre": "Retirer les 4 capuchons ronds",
+   "notice": "étape 41"
+  },
+  {
+   "titre": "Retirer les 2 caches des équerres de suspension",
+   "notice": "étape 40"
+  },
+  {
+   "titre": "Retirer les 2 plaques d'accrochage",
+   "notice": "étape 38"
+  },
+  {
+   "titre": "Dévisser le rail du haut côté meuble voisin",
+   "notice": "étape 37"
+  },
+  {
+   "titre": "Dévisser le rail du bas côté meuble voisin",
+   "notice": "étape 36"
+  },
+  {
+   "titre": "Dévisser et retirer le rail du haut",
+   "notice": "étape 27"
+  },
+  {
+   "titre": "Dévisser et retirer le rail du bas",
+   "notice": "étape 26"
+  },
+  {
+   "titre": "Retirer les 47 clous du fond",
+   "notice": "étape 25"
+  },
+  {
+   "titre": "Retirer les 3 premiers clous du fond",
+   "notice": "étapes 22 à 24"
+  },
+  {
+   "titre": "Retirer le fond",
+   "notice": "étape 21"
+  },
+  {
+   "titre": "Dévisser les 4 vis des panneaux haut et bas",
+   "notice": "étape 20"
+  },
+  {
+   "titre": "Retirer le côté",
+   "notice": "étape 19"
+  },
+  {
+   "titre": "Retirer les 6 excentriques",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Retirer le panneau du haut",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer la cloison",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer les 4 chevilles des panneaux haut et bas",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer les 4 chevilles de la cloison",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Dévisser les 6 boulons du côté",
+   "notice": "étapes 12 et 13"
+  },
+  {
+   "titre": "Retirer les 2 équerres de suspension",
+   "notice": "étapes 10 et 11"
+  },
+  {
+   "titre": "Dévisser les 2 pieds réglables",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les 2 capuchons des pieds",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Dévisser les 2 vis du cadre de plinthe",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Séparer le cadre de plinthe du panneau du bas",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer les 2 écrous à frapper",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer les 2 excentriques de la traverse",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Séparer les plinthes de la traverse, avec leurs chevilles",
+   "notice": "étapes 3 et 4"
+  },
+  {
+   "titre": "Dévisser les 2 boulons des plinthes",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 2 équerres de la traverse",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "coteG",
+   "id": "pd-cote",
+   "nom": "Côté (angle, 58 de profondeur)",
+   "dims": [
+    1.8,
+    "H",
+    58
+   ],
+   "pos": [
+    -25.325,
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       0.9,
+       "-H/2+4.6",
+       26.2
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 71
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       0.9,
+       "-H/2+4.6",
+       26.2
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 60
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       0.9,
+       "-H/2+4.6",
+       3.8
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 71
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       0.9,
+       "-H/2+4.6",
+       3.8
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 60
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       0.9,
+       "-H/2+4.6",
+       -26.2
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 71
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       0.9,
+       "-H/2+4.6",
+       -26.2
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 60
+     }
+    }
+   ],
+   "note": "AA-1893451-4 : 580 x 18 ; trous ø5 pas 32, premier trou à 46 mm de chaque bout, trois rangées à 28, 252 et 552 mm du bord avant",
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     -60,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "cloison",
+   "id": "pd-cloison",
+   "nom": "Cloison (45 mm)",
+   "dims": [
+    4.5,
+    "hP",
+    35.2
+   ],
+   "pos": [
+    23.975,
+    "ycP",
+    -11.15
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       -2.25,
+       "11.0-ycP",
+       "3.8+11.15"
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       -2.25,
+       "11.0-ycP",
+       "3.8+11.15"
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 59
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "gr",
+     "grille": {
+      "depart": [
+       -2.25,
+       "11.0-ycP",
+       "-26.2+11.15"
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 70
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "si": "!gr",
+     "grille": {
+      "depart": [
+       -2.25,
+       "11.0-ycP",
+       "-26.2+11.15"
+      ],
+      "pas": [
+       0,
+       3.2,
+       0
+      ],
+      "n": 59
+     }
+    }
+   ],
+   "note": "AA-1894146-14 : 352 de profondeur, 45 d'épaisseur, longueur 1906,5 (201) ou 2258,5 (236) ; collée au fond (arrière), trous ø5 à 300 mm d'écart",
+   "demontage": {
+    "etape": 17,
+    "depl": [
+     60,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "dessus",
+   "id": "pd-dessus",
+   "nom": "Panneau du haut",
+   "dims": [
+    50.65,
+    1.8,
+    57.75
+   ],
+   "pos": [
+    0.9,
+    "H-0.9",
+    0.125
+   ],
+   "fil": "x",
+   "note": "AA-1893878-4 : 506,5 x 577,5 x 18 ; arrière en retrait de 2,5 mm pour le fond (déduit du fond de 2,5 mm)",
+   "demontage": {
+    "etape": 16,
+    "depl": [
+     0,
+     45,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "dessous",
+   "id": "pd-dessous",
+   "nom": "Panneau du bas",
+   "dims": [
+    50.65,
+    1.8,
+    57.75
+   ],
+   "pos": [
+    0.9,
+    7.85,
+    0.125
+   ],
+   "fil": "x",
+   "note": "AA-1893878-4 (même dessin que le haut) ; dessus à 8,75 cm du sol : plinthe 68 mm + 1,5 mm de garde (déduit)",
+   "demontage": {
+    "etape": 25,
+    "depl": [
+     0,
+     40,
+     40
+    ]
+   }
+  },
+  {
+   "cle": "fond",
+   "id": "pd-fond",
+   "nom": "Fond",
+   "dims": [
+    48.3,
+    "H-8.4",
+    0.25
+   ],
+   "pos": [
+    -1.35,
+    "(H+8.4)/2",
+    -28.875
+   ],
+   "fil": "y",
+   "dans": [
+    "coteG",
+    "cloison"
+   ],
+   "note": "AA-243797-12 : 483 de large, longueur 1928 (201) ou 2280 (236), 2,5 d'épaisseur ; placé à l'arrière, cloué sur les chants",
+   "demontage": {
+    "etape": 12,
+    "depl": [
+     0,
+     0,
+     -50
+    ]
+   }
+  },
+  {
+   "cle": "trav",
+   "id": "pd-traverse",
+   "nom": "Traverse de plinthe",
+   "dims": [
+    1.8,
+    6.8,
+    52.0
+   ],
+   "pos": [
+    17.15,
+    3.55,
+    0.95
+   ],
+   "fil": "z",
+   "note": "AA-1893821-5 : 520 x 68 x 18 ; position en largeur déduite des trous des plinthes (à 95,75 mm du bout)",
+   "demontage": {
+    "etape": 25,
+    "depl": [
+     0,
+     -28,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "plAv",
+   "id": "pd-plinthe",
+   "nom": "Plinthe avant",
+   "dims": [
+    51.15,
+    6.8,
+    1.8
+   ],
+   "pos": [
+    1.15,
+    3.55,
+    27.85
+   ],
+   "fil": "x",
+   "suit": "trav",
+   "note": "AA-1894134-4 : 511,5 x 68 x 18 ; 5 mm de débord à droite (AA-1894288-4)",
+   "demontage": {
+    "etape": 28,
+    "depl": [
+     0,
+     0,
+     55
+    ]
+   }
+  },
+  {
+   "cle": "plAr",
+   "id": "pd-plinthe",
+   "nom": "Plinthe arrière",
+   "dims": [
+    51.15,
+    6.8,
+    1.8
+   ],
+   "pos": [
+    1.15,
+    3.55,
+    -25.95
+   ],
+   "fil": "x",
+   "suit": "trav",
+   "note": "AA-1894134-4 (deux plinthes identiques)",
+   "demontage": {
+    "etape": 28,
+    "depl": [
+     0,
+     0,
+     -55
+    ]
+   }
+  },
+  {
+   "cle": "tab1",
+   "id": "pd-tablette",
+   "nom": "Tablette 1",
+   "dims": [
+    46.1,
+    1.8,
+    34.8
+   ],
+   "pos": [
+    -1.35,
+    "yt1",
+    -11.15
+   ],
+   "fil": "x",
+   "note": "AA-243777-6 : 461 x 348 x 18 ; hauteurs mesurées sur les photos (±3 cm) : la notice ne les donne pas",
+   "demontage": {
+    "etape": 1,
+    "sortie": 12,
+    "depl": [
+     0,
+     0,
+     55
+    ]
+   }
+  },
+  {
+   "cle": "tab2",
+   "id": "pd-tablette",
+   "nom": "Tablette 2",
+   "dims": [
+    46.1,
+    1.8,
+    34.8
+   ],
+   "pos": [
+    -1.35,
+    "yt2",
+    -11.15
+   ],
+   "fil": "x",
+   "note": "AA-243777-6 : 461 x 348 x 18 ; hauteurs mesurées sur les photos (±3 cm) : la notice ne les donne pas",
+   "demontage": {
+    "etape": 1,
+    "sortie": 12,
+    "depl": [
+     0,
+     0,
+     55
+    ]
+   }
+  },
+  {
+   "cle": "tab3",
+   "id": "pd-tablette",
+   "nom": "Tablette 3",
+   "dims": [
+    46.1,
+    1.8,
+    34.8
+   ],
+   "pos": [
+    -1.35,
+    "yt3",
+    -11.15
+   ],
+   "fil": "x",
+   "note": "AA-243777-6 : 461 x 348 x 18 ; hauteurs mesurées sur les photos (±3 cm) : la notice ne les donne pas",
+   "demontage": {
+    "etape": 1,
+    "sortie": 12,
+    "depl": [
+     0,
+     0,
+     55
+    ]
+   }
+  },
+  {
+   "cle": "tab4",
+   "id": "pd-tablette",
+   "nom": "Tablette 4",
+   "dims": [
+    46.1,
+    1.8,
+    34.8
+   ],
+   "pos": [
+    -1.35,
+    "yt4",
+    -11.15
+   ],
+   "fil": "x",
+   "note": "AA-243777-6 : 461 x 348 x 18 ; hauteurs mesurées sur les photos (±3 cm) : la notice ne les donne pas",
+   "demontage": {
+    "etape": 1,
+    "sortie": 12,
+    "depl": [
+     0,
+     0,
+     55
+    ]
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp1",
+    3.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp1",
+    3.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp1",
+    -26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp1",
+    -26.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp2",
+    3.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp2",
+    3.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp2",
+    -26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp2",
+    -26.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp3",
+    3.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp3",
+    3.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp3",
+    -26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp3",
+    -26.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp4",
+    3.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp4",
+    3.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    -24.425,
+    "yp4",
+    -26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115344",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    21.725,
+    "yp4",
+    -26.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "taquet ø5 (HOLD SHELF ø5 11x12.5) ; la notice ne donne pas la hauteur : déduite des photos",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     4,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115345",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.1,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    }
+   ],
+   "pos": [
+    20.575,
+    8.75,
+    21.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "capuchon ø10 x 8, collerette ø12 x 1 : sur le trou ø10 du panneau du bas (étape 41)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     10,
+     14,
+     12
+    ],
+    "echelle": 3.5
+   }
+  },
+  {
+   "id": "115345",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.1,
+     "pos": [
+      0,
+      -0.05,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    }
+   ],
+   "pos": [
+    20.575,
+    "H-1.8",
+    21.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "capuchon ø10 x 8 sur le trou ø10 du panneau du haut (étape 41)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     10,
+     -14,
+     12
+    ],
+    "echelle": 3.5
+   }
+  },
+  {
+   "id": "115345",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.1,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    }
+   ],
+   "pos": [
+    20.575,
+    8.75,
+    -23.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "capuchon ø10 x 8, collerette ø12 x 1 : sur le trou ø10 du panneau du bas (étape 41)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     10,
+     14,
+     12
+    ],
+    "echelle": 3.5
+   }
+  },
+  {
+   "id": "115345",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.1,
+     "pos": [
+      0,
+      -0.05,
+      0
+     ],
+     "couleur": "#CDBFA6"
+    }
+   ],
+   "pos": [
+    20.575,
+    "H-1.8",
+    -23.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "capuchon ø10 x 8 sur le trou ø10 du panneau du haut (étape 41)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     10,
+     -14,
+     12
+    ],
+    "echelle": 3.5
+   }
+  },
+  {
+   "cle": "eqcoteG",
+   "id": "115753",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      4.5,
+      4.0
+     ],
+     "pos": [
+      0.06,
+      0,
+      -2.0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      4.5,
+      0.12
+     ],
+     "pos": [
+      1.5,
+      0,
+      0.06
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    -24.425,
+    "yb",
+    6.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "coteG",
+   "note": "équerre 45 x 40 x 30, épaisseur 1,2 (BRACKET LSH) ; position exacte sur le panneau (hauteur, profondeur) déduite de la page 12-13 : à vérifier",
+   "etiquette": true,
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.2,
+    "depl": [
+     22,
+     -8,
+     14
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100347",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -24.88,
+    "yb",
+    4.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "2 vis par équerre, entrées dans le panneau (ø6,2 x 11,5)",
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.5,
+    "depl": [
+     14,
+     -8,
+     24.6
+    ],
+    "echelle": 3.2
+   }
+  },
+  {
+   "id": "100347",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -24.88,
+    "yb",
+    2.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "2 vis par équerre, entrées dans le panneau (ø6,2 x 11,5)",
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.5,
+    "depl": [
+     14,
+     -10,
+     22.6
+    ],
+    "echelle": 3.2
+   }
+  },
+  {
+   "id": "103693",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      2.1,
+      0.15
+     ],
+     "pos": [
+      1.5,
+      0,
+      0.075
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    -24.425,
+    "yb",
+    6.22
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "plaque d'accrochage 30 x 21 (WASHER LOCK SUSP) posée sur la plaque de l'équerre (étape 38) ; épaisseur supposée",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.4,
+    "depl": [
+     12,
+     6,
+     24
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "123773",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.4,
+      4.7,
+      0.2
+     ],
+     "pos": [
+      -1.7,
+      0,
+      0.1
+     ],
+     "couleur": "#CDBFA6",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.7,
+      4.35
+     ],
+     "pos": [
+      -3.3,
+      0,
+      -2.075
+     ],
+     "couleur": "#CDBFA6",
+     "arrondi": 0.05
+    }
+   ],
+   "pos": [
+    -24.425,
+    "yb",
+    6.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "cache 43,5 x 33 x 46 (COVER SUSP) : forme en L simplifiée sur l'équerre",
+   "etiquette": true,
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     12,
+     6,
+     36
+    ],
+    "echelle": 2.8
+   }
+  },
+  {
+   "cle": "eqcloison",
+   "id": "115753",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      4.5,
+      4.0
+     ],
+     "pos": [
+      -0.06,
+      0,
+      -2.0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      4.5,
+      0.12
+     ],
+     "pos": [
+      -1.5,
+      0,
+      0.06
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    21.725,
+    "yb",
+    6.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cloison",
+   "note": "équerre 45 x 40 x 30, épaisseur 1,2 (BRACKET LSH) ; position exacte sur le panneau (hauteur, profondeur) déduite de la page 12-13 : à vérifier",
+   "etiquette": false,
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.2,
+    "depl": [
+     -22,
+     -8,
+     14
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100347",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    22.18,
+    "yb",
+    4.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "note": "2 vis par équerre, entrées dans le panneau (ø6,2 x 11,5)",
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.5,
+    "depl": [
+     -14,
+     -8,
+     24.6
+    ],
+    "echelle": 3.2
+   }
+  },
+  {
+   "id": "100347",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    22.18,
+    "yb",
+    2.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "note": "2 vis par équerre, entrées dans le panneau (ø6,2 x 11,5)",
+   "demontage": {
+    "etape": 21,
+    "sortie": 1.5,
+    "depl": [
+     -14,
+     -10,
+     22.6
+    ],
+    "echelle": 3.2
+   }
+  },
+  {
+   "id": "103693",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      2.1,
+      0.15
+     ],
+     "pos": [
+      -1.5,
+      0,
+      0.075
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    21.725,
+    "yb",
+    6.22
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "plaque d'accrochage 30 x 21 (WASHER LOCK SUSP) posée sur la plaque de l'équerre (étape 38) ; épaisseur supposée",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.4,
+    "depl": [
+     -12,
+     6,
+     24
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "123773",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.4,
+      4.7,
+      0.2
+     ],
+     "pos": [
+      1.7,
+      0,
+      0.1
+     ],
+     "couleur": "#CDBFA6",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.7,
+      4.35
+     ],
+     "pos": [
+      3.3,
+      0,
+      -2.075
+     ],
+     "couleur": "#CDBFA6",
+     "arrondi": 0.05
+    }
+   ],
+   "pos": [
+    21.725,
+    "yb",
+    6.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "cache 43,5 x 33 x 46 (COVER SUSP) : forme en L simplifiée sur l'équerre",
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     -12,
+     6,
+     36
+    ],
+    "echelle": 2.8
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -24.425,
+    "H-0.9",
+    26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "boulon ø7 x 30,3 vissé dans le côté, entre dans le trou ø8 du chant du panneau (AA-1893878-4)",
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -14,
+     0,
+     18
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.025,
+    "H-1.8",
+    26.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "ancre": "dessus",
+   "note": "excentrique ø15 dans le trou ø15 x 14 à 34 mm du chant (AA-1893878-4)",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     -14,
+     5
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -24.425,
+    "H-0.9",
+    3.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "boulon ø7 x 30,3 vissé dans le côté, entre dans le trou ø8 du chant du panneau (AA-1893878-4)",
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -14,
+     0,
+     18
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.025,
+    "H-1.8",
+    3.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "ancre": "dessus",
+   "note": "excentrique ø15 dans le trou ø15 x 14 à 34 mm du chant (AA-1893878-4)",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     -14,
+     5
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -24.425,
+    "H-0.9",
+    -26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "boulon ø7 x 30,3 vissé dans le côté, entre dans le trou ø8 du chant du panneau (AA-1893878-4)",
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -14,
+     0,
+     -18
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.025,
+    "H-1.8",
+    -26.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "ancre": "dessus",
+   "note": "excentrique ø15 dans le trou ø15 x 14 à 34 mm du chant (AA-1893878-4)",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     -14,
+     5
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -24.425,
+    "7.85",
+    26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "boulon ø7 x 30,3 vissé dans le côté, entre dans le trou ø8 du chant du panneau (AA-1893878-4)",
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -14,
+     0,
+     18
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.025,
+    "8.75",
+    26.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "dessous",
+   "note": "excentrique ø15 dans le trou ø15 x 14 à 34 mm du chant (AA-1893878-4)",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     14,
+     5
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -24.425,
+    "7.85",
+    3.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "boulon ø7 x 30,3 vissé dans le côté, entre dans le trou ø8 du chant du panneau (AA-1893878-4)",
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -14,
+     0,
+     18
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.025,
+    "8.75",
+    3.8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "dessous",
+   "note": "excentrique ø15 dans le trou ø15 x 14 à 34 mm du chant (AA-1893878-4)",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     14,
+     5
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -24.425,
+    "7.85",
+    -26.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "note": "boulon ø7 x 30,3 vissé dans le côté, entre dans le trou ø8 du chant du panneau (AA-1893878-4)",
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -14,
+     0,
+     -18
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.025,
+    "8.75",
+    -26.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "dessous",
+   "note": "excentrique ø15 dans le trou ø15 x 14 à 34 mm du chant (AA-1893878-4)",
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     14,
+     5
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    23.975,
+    "H-1.8",
+    3.95
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cloison",
+   "note": "tourillon ø5 x 30 dans le bout de la cloison (ø5 x 17, AA-1894146-14) et le panneau (ø5 x 15)",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     12,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    23.975,
+    "H-1.8",
+    -22.85
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cloison",
+   "note": "tourillon ø5 x 30 dans le bout de la cloison (ø5 x 17, AA-1894146-14) et le panneau (ø5 x 15)",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     12,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    23.975,
+    8.75,
+    3.95
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cloison",
+   "note": "tourillon ø5 x 30 dans le bout de la cloison (ø5 x 17, AA-1894146-14) et le panneau (ø5 x 15)",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     -12,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    23.975,
+    8.75,
+    -22.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cloison",
+   "note": "tourillon ø5 x 30 dans le bout de la cloison (ø5 x 17, AA-1894146-14) et le panneau (ø5 x 15)",
+   "demontage": {
+    "etape": 19,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     -12,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -23.425,
+    "H-0.9",
+    15.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dessus",
+   "note": "tourillon ø5 x 30 dans le chant côté du panneau (étape 16) ; POSITION NON COTEE dans les dessins lus : placé entre deux boulons",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -14,
+     8,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -23.425,
+    "H-0.9",
+    -11.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dessus",
+   "note": "tourillon ø5 x 30 dans le chant côté du panneau (étape 16) ; POSITION NON COTEE dans les dessins lus : placé entre deux boulons",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -14,
+     8,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -23.425,
+    7.85,
+    15.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dessous",
+   "note": "tourillon ø5 x 30 dans le chant côté du panneau (étape 16) ; POSITION NON COTEE dans les dessins lus : placé entre deux boulons",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -14,
+     -8,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -23.425,
+    7.85,
+    -11.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dessous",
+   "note": "tourillon ø5 x 30 dans le chant côté du panneau (étape 16) ; POSITION NON COTEE dans les dessins lus : placé entre deux boulons",
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.0,
+    "depl": [
+     -14,
+     -8,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100211",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    23.975,
+    "H-2.0",
+    0.75
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø7 x 40 à six pans creux : traverse le panneau (18) et entre de 22 mm dans le bout de la cloison ; position selon les trous ø7 du dessin AA-1893878-4",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.5,
+    "depl": [
+     12,
+     10,
+     12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100211",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    23.975,
+    "H-2.0",
+    -26.05
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø7 x 40 à six pans creux : traverse le panneau (18) et entre de 22 mm dans le bout de la cloison ; position selon les trous ø7 du dessin AA-1893878-4",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.5,
+    "depl": [
+     12,
+     10,
+     -12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100211",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    23.975,
+    "6.95+2.0",
+    0.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "vis ø7 x 40 à six pans creux : traverse le panneau (18) et entre de 22 mm dans le bout de la cloison ; position selon les trous ø7 du dessin AA-1893878-4",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.5,
+    "depl": [
+     12,
+     -10,
+     12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100211",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    23.975,
+    "6.95+2.0",
+    -26.05
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "vis ø7 x 40 à six pans creux : traverse le panneau (18) et entre de 22 mm dans le bout de la cloison ; position selon les trous ø7 du dessin AA-1893878-4",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.5,
+    "depl": [
+     12,
+     -10,
+     -12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100092",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 6.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.4,
+     "pos": [
+      -3.1,
+      1.2,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    -8,
+    9.1,
+    16
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "clé hexagonale 4 mm L66 (KEY HEXAGON 4MM LSH L66) ; rangée dans le caisson : la notice ne dit pas où",
+   "etiquette": true,
+   "outil": true,
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "depl": [
+     34,
+     "H-8",
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+0*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": true,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+0*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+1*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+1*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+2*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+2*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+3*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+3*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+4*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+4*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+5*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+5*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+6*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+6*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+7*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+7*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+8*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+8*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+9*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+9*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+10*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+10*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+11*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+11*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+12*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+12*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+13*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+13*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+14*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+14*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+15*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+15*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+16*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+16*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -25.0,
+    "ny0+17*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     -6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    22.25,
+    "ny0+17*ndy",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     6,
+     0,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -21.0,
+    "H-0.9",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -21.0,
+    8.575,
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -14.2,
+    "H-0.9",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -14.2,
+    8.575,
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -7.4,
+    "H-0.9",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -7.4,
+    8.575,
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -0.6000000000000014,
+    "H-0.9",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    -0.6000000000000014,
+    8.575,
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    6.199999999999999,
+    "H-0.9",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    6.199999999999999,
+    8.575,
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    13.0,
+    "H-0.9",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    13.0,
+    8.575,
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    19.799999999999997,
+    "H-0.9",
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "124593",
+   "type": "clou",
+   "d": 0.57,
+   "len": 2.5,
+   "pos": [
+    19.799999999999997,
+    8.575,
+    -29.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "clou à anneau ø1,9 x 25, tête ø5,7 (NAIL RING)",
+   "etiquette": false,
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -6,
+     -14
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "105494",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      1.0,
+      1.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.4,
+      1.0
+     ],
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "arrondi": 0.05
+    }
+   ],
+   "pos": [
+    -14,
+    9.5,
+    18
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "porte-clou 10 mm (NAIL HOLDER 10mm PP BL) ; forme simplifiée, rangé dans le caisson ; sert aux 3 premiers clous (étapes 22 à 24)",
+   "etiquette": true,
+   "outil": true,
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.0,
+    "depl": [
+     -24,
+     "H-8",
+     40
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "155083",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      3.5,
+      45.25
+     ],
+     "pos": [
+      0.075,
+      0,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.15,
+      45.25
+     ],
+     "pos": [
+      1.0,
+      1.675,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    26.225,
+    "H-3.55",
+    -6.125
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "rail 452,5 x 35 x 1,5 (RAIL L) ; forme en L simplifiée ; hauteur de l'aile et débord vers le voisin : déduits de la page 22-23, non cotés",
+   "etiquette": true,
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.5,
+    "depl": [
+     20,
+     14,
+     8
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109548",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    24.375,
+    "H-3.55",
+    -22
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "vis ø4,5 x 40 du rail dans la cloison (3 par rail)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.0,
+    "depl": [
+     14,
+     6,
+     -11.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109548",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    24.375,
+    "H-3.55",
+    -8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "vis ø4,5 x 40 du rail dans la cloison (3 par rail)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.0,
+    "depl": [
+     14,
+     6,
+     -4.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109548",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    24.375,
+    "H-3.55",
+    4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "vis ø4,5 x 40 du rail dans la cloison (3 par rail)",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.0,
+    "depl": [
+     14,
+     6,
+     2.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "H-1.15",
+    -20
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "vis ø3,5 x 16 de l'aile du rail dans le meuble voisin (3 par rail) : le voisin n'est pas fourni",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -10,
+     -8.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "H-1.15",
+    -6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "vis ø3,5 x 16 de l'aile du rail dans le meuble voisin (3 par rail) : le voisin n'est pas fourni",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -10,
+     -2.4000000000000004
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "H-1.15",
+    8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "vis ø3,5 x 16 de l'aile du rail dans le meuble voisin (3 par rail) : le voisin n'est pas fourni",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -10,
+     3.2
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100362",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "H-1.15",
+    14.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "vis ø6,2 x 11,5 au bout du rail, dans le meuble voisin (1 par rail, étapes 36 et 37)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     -10,
+     12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "155084",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      3.5,
+      45.25
+     ],
+     "pos": [
+      0.075,
+      0,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.15,
+      45.25
+     ],
+     "pos": [
+      1.0,
+      -1.675,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    26.225,
+    "10.5",
+    -6.125
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "rail 452,5 x 35 x 1,5 (RAIL R) ; forme en L simplifiée ; hauteur de l'aile et débord vers le voisin : déduits de la page 22-23, non cotés",
+   "etiquette": false,
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.5,
+    "depl": [
+     20,
+     -14,
+     8
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109548",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    24.375,
+    "10.5",
+    -22
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "vis ø4,5 x 40 du rail dans la cloison (3 par rail)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "depl": [
+     14,
+     -6,
+     -11.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109548",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    24.375,
+    "10.5",
+    -8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "vis ø4,5 x 40 du rail dans la cloison (3 par rail)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "depl": [
+     14,
+     -6,
+     -4.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109548",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    24.375,
+    "10.5",
+    4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "vis ø4,5 x 40 du rail dans la cloison (3 par rail)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "depl": [
+     14,
+     -6,
+     2.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "8.025",
+    -20
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø3,5 x 16 de l'aile du rail dans le meuble voisin (3 par rail) : le voisin n'est pas fourni",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     10,
+     -8.0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "8.025",
+    -6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø3,5 x 16 de l'aile du rail dans le meuble voisin (3 par rail) : le voisin n'est pas fourni",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     10,
+     -2.4000000000000004
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "8.025",
+    8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø3,5 x 16 de l'aile du rail dans le meuble voisin (3 par rail) : le voisin n'est pas fourni",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     10,
+     3.2
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100362",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    27.4,
+    "8.025",
+    14.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø6,2 x 11,5 au bout du rail, dans le meuble voisin (1 par rail, étapes 36 et 37)",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     10,
+     12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100751",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.075,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.99,
+     "len": 0.81,
+     "pos": [
+      0,
+      -0.405,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    20.575,
+    8.75,
+    21.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "dessous",
+   "note": "écrou à griffes M8 ø9,9/22,2 x 9,6 dans le trou ø10 du panneau du bas (étape 6)",
+   "demontage": {
+    "etape": 26,
+    "sortie": 1.2,
+    "depl": [
+     14,
+     12,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "cle": "vp21.5",
+   "id": "110618",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 7.7,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.65,
+     "pos": [
+      0,
+      -4.025,
+      0
+     ],
+     "couleur": "#8E9297"
+    }
+   ],
+   "pos": [
+    20.575,
+    4.525,
+    21.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "dessous",
+   "note": "pied réglable : vis M8 x 83,5 sous le panneau du bas, tête ø24 ; tête et forme estimées d'après la page 11",
+   "demontage": {
+    "etape": 22,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     10,
+     -12,
+     8
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "110617",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "d2": 2.8
+    }
+   ],
+   "pos": [
+    20.575,
+    0.5,
+    21.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "vp21.5",
+   "note": "capuchon ø28 x 10 (FOOT CAP) clipsé sur la tête de la vis",
+   "demontage": {
+    "etape": 23,
+    "sortie": 1.2,
+    "depl": [
+     10,
+     -12,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100751",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.075,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.99,
+     "len": 0.81,
+     "pos": [
+      0,
+      -0.405,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    20.575,
+    8.75,
+    -23.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "dessous",
+   "note": "écrou à griffes M8 ø9,9/22,2 x 9,6 dans le trou ø10 du panneau du bas (étape 6)",
+   "demontage": {
+    "etape": 26,
+    "sortie": 1.2,
+    "depl": [
+     14,
+     12,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "cle": "vp-23.0",
+   "id": "110618",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 7.7,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "couleur": "#B9BDC2",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.65,
+     "pos": [
+      0,
+      -4.025,
+      0
+     ],
+     "couleur": "#8E9297"
+    }
+   ],
+   "pos": [
+    20.575,
+    4.525,
+    -23.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "dessous",
+   "note": "pied réglable : vis M8 x 83,5 sous le panneau du bas, tête ø24 ; tête et forme estimées d'après la page 11",
+   "demontage": {
+    "etape": 22,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     10,
+     -12,
+     8
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "110617",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#2B2D30",
+     "d2": 2.8
+    }
+   ],
+   "pos": [
+    20.575,
+    0.5,
+    -23.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "vp-23.0",
+   "note": "capuchon ø28 x 10 (FOOT CAP) clipsé sur la tête de la vis",
+   "demontage": {
+    "etape": 23,
+    "sortie": 1.2,
+    "depl": [
+     10,
+     -12,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "cle": "eqp20.15",
+   "id": "102553",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      2.95,
+      1.5
+     ],
+     "pos": [
+      0.075,
+      0,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.15,
+      1.5
+     ],
+     "pos": [
+      -0.8,
+      1.4,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    16.1,
+    5.5,
+    20.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "trav",
+   "note": "équerre 29,5 x 16 x 15 : plaque sur la face de la traverse, pied sous le panneau du bas ; forme déduite de la page 9 et 10 : à vérifier",
+   "demontage": {
+    "etape": 30,
+    "sortie": 1.2,
+    "depl": [
+     -14,
+     -8,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100362",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    16.1,
+    4.6,
+    20.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "trav",
+   "note": "vis ø6,2 x 11,5 : plaque de l'équerre dans la traverse (étape 1)",
+   "demontage": {
+    "etape": 30,
+    "sortie": 1.6,
+    "depl": [
+     -14,
+     -4,
+     12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100362",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.45,
+    6.8,
+    20.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "trav",
+   "note": "vis ø6,2 x 11,5 : pied de l'équerre dans le panneau du bas (étape 7)",
+   "demontage": {
+    "etape": 24,
+    "sortie": 1.6,
+    "depl": [
+     -12,
+     -10,
+     12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "cle": "eqp-18.25",
+   "id": "102553",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      2.95,
+      1.5
+     ],
+     "pos": [
+      0.075,
+      0,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.15,
+      1.5
+     ],
+     "pos": [
+      -0.8,
+      1.4,
+      0
+     ],
+     "couleur": "#B9BDC2"
+    }
+   ],
+   "pos": [
+    16.1,
+    5.5,
+    -18.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "trav",
+   "note": "équerre 29,5 x 16 x 15 : plaque sur la face de la traverse, pied sous le panneau du bas ; forme déduite de la page 9 et 10 : à vérifier",
+   "demontage": {
+    "etape": 30,
+    "sortie": 1.2,
+    "depl": [
+     -14,
+     -8,
+     -6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100362",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    16.1,
+    4.6,
+    -18.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "trav",
+   "note": "vis ø6,2 x 11,5 : plaque de l'équerre dans la traverse (étape 1)",
+   "demontage": {
+    "etape": 30,
+    "sortie": 1.6,
+    "depl": [
+     -14,
+     -4,
+     -12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100362",
+   "type": "vis",
+   "len": 1.15,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.45,
+    6.8,
+    -18.25
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "trav",
+   "note": "vis ø6,2 x 11,5 : pied de l'équerre dans le panneau du bas (étape 7)",
+   "demontage": {
+    "etape": 24,
+    "sortie": 1.6,
+    "depl": [
+     -12,
+     -10,
+     -12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    17.15,
+    1.5,
+    26.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "plAv",
+   "note": "boulon ø7 x 30,3 vissé dans la plinthe, entre dans la traverse (étape 2)",
+   "demontage": {
+    "etape": 29,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     10,
+     0,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    18.05,
+    1.5,
+    23.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "trav",
+   "note": "excentrique ø15 sur la face de la traverse, à 34 mm du bout (AA-1893821-5) ; face (droite) non précisée",
+   "demontage": {
+    "etape": 27,
+    "sortie": 1.2,
+    "depl": [
+     12,
+     0,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    17.15,
+    5.2,
+    26.95
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "trav",
+   "note": "tourillon ø5 x 30 au bout de la traverse (étape 3) ; position en hauteur non cotée",
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     4,
+     12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    17.15,
+    1.5,
+    -25.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "plAr",
+   "note": "boulon ø7 x 30,3 vissé dans la plinthe, entre dans la traverse (étape 2)",
+   "demontage": {
+    "etape": 29,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     10,
+     0,
+     8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "113434",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    18.05,
+    1.5,
+    -21.650000000000002
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "trav",
+   "note": "excentrique ø15 sur la face de la traverse, à 34 mm du bout (AA-1893821-5) ; face (droite) non précisée",
+   "demontage": {
+    "etape": 27,
+    "sortie": 1.2,
+    "depl": [
+     12,
+     0,
+     -6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    17.15,
+    5.2,
+    -25.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "trav",
+   "note": "tourillon ø5 x 30 au bout de la traverse (étape 3) ; position en hauteur non cotée",
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     4,
+     -12
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -14.85,
+    6.95,
+    27.85
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plAv",
+   "note": "tourillon ø5 x 30 sur le chant de la plinthe, dans le panneau du bas (étape 3) ; position selon les trous ø5 de AA-1894134-4",
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     -4.455,
+     8,
+     10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -14.85,
+    6.95,
+    -25.95
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plAr",
+   "note": "tourillon ø5 x 30 sur le chant de la plinthe, dans le panneau du bas (étape 3) ; position selon les trous ø5 de AA-1894134-4",
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     -4.455,
+     8,
+     -10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    17.15,
+    6.95,
+    27.85
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plAv",
+   "note": "tourillon ø5 x 30 sur le chant de la plinthe, dans le panneau du bas (étape 3) ; position selon les trous ø5 de AA-1894134-4",
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     5.145,
+     8,
+     10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    17.15,
+    6.95,
+    -25.95
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plAr",
+   "note": "tourillon ø5 x 30 sur le chant de la plinthe, dans le panneau du bas (étape 3) ; position selon les trous ø5 de AA-1894134-4",
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     5.145,
+     8,
+     -10
+    ],
+    "echelle": 3
+   }
+  }
+ ]
+}

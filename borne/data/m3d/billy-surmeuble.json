@@ -1,0 +1,1306 @@
+{
+ "notice": "AA-2287627-4",
+ "titre": "BILLY surmeuble",
+ "sources": {
+  "cotes": "dessins PDoc 2287784 (côté), 2287782 et 2287781 (dessus), 2287779 et 2287776 (dos), 2287791 et 2287792 (assemblage)",
+  "montage": "notice AA-2287627-4, étapes 1 à 12"
+ },
+ "params": {
+  "L": 79.8,
+  "H": 35.2,
+  "P": 28,
+  "ec": 1.8,
+  "et": 1.9,
+  "eb": 1.2
+ },
+ "calc": {
+  "Li": "L-2*ec",
+  "xs": "L/2-ec/2",
+  "xi": "Li/2",
+  "yT": 33.95,
+  "yDos": 17.5,
+  "zDos": -13.1,
+  "zT": 0.55,
+  "zAv": 10.3,
+  "zA1": 8.55,
+  "zA2": -7.45,
+  "zD1": 11.75,
+  "zD2": -10.65
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les rondelles des vis de fixation au mur",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Desserrer les 2 excentriques du bas des côtés (un demi-tour) et les retirer",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Dévisser les 2 tiges d'excentrique du bas des côtés",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les 2 équerres de fixation avec leurs vis et rondelles",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer la vis du dos",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Desserrer les 4 excentriques du dessus et les retirer",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Desserrer les 2 excentriques du dos et les retirer",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer le deuxième côté (droit)",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Séparer le dos et le dessus du premier côté (gauche)",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Dévisser les 6 tiges d'excentrique des côtés",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 4 tourillons du dos",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 4 tourillons du dessus",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "coteD",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    "ec",
+    "H",
+    "P"
+   ],
+   "pos": [
+    "xs",
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.175,
+     "pts": [
+      [
+       "-ec/2",
+       -10.3,
+       10.3
+      ],
+      [
+       "-ec/2",
+       -7.1,
+       10.3
+      ],
+      [
+       "-ec/2",
+       -3.9,
+       10.3
+      ],
+      [
+       "-ec/2",
+       -0.7,
+       10.3
+      ],
+      [
+       "-ec/2",
+       2.5,
+       10.3
+      ],
+      [
+       "-ec/2",
+       5.7,
+       10.3
+      ],
+      [
+       "-ec/2",
+       8.9,
+       10.3
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.175,
+     "pts": [
+      [
+       "-ec/2",
+       -3.9,
+       -8.9
+      ],
+      [
+       "-ec/2",
+       -0.7,
+       -8.9
+      ],
+      [
+       "-ec/2",
+       2.5,
+       -8.9
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       "-ec/2",
+       -15.9,
+       10.3
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     30,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "coteG",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    "ec",
+    "H",
+    "P"
+   ],
+   "pos": [
+    "-xs",
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.175,
+     "pts": [
+      [
+       "ec/2",
+       -10.3,
+       10.3
+      ],
+      [
+       "ec/2",
+       -7.1,
+       10.3
+      ],
+      [
+       "ec/2",
+       -3.9,
+       10.3
+      ],
+      [
+       "ec/2",
+       -0.7,
+       10.3
+      ],
+      [
+       "ec/2",
+       2.5,
+       10.3
+      ],
+      [
+       "ec/2",
+       5.7,
+       10.3
+      ],
+      [
+       "ec/2",
+       8.9,
+       10.3
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.175,
+     "pts": [
+      [
+       "ec/2",
+       -3.9,
+       -8.9
+      ],
+      [
+       "ec/2",
+       -0.7,
+       -8.9
+      ],
+      [
+       "ec/2",
+       2.5,
+       -8.9
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       "ec/2",
+       -15.9,
+       10.3
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     -30,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "haut",
+   "id": "pd-dessus",
+   "nom": "Dessus",
+   "dims": [
+    "Li",
+    "et",
+    26.1
+   ],
+   "pos": [
+    0,
+    "yT",
+    "zT"
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.75,
+     "pts": [
+      [
+       "-1*(xi-3.4)",
+       "et/2",
+       8.0
+      ],
+      [
+       "-1*(xi-3.4)",
+       "et/2",
+       -8.0
+      ],
+      [
+       "1*(xi-3.4)",
+       "et/2",
+       8.0
+      ],
+      [
+       "1*(xi-3.4)",
+       "et/2",
+       -8.0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     0,
+     18,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "dos",
+   "id": "pd-dos",
+   "nom": "Panneau arrière",
+   "dims": [
+    "Li",
+    35.0,
+    "eb"
+   ],
+   "pos": [
+    0,
+    "yDos",
+    "zDos"
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.6,
+     "pts": [
+      [
+       "-1*(xi-3.4)",
+       -13.1,
+       "-eb/2"
+      ],
+      [
+       "1*(xi-3.4)",
+       -13.1,
+       "-eb/2"
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     0,
+     0,
+     -20
+    ]
+   }
+  },
+  {
+   "cle": "eqG",
+   "id": "106989",
+   "type": "equerre",
+   "a": 7.5,
+   "b": 3.35,
+   "larg": 1.5,
+   "e": 0.15,
+   "pos": [
+    "-1*(xi-9)",
+    35.05,
+    -13.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     6,
+     -16
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "109041",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    "-1*(xi-9)",
+    34.5,
+    -9.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "haut",
+   "demontage": {
+    "etape": 4,
+    "sortie": 1.8,
+    "depl": [
+     -4,
+     14,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100823",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.1,
+   "pos": [
+    "-1*(xi-9)",
+    35.1,
+    -9.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "haut",
+   "demontage": {
+    "etape": 4,
+    "sortie": 1.6,
+    "depl": [
+     -4,
+     10,
+     6
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "100823",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.1,
+   "pos": [
+    "-1*(xi-9)",
+    36.8,
+    -13.8
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqG",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     -3,
+     4,
+     6
+    ],
+    "echelle": 2.2,
+    "ligne": true
+   }
+  },
+  {
+   "cle": "eqD",
+   "id": "106989",
+   "type": "equerre",
+   "a": 7.5,
+   "b": 3.35,
+   "larg": 1.5,
+   "e": 0.15,
+   "pos": [
+    "1*(xi-9)",
+    35.05,
+    -13.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     6,
+     -16
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "109041",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    "1*(xi-9)",
+    34.5,
+    -9.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "haut",
+   "demontage": {
+    "etape": 4,
+    "sortie": 1.8,
+    "depl": [
+     4,
+     14,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100823",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.1,
+   "pos": [
+    "1*(xi-9)",
+    35.1,
+    -9.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "haut",
+   "demontage": {
+    "etape": 4,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     10,
+     6
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "100823",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.1,
+   "pos": [
+    "1*(xi-9)",
+    36.8,
+    -13.8
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "ancre": "eqD",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     3,
+     4,
+     6
+    ],
+    "echelle": 2.2,
+    "ligne": true
+   }
+  },
+  {
+   "id": "114667",
+   "type": "vis",
+   "len": 3.3,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    0,
+    33.9,
+    -12.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "dos",
+   "etiquette": true,
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.4,
+    "depl": [
+     0,
+     8,
+     -8
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "119081",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "-1*(xi-3.4)",
+    "yT+et/2",
+    "zA1"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     6,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "119081",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "-1*(xi-3.4)",
+    "yT+et/2",
+    "zA2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     6,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "119081",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "1*(xi-3.4)",
+    "yT+et/2",
+    "zA1"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     6,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "119081",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "1*(xi-3.4)",
+    "yT+et/2",
+    "zA2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     6,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "119081",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "-1*xi",
+    1.7,
+    "zAv"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.8,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "119081",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    "1*xi",
+    1.7,
+    "zAv"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.8,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "103114",
+   "type": "excentrique",
+   "d": 1.2,
+   "h": 1.05,
+   "pos": [
+    "-1*(xi-3.4)",
+    4.4,
+    "zDos-eb/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     -6
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "103114",
+   "type": "excentrique",
+   "d": 1.2,
+   "h": 1.05,
+   "pos": [
+    "1*(xi-3.4)",
+    4.4,
+    "zDos-eb/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     -6
+    ],
+    "tours": 1,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "108001",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 1.26,
+   "d": 0.7,
+   "pos": [
+    "-1*xs",
+    0,
+    "zAv"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteG",
+   "demontage": {
+    "etape": 3,
+    "sortie": -1.2,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "108001",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 1.26,
+   "d": 0.7,
+   "pos": [
+    "1*xs",
+    0,
+    "zAv"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "coteD",
+   "demontage": {
+    "etape": 3,
+    "sortie": -1.2,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*xi",
+    "yT",
+    "zA1"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*xi",
+    "yT",
+    "zA2"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "-1*xi",
+    4.4,
+    "zDos"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteG",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*xi",
+    "yT",
+    "zA1"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*xi",
+    "yT",
+    "zA2"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    "1*xi",
+    4.4,
+    "zDos"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coteD",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101345",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    "-1*(xi-0.3)",
+    7.6,
+    "zDos"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101345",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    "-1*(xi-0.3)",
+    26.8,
+    "zDos"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101345",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    "1*(xi-0.3)",
+    7.6,
+    "zDos"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101345",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    "1*(xi-0.3)",
+    26.8,
+    "zDos"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "etiquette": true
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "-1*(xi-0.25)",
+    "yT",
+    "zD1"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "-1*(xi-0.25)",
+    "yT",
+    "zD2"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "1*(xi-0.25)",
+    "yT",
+    "zD1"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "etiquette": true
+  },
+  {
+   "id": "101351",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.5,
+   "pos": [
+    "1*(xi-0.25)",
+    "yT",
+    "zD2"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "haut",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  }
+ ]
+}

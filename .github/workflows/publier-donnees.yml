@@ -1,0 +1,19 @@
+# Envoie les données lourdes de la borne dans Supabase Storage (espace « borne »).
+# Lancement à la main : onglet Actions > « Publier les données de la borne » > Run workflow.
+# Il faut d'abord : 1) lancer supabase/01_stockage_borne.sql dans Supabase ;
+#                   2) enregistrer la clé secrète du projet dans le dépôt : Settings > Secrets and variables > Actions > New repository secret,
+#                      nom SUPABASE_SERVICE_KEY (Supabase : Project Settings > API Keys > Secret key).
+name: Publier les données de la borne
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Envoyer vers Supabase Storage
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: python3 outils/televerser_donnees.py

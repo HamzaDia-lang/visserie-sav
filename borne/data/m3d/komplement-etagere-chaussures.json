@@ -1,0 +1,777 @@
+{
+ "notice": "AA-985020-4",
+ "titre": "KOMPLEMENT étagère à chaussures",
+ "sources": {
+  "cotes": "dessins PDoc 2561075 / 2561076 / 2561077 (étagère 100 / 75 / 50), 2566931 / 2566955 / 2566950 (ensemble)",
+  "montage": "notice AA-985020-4, étapes 1 et 2"
+ },
+ "params": {
+  "W": 96.0,
+  "SL": 85.0
+ },
+ "calc": {
+  "y0": 3.0,
+  "xs": "W/2-0.6"
+ },
+ "etapes": [
+  {
+   "titre": "Soulever l'étagère et la sortir des 4 taquets",
+   "notice": "étape 2 (pose de l'étagère)"
+  },
+  {
+   "titre": "Retirer les 4 taquets des parois du caisson",
+   "notice": "étape 2 (taquets dans le caisson)"
+  },
+  {
+   "titre": "Retirer les 2 paires de clips du bord avant",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "etag",
+   "id": "pd-etagere",
+   "nom": "Étagère en tôle",
+   "forme": "profil",
+   "pos": [
+    0,
+    "y0",
+    0
+   ],
+   "matiere": "bois",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": "W",
+    "points": [
+     [
+      -16.8,
+      0
+     ],
+     [
+      15.6,
+      0
+     ],
+     [
+      16.04,
+      0.0579
+     ],
+     [
+      16.45,
+      0.2278
+     ],
+     [
+      16.8021,
+      0.4979
+     ],
+     [
+      17.0722,
+      0.85
+     ],
+     [
+      17.2421,
+      1.26
+     ],
+     [
+      17.3,
+      1.7
+     ],
+     [
+      17.2421,
+      2.14
+     ],
+     [
+      17.0722,
+      2.55
+     ],
+     [
+      16.8021,
+      2.9021
+     ],
+     [
+      16.45,
+      3.1722
+     ],
+     [
+      16.04,
+      3.3421
+     ],
+     [
+      15.6,
+      3.4
+     ],
+     [
+      15.16,
+      3.3421
+     ],
+     [
+      14.75,
+      3.1722
+     ],
+     [
+      14.785,
+      3.1116
+     ],
+     [
+      15.1781,
+      3.2745
+     ],
+     [
+      15.6,
+      3.33
+     ],
+     [
+      16.0219,
+      3.2745
+     ],
+     [
+      16.415,
+      3.1116
+     ],
+     [
+      16.7526,
+      2.8526
+     ],
+     [
+      17.0116,
+      2.515
+     ],
+     [
+      17.1745,
+      2.1219
+     ],
+     [
+      17.23,
+      1.7
+     ],
+     [
+      17.1745,
+      1.2781
+     ],
+     [
+      17.0116,
+      0.885
+     ],
+     [
+      16.7526,
+      0.5474
+     ],
+     [
+      16.415,
+      0.2884
+     ],
+     [
+      16.0219,
+      0.1255
+     ],
+     [
+      15.6,
+      0.07
+     ],
+     [
+      -16.8,
+      0.07
+     ],
+     [
+      -16.8,
+      0.07
+     ],
+     [
+      -17.015,
+      0.1276
+     ],
+     [
+      -17.1724,
+      0.285
+     ],
+     [
+      -17.23,
+      0.5
+     ],
+     [
+      -17.1724,
+      0.715
+     ],
+     [
+      -17.015,
+      0.8724
+     ],
+     [
+      -16.8,
+      0.93
+     ]
+    ]
+   },
+   "fil": "x",
+   "note": "profil de côté AA-2561075 : 346 de profondeur, bord avant R17 (haut 32), bord arrière R5, tôle 0,7 / 0,8 ; forme du bord approchée par arcs ; matière tôle peinte",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "partie": true,
+   "nom": "Rainure emboutie",
+   "dims": [
+    "SL",
+    0.26,
+    1.3
+   ],
+   "pos": [
+    0,
+    "y0+0.2",
+    12.7
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "note": "AA-2561075 : 7 rainures, pas 45, 1re à 46 du bord avant ; relief 2,6 ; largeur 13 estimée sur la coupe A-A (R6,5 intérieur)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "partie": true,
+   "nom": "Rainure emboutie",
+   "dims": [
+    "SL",
+    0.26,
+    1.3
+   ],
+   "pos": [
+    0,
+    "y0+0.2",
+    8.2
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "note": "AA-2561075 : 7 rainures, pas 45, 1re à 46 du bord avant ; relief 2,6 ; largeur 13 estimée sur la coupe A-A (R6,5 intérieur)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "partie": true,
+   "nom": "Rainure emboutie",
+   "dims": [
+    "SL",
+    0.26,
+    1.3
+   ],
+   "pos": [
+    0,
+    "y0+0.2",
+    3.6999999999999993
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "note": "AA-2561075 : 7 rainures, pas 45, 1re à 46 du bord avant ; relief 2,6 ; largeur 13 estimée sur la coupe A-A (R6,5 intérieur)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "partie": true,
+   "nom": "Rainure emboutie",
+   "dims": [
+    "SL",
+    0.26,
+    1.3
+   ],
+   "pos": [
+    0,
+    "y0+0.2",
+    -0.8000000000000007
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "note": "AA-2561075 : 7 rainures, pas 45, 1re à 46 du bord avant ; relief 2,6 ; largeur 13 estimée sur la coupe A-A (R6,5 intérieur)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "partie": true,
+   "nom": "Rainure emboutie",
+   "dims": [
+    "SL",
+    0.26,
+    1.3
+   ],
+   "pos": [
+    0,
+    "y0+0.2",
+    -5.300000000000001
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "note": "AA-2561075 : 7 rainures, pas 45, 1re à 46 du bord avant ; relief 2,6 ; largeur 13 estimée sur la coupe A-A (R6,5 intérieur)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "partie": true,
+   "nom": "Rainure emboutie",
+   "dims": [
+    "SL",
+    0.26,
+    1.3
+   ],
+   "pos": [
+    0,
+    "y0+0.2",
+    -9.8
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "note": "AA-2561075 : 7 rainures, pas 45, 1re à 46 du bord avant ; relief 2,6 ; largeur 13 estimée sur la coupe A-A (R6,5 intérieur)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "partie": true,
+   "nom": "Rainure emboutie",
+   "dims": [
+    "SL",
+    0.26,
+    1.3
+   ],
+   "pos": [
+    0,
+    "y0+0.2",
+    -14.3
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "note": "AA-2561075 : 7 rainures, pas 45, 1re à 46 du bord avant ; relief 2,6 ; largeur 13 estimée sur la coupe A-A (R6,5 intérieur)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "101577",
+   "type": "taquet",
+   "d": 0.76,
+   "len": 1.7,
+   "pos": [
+    "-1*W/2",
+    "y0-0.38",
+    -11
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "HOLD SHELF W SL DPL ø5/7,6x17 ; position en profondeur non cotée : estimée (notice p. 4 : 1 trou avant, 1 trou arrière par paroi)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     3,
+     -3,
+     -3
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101577",
+   "type": "taquet",
+   "d": 0.76,
+   "len": 1.7,
+   "pos": [
+    "-1*W/2",
+    "y0-0.38",
+    11
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "HOLD SHELF W SL DPL ø5/7,6x17 ; position en profondeur non cotée : estimée (notice p. 4 : 1 trou avant, 1 trou arrière par paroi)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     3,
+     -3,
+     3
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101577",
+   "type": "taquet",
+   "d": 0.76,
+   "len": 1.7,
+   "pos": [
+    "1*W/2",
+    "y0-0.38",
+    -11
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "HOLD SHELF W SL DPL ø5/7,6x17 ; position en profondeur non cotée : estimée (notice p. 4 : 1 trou avant, 1 trou arrière par paroi)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     -3,
+     -3,
+     -3
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101577",
+   "type": "taquet",
+   "d": 0.76,
+   "len": 1.7,
+   "pos": [
+    "1*W/2",
+    "y0-0.38",
+    11
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "HOLD SHELF W SL DPL ø5/7,6x17 ; position en profondeur non cotée : estimée (notice p. 4 : 1 trou avant, 1 trou arrière par paroi)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     -3,
+     -3,
+     3
+    ],
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "151407",
+   "type": "assemblage",
+   "teinte": true,
+   "nom": "Clou à tête (dowel snap)",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.72,
+     "pos": [
+      0,
+      -0.36,
+      0
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "pos": [
+    "-1*xs",
+    "y0+0.07",
+    15.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "DOWEL SNAP ø10x9,2 : tête ø10, tige ø5 ; entre dans le trou ø5 à 22 du bord avant et 6 du bout (AA-2561075)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     -3,
+     6,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "151406",
+   "type": "assemblage",
+   "teinte": true,
+   "nom": "Manchon à clipser (sleeve snap)",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.75,
+      0.85
+     ],
+     "pos": [
+      0,
+      0.375,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "arrondi": 0.05
+    }
+   ],
+   "pos": [
+    "-1*xs",
+    "y0",
+    15.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLEEVE SNAP 9x8,5x7,5 : sous la tôle, face au clou à tête (notice p. 3) ; forme simplifiée",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     -3,
+     -5,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "151407",
+   "type": "assemblage",
+   "teinte": true,
+   "nom": "Clou à tête (dowel snap)",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.72,
+     "pos": [
+      0,
+      -0.36,
+      0
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "pos": [
+    "1*xs",
+    "y0+0.07",
+    15.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "DOWEL SNAP ø10x9,2 : tête ø10, tige ø5 ; entre dans le trou ø5 à 22 du bord avant et 6 du bout (AA-2561075)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     3,
+     6,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "151406",
+   "type": "assemblage",
+   "teinte": true,
+   "nom": "Manchon à clipser (sleeve snap)",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.75,
+      0.85
+     ],
+     "pos": [
+      0,
+      0.375,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "arrondi": 0.05
+    }
+   ],
+   "pos": [
+    "1*xs",
+    "y0",
+    15.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLEEVE SNAP 9x8,5x7,5 : sous la tôle, face au clou à tête (notice p. 3) ; forme simplifiée",
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.5,
+    "depl": [
+     3,
+     -5,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  }
+ ]
+}

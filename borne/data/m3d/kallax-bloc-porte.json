@@ -1,0 +1,1160 @@
+{
+ "notice": "AA-1009339-8",
+ "titre": "KALLAX bloc porte 33x33 (charnières à gauche)",
+ "sources": {
+  "cotes": "dessins PDoc 2181738 (ensemble, 2 feuilles), 510275 / 510276 / 510277 (insert), 546779 (porte)",
+  "montage": "notice AA-1009339-8, étapes 1 à 11 (variante charnières à gauche, p. 4 à 10)"
+ },
+ "params": {},
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Décoller les 2 butoirs de la porte",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Dévisser le bouton de la porte",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Décrocher la porte des 2 platines",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Dévisser les 2 vis du côté droit de l'insert",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Dévisser la platine du haut (2 vis)",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Dévisser la platine du bas (2 vis)",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Sortir l'insert de la case",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer le gabarit de repérage de la case",
+   "notice": "étapes 3 et 4"
+  },
+  {
+   "titre": "Dévisser les 2 charnières de la porte (4 vis)",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "insert",
+   "id": "pd-insert",
+   "nom": "Insert plié : face intérieure",
+   "forme": "profil",
+   "pos": [
+    0,
+    16.7,
+    0
+   ],
+   "fil": "y",
+   "dans": [
+    "insertbrut"
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 33.4,
+    "points": [
+     [
+      -16.45,
+      17.16
+     ],
+     [
+      -16.45,
+      -18.790000000000003
+     ],
+     [
+      16.45,
+      -18.790000000000003
+     ],
+     [
+      16.45,
+      17.16
+     ],
+     [
+      16.35,
+      17.16
+     ],
+     [
+      16.35,
+      -18.69
+     ],
+     [
+      -16.35,
+      -18.69
+     ],
+     [
+      -16.35,
+      17.16
+     ]
+    ]
+   },
+   "note": "AA-510275-6 / 510276-5 / 2181738-4 : HDF plié 332 x 334 x 361, ép. 2,5 ; face intérieure teintée (photos ikea.com)",
+   "demontage": {
+    "etape": 7,
+    "sortie": 40,
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "cle": "insertbrut",
+   "id": "pd-insert",
+   "partie": true,
+   "nom": "Insert plié : face extérieure en HDF brut",
+   "forme": "profil",
+   "pos": [
+    0,
+    16.7,
+    0
+   ],
+   "matiere": "bois_brut",
+   "dans": [
+    "insert"
+   ],
+   "suit": "insert",
+   "profil": {
+    "plan": "xz",
+    "ep": 33.4,
+    "points": [
+     [
+      -16.75,
+      17.16
+     ],
+     [
+      -16.75,
+      11.26
+     ],
+     [
+      -16.6,
+      11.26
+     ],
+     [
+      -16.6,
+      -18.94
+     ],
+     [
+      16.6,
+      -18.94
+     ],
+     [
+      16.6,
+      14.76
+     ],
+     [
+      16.75,
+      14.76
+     ],
+     [
+      16.75,
+      17.16
+     ],
+     [
+      16.45,
+      17.16
+     ],
+     [
+      16.45,
+      -18.790000000000003
+     ],
+     [
+      -16.45,
+      -18.790000000000003
+     ],
+     [
+      -16.45,
+      17.16
+     ]
+    ]
+   },
+   "note": "face extérieure brune non teintée (photos ikea.com) ; ailes avant 59 mm à gauche, 24 mm à droite (AA-510275-6) ; saillie 1,5 mm déduite de 335 hors tout",
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "porte",
+   "id": "pd-porte",
+   "nom": "Porte",
+   "dims": [
+    33.0,
+    33.0,
+    1.6
+   ],
+   "pos": [
+    0,
+    16.7,
+    18.14
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.25,
+     "pts": [
+      [
+       13.7,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.3,
+     "pts": [
+      [
+       -14.75,
+       -11.2,
+       -0.8
+      ],
+      [
+       -14.75,
+       11.2,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -14.2,
+       -13.1,
+       -0.8
+      ],
+      [
+       -14.2,
+       -9.3,
+       -0.8
+      ],
+      [
+       -14.2,
+       9.3,
+       -0.8
+      ],
+      [
+       -14.2,
+       13.1,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "AA-546779-6 : 330 x 330 x 16, sens du bois horizontal ; cuvettes ø26 x 12,5 à 17,5 du bord et 53 des bords ; vis ø5 x 12 à 23 du bord, ±19 ; bouton ø5 à 28 du bord libre ; jeu de 1,8 mm avec l'insert non coté (épaisseur des butoirs)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 30,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "depl": [
+     -36,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "ch0",
+   "id": "109337",
+   "type": "assemblage",
+   "matiere": "acier",
+   "nom": "Charnière",
+   "pos": [
+    -14.75,
+    5.5,
+    17.34
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    1,
+    0,
+    0
+   ],
+   "suit": "porte",
+   "ancre": "porte",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.625,
+      0
+     ],
+     "d": 2.6,
+     "len": 1.25
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.075,
+      0.3
+     ],
+     "dims": [
+      4.6,
+      0.15,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.0,
+      -0.5
+     ],
+     "dims": [
+      1.4,
+      3.9,
+      0.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      3.6,
+      -1.0
+     ],
+     "dims": [
+      1.8,
+      0.7,
+      0.5
+     ]
+    }
+   ],
+   "note": "HINGE ARM Ø26 100° C8 : cuvette ø26 dans la porte, bras vers la platine ; forme d'après p. 3 et p. 8 de la notice (proportions)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.5,
+    "depl": [
+     -2,
+     -6,
+     -8
+    ],
+    "echelle": 1.8
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100344",
+   "type": "vis",
+   "nom": "Vis de charnière",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    3.6,
+    17.84
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "ancre": "porte",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     -12
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "100344",
+   "type": "vis",
+   "nom": "Vis de charnière",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    7.4,
+    17.84
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "ancre": "porte",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     -12
+    ],
+    "echelle": 2.6
+   },
+   "etiquette": true
+  },
+  {
+   "cle": "ch1",
+   "id": "109337",
+   "type": "assemblage",
+   "matiere": "acier",
+   "nom": "Charnière",
+   "pos": [
+    -14.75,
+    27.9,
+    17.34
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    1,
+    0,
+    0
+   ],
+   "suit": "porte",
+   "ancre": "porte",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.625,
+      0
+     ],
+     "d": 2.6,
+     "len": 1.25
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.075,
+      0.3
+     ],
+     "dims": [
+      4.6,
+      0.15,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.0,
+      -0.5
+     ],
+     "dims": [
+      1.4,
+      3.9,
+      0.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      3.6,
+      -1.0
+     ],
+     "dims": [
+      1.8,
+      0.7,
+      0.5
+     ]
+    }
+   ],
+   "note": "HINGE ARM Ø26 100° C8 : cuvette ø26 dans la porte, bras vers la platine ; forme d'après p. 3 et p. 8 de la notice (proportions)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.5,
+    "depl": [
+     -2,
+     6,
+     -8
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "100344",
+   "type": "vis",
+   "nom": "Vis de charnière",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    26.0,
+    17.84
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "ancre": "porte",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     -12
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "100344",
+   "type": "vis",
+   "nom": "Vis de charnière",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    29.8,
+    17.84
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "ancre": "porte",
+   "demontage": {
+    "etape": 9,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     -12
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "cle": "pl0",
+   "id": "109221",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "nom": "Platine de charnière",
+   "pos": [
+    -16.25,
+    5.5,
+    13.96
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "dims": [
+      0.2,
+      4.4,
+      3.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "dims": [
+      0.5,
+      1.0,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.3,
+      1.6,
+      0
+     ],
+     "d": 0.55,
+     "len": 0.2,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.3,
+      -1.6,
+      0
+     ],
+     "d": 0.55,
+     "len": 0.2,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "note": "HINGE MPL D3 : platine vissée sur la face intérieure du côté gauche, 2 vis à 32 mm d'écart, à 32 mm du bord avant (AA-510277-4, trous ø3 à 29 et ø4 à 93 mm du bout) ; taille de la platine : proportions de la p. 3",
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     0,
+     18
+    ],
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.4,
+    3.9,
+    13.96
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "note": "seule la partie dans l'insert est dessinée (15 mm au total, le reste dans la paroi de la case)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     -3,
+     16
+    ],
+    "echelle": 4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.4,
+    7.1,
+    13.96
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "note": "seule la partie dans l'insert est dessinée (15 mm au total, le reste dans la paroi de la case)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     3,
+     16
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "cle": "pl1",
+   "id": "109221",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "nom": "Platine de charnière",
+   "pos": [
+    -16.25,
+    27.9,
+    13.96
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "dims": [
+      0.2,
+      4.4,
+      3.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "dims": [
+      0.5,
+      1.0,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.3,
+      1.6,
+      0
+     ],
+     "d": 0.55,
+     "len": 0.2,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.3,
+      -1.6,
+      0
+     ],
+     "d": 0.55,
+     "len": 0.2,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "note": "HINGE MPL D3 : platine vissée sur la face intérieure du côté gauche, 2 vis à 32 mm d'écart, à 32 mm du bord avant (AA-510277-4, trous ø3 à 29 et ø4 à 93 mm du bout) ; taille de la platine : proportions de la p. 3",
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     0,
+     18
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.4,
+    26.3,
+    13.96
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "note": "seule la partie dans l'insert est dessinée (15 mm au total, le reste dans la paroi de la case)",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     -3,
+     16
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.4,
+    29.5,
+    13.96
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "note": "seule la partie dans l'insert est dessinée (15 mm au total, le reste dans la paroi de la case)",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.6,
+    "depl": [
+     4,
+     3,
+     16
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.6,
+    8.7,
+    15.56
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "note": "AA-510277-4 : ø3 dans l'aile, ø4 dans le côté, à 16 mm du bord avant, hauteurs 87 et 247 mm",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "depl": [
+     6,
+     -4,
+     14
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.6,
+    24.7,
+    15.56
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "insert",
+   "note": "AA-510277-4 : ø3 dans l'aile, ø4 dans le côté, à 16 mm du bord avant, hauteurs 87 et 247 mm",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "depl": [
+     6,
+     4,
+     14
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "100412",
+   "nom": "Vis du bouton",
+   "type": "vis",
+   "len": 2.3,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    13.7,
+    16.7,
+    18.49
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     6,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "etiquette": true
+  },
+  {
+   "id": "106266",
+   "nom": "Bouton",
+   "type": "bouton",
+   "d": 1.2,
+   "h": 1.6,
+   "pos": [
+    13.7,
+    16.7,
+    18.94
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "porte",
+   "note": "SET KNOB ø12x16 M4 ALU (Spartacus)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     6,
+     6
+    ],
+    "echelle": 2.6,
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "pos": [
+    16.0,
+    3.7,
+    17.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "note": "BUMPER ADH ø8x1.7 : 2 sur le dos de la porte, côté bord libre (vue p. 10) ; emplacement non coté",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0.6,
+    "depl": [
+     10,
+     -5,
+     -2
+    ],
+    "echelle": 4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "pos": [
+    16.0,
+    29.7,
+    17.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "note": "BUMPER ADH ø8x1.7 : 2 sur le dos de la porte, côté bord libre (vue p. 10) ; emplacement non coté",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0.6,
+    "depl": [
+     10,
+     5,
+     -2
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "131351",
+   "nom": "Gabarit de repérage",
+   "type": "assemblage",
+   "pos": [
+    -9,
+    0.1,
+    15.96
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_noir",
+   "outil": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      0.15,
+      2.4
+     ],
+     "pos": [
+      0,
+      1.9,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      1.9,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      0.5,
+      0.15
+     ],
+     "pos": [
+      0,
+      2.15,
+      1.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      0.15,
+      1.9
+     ],
+     "pos": [
+      0,
+      0.0,
+      -2.1
+     ]
+    }
+   ],
+   "note": "notice p. 3 (131351) et p. 6 (pièce pliée en Z) ; MOUNTING DIST. 20.5/20.5 PP BL (Spartacus) : 20,5 mm par tronçon, proportions du dessin",
+   "demontage": {
+    "etape": 8,
+    "sortie": 14,
+    "depl": [
+     -6,
+     4,
+     6
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  }
+ ]
+}

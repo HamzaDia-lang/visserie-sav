@@ -1,0 +1,471 @@
+{
+ "notice": "AA-1318900-4",
+ "titre": "GLASSVIK porte vitrée BESTÅ",
+ "sources": {
+  "cotes": "dessins PDoc 2219296-5 (60x38), 959079-15 (60x64), profilés 2219302-3, 2219300-3, 2219301-3, 2219299-3, 2219297-3",
+  "montage": "notice AA-1318900-4, étapes 1 et 2"
+ },
+ "params": {
+  "L": 59.6,
+  "H": 38.1,
+  "P": 1.9
+ },
+ "etapes": [
+  {
+   "titre": "Décoller les 2 butoirs adhésifs de l'arrière de la porte",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 2 vis de la poignée",
+   "notice": "étape 1 (les vis sortent avant la poignée)"
+  },
+  {
+   "titre": "Retirer la poignée",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "verre",
+   "id": "pd-verre",
+   "nom": "Verre de la porte",
+   "dims": [
+    "L-0.4",
+    "H-0.4",
+    0.3
+   ],
+   "pos": [
+    0,
+    "H/2",
+    0.7999999999999999
+   ],
+   "matiere": "verre",
+   "estime": true,
+   "dans": [
+    "traverseH",
+    "traverseB",
+    "montG",
+    "montD"
+   ],
+   "demontage": {
+    "etape": 3
+   },
+   "note": "Verre non coté (retiré des dessins PDoc, révision 5/15 'Removed glass part'). Épaisseur 3 mm déduite de la gorge 3,1 ±0,15 des profilés (coupe A-A 2219302) ; face avant et taille (porte - 4 mm) déduites de la coupe A-A du dessin 2219296 : à confirmer."
+  },
+  {
+   "cle": "traverseH",
+   "id": "pd-traverse",
+   "nom": "Traverse haute",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    -0.15000000000000002
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5999999999999999,
+    "points": [
+     [
+      "-L/2",
+      "H"
+     ],
+     [
+      "L/2",
+      "H"
+     ],
+     [
+      "L/2-5.1",
+      "H-5.1"
+     ],
+     [
+      "-L/2+5.1",
+      "H-5.1"
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "montG",
+    "montD"
+   ],
+   "note": "Coupes à 45° : les boîtes englobantes se recouvrent aux angles, pas les volumes. Profilé 51 x 19 mm, 596 mm sur la grande face, coupes à 45° (dessin 2219302 : 596 ±0,8, coupe A-A). Section creuse non modélisée (bloc plein). 4 ø2,5 x 1,2 de repère pour la poignée : cotés sur 2219302."
+  },
+  {
+   "cle": "traverseB",
+   "id": "pd-traverse",
+   "nom": "Traverse basse",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    -0.15000000000000002
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5999999999999999,
+    "points": [
+     [
+      "-L/2",
+      0
+     ],
+     [
+      "-L/2+5.1",
+      5.1
+     ],
+     [
+      "L/2-5.1",
+      5.1
+     ],
+     [
+      "L/2",
+      0
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "montG",
+    "montD"
+   ]
+  },
+  {
+   "cle": "montG",
+   "id": "pd-montant-charnieres",
+   "nom": "Montant côté charnières (cuvettes ø35)",
+   "forme": "profil",
+   "fil": "y",
+   "pos": [
+    0,
+    0,
+    -0.15000000000000002
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5999999999999999,
+    "points": [
+     [
+      "-L/2",
+      0
+     ],
+     [
+      "-L/2+5.1",
+      5.1
+     ],
+     [
+      "-L/2+5.1",
+      "H-5.1"
+     ],
+     [
+      "-L/2",
+      "H"
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "-L/2+2.25",
+       "7.85",
+       -0.7999999999999999
+      ],
+      [
+       "-L/2+2.25",
+       "H-7.85",
+       -0.7999999999999999
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.35,
+     "pts": [
+      [
+       "-L/2+3.2",
+       "7.85-2.25",
+       -0.7999999999999999
+      ],
+      [
+       "-L/2+3.2",
+       "7.85+2.25",
+       -0.7999999999999999
+      ],
+      [
+       "-L/2+3.2",
+       "H-7.85-2.25",
+       -0.7999999999999999
+      ],
+      [
+       "-L/2+3.2",
+       "H-7.85+2.25",
+       -0.7999999999999999
+      ]
+     ]
+    }
+   ],
+   "note": "Dessins 2219299 (60x38) et 2219297 (60x64) : ø35 à 22,5 mm du bord, à 78,5 mm des bouts (entraxe 224 ou 480 mm) ; 4 ø7 x 1,2 à ±22,5 mm de l'axe et 9,5 mm vers l'intérieur. Les cuvettes sont dessinées sur la face arrière : sens (côté charnières à gauche vu de face) lu sur les photos du produit."
+  },
+  {
+   "cle": "montD",
+   "id": "pd-montant",
+   "nom": "Montant côté poignée",
+   "forme": "profil",
+   "fil": "y",
+   "pos": [
+    0,
+    0,
+    -0.15000000000000002
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5999999999999999,
+    "points": [
+     [
+      "L/2",
+      0
+     ],
+     [
+      "L/2-5.1",
+      5.1
+     ],
+     [
+      "L/2-5.1",
+      "H-5.1"
+     ],
+     [
+      "L/2",
+      "H"
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.125,
+     "pts": [
+      [
+       "L/2-0.73",
+       "H-6.65",
+       -0.7999999999999999
+      ],
+      [
+       "L/2-0.73",
+       "H-9.15",
+       -0.7999999999999999
+      ],
+      [
+       "L/2-0.73",
+       "6.65",
+       -0.7999999999999999
+      ],
+      [
+       "L/2-0.73",
+       "9.15",
+       -0.7999999999999999
+      ]
+     ]
+    }
+   ],
+   "note": "Dessins 2219300 (60x38) et 2219301 (60x64) : 4 ø2,5 x 1,2 à 7,3 mm du bord, à 66,5 puis 91,5 mm de chaque bout (2 paires, haut et bas)."
+  },
+  {
+   "cle": "poignee",
+   "id": "139291",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "teinte": true,
+   "ancre": "montD",
+   "estime": true,
+   "pos": [
+    "L/2",
+    "H-7.9",
+    -0.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.85,
+      0.075,
+      0
+     ],
+     "dims": [
+      3.6,
+      0.15,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.875,
+      -0.875,
+      0
+     ],
+     "dims": [
+      0.15,
+      2.05,
+      5.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "depl": [
+     11,
+     0,
+     3
+    ],
+    "echelle": 1.6
+   },
+   "etiquette": true,
+   "note": "SET HANDLE 1PC L50 ALU : poignée 50 x 36 x 9,5 mm (dessin 2219296, nomenclature pos. 6). Forme (patte plate sur la face arrière avec 2 trous, rebord qui dépasse du bord de la porte de 9,5 mm et remonte vers l'avant) lue sur les images p.2 et p.3 de la notice : épaisseur de tôle et hauteur du rebord non cotées."
+  },
+  {
+   "id": "101065",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.35,
+   "tete": "fraisee",
+   "ancre": "montD",
+   "pos": [
+    "L/2-0.73",
+    "H-7.9+(-1.25)",
+    -0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.8,
+    "depl": [
+     18,
+     -4,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "etiquette": false,
+   "note": "SCREW FXS ø3.5x13 : 2 vis à 25 mm l'une de l'autre dans les trous de repère du montant (dessins 2219300 / 2219301)."
+  },
+  {
+   "id": "101065",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.35,
+   "tete": "fraisee",
+   "ancre": "montD",
+   "pos": [
+    "L/2-0.73",
+    "H-7.9+(1.25)",
+    -0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.8,
+    "depl": [
+     18,
+     4,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "etiquette": true,
+   "note": "SCREW FXS ø3.5x13 : 2 vis à 25 mm l'une de l'autre dans les trous de repère du montant (dessins 2219300 / 2219301)."
+  },
+  {
+   "id": "107091",
+   "type": "assemblage",
+   "matiere": "plastique_transparent",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.09,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.18
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.5,
+    "echelle": 3.2
+   },
+   "copies": [
+    {
+     "pos": [
+      "L/2-1.8",
+      "H-2.55",
+      -0.95
+     ],
+     "demontage": {
+      "depl": [
+       14,
+       5,
+       3
+      ]
+     },
+     "etiquette": true
+    },
+    {
+     "pos": [
+      "L/2-1.8",
+      "2.55",
+      -0.95
+     ],
+     "demontage": {
+      "depl": [
+       14,
+       -5,
+       3
+      ]
+     }
+    }
+   ],
+   "note": "SET BUMPER 2PC ø8x1.8 TRA (sachet de 2), notice p.4 étape 2 : 1 butoir sur chaque rail horizontal, côté poignée, face arrière. Emplacement lu sur l'image (non coté)."
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "notice": "AA-1227320-2",
+ "titre": "BESTÅ tablette",
+ "sources": {
+  "cotes": "dessins PDoc 1159499-6 (56x35) et 1159500-4 (56x16), assemblages 2308162-1 et 2308303-1",
+  "montage": "notice AA-1227320-2, p.3 (étapes 1 et 2)"
+ },
+ "params": {
+  "L": 56.22,
+  "H": 1.8,
+  "P": 35.6
+ },
+ "etapes": [
+  {
+   "titre": "Soulever la tablette hors de ses 4 supports",
+   "notice": "étape 2 (p.3)"
+  },
+  {
+   "titre": "Retirer les 4 supports des trous du caisson",
+   "notice": "étape 1 (p.3)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "tablette",
+   "id": "pd-tablette",
+   "nom": "Tablette BESTÅ",
+   "forme": "panneau",
+   "fil": "x",
+   "pos": [
+    0,
+    1.05,
+    0
+   ],
+   "dims": [
+    "L",
+    1.8,
+    "P"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.425,
+     "pts": [
+      [
+       -26.56,
+       -0.9,
+       "P/2-1.8"
+      ],
+      [
+       -26.56,
+       -0.9,
+       "-(P/2-1.8)"
+      ],
+      [
+       26.56,
+       -0.9,
+       "P/2-1.8"
+      ],
+      [
+       26.56,
+       -0.9,
+       "-(P/2-1.8)"
+      ]
+     ]
+    }
+   ],
+   "note": "56,22 x 1,8 cm ; 35,6 ou 16,4 de profondeur (dessins). Perçages ø8,5 x 10 en dessous, à 15,5 mm du bout et 18 mm du bord (coupe A-A). Rainure d'about 5 mm non modélisée.",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9
+   }
+  },
+  {
+   "id": "113301",
+   "type": "assemblage",
+   "nom": "Support de tablette",
+   "matiere": "acier",
+   "couleur": "#B9BDC2",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.2,
+      0.75
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0.375
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      -0.1,
+      0.75
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      1.2,
+      0.15
+     ],
+     "pos": [
+      0,
+      -0.6,
+      0.075
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.15,
+     "pos": [
+      0,
+      -1.2,
+      0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.65,
+      0.6
+     ]
+    }
+   ],
+   "note": "HOLD SHELF MLD 15x10 ø3x13 ZMK : languette 15, plaque 10 de haut, tige ø3 x 13 (Spartacus). Épaisseurs, largeur 5 et position de la tige : proportions de l'image notice p.2-3 (non cotées).",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.5,
+    "echelle": 4
+   },
+   "copies": [
+    {
+     "pos": [
+      -28.11,
+      0,
+      "1*(P/2-1.8)"
+     ],
+     "dir": [
+      -1,
+      0,
+      0
+     ],
+     "demontage": {
+      "depl": [
+       -6,
+       -1,
+       7
+      ]
+     },
+     "etiquette": true
+    },
+    {
+     "pos": [
+      -28.11,
+      0,
+      "-1*(P/2-1.8)"
+     ],
+     "dir": [
+      -1,
+      0,
+      0
+     ],
+     "demontage": {
+      "depl": [
+       -6,
+       -1,
+       -7
+      ]
+     }
+    },
+    {
+     "pos": [
+      28.11,
+      0,
+      "1*(P/2-1.8)"
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "demontage": {
+      "depl": [
+       6,
+       -1,
+       7
+      ]
+     }
+    },
+    {
+     "pos": [
+      28.11,
+      0,
+      "-1*(P/2-1.8)"
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "demontage": {
+      "depl": [
+       6,
+       -1,
+       -7
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

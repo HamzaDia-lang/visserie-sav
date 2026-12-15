@@ -1,0 +1,1141 @@
+{
+ "notice": "AA-2181122-3",
+ "titre": "KOMPLEMENT porte-pantalons coulissant (profondeur 58)",
+ "sources": {
+  "cotes": "dessins PDoc 2558262 (ensemble), 2557013 (pré-assemblé), 2633570/2633549/2633568/2633545/2557150/2557204 (rails), 2633577 (côté), 2557452 (barreau)",
+  "montage": "notice AA-2181122-3, étapes 1 à 4"
+ },
+ "params": {
+  "L": 67.6,
+  "n": 6
+ },
+ "calc": {
+  "zi": 26.55,
+  "zf": 27.35,
+  "zc": -0.5,
+  "SLD": 55.3,
+  "y0": 1.0,
+  "xo": "L/2-0.06",
+  "xsc": "L/2-0.65",
+  "zcov": "zi-17.6"
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 2 dispositifs de blocage sous le cadre",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Soulever le porte-pantalons et retirer les 2 plaquettes",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 2 caches et dévisser les 2 coulisses (4 vis)",
+   "notice": "étape 1 (l'étape 2, sortir les coulisses, ne retire aucune pièce)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "cadre",
+   "id": "pd-cadre",
+   "nom": "Cadre du porte-pantalons (rails avant, arrière et côtés)",
+   "forme": "profil",
+   "pos": [
+    0,
+    "y0+1.75",
+    0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 3.5,
+    "points": [
+     [
+      "-L/2",
+      -28.15
+     ],
+     [
+      "L/2",
+      -28.15
+     ],
+     [
+      "L/2",
+      28.15
+     ],
+     [
+      "-L/2",
+      28.15
+     ],
+     [
+      "-L/2",
+      -28.15
+     ],
+     [
+      "-L/2+3.3",
+      -26.55
+     ],
+     [
+      "-L/2+3.3",
+      26.55
+     ],
+     [
+      "L/2-3.3",
+      26.55
+     ],
+     [
+      "L/2-3.3",
+      -26.55
+     ],
+     [
+      "-L/2+3.3",
+      -26.55
+     ],
+     [
+      "-L/2",
+      -28.15
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.3,
+     "pts": [
+      [
+       "-1*(L/2-0.65)",
+       -1.75,
+       "zi-1.5"
+      ],
+      [
+       "-1*(L/2-0.65)",
+       -1.75,
+       "zi-4.7"
+      ],
+      [
+       "1*(L/2-0.65)",
+       -1.75,
+       "zi-1.5"
+      ],
+      [
+       "1*(L/2-0.65)",
+       -1.75,
+       "zi-4.7"
+      ]
+     ]
+    }
+   ],
+   "note": "rails avant/arrière : L x 35 x 16 ; côtés AA-2633577 : 531 x 33 de large (40 de haut sur la coupe, 35 gardé pour tout le cadre : hauteur totale 35 du dessin AA-2557013) ; trous ø6 prof. 10 à 15 et 47 du bout, à 6,5 du bord (bord extérieur supposé, côté coulisse)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "bar4",
+   "id": "pd-barreau",
+   "nom": "Barreau",
+   "forme": "cylindre",
+   "r": 0.725,
+   "h": 55.4,
+   "axe": "z",
+   "si": "n==4",
+   "fil": "z",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cadre",
+   "dans": [
+    "cadre"
+   ],
+   "note": "AA-2557452 : 554 de long, section ~14-15 mm ; AA-2557013 : 4 barreaux au pas de 86, enfoncés de 12 dans les rails",
+   "pos": [
+    0,
+    "y0+1.75",
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      -12.9,
+      "y0+1.75",
+      0
+     ],
+     "etiquette": true
+    },
+    {
+     "pos": [
+      -4.3,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      4.3,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      12.9,
+      "y0+1.75",
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "bar6",
+   "id": "pd-barreau",
+   "nom": "Barreau",
+   "forme": "cylindre",
+   "r": 0.725,
+   "h": 55.4,
+   "axe": "z",
+   "si": "n==6",
+   "fil": "z",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cadre",
+   "dans": [
+    "cadre"
+   ],
+   "note": "AA-2557452 : 554 de long, section ~14-15 mm ; AA-2557013 : 6 barreaux au pas de 86, enfoncés de 12 dans les rails",
+   "pos": [
+    0,
+    "y0+1.75",
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      -21.5,
+      "y0+1.75",
+      0
+     ],
+     "etiquette": true
+    },
+    {
+     "pos": [
+      -12.9,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      -4.3,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      4.3,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      12.9,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      21.5,
+      "y0+1.75",
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "bar9",
+   "id": "pd-barreau",
+   "nom": "Barreau",
+   "forme": "cylindre",
+   "r": 0.725,
+   "h": 55.4,
+   "axe": "z",
+   "si": "n==9",
+   "fil": "z",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cadre",
+   "dans": [
+    "cadre"
+   ],
+   "note": "AA-2557452 : 554 de long, section ~14-15 mm ; AA-2557013 : 9 barreaux au pas de 86, enfoncés de 12 dans les rails",
+   "pos": [
+    0,
+    "y0+1.75",
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      -34.4,
+      "y0+1.75",
+      0
+     ],
+     "etiquette": true
+    },
+    {
+     "pos": [
+      -25.8,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      -17.2,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      -8.6,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      0,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      8.6,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      17.2,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      25.8,
+      "y0+1.75",
+      0
+     ]
+    },
+    {
+     "pos": [
+      34.4,
+      "y0+1.75",
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "coulG",
+   "id": "130782",
+   "type": "assemblage",
+   "nom": "Coulisse gauche",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.92,
+      3.0,
+      "SLD"
+     ],
+     "pos": [
+      -0.54,
+      0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.6,
+      0.15,
+      "SLD-2"
+     ],
+     "pos": [
+      1.3,
+      1.725,
+      -1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.7,
+      0.6
+     ],
+     "pos": [
+      0.46,
+      -0.1,
+      "SLD/2-0.3"
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      0.0,
+      -0.6,
+      "zi-4.7-zc"
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "pos": [
+    "-1*xo",
+    "y0",
+    "zc"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "note": "forme d'après la page 3 de la notice ; L = 553 (Spartacus SLIDE ... L=553) ; mêmes coulisses que le tiroir KOMPLEMENT ; hauteur 46 = cache",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0.5,
+    "depl": [
+     -5,
+     -3,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "cle": "coulD",
+   "id": "130781",
+   "type": "assemblage",
+   "nom": "Coulisse droite",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.92,
+      3.0,
+      "SLD"
+     ],
+     "pos": [
+      0.54,
+      0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.6,
+      0.15,
+      "SLD-2"
+     ],
+     "pos": [
+      -1.3,
+      1.725,
+      -1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.7,
+      0.6
+     ],
+     "pos": [
+      -0.46,
+      -0.1,
+      "SLD/2-0.3"
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.04
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      -0.0,
+      -0.6,
+      "zi-4.7-zc"
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "pos": [
+    "1*xo",
+    "y0",
+    "zc"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "note": "forme d'après la page 3 de la notice ; L = 553 (Spartacus SLIDE ... L=553) ; mêmes coulisses que le tiroir KOMPLEMENT ; hauteur 46 = cache",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0.5,
+    "depl": [
+     5,
+     -3,
+     0
+    ],
+    "echelle": 1,
+    "etiquette": true
+   }
+  },
+  {
+   "id": "130630",
+   "type": "assemblage",
+   "teinte": true,
+   "nom": "Cache de coulisse gauche",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.6,
+      0.55,
+      35.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F2F2EE",
+     "arrondi": 0.08
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      1.8,
+      0,
+      16.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F2F2EE",
+     "arrondi": 0.1
+    }
+   ],
+   "pos": [
+    "-1*(L/2+1.315)",
+    "y0+1.3",
+    "zcov"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EE",
+   "note": "COVER SLIDE 352 x 46 x 6 (Spartacus) ; forme d'après la page 2 de la notice (patte courbe à l'avant)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0.6,
+    "depl": [
+     4.5,
+     6,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "130530",
+   "type": "assemblage",
+   "teinte": true,
+   "nom": "Cache de coulisse droit",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.6,
+      0.55,
+      35.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F2F2EE",
+     "arrondi": 0.08
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      -1.8,
+      0,
+      16.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F2F2EE",
+     "arrondi": 0.1
+    }
+   ],
+   "pos": [
+    "1*(L/2+1.315)",
+    "y0+1.3",
+    "zcov"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EE",
+   "note": "COVER SLIDE 352 x 46 x 6 (Spartacus) ; forme d'après la page 2 de la notice (patte courbe à l'avant)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0.6,
+    "depl": [
+     -4.5,
+     6,
+     0
+    ],
+    "echelle": 1.6,
+    "etiquette": true
+   }
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "-1*(L/2+1.7)",
+    "y0+1.9",
+    "zi-0.7"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coulG",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     3,
+     3,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "-1*(L/2+1.7)",
+    "y0+1.9",
+    "zi-30.85"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coulG",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     3,
+     6,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "1*(L/2+1.7)",
+    "y0+1.9",
+    "zi-0.7"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coulD",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     -3,
+     3,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "109067",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    "1*(L/2+1.7)",
+    "y0+1.9",
+    "zi-30.85"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coulD",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     -3,
+     6,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "195225",
+   "type": "assemblage",
+   "nom": "Plaquette de blocage",
+   "pos": [
+    "-1*xsc",
+    "y0-0.04",
+    "zi-3.1"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.08,
+      4.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      -1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "plaque 48 x 12 x 0,8 (Spartacus BRACKET 48x12x0.8) ; 2 trous espacés de 32 mm = trous du dessous des côtés (AA-2633577, 15 et 47 du bout) ; notice p. 4 (étape 3, 195225) ; dessin PDoc : \"Washer\" SWP-15865",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.8,
+    "depl": [
+     -3,
+     5,
+     3
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "195225",
+   "type": "assemblage",
+   "nom": "Plaquette de blocage",
+   "pos": [
+    "1*xsc",
+    "y0-0.04",
+    "zi-3.1"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.08,
+      4.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.03
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 0.55,
+     "e": 0.06,
+     "pos": [
+      0,
+      0.045,
+      -1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "plaque 48 x 12 x 0,8 (Spartacus BRACKET 48x12x0.8) ; 2 trous espacés de 32 mm = trous du dessous des côtés (AA-2633577, 15 et 47 du bout) ; notice p. 4 (étape 3, 195225) ; dessin PDoc : \"Washer\" SWP-15865",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.8,
+    "depl": [
+     3,
+     5,
+     3
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "110670",
+   "type": "assemblage",
+   "nom": "Dispositif de blocage",
+   "pos": [
+    "-1*xsc",
+    "y0-1.0",
+    "zi-1.5"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.35,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.25,
+      3.2
+     ],
+     "pos": [
+      0,
+      0.5,
+      1.1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    }
+   ],
+   "note": "forme d'après la page 2 et la page 4 de la notice (tige filetée + aile) ; longueur de tige non cotée",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.9,
+    "tours": 4,
+    "depl": [
+     -5,
+     -4,
+     6
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110670",
+   "type": "assemblage",
+   "nom": "Dispositif de blocage",
+   "pos": [
+    "1*xsc",
+    "y0-1.0",
+    "zi-1.5"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.35,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.25,
+      3.2
+     ],
+     "pos": [
+      0,
+      0.5,
+      1.1
+     ],
+     "matiere": "zinc",
+     "arrondi": 0.05
+    }
+   ],
+   "note": "forme d'après la page 2 et la page 4 de la notice (tige filetée + aile) ; longueur de tige non cotée",
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.9,
+    "tours": 4,
+    "depl": [
+     5,
+     -4,
+     6
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  }
+ ]
+}

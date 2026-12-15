@@ -1,0 +1,1302 @@
+{
+ "notice": "AA-2703665-1",
+ "titre": "KALLAX structure 146x39x18",
+ "sources": {
+  "cotes": "dessins PDoc 2276788, 2276784, 2276786, 2276491 (pied), 2533415 (tube court)",
+  "montage": "notice AA-2703665 : étapes 1 à 3 (cadre). Les étapes suivantes se font sur le meuble KALLAX posé sur le cadre."
+ },
+ "params": {
+  "coul": 0
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 pieds réglables sous les pieds du cadre",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 4 vis des tubes courts",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Décrocher les 2 tubes courts",
+   "notice": "étape 1"
+  },
+  {
+   "titre": "Séparer les 2 côtés longs",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "pied-1-1_0",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    -71.225,
+    9.05,
+    -17.525
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied-11_0",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    -71.225,
+    9.05,
+    17.525
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied1-1_0",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    71.225,
+    9.05,
+    -17.525
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied11_0",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    71.225,
+    9.05,
+    17.525
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "tl-1_0",
+   "id": "pd-tube-long",
+   "nom": "Tube long",
+   "dims": [
+    138.45,
+    4.0,
+    1.5
+   ],
+   "pos": [
+    0,
+    15.7,
+    -18.775
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "note": "1384.5 x 40 x 15 (dessin 2276786) ; soudé aux 2 pieds (côté long préassemblé)"
+  },
+  {
+   "cle": "tl1_0",
+   "id": "pd-tube-long",
+   "nom": "Tube long",
+   "dims": [
+    138.45,
+    4.0,
+    1.5
+   ],
+   "pos": [
+    0,
+    15.7,
+    18.775
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "note": "1384.5 x 40 x 15 (dessin 2276786) ; soudé aux 2 pieds (côté long préassemblé)"
+  },
+  {
+   "cle": "tc-1_0",
+   "id": "pd-tube-court",
+   "nom": "Tube court",
+   "dims": [
+    3.03,
+    4.0,
+    31.049999999999997
+   ],
+   "pos": [
+    -70.74,
+    15.7,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 1.5,
+    "depl": [
+     6,
+     14,
+     0
+    ]
+   },
+   "note": "311 x 40, section 30,3 x 40 (dessin 2533415) ; s'accroche dans les pieds"
+  },
+  {
+   "cle": "tc1_0",
+   "id": "pd-tube-court",
+   "nom": "Tube court",
+   "dims": [
+    3.03,
+    4.0,
+    31.049999999999997
+   ],
+   "pos": [
+    70.74,
+    15.7,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "si": "coul==0",
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 1.5,
+    "depl": [
+     -6,
+     14,
+     0
+    ]
+   },
+   "note": "311 x 40, section 30,3 x 40 (dessin 2533415) ; s'accroche dans les pieds"
+  },
+  {
+   "cle": "pied-1-1_1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    -71.225,
+    9.05,
+    -17.525
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied-11_1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    -71.225,
+    9.05,
+    17.525
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied1-1_1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    71.225,
+    9.05,
+    -17.525
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied11_1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    71.225,
+    9.05,
+    17.525
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "tl-1_1",
+   "id": "pd-tube-long",
+   "nom": "Tube long",
+   "dims": [
+    138.45,
+    4.0,
+    1.5
+   ],
+   "pos": [
+    0,
+    15.7,
+    -18.775
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "note": "1384.5 x 40 x 15 (dessin 2276786) ; soudé aux 2 pieds (côté long préassemblé)"
+  },
+  {
+   "cle": "tl1_1",
+   "id": "pd-tube-long",
+   "nom": "Tube long",
+   "dims": [
+    138.45,
+    4.0,
+    1.5
+   ],
+   "pos": [
+    0,
+    15.7,
+    18.775
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "note": "1384.5 x 40 x 15 (dessin 2276786) ; soudé aux 2 pieds (côté long préassemblé)"
+  },
+  {
+   "cle": "tc-1_1",
+   "id": "pd-tube-court",
+   "nom": "Tube court",
+   "dims": [
+    3.03,
+    4.0,
+    31.049999999999997
+   ],
+   "pos": [
+    -70.74,
+    15.7,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 1.5,
+    "depl": [
+     6,
+     14,
+     0
+    ]
+   },
+   "note": "311 x 40, section 30,3 x 40 (dessin 2533415) ; s'accroche dans les pieds"
+  },
+  {
+   "cle": "tc1_1",
+   "id": "pd-tube-court",
+   "nom": "Tube court",
+   "dims": [
+    3.03,
+    4.0,
+    31.049999999999997
+   ],
+   "pos": [
+    70.74,
+    15.7,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "si": "coul==1",
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 1.5,
+    "depl": [
+     -6,
+     14,
+     0
+    ]
+   },
+   "note": "311 x 40, section 30,3 x 40 (dessin 2533415) ; s'accroche dans les pieds"
+  },
+  {
+   "cle": "pied-1-1_2",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    -71.225,
+    9.05,
+    -17.525
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied-11_2",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    -71.225,
+    9.05,
+    17.525
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied1-1_2",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    71.225,
+    9.05,
+    -17.525
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "pied11_2",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    4.0,
+    17.3,
+    4.0
+   ],
+   "pos": [
+    71.225,
+    9.05,
+    17.525
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "40 x 40 x 173 (dessin 2276491)"
+  },
+  {
+   "cle": "tl-1_2",
+   "id": "pd-tube-long",
+   "nom": "Tube long",
+   "dims": [
+    138.45,
+    4.0,
+    1.5
+   ],
+   "pos": [
+    0,
+    15.7,
+    -18.775
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     -44
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "1384.5 x 40 x 15 (dessin 2276786) ; soudé aux 2 pieds (côté long préassemblé)"
+  },
+  {
+   "cle": "tl1_2",
+   "id": "pd-tube-long",
+   "nom": "Tube long",
+   "dims": [
+    138.45,
+    4.0,
+    1.5
+   ],
+   "pos": [
+    0,
+    15.7,
+    18.775
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "1384.5 x 40 x 15 (dessin 2276786) ; soudé aux 2 pieds (côté long préassemblé)"
+  },
+  {
+   "cle": "tc-1_2",
+   "id": "pd-tube-court",
+   "nom": "Tube court",
+   "dims": [
+    3.03,
+    4.0,
+    31.049999999999997
+   ],
+   "pos": [
+    -70.74,
+    15.7,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 1.5,
+    "depl": [
+     6,
+     14,
+     0
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "311 x 40, section 30,3 x 40 (dessin 2533415) ; s'accroche dans les pieds"
+  },
+  {
+   "cle": "tc1_2",
+   "id": "pd-tube-court",
+   "nom": "Tube court",
+   "dims": [
+    3.03,
+    4.0,
+    31.049999999999997
+   ],
+   "pos": [
+    70.74,
+    15.7,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "si": "coul==2",
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 1.5,
+    "depl": [
+     -6,
+     14,
+     0
+    ]
+   },
+   "couleur": "#B5AC9A",
+   "note": "311 x 40, section 30,3 x 40 (dessin 2533415) ; s'accroche dans les pieds"
+  },
+  {
+   "id": "131399",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -71.225,
+    0.2,
+    -17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul==0",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     -4,
+     0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond"
+  },
+  {
+   "id": "131399",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -71.225,
+    0.2,
+    17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul==0",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     -4,
+     0,
+     4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond"
+  },
+  {
+   "id": "131399",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    71.225,
+    0.2,
+    -17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul==0",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     4,
+     0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond"
+  },
+  {
+   "id": "131399",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    71.225,
+    0.2,
+    17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul==0",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     4,
+     0,
+     4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond",
+   "etiquette": true
+  },
+  {
+   "id": "157732",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "noir",
+   "pos": [
+    -71.225,
+    0.2,
+    -17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul>=1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     -4,
+     0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond"
+  },
+  {
+   "id": "157732",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "noir",
+   "pos": [
+    -71.225,
+    0.2,
+    17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul>=1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     -4,
+     0,
+     4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond"
+  },
+  {
+   "id": "157732",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "noir",
+   "pos": [
+    71.225,
+    0.2,
+    -17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul>=1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     4,
+     0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond"
+  },
+  {
+   "id": "157732",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "noir",
+   "pos": [
+    71.225,
+    0.2,
+    17.525
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "si": "coul>=1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.2,
+    "depl": [
+     4,
+     0,
+     4
+    ],
+    "echelle": 2.4
+   },
+   "note": "M8x20, hexagone 18 x 7 (notice p. 12) ; dessiné rond",
+   "etiquette": true
+  },
+  {
+   "id": "116654",
+   "nom": "Vis M5x8",
+   "type": "vis",
+   "len": 0.8,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -72.725,
+    15.7,
+    -15.374999999999998
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     2.5,
+     0,
+     2.5
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "116654",
+   "nom": "Vis M5x8",
+   "type": "vis",
+   "len": 0.8,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -72.725,
+    15.7,
+    15.374999999999998
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     2.5,
+     0,
+     -2.5
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "116654",
+   "nom": "Vis M5x8",
+   "type": "vis",
+   "len": 0.8,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    72.725,
+    15.7,
+    -15.374999999999998
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     -2.5,
+     0,
+     2.5
+    ],
+    "echelle": 3.0
+   }
+  },
+  {
+   "id": "116654",
+   "nom": "Vis M5x8",
+   "type": "vis",
+   "len": 0.8,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    72.725,
+    15.7,
+    15.374999999999998
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     -2.5,
+     0,
+     -2.5
+    ],
+    "echelle": 3.0
+   },
+   "etiquette": true
+  }
+ ]
+}

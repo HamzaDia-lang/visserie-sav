@@ -1,0 +1,2891 @@
+{
+ "notice": "AA-1009361-5",
+ "titre": "KALLAX bloc 2 tiroirs 33x33",
+ "sources": {
+  "cotes": "dessins PDoc 2180833 (ensemble), 563133 (insert plié), 563139 (insert à plat), 563140 (perçages), 563134 (tiroir), 563136 (façade), 563137 (fond) ; Spartacus pour côté et arrière",
+  "montage": "notice AA-1009361-5, étapes 1 à 15 (étape 1 = pliage du HDF, non représentée)"
+ },
+ "params": {},
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Sortir les 2 tiroirs de l'insert",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Dévisser les 2 vis du côté droit de l'insert",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Dévisser les 2 vis du côté gauche de l'insert",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Sortir l'insert de la case",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Retirer le gabarit de repérage de la case",
+   "notice": "étapes 10 et 11"
+  },
+  {
+   "titre": "Dévisser le bouton de chaque tiroir",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Décoller les 2 butoirs au dos de chaque tiroir",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Dévisser les coulisses de chaque tiroir (4 vis)",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer les 2 clous des côtés de chaque tiroir",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer l'arrière de chaque tiroir",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Sortir le fond de chaque tiroir",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Desserrer et retirer les 2 excentriques de chaque tiroir",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les côtés et les 2 tourillons de chaque tiroir",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 2 goujons de la façade de chaque tiroir",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "insert",
+   "id": "pd-insert",
+   "nom": "Insert plié : face intérieure",
+   "forme": "profil",
+   "pos": [
+    0,
+    16.7,
+    0
+   ],
+   "fil": "y",
+   "dans": [
+    "insertbrut"
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 33.4,
+    "points": [
+     [
+      -16.45,
+      17.17
+     ],
+     [
+      -16.45,
+      -18.78
+     ],
+     [
+      16.45,
+      -18.78
+     ],
+     [
+      16.45,
+      17.17
+     ],
+     [
+      16.35,
+      17.17
+     ],
+     [
+      16.35,
+      -18.68
+     ],
+     [
+      -16.35,
+      -18.68
+     ],
+     [
+      -16.35,
+      17.17
+     ]
+    ]
+   },
+   "note": "AA-563133-6 / AA-563139-5 : HDF plié 332 x 334 x 361, ép. 2,5 ; la face intérieure suit la couleur (photos ikea.com)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 40,
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "cle": "insertbrut",
+   "id": "pd-insert",
+   "partie": true,
+   "nom": "Insert plié : face extérieure en HDF brut",
+   "forme": "profil",
+   "pos": [
+    0,
+    16.7,
+    0
+   ],
+   "matiere": "bois_brut",
+   "dans": [
+    "insert"
+   ],
+   "suit": "insert",
+   "profil": {
+    "plan": "xz",
+    "ep": 33.4,
+    "points": [
+     [
+      -16.75,
+      17.17
+     ],
+     [
+      -16.75,
+      11.270000000000001
+     ],
+     [
+      -16.6,
+      11.270000000000001
+     ],
+     [
+      -16.6,
+      -18.93
+     ],
+     [
+      16.6,
+      -18.93
+     ],
+     [
+      16.6,
+      14.770000000000001
+     ],
+     [
+      16.75,
+      14.770000000000001
+     ],
+     [
+      16.75,
+      17.17
+     ],
+     [
+      16.45,
+      17.17
+     ],
+     [
+      16.45,
+      -18.78
+     ],
+     [
+      -16.45,
+      -18.78
+     ],
+     [
+      -16.45,
+      17.17
+     ]
+    ]
+   },
+   "note": "face extérieure brune non teintée (photos ikea.com) ; ailes avant 59 mm à gauche, 24 mm à droite (AA-563133-6) ; saillie 1,5 mm déduite de 335 hors tout",
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "cle": "rc0_-1",
+   "id": "123799",
+   "type": "assemblage",
+   "nom": "Coulisse de caisson gauche",
+   "pos": [
+    -16.35,
+    4.35,
+    0.62
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.8,
+      33.0
+     ],
+     "pos": [
+      0.06,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      0.425,
+      1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      0.425,
+      -1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      0.4,
+      0,
+      15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      0.5,
+      0,
+      12.65
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      0.5,
+      0,
+      -9.75
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "insert",
+   "note": "SWA-02564 / 02567 (2180833, pos. 3 et 4), 123799/123800 Spartacus L=330 GR ; pré-montée sur l'insert ; hauteurs 43,5 et 210 mm, rivets AA-563140-6 ; forme : p. 4 de la notice",
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "cle": "rc0_1",
+   "id": "123800",
+   "type": "assemblage",
+   "nom": "Coulisse de caisson droite",
+   "pos": [
+    16.35,
+    4.35,
+    0.62
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.8,
+      33.0
+     ],
+     "pos": [
+      -0.06,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      -0.425,
+      1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      -0.425,
+      -1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      -0.4,
+      0,
+      15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      -0.5,
+      0,
+      12.65
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      -0.5,
+      0,
+      -9.75
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "insert",
+   "note": "SWA-02564 / 02567 (2180833, pos. 3 et 4), 123799/123800 Spartacus L=330 GR ; pré-montée sur l'insert ; hauteurs 43,5 et 210 mm, rivets AA-563140-6 ; forme : p. 4 de la notice",
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "cle": "rc1_-1",
+   "id": "123799",
+   "type": "assemblage",
+   "nom": "Coulisse de caisson gauche",
+   "pos": [
+    -16.35,
+    21.0,
+    0.62
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.8,
+      33.0
+     ],
+     "pos": [
+      0.06,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      0.425,
+      1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      0.425,
+      -1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      0.4,
+      0,
+      15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      0.5,
+      0,
+      12.65
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      0.5,
+      0,
+      -9.75
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "insert",
+   "note": "SWA-02564 / 02567 (2180833, pos. 3 et 4), 123799/123800 Spartacus L=330 GR ; pré-montée sur l'insert ; hauteurs 43,5 et 210 mm, rivets AA-563140-6 ; forme : p. 4 de la notice",
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "cle": "rc1_1",
+   "id": "123800",
+   "type": "assemblage",
+   "nom": "Coulisse de caisson droite",
+   "pos": [
+    16.35,
+    21.0,
+    0.62
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.8,
+      33.0
+     ],
+     "pos": [
+      -0.06,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      -0.425,
+      1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.85,
+      0.12,
+      33.0
+     ],
+     "pos": [
+      -0.425,
+      -1.34,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      -0.4,
+      0,
+      15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      -0.5,
+      0,
+      12.65
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.1,
+     "pos": [
+      -0.5,
+      0,
+      -9.75
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "insert",
+   "note": "SWA-02564 / 02567 (2180833, pos. 3 et 4), 123799/123800 Spartacus L=330 GR ; pré-montée sur l'insert ; hauteurs 43,5 et 210 mm, rivets AA-563140-6 ; forme : p. 4 de la notice",
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.6,
+    8.7,
+    15.570000000000002
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "AA-563140-6 : ø3 dans l'aile, ø4 dans le côté, à 16 mm du bord avant, hauteurs 87 et 247 mm ; la vis est vissée dans la paroi de la case (non dessinée)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.4,
+    "depl": [
+     -6,
+     -4,
+     14
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.6,
+    24.7,
+    15.570000000000002
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "AA-563140-6 : ø3 dans l'aile, ø4 dans le côté, à 16 mm du bord avant, hauteurs 87 et 247 mm ; la vis est vissée dans la paroi de la case (non dessinée)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.4,
+    "depl": [
+     -6,
+     4,
+     14
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.6,
+    8.7,
+    15.570000000000002
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "note": "AA-563140-6 : ø3 dans l'aile, ø4 dans le côté, à 16 mm du bord avant, hauteurs 87 et 247 mm ; la vis est vissée dans la paroi de la case (non dessinée)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.4,
+    "depl": [
+     6,
+     -4,
+     14
+    ],
+    "echelle": 4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 0.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.6,
+    24.7,
+    15.570000000000002
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "note": "AA-563140-6 : ø3 dans l'aile, ø4 dans le côté, à 16 mm du bord avant, hauteurs 87 et 247 mm ; la vis est vissée dans la paroi de la case (non dessinée)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.4,
+    "depl": [
+     6,
+     4,
+     14
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "123482",
+   "nom": "Gabarit de repérage",
+   "type": "assemblage",
+   "pos": [
+    -9,
+    0.1,
+    15.970000000000002
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_noir",
+   "outil": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      0.15,
+      2.4
+     ],
+     "pos": [
+      0,
+      1.9,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      1.9,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      0.5,
+      0.15
+     ],
+     "pos": [
+      0,
+      2.15,
+      1.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      0.15,
+      1.9
+     ],
+     "pos": [
+      0,
+      0.0,
+      -2.1
+     ]
+    }
+   ],
+   "note": "notice p. 3 et p. 9 (pièce pliée en Z) ; MOUNTING DIST. 19/19 (123482) ou 20.5/20.5 (131351, 2180833 pos. 6) : 19 mm par tronçon (désignation Spartacus)",
+   "demontage": {
+    "etape": 5,
+    "sortie": 14,
+    "depl": [
+     -6,
+     4,
+     6
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "cle": "f0",
+   "id": "pd-facade",
+   "nom": "Façade du tiroir du bas",
+   "dims": [
+    33.0,
+    16.35,
+    1.6
+   ],
+   "pos": [
+    0,
+    8.375,
+    18.13
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.25,
+     "pts": [
+      [
+       0,
+       -0.025,
+       0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -14.4,
+       -1.975,
+       -0.8
+      ],
+      [
+       14.4,
+       -1.975,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.3,
+     "pts": [
+      [
+       -14.4,
+       -3.575,
+       -0.8
+      ],
+      [
+       14.4,
+       -3.575,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "AA-563136-9 : 330 x 163,5 x 16 ; trou du bouton ø5 à 165 du bout et 82 du haut ; trous ø5 (goujon) et ø6 (tourillon) à 21 du bout, à 62 et 46 du bas",
+   "demontage": {
+    "etape": 1,
+    "sortie": 36,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "depl": [
+     -46,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "s0_-1",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche du tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    33.0
+   ],
+   "pos": [
+    -14.4,
+    5.4,
+    0.83
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "b0",
+    "fo0",
+    "insert",
+    "insertbrut"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.6,
+       1.0,
+       13.1
+      ]
+     ]
+    }
+   ],
+   "note": "Spartacus : côté 330 x 70 x 12 (563134 : 3, Drawerside 330x70x12) ; hauteur au-dessus de la façade déduite des trous (46 et 62 mm, 563136) ; excentrique à 34 mm du bord : valeur du KOMPLEMENT (même goujon 118331), non cotée ici",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "depl": [
+     -12,
+     0,
+     -2
+    ]
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "s0_1",
+   "id": "pd-cote-d",
+   "nom": "Côté droit du tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    33.0
+   ],
+   "pos": [
+    14.4,
+    5.4,
+    0.83
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "b0",
+    "fo0",
+    "insert",
+    "insertbrut"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.6,
+       1.0,
+       13.1
+      ]
+     ]
+    }
+   ],
+   "note": "Spartacus : côté 330 x 70 x 12 (563134 : 3, Drawerside 330x70x12) ; hauteur au-dessus de la façade déduite des trous (46 et 62 mm, 563136) ; excentrique à 34 mm du bord : valeur du KOMPLEMENT (même goujon 118331), non cotée ici",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "depl": [
+     12,
+     0,
+     -2
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "b0",
+   "id": "pd-arriere",
+   "nom": "Arrière du tiroir",
+   "dims": [
+    28.2,
+    8.4,
+    1.2
+   ],
+   "pos": [
+    0,
+    6.1,
+    -15.07
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "s0_-1",
+    "s0_1",
+    "fo0",
+    "insert",
+    "insertbrut"
+   ],
+   "note": "Spartacus : arrière 282 x 84 x 12 (128582) ; bas aligné sur le bas des côtés, dépasse de 14 mm au-dessus (vue p. 7 de la notice) ; non coté sur un dessin PDoc",
+   "demontage": {
+    "etape": 10,
+    "sortie": 1.5,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     9,
+     -10
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "cle": "fo0",
+   "id": "pd-fond",
+   "nom": "Fond du tiroir",
+   "dims": [
+    29.8,
+    0.25,
+    31.85
+   ],
+   "pos": [
+    0,
+    2.775,
+    2.005
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "s0_-1",
+    "s0_1",
+    "b0",
+    "f0",
+    "insert",
+    "insertbrut"
+   ],
+   "note": "AA-563137-5 : 298 x 318,5 x 2,5 ; rainure de la façade : 3,5 de haut à 24 mm du bas (563136) ; engagement de 6 mm dans la façade (cote 6 du dessin)",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.0,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     -9,
+     -14
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -14.4,
+    6.4,
+    17.33
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "f0",
+   "suit": "f0",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     -2.5,
+     3,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -14.4,
+    4.8,
+    17.03
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.9,
+    "depl": [
+     -4,
+     -2,
+     -10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    -15.0,
+    6.4,
+    13.93
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -5,
+     4,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    -15.0,
+    5.6,
+    -15.07
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.4,
+    "depl": [
+     -3,
+     3,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    14.4,
+    6.4,
+    17.33
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "f0",
+   "suit": "f0",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     2.5,
+     3,
+     -8
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    14.4,
+    4.8,
+    17.03
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.9,
+    "depl": [
+     4,
+     -2,
+     -10
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    15.0,
+    6.4,
+    13.93
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     5,
+     4,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    15.0,
+    5.6,
+    -15.07
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.4,
+    "depl": [
+     3,
+     3,
+     0
+    ],
+    "echelle": 3
+   },
+   "etiquette": true
+  },
+  {
+   "cle": "d0_-1",
+   "id": "123801",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    -15.05,
+    4.35,
+    0.83
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      -0.15,
+      -1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      -0.15,
+      1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.45,
+     "pos": [
+      -0.28,
+      0,
+      -15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f0",
+   "note": "SWA-02565 / 02566 (563134) ; L = 330 ; côté d'après l'image p. 8 (123801 à gauche, 123802 à droite vus de face), forme p. 3 et p. 8 ; roulette à l'arrière",
+   "demontage": {
+    "etape": 8,
+    "sortie": 0.5,
+    "depl": [
+     -6,
+     -2,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -15.549999999999999,
+    3.9,
+    13.33
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     -3,
+     -2,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées"
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -15.549999999999999,
+    4.8,
+    -0.67
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     -3,
+     3,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées"
+  },
+  {
+   "cle": "d0_1",
+   "id": "123802",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    15.05,
+    4.35,
+    0.83
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      0.15,
+      -1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      0.15,
+      1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.45,
+     "pos": [
+      0.28,
+      0,
+      -15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f0",
+   "note": "SWA-02565 / 02566 (563134) ; L = 330 ; côté d'après l'image p. 8 (123801 à gauche, 123802 à droite vus de face), forme p. 3 et p. 8 ; roulette à l'arrière",
+   "demontage": {
+    "etape": 8,
+    "sortie": 0.5,
+    "depl": [
+     6,
+     -2,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.549999999999999,
+    3.9,
+    13.33
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     3,
+     -2,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées",
+   "etiquette": true
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.549999999999999,
+    4.8,
+    -0.67
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     3,
+     3,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées"
+  },
+  {
+   "id": "100412",
+   "nom": "Vis du bouton",
+   "type": "vis",
+   "len": 2.3,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    0,
+    8.35,
+    18.48
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     6,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "etiquette": true
+  },
+  {
+   "id": "106266",
+   "nom": "Bouton",
+   "type": "bouton",
+   "d": 1.2,
+   "h": 1.6,
+   "pos": [
+    0,
+    8.35,
+    18.93
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "f0",
+   "note": "SET KNOB ø12x16 M4 ALU (Spartacus) : ø12, longueur 16 mm",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     6,
+     6
+    ],
+    "echelle": 2.6,
+    "t0": 0.5,
+    "t1": 1
+   },
+   "etiquette": true
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "pos": [
+    -12.0,
+    8.7,
+    -15.76
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "note": "BUMPER ADH ø8x1.8 (563134 : 2 par tiroir) ; emplacement : vue p. 8 (étape 9), non coté",
+   "demontage": {
+    "etape": 7,
+    "sortie": 0.6,
+    "depl": [
+     -8,
+     5,
+     -4
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "pos": [
+    12.0,
+    8.7,
+    -15.76
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "note": "BUMPER ADH ø8x1.8 (563134 : 2 par tiroir) ; emplacement : vue p. 8 (étape 9), non coté",
+   "demontage": {
+    "etape": 7,
+    "sortie": 0.6,
+    "depl": [
+     8,
+     5,
+     -4
+    ],
+    "echelle": 4
+   },
+   "etiquette": true
+  },
+  {
+   "cle": "f1",
+   "id": "pd-facade",
+   "nom": "Façade du tiroir du haut",
+   "dims": [
+    33.0,
+    16.35,
+    1.6
+   ],
+   "pos": [
+    0,
+    25.025,
+    18.13
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.25,
+     "pts": [
+      [
+       0,
+       -0.025,
+       0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -14.4,
+       -1.975,
+       -0.8
+      ],
+      [
+       14.4,
+       -1.975,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.3,
+     "pts": [
+      [
+       -14.4,
+       -3.575,
+       -0.8
+      ],
+      [
+       14.4,
+       -3.575,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "AA-563136-9 : 330 x 163,5 x 16 ; trou du bouton ø5 à 165 du bout et 82 du haut ; trous ø5 (goujon) et ø6 (tourillon) à 21 du bout, à 62 et 46 du bas",
+   "demontage": {
+    "etape": 1,
+    "sortie": 36,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "depl": [
+     46,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "s1_-1",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche du tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    33.0
+   ],
+   "pos": [
+    -14.4,
+    22.05,
+    0.83
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "b1",
+    "fo1",
+    "insert",
+    "insertbrut"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.6,
+       1.0,
+       13.1
+      ]
+     ]
+    }
+   ],
+   "note": "Spartacus : côté 330 x 70 x 12 (563134 : 3, Drawerside 330x70x12) ; hauteur au-dessus de la façade déduite des trous (46 et 62 mm, 563136) ; excentrique à 34 mm du bord : valeur du KOMPLEMENT (même goujon 118331), non cotée ici",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "depl": [
+     -12,
+     0,
+     -2
+    ]
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "s1_1",
+   "id": "pd-cote-d",
+   "nom": "Côté droit du tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    33.0
+   ],
+   "pos": [
+    14.4,
+    22.05,
+    0.83
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "b1",
+    "fo1",
+    "insert",
+    "insertbrut"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.6,
+       1.0,
+       13.1
+      ]
+     ]
+    }
+   ],
+   "note": "Spartacus : côté 330 x 70 x 12 (563134 : 3, Drawerside 330x70x12) ; hauteur au-dessus de la façade déduite des trous (46 et 62 mm, 563136) ; excentrique à 34 mm du bord : valeur du KOMPLEMENT (même goujon 118331), non cotée ici",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "depl": [
+     12,
+     0,
+     -2
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "b1",
+   "id": "pd-arriere",
+   "nom": "Arrière du tiroir",
+   "dims": [
+    28.2,
+    8.4,
+    1.2
+   ],
+   "pos": [
+    0,
+    22.75,
+    -15.07
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "s1_-1",
+    "s1_1",
+    "fo1",
+    "insert",
+    "insertbrut"
+   ],
+   "note": "Spartacus : arrière 282 x 84 x 12 (128582) ; bas aligné sur le bas des côtés, dépasse de 14 mm au-dessus (vue p. 7 de la notice) ; non coté sur un dessin PDoc",
+   "demontage": {
+    "etape": 10,
+    "sortie": 1.5,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     9,
+     -10
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "cle": "fo1",
+   "id": "pd-fond",
+   "nom": "Fond du tiroir",
+   "dims": [
+    29.8,
+    0.25,
+    31.85
+   ],
+   "pos": [
+    0,
+    19.425,
+    2.005
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "s1_-1",
+    "s1_1",
+    "b1",
+    "f1",
+    "insert",
+    "insertbrut"
+   ],
+   "note": "AA-563137-5 : 298 x 318,5 x 2,5 ; rainure de la façade : 3,5 de haut à 24 mm du bas (563136) ; engagement de 6 mm dans la façade (cote 6 du dessin)",
+   "demontage": {
+    "etape": 11,
+    "sortie": 1.0,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     -9,
+     -14
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -14.4,
+    23.05,
+    17.33
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "f1",
+   "suit": "f1",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     -2.5,
+     3,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -14.4,
+    21.45,
+    17.03
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.9,
+    "depl": [
+     -4,
+     -2,
+     -10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    -15.0,
+    23.05,
+    13.93
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -5,
+     4,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    -15.0,
+    22.25,
+    -15.07
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.4,
+    "depl": [
+     -3,
+     3,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    14.4,
+    23.05,
+    17.33
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "f1",
+   "suit": "f1",
+   "demontage": {
+    "etape": 14,
+    "sortie": 1.6,
+    "depl": [
+     2.5,
+     3,
+     -8
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    14.4,
+    21.45,
+    17.03
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 13,
+    "sortie": 1.9,
+    "depl": [
+     4,
+     -2,
+     -10
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    15.0,
+    23.05,
+    13.93
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     5,
+     4,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    15.0,
+    22.25,
+    -15.07
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.4,
+    "depl": [
+     3,
+     3,
+     0
+    ],
+    "echelle": 3
+   }
+  },
+  {
+   "cle": "d1_-1",
+   "id": "123801",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    -15.05,
+    21.0,
+    0.83
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      -0.15,
+      -1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      -0.15,
+      1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.45,
+     "pos": [
+      -0.28,
+      0,
+      -15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f1",
+   "note": "SWA-02565 / 02566 (563134) ; L = 330 ; côté d'après l'image p. 8 (123801 à gauche, 123802 à droite vus de face), forme p. 3 et p. 8 ; roulette à l'arrière",
+   "demontage": {
+    "etape": 8,
+    "sortie": 0.5,
+    "depl": [
+     -6,
+     -2,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -15.549999999999999,
+    20.55,
+    13.33
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     -3,
+     -2,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées"
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -15.549999999999999,
+    21.45,
+    -0.67
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     -3,
+     3,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées"
+  },
+  {
+   "cle": "d1_1",
+   "id": "123802",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    15.05,
+    21.0,
+    0.83
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      0.15,
+      -1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.1,
+      33.0
+     ],
+     "pos": [
+      0.15,
+      1.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.45,
+     "pos": [
+      0.28,
+      0,
+      -15.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f1",
+   "note": "SWA-02565 / 02566 (563134) ; L = 330 ; côté d'après l'image p. 8 (123801 à gauche, 123802 à droite vus de face), forme p. 3 et p. 8 ; roulette à l'arrière",
+   "demontage": {
+    "etape": 8,
+    "sortie": 0.5,
+    "depl": [
+     6,
+     -2,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.549999999999999,
+    20.55,
+    13.33
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     3,
+     -2,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées"
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.549999999999999,
+    21.45,
+    -0.67
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 1.6,
+    "depl": [
+     3,
+     3,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "4 vis par tiroir (notice p. 8) ; positions le long de la coulisse non cotées"
+  },
+  {
+   "id": "100412",
+   "nom": "Vis du bouton",
+   "type": "vis",
+   "len": 2.3,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    0,
+    25.0,
+    18.48
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     6,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "106266",
+   "nom": "Bouton",
+   "type": "bouton",
+   "d": 1.2,
+   "h": 1.6,
+   "pos": [
+    0,
+    25.0,
+    18.93
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "f1",
+   "note": "SET KNOB ø12x16 M4 ALU (Spartacus) : ø12, longueur 16 mm",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     6,
+     6
+    ],
+    "echelle": 2.6,
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "pos": [
+    -12.0,
+    25.35,
+    -15.76
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "note": "BUMPER ADH ø8x1.8 (563134 : 2 par tiroir) ; emplacement : vue p. 8 (étape 9), non coté",
+   "demontage": {
+    "etape": 7,
+    "sortie": 0.6,
+    "depl": [
+     -8,
+     5,
+     -4
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "pos": [
+    12.0,
+    25.35,
+    -15.76
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "note": "BUMPER ADH ø8x1.8 (563134 : 2 par tiroir) ; emplacement : vue p. 8 (étape 9), non coté",
+   "demontage": {
+    "etape": 7,
+    "sortie": 0.6,
+    "depl": [
+     8,
+     5,
+     -4
+    ],
+    "echelle": 4
+   }
+  }
+ ]
+}

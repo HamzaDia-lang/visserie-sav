@@ -1,0 +1,946 @@
+{
+ "notice": "AA-2699149-2",
+ "titre": "LACK étagère murale 30x190",
+ "sources": {
+  "cotes": "dessins PDoc 578760 (panneau arrière), 578743 (tablette), 410714 (ensemble)",
+  "montage": "notice AA-2699149-2, p. 6 à 12 (montage debout p. 7-9, montage couché p. 10-12)"
+ },
+ "params": {
+  "L": 30,
+  "H": 190,
+  "P": 27.9,
+  "ep": 4.9,
+  "pf": 23.0,
+  "ls": 29.8
+ },
+ "calc": {
+  "zp": "-P/2+ep/2",
+  "zs": "-P/2+ep+pf/2",
+  "zb": -13.95
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 2 grandes vis de la plaque du haut",
+   "notice": "montage debout, étape 2 (p. 8) : 2 vis dans les fentes de la plaque, étagère du haut"
+  },
+  {
+   "titre": "Retirer la plaque d'accrochage du haut",
+   "notice": "montage debout, étape 2 (p. 8)"
+  },
+  {
+   "titre": "Dévisser les 12 grandes vis avec la clé",
+   "notice": "montage debout, étape 1 (p. 7) : 12 vis, 6 étagères"
+  },
+  {
+   "titre": "Retirer les 7 étagères du panneau arrière",
+   "notice": "montage debout, étapes 1 et 2 (p. 7-8)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "planche",
+   "id": "pd-panneau-arriere",
+   "nom": "Panneau arrière 30 x 190",
+   "dims": [
+    "L",
+    "H",
+    "ep"
+   ],
+   "pos": [
+    0,
+    "H/2",
+    "zp"
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 4,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     -6
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       -12.8,
+       -92.4,
+       -2.45
+      ],
+      [
+       12.8,
+       -92.4,
+       -2.45
+      ],
+      [
+       -12.8,
+       -61.6,
+       -2.45
+      ],
+      [
+       12.8,
+       -61.6,
+       -2.45
+      ],
+      [
+       -12.8,
+       -30.8,
+       -2.45
+      ],
+      [
+       12.8,
+       -30.8,
+       -2.45
+      ],
+      [
+       -12.8,
+       0.0,
+       -2.45
+      ],
+      [
+       12.8,
+       0.0,
+       -2.45
+      ],
+      [
+       -12.8,
+       30.8,
+       -2.45
+      ],
+      [
+       12.8,
+       30.8,
+       -2.45
+      ],
+      [
+       -12.8,
+       61.6,
+       -2.45
+      ],
+      [
+       12.8,
+       61.6,
+       -2.45
+      ],
+      [
+       -12.8,
+       92.4,
+       -2.45
+      ],
+      [
+       12.8,
+       92.4,
+       -2.45
+      ]
+     ]
+    }
+   ],
+   "note": "1900 x 300 x 49 mm, 14 trous ø8 fraisés à 22 mm des bords et 26 mm du bout, pas 308 mm (dessin 578760). Face avec les trous = côté mur."
+  },
+  {
+   "cle": "et0",
+   "id": "pd-etagere",
+   "nom": "Étagère 1",
+   "dims": [
+    "ls",
+    "ep",
+    "pf"
+   ],
+   "pos": [
+    0,
+    2.6,
+    "zs"
+   ],
+   "fil": "x",
+   "dans": [],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     -9,
+     16
+    ]
+   },
+   "etiquette": false,
+   "note": "298 x 230 x 49 mm (dessin 578743), centrée sur ses 2 trous de vis. Écart libre entre étagères 259 mm (dessin 410714)."
+  },
+  {
+   "cle": "et1",
+   "id": "pd-etagere",
+   "nom": "Étagère 2",
+   "dims": [
+    "ls",
+    "ep",
+    "pf"
+   ],
+   "pos": [
+    0,
+    33.4,
+    "zs"
+   ],
+   "fil": "x",
+   "dans": [],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     -6,
+     16
+    ]
+   },
+   "etiquette": false,
+   "note": "298 x 230 x 49 mm (dessin 578743), centrée sur ses 2 trous de vis. Écart libre entre étagères 259 mm (dessin 410714)."
+  },
+  {
+   "cle": "et2",
+   "id": "pd-etagere",
+   "nom": "Étagère 3",
+   "dims": [
+    "ls",
+    "ep",
+    "pf"
+   ],
+   "pos": [
+    0,
+    64.2,
+    "zs"
+   ],
+   "fil": "x",
+   "dans": [],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     -3,
+     16
+    ]
+   },
+   "etiquette": false,
+   "note": "298 x 230 x 49 mm (dessin 578743), centrée sur ses 2 trous de vis. Écart libre entre étagères 259 mm (dessin 410714)."
+  },
+  {
+   "cle": "et3",
+   "id": "pd-etagere",
+   "nom": "Étagère 4",
+   "dims": [
+    "ls",
+    "ep",
+    "pf"
+   ],
+   "pos": [
+    0,
+    95.0,
+    "zs"
+   ],
+   "fil": "x",
+   "dans": [],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     16
+    ]
+   },
+   "etiquette": true,
+   "note": "298 x 230 x 49 mm (dessin 578743), centrée sur ses 2 trous de vis. Écart libre entre étagères 259 mm (dessin 410714)."
+  },
+  {
+   "cle": "et4",
+   "id": "pd-etagere",
+   "nom": "Étagère 5",
+   "dims": [
+    "ls",
+    "ep",
+    "pf"
+   ],
+   "pos": [
+    0,
+    125.8,
+    "zs"
+   ],
+   "fil": "x",
+   "dans": [],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     3,
+     16
+    ]
+   },
+   "etiquette": false,
+   "note": "298 x 230 x 49 mm (dessin 578743), centrée sur ses 2 trous de vis. Écart libre entre étagères 259 mm (dessin 410714)."
+  },
+  {
+   "cle": "et5",
+   "id": "pd-etagere",
+   "nom": "Étagère 6",
+   "dims": [
+    "ls",
+    "ep",
+    "pf"
+   ],
+   "pos": [
+    0,
+    156.6,
+    "zs"
+   ],
+   "fil": "x",
+   "dans": [],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     6,
+     16
+    ]
+   },
+   "etiquette": false,
+   "note": "298 x 230 x 49 mm (dessin 578743), centrée sur ses 2 trous de vis. Écart libre entre étagères 259 mm (dessin 410714)."
+  },
+  {
+   "cle": "et6",
+   "id": "pd-etagere",
+   "nom": "Étagère 7",
+   "dims": [
+    "ls",
+    "ep",
+    "pf"
+   ],
+   "pos": [
+    0,
+    187.4,
+    "zs"
+   ],
+   "fil": "x",
+   "dans": [],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     9,
+     16
+    ]
+   },
+   "etiquette": false,
+   "note": "298 x 230 x 49 mm (dessin 578743), centrée sur ses 2 trous de vis. Écart libre entre étagères 259 mm (dessin 410714)."
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -12.8,
+    2.6,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     -26,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    12.8,
+    2.6,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -12.8,
+    33.4,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     -26,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    12.8,
+    33.4,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -12.8,
+    64.2,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     -26,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    12.8,
+    64.2,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -12.8,
+    95.0,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     -26,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    12.8,
+    95.0,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -12.8,
+    125.8,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     -26,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    12.8,
+    125.8,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -12.8,
+    156.6,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     -26,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    12.8,
+    156.6,
+    -9.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -12.8,
+    187.4,
+    -9.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 9.5,
+    "depl": [
+     -26,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "104323",
+   "type": "vis",
+   "len": 8.5,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    12.8,
+    187.4,
+    -9.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "ancre": "planche",
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 9.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "cle": "pl6",
+   "id": "120942",
+   "type": "assemblage",
+   "nom": "Plaque d'accrochage",
+   "pos": [
+    0,
+    187.4,
+    -13.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "planche",
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "dims": [
+      27.8,
+      0.2,
+      4.0
+     ],
+     "matiere": "plastique_blanc",
+     "teinte": true
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -12.8,
+      0.205,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.02,
+      0.7
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      12.8,
+      0.205,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.02,
+      0.7
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -6.4,
+      0.205,
+      0
+     ],
+     "d": 0.5,
+     "len": 0.02,
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.205,
+      0
+     ],
+     "d": 0.5,
+     "len": 0.02,
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      6.4,
+      0.205,
+      0
+     ],
+     "d": 0.5,
+     "len": 0.02,
+     "matiere": "noir"
+    }
+   ],
+   "teinte": true,
+   "etiquette": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.5,
+    "depl": [
+     -46,
+     0,
+     -2
+    ],
+    "echelle": 1.5
+   },
+   "note": "SET BRACKET SUSP 1PC L=278 (Spartacus WHB / BL1) : plaque de 278 mm, 2 fentes aux bouts, 3 trous ronds ; largeur 40 mm et épaisseur 2 mm d'après les proportions de la notice p. 6. Position sur le panneau : p. 8 (haut) et p. 11 ; les 2 autres plaques et les 9 petites vis du montage couché ne sont pas dessinées (kit)."
+  },
+  {
+   "id": "100001",
+   "nom": "Clé à six pans 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    24,
+    0.3,
+    4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 0.4,
+     "len": 6.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      3.0,
+      0,
+      1.25
+     ],
+     "d": 0.4,
+     "len": 2.5,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -3.0,
+      0,
+      -1.25
+     ],
+     "d": 0.4,
+     "len": 2.5,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 0.01,
+    "depl": [
+     20,
+     70,
+     20
+    ],
+    "echelle": 2.4
+   },
+   "etiquette": true,
+   "note": "Clé en Z (notice p. 6) : 4 mm, L48 (Spartacus KEY HEXAGON 4MM SSH L48 ZN) ; proportions du dessin."
+  }
+ ]
+}

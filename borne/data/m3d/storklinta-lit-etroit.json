@@ -1,0 +1,4657 @@
+{
+ "notice": "AA-2614417",
+ "titre": "STORKLINTA cadre de lit (lit étroit)",
+ "sources": {
+  "cotes": "dessins PDoc 2595712 (ensemble lit simple), 2595400 (côté), 2595398 (lisse basse), 2595711/2595708/2595710 (tête et pied), 2600761 (côté prémonté)",
+  "montage": "notice AA-2614417, étapes 1 à 15 (étapes suivantes : lattes vendues à part)"
+ },
+ "params": {
+  "W": 98.9,
+  "Lb": 201.0
+ },
+ "calc": {
+  "Wi": "W-8.5",
+  "xb": "Wi/2+2",
+  "xi": "Wi/2",
+  "zi": "Lb/2",
+  "zp": "Lb/2+2",
+  "A": "Lb>195 ? 25.6 : 22.4",
+  "xr": "Wi/2-1.4",
+  "xrf": "Wi/2-2.8",
+  "h45": 19.2,
+  "h36": 54.4,
+  "h27": "54.4+A/10",
+  "h18": "54.4+A/10+9.6",
+  "dxa": "2*(xrf-0.7)",
+  "dzb": "h36-h45",
+  "SL": "Math.hypot(dxa,dzb)"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 6 bandes de feutre des lisses latérales",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Retirer les 4 supports de lattes des lisses latérales",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Dévisser les 2 vis du milieu des sangles",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Dévisser les 4 vis aux extrémités et retirer les 2 sangles",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Dévisser les 12 vis des lisses latérales (clé 4 mm)",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Dévisser les 4 équerres puis retirer les 2 lisses",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser les 3 écrous et retirer le haut de la tête de lit",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Dévisser les 3 tiges filetées du haut de la tête de lit",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer les 3 gros tourillons du bas de la tête de lit",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer le pied de lit",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Desserrer les excentriques et retirer les 2 côtés",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 8 excentriques des côtés",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 4 tourillons des côtés",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 8 goujons de la tête et du pied de lit",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 4 patins sous la tête et le pied de lit",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "hbot",
+   "id": "pd-tete-bas",
+   "nom": "Tête de lit, partie basse",
+   "dims": [
+    "W",
+    38.5,
+    4.0
+   ],
+   "pos": [
+    0,
+    19.75,
+    "-zp"
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 2.5,
+     "pts": [
+      [
+       "-W/2+14.4",
+       14.5,
+       2.0
+      ],
+      [
+       "0",
+       14.5,
+       2.0
+      ],
+      [
+       "W/2-14.4",
+       14.5,
+       2.0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 15
+   },
+   "note": "Largeur W = largeur intérieure + 85 mm (dessin 2595412). Évidements ø50 x 33 à 47,5 mm du haut (dessin)."
+  },
+  {
+   "cle": "htop",
+   "id": "pd-tete-haut",
+   "nom": "Tête de lit, partie haute",
+   "dims": [
+    "W",
+    61.5,
+    4.0
+   ],
+   "pos": [
+    0,
+    69.75,
+    "-zp"
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     0,
+     26,
+     -18
+    ]
+   }
+  },
+  {
+   "cle": "foot",
+   "id": "pd-pied",
+   "nom": "Pied de lit",
+   "dims": [
+    "W",
+    38.5,
+    4.0
+   ],
+   "pos": [
+    0,
+    19.75,
+    "zp"
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     40
+    ]
+   }
+  },
+  {
+   "cle": "bedL",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    4.0,
+    14.5,
+    "Lb"
+   ],
+   "pos": [
+    "-1*xb",
+    31.35,
+    0
+   ],
+   "fil": "z",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       2.0,
+       0.8500000000000014,
+       "-(h18)"
+      ],
+      [
+       2.0,
+       0.8500000000000014,
+       "-(h27)"
+      ],
+      [
+       2.0,
+       0.8500000000000014,
+       "-(h36)"
+      ],
+      [
+       2.0,
+       0.8500000000000014,
+       "-(h45)"
+      ],
+      [
+       2.0,
+       0.8500000000000014,
+       "h45"
+      ],
+      [
+       2.0,
+       0.8500000000000014,
+       "h36"
+      ],
+      [
+       2.0,
+       0.8500000000000014,
+       "h27"
+      ],
+      [
+       2.0,
+       0.8500000000000014,
+       "h18"
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 1.75,
+     "pts": [
+      [
+       2.0,
+       4.049999999999997,
+       "-(zi-4)"
+      ],
+      [
+       2.0,
+       4.049999999999997,
+       "zi-4"
+      ],
+      [
+       2.0,
+       -2.3500000000000014,
+       "-(zi-4)"
+      ],
+      [
+       2.0,
+       -2.3500000000000014,
+       "zi-4"
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7,
+    "depl": [
+     -34,
+     0,
+     4
+    ]
+   }
+  },
+  {
+   "cle": "bedLR",
+   "id": "pd-cote",
+   "nom": "Côté gauche (lisse basse collée)",
+   "dims": [
+    1.6,
+    4.0,
+    "Lb"
+   ],
+   "pos": [
+    "-1*(xi+0.8)",
+    22.55,
+    0
+   ],
+   "fil": "z",
+   "dans": [
+    "bedL"
+   ],
+   "suit": "bedL",
+   "note": "Lisse basse 40 x 16 mm (dessin 2595398), collée sous le côté : 5 mm dans la feuillure, le dessin d'ensemble donne 206 mm sous le côté (face intérieure : à confirmer)",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7
+   }
+  },
+  {
+   "cle": "bedR",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    4.0,
+    14.5,
+    "Lb"
+   ],
+   "pos": [
+    "1*xb",
+    31.35,
+    0
+   ],
+   "fil": "z",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -2.0,
+       0.8500000000000014,
+       "-(h18)"
+      ],
+      [
+       -2.0,
+       0.8500000000000014,
+       "-(h27)"
+      ],
+      [
+       -2.0,
+       0.8500000000000014,
+       "-(h36)"
+      ],
+      [
+       -2.0,
+       0.8500000000000014,
+       "-(h45)"
+      ],
+      [
+       -2.0,
+       0.8500000000000014,
+       "h45"
+      ],
+      [
+       -2.0,
+       0.8500000000000014,
+       "h36"
+      ],
+      [
+       -2.0,
+       0.8500000000000014,
+       "h27"
+      ],
+      [
+       -2.0,
+       0.8500000000000014,
+       "h18"
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 1.75,
+     "pts": [
+      [
+       -2.0,
+       4.049999999999997,
+       "-(zi-4)"
+      ],
+      [
+       -2.0,
+       4.049999999999997,
+       "zi-4"
+      ],
+      [
+       -2.0,
+       -2.3500000000000014,
+       "-(zi-4)"
+      ],
+      [
+       -2.0,
+       -2.3500000000000014,
+       "zi-4"
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7,
+    "depl": [
+     34,
+     0,
+     4
+    ]
+   }
+  },
+  {
+   "cle": "bedRR",
+   "id": "pd-cote",
+   "nom": "Côté droit (lisse basse collée)",
+   "dims": [
+    1.6,
+    4.0,
+    "Lb"
+   ],
+   "pos": [
+    "1*(xi+0.8)",
+    22.55,
+    0
+   ],
+   "fil": "z",
+   "dans": [
+    "bedR"
+   ],
+   "suit": "bedR",
+   "note": "Lisse basse 40 x 16 mm (dessin 2595398), collée sous le côté : 5 mm dans la feuillure, le dessin d'ensemble donne 206 mm sous le côté (face intérieure : à confirmer)",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 7
+   }
+  },
+  {
+   "cle": "lisL",
+   "id": "pd-lisse",
+   "nom": "Lisse gauche",
+   "dims": [
+    2.8,
+    3.0,
+    "Lb-4"
+   ],
+   "pos": [
+    "-1*xr",
+    25.8,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_brut",
+   "couleur": "#C2B9A6",
+   "note": "Lisse SÖRLANDET 30 x 28, longueur Lb-4 cm (nomenclature du dessin d'ensemble) ; position basse d'après le dessin d'ensemble (rangée de perçages du bas)",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -37.4,
+     24,
+     4
+    ]
+   }
+  },
+  {
+   "cle": "lisR",
+   "id": "pd-lisse",
+   "nom": "Lisse droite",
+   "dims": [
+    2.8,
+    3.0,
+    "Lb-4"
+   ],
+   "pos": [
+    "1*xr",
+    25.8,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_brut",
+   "couleur": "#C2B9A6",
+   "note": "Lisse SÖRLANDET 30 x 28, longueur Lb-4 cm (nomenclature du dessin d'ensemble) ; position basse d'après le dessin d'ensemble (rangée de perçages du bas)",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     37.4,
+     24,
+     4
+    ]
+   }
+  },
+  {
+   "id": "153548",
+   "nom": "Patin",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "-W/2+10",
+    0.25,
+    "-1*zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Patin 72 x 14 x 5 mm (Spartacus FOOT INS P 72x14x5 PP NAT), 2 ergots dans le panneau ; forme d'après la notice p. 3",
+   "suit": "hbot",
+   "couleur": "#E7E1D3"
+  },
+  {
+   "id": "153548",
+   "nom": "Patin",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "-W/2+10",
+    0.25,
+    "1*zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     6,
+     14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Patin 72 x 14 x 5 mm (Spartacus FOOT INS P 72x14x5 PP NAT), 2 ergots dans le panneau ; forme d'après la notice p. 3",
+   "suit": "foot",
+   "couleur": "#E7E1D3"
+  },
+  {
+   "id": "153548",
+   "nom": "Patin",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "W/2-10",
+    0.25,
+    "-1*zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     6,
+     -14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Patin 72 x 14 x 5 mm (Spartacus FOOT INS P 72x14x5 PP NAT), 2 ergots dans le panneau ; forme d'après la notice p. 3",
+   "suit": "hbot",
+   "couleur": "#E7E1D3"
+  },
+  {
+   "id": "153548",
+   "nom": "Patin",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "W/2-10",
+    0.25,
+    "1*zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.4,
+      0.65,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.8
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     6,
+     14
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Patin 72 x 14 x 5 mm (Spartacus FOOT INS P 72x14x5 PP NAT), 2 ergots dans le panneau ; forme d'après la notice p. 3",
+   "suit": "foot",
+   "couleur": "#E7E1D3",
+   "etiquette": true
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "-1*xb",
+    35.4,
+    "-1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     -6,
+     4,
+     26
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "-1*xb",
+    29.0,
+    "-1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     -6,
+     -3,
+     26
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "1*xb",
+    35.4,
+    "-1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     6,
+     4,
+     26
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "1*xb",
+    29.0,
+    "-1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     6,
+     -3,
+     26
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "-1*xb",
+    35.4,
+    "1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     -6,
+     4,
+     -26
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "-1*xb",
+    29.0,
+    "1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     -6,
+     -3,
+     -26
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "1*xb",
+    35.4,
+    "1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     6,
+     4,
+     -26
+    ],
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "123491",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.1,
+   "d": 0.8,
+   "pos": [
+    "1*xb",
+    29.0,
+    "1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.4,
+    "depl": [
+     6,
+     -3,
+     -26
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "101359",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xb",
+    32.2,
+    "-1*(zi-0.2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bedL",
+   "demontage": {
+    "etape": 13,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     12,
+     -2
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "101359",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xb",
+    32.2,
+    "1*(zi-0.2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bedL",
+   "demontage": {
+    "etape": 13,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     12,
+     2
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "101359",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xb",
+    32.2,
+    "-1*(zi-0.2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bedR",
+   "demontage": {
+    "etape": 13,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     12,
+     -2
+    ],
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "101359",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xb",
+    32.2,
+    "1*(zi-0.2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bedR",
+   "demontage": {
+    "etape": 13,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     12,
+     2
+    ],
+    "echelle": 2.6
+   },
+   "etiquette": true
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    35.4,
+    "-1*(zi-4)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    29.0,
+    "-1*(zi-4)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     8,
+     4,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    35.4,
+    "1*(zi-4)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*xi",
+    29.0,
+    "1*(zi-4)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bedL",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     8,
+     4,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    35.4,
+    "-1*(zi-4)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    29.0,
+    "-1*(zi-4)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -8,
+     4,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    35.4,
+    "1*(zi-4)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "etiquette": true
+  },
+  {
+   "id": "114670",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*xi",
+    29.0,
+    "1*(zi-4)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bedR",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -8,
+     4,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "101367",
+   "type": "tourillon",
+   "d": 1.2,
+   "len": 6.0,
+   "pos": [
+    "-W/2+8",
+    38.8,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     12,
+     22
+    ],
+    "echelle": 2.0
+   },
+   "etiquette": true
+  },
+  {
+   "id": "101367",
+   "type": "tourillon",
+   "d": 1.2,
+   "len": 6.0,
+   "pos": [
+    "0",
+    38.8,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     12,
+     27
+    ],
+    "echelle": 2.0
+   }
+  },
+  {
+   "id": "101367",
+   "type": "tourillon",
+   "d": 1.2,
+   "len": 6.0,
+   "pos": [
+    "W/2-8",
+    38.8,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "hbot",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     12,
+     22
+    ],
+    "echelle": 2.0
+   }
+  },
+  {
+   "id": "114334",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.4,
+   "d": 0.8,
+   "pos": [
+    "-W/2+14.4",
+    39.0,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.8,
+    "depl": [
+     0,
+     -12,
+     20
+    ],
+    "echelle": 2.2
+   },
+   "note": "Tige M8x23 / bois ø6,3x30 ; la longueur du corps (34 mm) est portée à l'évidement ø50 du dessin 2595412 (47,5 mm du haut) pour loger la rondelle et l'écrou",
+   "etiquette": true
+  },
+  {
+   "id": "114334",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.4,
+   "d": 0.8,
+   "pos": [
+    "0",
+    39.0,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.8,
+    "depl": [
+     0,
+     -12,
+     20
+    ],
+    "echelle": 2.2
+   },
+   "note": "Tige M8x23 / bois ø6,3x30 ; la longueur du corps (34 mm) est portée à l'évidement ø50 du dessin 2595412 (47,5 mm du haut) pour loger la rondelle et l'écrou"
+  },
+  {
+   "id": "114334",
+   "type": "goujon",
+   "filet": 3.0,
+   "len": 3.4,
+   "d": 0.8,
+   "pos": [
+    "W/2-14.4",
+    39.0,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "htop",
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.8,
+    "depl": [
+     0,
+     -12,
+     20
+    ],
+    "echelle": 2.2
+   },
+   "note": "Tige M8x23 / bois ø6,3x30 ; la longueur du corps (34 mm) est portée à l'évidement ø50 du dessin 2595412 (47,5 mm du haut) pour loger la rondelle et l'écrou"
+  },
+  {
+   "id": "122998",
+   "nom": "Rondelle à pince",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-W/2+14.4",
+    36.55,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.7,
+      0.4,
+      1.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.55,
+      0.25,
+      0
+     ],
+     "dims": [
+      0.5,
+      0.4,
+      1.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -10,
+     20
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Rondelle plastique noire 17 x 13 (Spartacus WASHER ASM R25 17x13 PA6 BL), forme d'après notice p. 3 et p. 12",
+   "suit": "hbot"
+  },
+  {
+   "id": "114254",
+   "nom": "Écrou à embase",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-W/2+14.4",
+    36.0,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "d": 1.8,
+     "len": 0.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.5,
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     -10,
+     28
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Écrou M8 à embase (Spartacus NUT M6M M8 CL.8 WFL AZ ZN), forme d'après notice p. 12",
+   "suit": "hbot"
+  },
+  {
+   "id": "122998",
+   "nom": "Rondelle à pince",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "0",
+    36.55,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.7,
+      0.4,
+      1.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.55,
+      0.25,
+      0
+     ],
+     "dims": [
+      0.5,
+      0.4,
+      1.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -10,
+     20
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Rondelle plastique noire 17 x 13 (Spartacus WASHER ASM R25 17x13 PA6 BL), forme d'après notice p. 3 et p. 12",
+   "suit": "hbot"
+  },
+  {
+   "id": "114254",
+   "nom": "Écrou à embase",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "0",
+    36.0,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "d": 1.8,
+     "len": 0.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.5,
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     -10,
+     28
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Écrou M8 à embase (Spartacus NUT M6M M8 CL.8 WFL AZ ZN), forme d'après notice p. 12",
+   "suit": "hbot"
+  },
+  {
+   "id": "122998",
+   "nom": "Rondelle à pince",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "W/2-14.4",
+    36.55,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.7,
+      0.4,
+      1.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.55,
+      0.25,
+      0
+     ],
+     "dims": [
+      0.5,
+      0.4,
+      1.3
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.5,
+    "depl": [
+     0,
+     -10,
+     20
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Rondelle plastique noire 17 x 13 (Spartacus WASHER ASM R25 17x13 PA6 BL), forme d'après notice p. 3 et p. 12",
+   "suit": "hbot"
+  },
+  {
+   "id": "114254",
+   "nom": "Écrou à embase",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "W/2-14.4",
+    36.0,
+    "-zp"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "d": 1.8,
+     "len": 0.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.5,
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     -10,
+     28
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Écrou M8 à embase (Spartacus NUT M6M M8 CL.8 WFL AZ ZN), forme d'après notice p. 12",
+   "suit": "hbot"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    25.8,
+    "-h18"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -37.0,
+     36,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    25.8,
+    "-h27"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -37.0,
+     42,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    25.8,
+    "-h36"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -37.0,
+     36,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    25.8,
+    "h36"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -37.0,
+     42,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    25.8,
+    "h27"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -37.0,
+     36,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xrf",
+    25.8,
+    "h18"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -37.0,
+     42,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    25.8,
+    "-h18"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     37.0,
+     36,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)",
+   "etiquette": true
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    25.8,
+    "-h27"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     37.0,
+     42,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    25.8,
+    "-h45"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     37.0,
+     36,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    25.8,
+    "h45"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     37.0,
+     42,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    25.8,
+    "h27"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     37.0,
+     36,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xrf",
+    25.8,
+    "h18"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     37.0,
+     42,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 5
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour sangle",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-1*xrf",
+    24.4,
+    "-h45"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -38,
+     30,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; forme d'après notice p. 3 et p. 13"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xrf-0.1)",
+    25.8,
+    "-h45"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -38,
+     44,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 6
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour sangle",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-1*xrf",
+    24.4,
+    "h45"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -38,
+     30,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; forme d'après notice p. 3 et p. 13"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xrf-0.1)",
+    25.8,
+    "h45"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     -38,
+     44,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 6
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour sangle",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "1*xrf",
+    24.4,
+    "-h36"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     38,
+     30,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; forme d'après notice p. 3 et p. 13"
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xrf-0.1)",
+    25.8,
+    "-h36"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     38,
+     44,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 6
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "10139416",
+   "nom": "Équerre pour sangle",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "1*xrf",
+    24.4,
+    "h36"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.1,
+      1.6,
+      2.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.6,
+      0.05,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.1,
+      2.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      0.8,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.12,
+     "matiere": "sombre",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     38,
+     30,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Équerre 12 x 20 x 16, épaisseur 1 mm (Spartacus BRACKET LSH 12x20x16 T1) ; forme d'après notice p. 3 et p. 13",
+   "etiquette": true
+  },
+  {
+   "id": "152542",
+   "nom": "Vis à tête plate",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xrf-0.1)",
+    25.8,
+    "h36"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "d": 0.7,
+     "len": 5.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.675,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 4.0,
+    "depl": [
+     38,
+     44,
+     0
+    ],
+    "echelle": 2.2,
+    "etape": 6
+   },
+   "note": "Vis PF6S ø7 (Spartacus SCREW ASM PF6S ø7 SP) : longueur 50 mm estimée d'après la notice p. 3 (non cotée)"
+  },
+  {
+   "id": "117228",
+   "nom": "Sangle d'équerrage",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    0,
+    24.575,
+    "-1*(h45+h36)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos((Math.atan2(1*dzb,dxa)*180/Math.PI)*Math.PI/180)",
+      0,
+      "-(-0.18)*SL*Math.sin((Math.atan2(1*dzb,dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dzb,dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos((Math.atan2(1*dzb,dxa)*180/Math.PI)*Math.PI/180)",
+      0.14,
+      "-(0.27)*SL*Math.sin((Math.atan2(1*dzb,dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dzb,dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     30,
+     -6
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Sangle télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST) ; largeur 16 mm et épaisseur 1,5 mm estimées d'après la notice p. 4",
+   "etiquette": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-(xrf-0.7)",
+    24.35,
+    "-1*h45"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     44,
+     -14
+    ],
+    "echelle": 3.2,
+    "etape": 4
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN)"
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "(xrf-0.7)",
+    24.35,
+    "-1*h36"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     8,
+     44,
+     -14
+    ],
+    "echelle": 3.2,
+    "etape": 4
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN)"
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-(xrf-0.7)+0.59*dxa",
+    24.5,
+    "-1*h45+0.59*-1*dzb"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     0,
+     28,
+     -4
+    ],
+    "echelle": 3.2,
+    "etape": 3
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN)"
+  },
+  {
+   "id": "117228",
+   "nom": "Sangle d'équerrage",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    0,
+    24.575,
+    "1*(h45+h36)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos((Math.atan2(-1*dzb,dxa)*180/Math.PI)*Math.PI/180)",
+      0,
+      "-(-0.18)*SL*Math.sin((Math.atan2(-1*dzb,dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dzb,dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos((Math.atan2(-1*dzb,dxa)*180/Math.PI)*Math.PI/180)",
+      0.14,
+      "-(0.27)*SL*Math.sin((Math.atan2(-1*dzb,dxa)*180/Math.PI)*Math.PI/180)"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dzb,dxa)*180/Math.PI",
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     30,
+     6
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Sangle télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST) ; largeur 16 mm et épaisseur 1,5 mm estimées d'après la notice p. 4"
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-(xrf-0.7)",
+    24.35,
+    "1*h45"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     44,
+     14
+    ],
+    "echelle": 3.2,
+    "etape": 4
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN)"
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "(xrf-0.7)",
+    24.35,
+    "1*h36"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     8,
+     44,
+     14
+    ],
+    "echelle": 3.2,
+    "etape": 4
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN)"
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4x6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-(xrf-0.7)+0.59*dxa",
+    24.5,
+    "1*h45+0.59*1*dzb"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "sortie": 2.0,
+    "depl": [
+     0,
+     28,
+     4
+    ],
+    "echelle": 3.2,
+    "etape": 3
+   },
+   "note": "Vis trilobulaire M4x6 (Spartacus SCREW MCX M4x6 TRILOB ZN)"
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*xr",
+    27.3,
+    "-1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     -38,
+     22,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 20-21"
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*xr",
+    27.3,
+    "1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     -38,
+     22,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 20-21"
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*xr",
+    27.3,
+    "-1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     38,
+     22,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 20-21"
+  },
+  {
+   "id": "10096503",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*xr",
+    27.3,
+    "1*(zi-4.5)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      1.55,
+      0.3,
+      1.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.625,
+      0.6,
+      0
+     ],
+     "dims": [
+      0.3,
+      1.2,
+      1.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     38,
+     22,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 15,5 x 19,5 mm, 1 ergot (Spartacus HOLD SLAT 15.5X19.5 BL1 1PIN), noir ; forme d'après notice p. 20-21",
+   "etiquette": true
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (lisse)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "-1*xr",
+    27.35,
+    -60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     -38,
+     52,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY)",
+   "couleur": "#8E9195"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (lisse)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "-1*xr",
+    27.35,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     -38,
+     52,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY)",
+   "couleur": "#8E9195"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (lisse)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "-1*xr",
+    27.35,
+    60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     -38,
+     52,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY)",
+   "couleur": "#8E9195"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (lisse)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "1*xr",
+    27.35,
+    -60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     38,
+     52,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY)",
+   "couleur": "#8E9195"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (lisse)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "1*xr",
+    27.35,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     38,
+     52,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY)",
+   "couleur": "#8E9195"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre (lisse)",
+   "type": "assemblage",
+   "matiere": "tissu",
+   "pos": [
+    "1*xr",
+    27.35,
+    60.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     38,
+     52,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Feutre autocollant 595 x 30 x 1 mm (Spartacus SET FELT PAD 1PCS 595x30x1 GRY)",
+   "couleur": "#8E9195",
+   "etiquette": true
+  },
+  {
+   "id": "100001",
+   "nom": "Clé à six pans 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -45,
+    1.5,
+    20
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "d": 0.4,
+     "len": 4.8
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.5,
+      4.8,
+      0
+     ],
+     "d": 0.4,
+     "len": 3.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "echelle": 1.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 4 mm, bras long 48 mm (Spartacus KEY HEXAGON 4MM SSH L48 ZN) ; bras court estimé d'après la notice p. 3 (en Z sur le dessin)",
+   "outil": true
+  },
+  {
+   "id": "100049",
+   "nom": "Clé à six pans 6 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -45,
+    1.5,
+    40
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.3,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.75,
+      8.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 3.5,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "echelle": 1.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 6 mm, bras long 86 mm (Spartacus KEY HEXAGON 6MM LSH L86 ZN) ; bras court estimé d'après la notice p. 3",
+   "outil": true
+  },
+  {
+   "id": "113453",
+   "nom": "Clé plate 6/13",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -45,
+    1.5,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      1.3,
+      0.25,
+      12.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      -6.5
+     ],
+     "d": 3.0,
+     "len": 0.25
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      6.5
+     ],
+     "dims": [
+      3.0,
+      0.25,
+      2.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "echelle": 1.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé plate / à œil 6-13 (Spartacus KEY HEX 6/13 OPEN/CLOSED ST ZN) ; longueur estimée d'après la notice p. 3 (non cotée)",
+   "outil": true
+  }
+ ]
+}

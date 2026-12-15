@@ -1,0 +1,823 @@
+{
+ "notice": "AA-2490225-2",
+ "titre": "FORSBACKA / LERHYTTAN porte de cuisine METOD 40x140",
+ "sources": {
+  "cotes": "dessins PDoc 2392471, 2392262, 2392281, 2391742, 2392399, 2392284 (FORSBACKA) ; 2268465, 2268567, 2269376, 2266844, 2268572, 2269784 (LERHYTTAN)",
+  "montage": "notice AA-2490225-2, étapes 1 et 2"
+ },
+ "params": {
+  "L": 39.7,
+  "H": 139.7,
+  "lh": 0,
+  "P": 1.9
+ },
+ "vue": {
+  "demonte": [
+   -0.45,
+   0.3,
+   -0.85
+  ]
+ },
+ "calc": {
+  "T": "lh ? 1.85 : 1.9",
+  "BM": 6,
+  "gz0": "lh ? -0.405 : -0.52",
+  "gz1": "lh ? 0.115 : 0.10",
+  "gd": "lh ? 0.8 : 0.75",
+  "chz": "gz1",
+  "chd": "lh ? 0.47 : 0.49",
+  "pt": "lh ? 0.5 : 0.6",
+  "pz": "(gz0+gz1)/2",
+  "ov": 0.7,
+  "d1": 73.7,
+  "d2": 120,
+  "nh": 3,
+  "hA": 69.85,
+  "hB": 114.85
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les cache-trous des trous de charnière",
+   "notice": "étape 2 (puis étape 1 à l'envers : remettre les cache-trous côté charnières)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "mg",
+   "id": "pd-porte",
+   "nom": "Montant gauche",
+   "forme": "profil",
+   "fil": "y",
+   "pos": [
+    "-(L/2-BM/2)",
+    "H/2",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      "1*(-BM/2)",
+      "-T/2"
+     ],
+     [
+      "1*(BM/2)",
+      "-T/2"
+     ],
+     [
+      "1*(BM/2)",
+      "gz0"
+     ],
+     [
+      "1*(BM/2-gd)",
+      "gz0"
+     ],
+     [
+      "1*(BM/2-gd)",
+      "gz1"
+     ],
+     [
+      "1*(BM/2)",
+      "gz1"
+     ],
+     [
+      "1*(BM/2)",
+      "chz"
+     ],
+     [
+      "1*(BM/2-chd)",
+      "T/2"
+     ],
+     [
+      "1*(-BM/2)",
+      "T/2"
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "-1*(BM/2-2.3)",
+       "4.85-H/2",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3)",
+       "hA-H/2",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3)",
+       "(H-4.85)-H/2",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "4.85-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "4.85-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "hA-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "hA-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "(H-4.85)-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "(H-4.85)-H/2+2.25",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "si": "nh==4",
+     "pts": [
+      [
+       "-1*(BM/2-2.3)",
+       "hB-H/2",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "si": "nh==4",
+     "pts": [
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "hB-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(BM/2-2.3-0.95)",
+       "hB-H/2+2.25",
+       "-T/2"
+      ]
+     ]
+    }
+   ],
+   "note": "FORSBACKA : montant 60 x 19 mm, rainure de 6,2 mm à 4,3 mm de la face arrière, profonde de 7,5 mm (détail A du dessin 2391742, profil des montants selon ce dessin). LERHYTTAN : 60 x 18,5 mm, rainure de 5,2 mm à 5,2 mm de la face arrière, profonde de 8 mm (détails des dessins 2266844 / 2268572). Trous de charnière : détail A du dessin 2392262 (ø35 à 23 mm du bord, ø8 à 22,5 mm de part et d'autre et à 9,5 mm) ; 48,5 mm du bas et 650 mm entre les deux premiers trous.",
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "md",
+   "id": "pd-porte",
+   "nom": "Montant droit",
+   "forme": "profil",
+   "fil": "y",
+   "pos": [
+    "L/2-BM/2",
+    "H/2",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      "-1*(-BM/2)",
+      "-T/2"
+     ],
+     [
+      "-1*(BM/2)",
+      "-T/2"
+     ],
+     [
+      "-1*(BM/2)",
+      "gz0"
+     ],
+     [
+      "-1*(BM/2-gd)",
+      "gz0"
+     ],
+     [
+      "-1*(BM/2-gd)",
+      "gz1"
+     ],
+     [
+      "-1*(BM/2)",
+      "gz1"
+     ],
+     [
+      "-1*(BM/2)",
+      "chz"
+     ],
+     [
+      "-1*(BM/2-chd)",
+      "T/2"
+     ],
+     [
+      "-1*(-BM/2)",
+      "T/2"
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "1*(BM/2-2.3)",
+       "4.85-H/2",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3)",
+       "hA-H/2",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3)",
+       "(H-4.85)-H/2",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "1*(BM/2-2.3-0.95)",
+       "4.85-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3-0.95)",
+       "4.85-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3-0.95)",
+       "hA-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3-0.95)",
+       "hA-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3-0.95)",
+       "(H-4.85)-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3-0.95)",
+       "(H-4.85)-H/2+2.25",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "si": "nh==4",
+     "pts": [
+      [
+       "1*(BM/2-2.3)",
+       "hB-H/2",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "si": "nh==4",
+     "pts": [
+      [
+       "1*(BM/2-2.3-0.95)",
+       "hB-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "1*(BM/2-2.3-0.95)",
+       "hB-H/2+2.25",
+       "-T/2"
+      ]
+     ]
+    }
+   ],
+   "note": "Côté opposé, en miroir (montant droit 2392281 / 2269376).",
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "rh",
+   "id": "pd-porte",
+   "nom": "Traverse haute",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "H-BM",
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": "L-2*BM",
+    "points": [
+     [
+      "-T/2",
+      0
+     ],
+     [
+      "gz0",
+      0
+     ],
+     [
+      "gz0",
+      "gd"
+     ],
+     [
+      "gz1",
+      "gd"
+     ],
+     [
+      "gz1",
+      0
+     ],
+     [
+      "chz",
+      0
+     ],
+     [
+      "T/2",
+      "chd"
+     ],
+     [
+      "T/2",
+      "BM"
+     ],
+     [
+      "-T/2",
+      "BM"
+     ]
+    ]
+   },
+   "note": "Traverse de 60 mm de haut ; longueur modélisée = l'ouverture entre les montants (277 mm), le dessin donne 282,7 mm avec les tenons.",
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "rb",
+   "id": "pd-porte",
+   "nom": "Traverse basse",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": "L-2*BM",
+    "points": [
+     [
+      "-T/2",
+      0
+     ],
+     [
+      "T/2",
+      0
+     ],
+     [
+      "T/2",
+      "BM-chd"
+     ],
+     [
+      "chz",
+      "BM"
+     ],
+     [
+      "gz1",
+      "BM"
+     ],
+     [
+      "gz1",
+      "BM-gd"
+     ],
+     [
+      "gz0",
+      "BM-gd"
+     ],
+     [
+      "gz0",
+      "BM"
+     ],
+     [
+      "-T/2",
+      "BM"
+     ]
+    ]
+   },
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "d1",
+   "id": "pd-porte",
+   "nom": "Traverse du milieu",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "d1",
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": "L-2*BM",
+    "points": [
+     [
+      "-T/2",
+      0
+     ],
+     [
+      "gz0",
+      0
+     ],
+     [
+      "gz0",
+      "gd"
+     ],
+     [
+      "gz1",
+      "gd"
+     ],
+     [
+      "gz1",
+      0
+     ],
+     [
+      "chz",
+      0
+     ],
+     [
+      "T/2",
+      "chd"
+     ],
+     [
+      "T/2",
+      "BM-chd"
+     ],
+     [
+      "chz",
+      "BM"
+     ],
+     [
+      "gz1",
+      "BM"
+     ],
+     [
+      "gz1",
+      "BM-gd"
+     ],
+     [
+      "gz0",
+      "BM-gd"
+     ],
+     [
+      "gz0",
+      "BM"
+     ],
+     [
+      "-T/2",
+      "BM"
+     ]
+    ]
+   },
+   "note": "Traverse du milieu de 60 mm ; son bord bas est à 737 mm du bas (60 mm de traverse + 677 mm de vide sous le panneau de 691 mm) et son bord haut à 797 mm (cote 797 du dessin d'ensemble p.2).",
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "pb",
+   "id": "pd-porte",
+   "nom": "Panneau bas",
+   "dans": [
+    "mg",
+    "md",
+    "rh",
+    "rb",
+    "d1",
+    "d2"
+   ],
+   "pos": [
+    0,
+    "(BM-ov+d1+ov)/2",
+    "pz"
+   ],
+   "dims": [
+    "L-2*BM+2*ov",
+    "d1-BM+2*ov",
+    "pt"
+   ],
+   "fil": "y",
+   "note": "Panneau de 691 mm de haut sur 291 mm de large (repère 3 du dessin 2392284, repère 2 du dessin 2269784) ; épaisseur 6 mm (FORSBACKA) ou 5 mm (LERHYTTAN).",
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "ph",
+   "id": "pd-porte",
+   "nom": "Panneau haut",
+   "si": "H<170",
+   "dans": [
+    "mg",
+    "md",
+    "rh",
+    "rb",
+    "d1",
+    "d2"
+   ],
+   "pos": [
+    0,
+    "(d1+BM-ov+H-BM+ov)/2",
+    "pz"
+   ],
+   "dims": [
+    "L-2*BM+2*ov",
+    "H-BM-(d1+BM)+2*ov",
+    "pt"
+   ],
+   "fil": "y",
+   "note": "Panneau de 554 mm de haut sur 291 mm de large (repère 2 du dessin 2392284, repère 1 du dessin 2269784).",
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "capB",
+   "id": "128893",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "ancre": "mg",
+   "pos": [
+    "-(L/2-2.3)",
+    "4.85",
+    "-T/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou ø35 à clipser, ergots dans les ø8. Positions des trous : dessin 2392262 détail A. Épaisseur et ø de la plaque : proportions de l'image p.4 de la notice (non cotées). Hauteur du trou du haut : non cotée sur les dessins 2392262 / 2268567, reprise symétrique du trou du bas (48,5 mm du bord haut), comme sur le dessin d'ensemble.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -13,
+     0,
+     -4
+    ]
+   },
+   "teinte": true
+  },
+  {
+   "cle": "capH",
+   "id": "128893",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "ancre": "mg",
+   "pos": [
+    "-(L/2-2.3)",
+    "H-4.85",
+    "-T/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou ø35 à clipser, ergots dans les ø8. Positions des trous : dessin 2392262 détail A. Épaisseur et ø de la plaque : proportions de l'image p.4 de la notice (non cotées). Hauteur du trou du haut : non cotée sur les dessins 2392262 / 2268567, reprise symétrique du trou du bas (48,5 mm du bord haut), comme sur le dessin d'ensemble.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -13,
+     0,
+     -4
+    ]
+   },
+   "teinte": true,
+   "estime": true
+  },
+  {
+   "cle": "capM",
+   "id": "128893",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "ancre": "mg",
+   "pos": [
+    "-(L/2-2.3)",
+    "hA",
+    "-T/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou ø35 à clipser, ergots dans les ø8. Positions des trous : dessin 2392262 détail A. Épaisseur et ø de la plaque : proportions de l'image p.4 de la notice (non cotées). Hauteur du trou du haut : non cotée sur les dessins 2392262 / 2268567, reprise symétrique du trou du bas (48,5 mm du bord haut), comme sur le dessin d'ensemble.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -13,
+     0,
+     -4
+    ]
+   },
+   "teinte": true
+  }
+ ]
+}

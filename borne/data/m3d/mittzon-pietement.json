@@ -1,0 +1,2098 @@
+{
+ "notice": "AA-2392162-1",
+ "titre": "MITTZON piètement pour table de conférence (68 cm de profondeur)",
+ "sources": {
+  "cotes": "dessins PDoc AA-2392732 / AA-2392730 (ensembles 73 et 103), AA-2392705 / AA-2392703 (pieds), AA-2392713 / AA-2392714 (rails avant), AA-2392707 / AA-2392716 (rail latéral), AA-2392712 / AA-2392704 (traverses basses), AA-2379068 (crochet), AA-2390192 (embout)",
+  "montage": "notice AA-2392162-1, étapes 1 à 8 (étapes 7 et 8 : modèles hauts 103 seulement)"
+ },
+ "params": {
+  "Lr": 104.65,
+  "H": 73
+ },
+ "calc": {
+  "xi": "Lr/2",
+  "xc": "Lr/2+1.5",
+  "xo": "Lr/2+3",
+  "xh": "Lr/2+1.275",
+  "hp": "Lr>115 ? 23.335 : 20",
+  "zob": "25.65+(H-0.5)*0.061163",
+  "zib": "zob-5",
+  "zf": "23.15+(H-22.8)*0.061163",
+  "bx": "Lr/2+1.5-3.235",
+  "bz": 19.095,
+  "zr": 22.33
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 vis des traverses basses (modèles hauts)",
+   "notice": "étape 8 (hauteur 103 seulement)"
+  },
+  {
+   "titre": "Retirer les 2 traverses basses (modèles hauts)",
+   "notice": "étape 7 (hauteur 103 seulement)"
+  },
+  {
+   "titre": "Dévisser les 8 vis des rails et des crochets",
+   "notice": "étape 6 (serrage des 8 vis posées aux étapes 2 et 3)"
+  },
+  {
+   "titre": "Dévisser les 4 vis d'angle et retirer les 4 blocs",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 4 pieds",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 4 crochets",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 4 rails",
+   "notice": "étapes 1 et 2"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "ra-1",
+   "id": "pd-rail-avant",
+   "nom": "Rail avant",
+   "dims": [
+    "Lr",
+    5,
+    2.0
+   ],
+   "pos": [
+    0,
+    "H-2.5",
+    -22.33
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.5,
+     "pts": [
+      [
+       "-hp",
+       -2.5,
+       0
+      ],
+      [
+       "hp",
+       -2.5,
+       0
+      ]
+     ]
+    },
+    {
+     "normale": "+y",
+     "r": 0.4,
+     "pts": [
+      [
+       "-hp",
+       2.5,
+       0
+      ],
+      [
+       "hp",
+       2.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     0,
+     -22,
+     -16
+    ]
+   },
+   "note": "Rail avant 1046,5 (120) ou 1246,5 (140) x 50 x 20, 2 trous ø8 (haut) et ø10 (bas) espacés de 400 / 466,7 mm : dessins AA-2392713, AA-2392714. Renforts d'about pré-montés dans le rail, non dessinés. Axe à z = 223.3 mm mesuré sur la vue de dessus du dessin d'ensemble."
+  },
+  {
+   "cle": "ra1",
+   "id": "pd-rail-avant",
+   "nom": "Rail avant",
+   "dims": [
+    "Lr",
+    5,
+    2.0
+   ],
+   "pos": [
+    0,
+    "H-2.5",
+    22.33
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.5,
+     "pts": [
+      [
+       "-hp",
+       -2.5,
+       0
+      ],
+      [
+       "hp",
+       -2.5,
+       0
+      ]
+     ]
+    },
+    {
+     "normale": "+y",
+     "r": 0.4,
+     "pts": [
+      [
+       "-hp",
+       2.5,
+       0
+      ],
+      [
+       "hp",
+       2.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     0,
+     -22,
+     16
+    ]
+   },
+   "note": "Rail avant 1046,5 (120) ou 1246,5 (140) x 50 x 20, 2 trous ø8 (haut) et ø10 (bas) espacés de 400 / 466,7 mm : dessins AA-2392713, AA-2392714. Renforts d'about pré-montés dans le rail, non dessinés. Axe à z = 223.3 mm mesuré sur la vue de dessus du dessin d'ensemble."
+  },
+  {
+   "cle": "rl-1",
+   "id": "pd-rail-lateral",
+   "nom": "Rail latéral",
+   "dims": [
+    2.0,
+    5,
+    41.86
+   ],
+   "pos": [
+    "-xc",
+    "H-2.5",
+    0
+   ],
+   "fil": "z",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.5,
+     "pts": [
+      [
+       0.225,
+       -2.5,
+       -6.4
+      ],
+      [
+       0.225,
+       -2.5,
+       6.4
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "pied-1-1",
+    "pied-11"
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -20,
+     -22,
+     0
+    ]
+   },
+   "note": "Rail latéral 418,6 x 50 x 20 (AA-2392707, AA-2392716), trous espacés de 128 mm. Les bouts du rail entrent dans les renforts des pieds (léger recouvrement)"
+  },
+  {
+   "cle": "rl1",
+   "id": "pd-rail-lateral",
+   "nom": "Rail latéral",
+   "dims": [
+    2.0,
+    5,
+    41.86
+   ],
+   "pos": [
+    "xc",
+    "H-2.5",
+    0
+   ],
+   "fil": "z",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.5,
+     "pts": [
+      [
+       -0.225,
+       -2.5,
+       -6.4
+      ],
+      [
+       -0.225,
+       -2.5,
+       6.4
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "pied1-1",
+    "pied11"
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     20,
+     -22,
+     0
+    ]
+   },
+   "note": "Rail latéral 418,6 x 50 x 20 (AA-2392707, AA-2392716), trous espacés de 128 mm. Les bouts du rail entrent dans les renforts des pieds (léger recouvrement)"
+  },
+  {
+   "cle": "pied-1-1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -25.65,
+      "H"
+     ],
+     [
+      -20.65,
+      "H"
+     ],
+     [
+      "-zib",
+      0.5
+     ],
+     [
+      "-zob",
+      0.5
+     ]
+    ]
+   },
+   "pos": [
+    "-xc",
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     -10,
+     0,
+     -14
+    ]
+   },
+   "note": "Pied tube 50 x 30 incliné de 3,5 degrés (93,5 deg, AA-2392705 / AA-2392703), 1025 mm (103) ou 725 mm (73) + embout 5 mm ; face extérieure à 256.5 mm de l'axe en haut. Renfort soudé dans le tube, non dessiné."
+  },
+  {
+   "cle": "emb-1-1",
+   "id": "pd-pied",
+   "nom": "Embout du pied",
+   "dims": [
+    3.0,
+    0.5,
+    5.0
+   ],
+   "pos": [
+    "-xc",
+    0.25,
+    "-(zob+zib)/2"
+   ],
+   "fil": "y",
+   "suit": "pied-1-1",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     -10,
+     0,
+     -14
+    ]
+   },
+   "note": "Embout plastique 50 x 30 (AA-2390192), monté en usine dans le pied, de la couleur du piètement d'après les photos ; seuls 5 mm dépassent (1030 - 1025)"
+  },
+  {
+   "cle": "pied-11",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      20.65,
+      "H"
+     ],
+     [
+      25.65,
+      "H"
+     ],
+     [
+      "zob",
+      0.5
+     ],
+     [
+      "zib",
+      0.5
+     ]
+    ]
+   },
+   "pos": [
+    "-xc",
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     -10,
+     0,
+     14
+    ]
+   },
+   "note": "Pied tube 50 x 30 incliné de 3,5 degrés (93,5 deg, AA-2392705 / AA-2392703), 1025 mm (103) ou 725 mm (73) + embout 5 mm ; face extérieure à 256.5 mm de l'axe en haut. Renfort soudé dans le tube, non dessiné."
+  },
+  {
+   "cle": "emb-11",
+   "id": "pd-pied",
+   "nom": "Embout du pied",
+   "dims": [
+    3.0,
+    0.5,
+    5.0
+   ],
+   "pos": [
+    "-xc",
+    0.25,
+    "(zob+zib)/2"
+   ],
+   "fil": "y",
+   "suit": "pied-11",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     -10,
+     0,
+     14
+    ]
+   },
+   "note": "Embout plastique 50 x 30 (AA-2390192), monté en usine dans le pied, de la couleur du piètement d'après les photos ; seuls 5 mm dépassent (1030 - 1025)"
+  },
+  {
+   "cle": "pied1-1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -25.65,
+      "H"
+     ],
+     [
+      -20.65,
+      "H"
+     ],
+     [
+      "-zib",
+      0.5
+     ],
+     [
+      "-zob",
+      0.5
+     ]
+    ]
+   },
+   "pos": [
+    "xc",
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     10,
+     0,
+     -14
+    ]
+   },
+   "note": "Pied tube 50 x 30 incliné de 3,5 degrés (93,5 deg, AA-2392705 / AA-2392703), 1025 mm (103) ou 725 mm (73) + embout 5 mm ; face extérieure à 256.5 mm de l'axe en haut. Renfort soudé dans le tube, non dessiné."
+  },
+  {
+   "cle": "emb1-1",
+   "id": "pd-pied",
+   "nom": "Embout du pied",
+   "dims": [
+    3.0,
+    0.5,
+    5.0
+   ],
+   "pos": [
+    "xc",
+    0.25,
+    "-(zob+zib)/2"
+   ],
+   "fil": "y",
+   "suit": "pied1-1",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     10,
+     0,
+     -14
+    ]
+   },
+   "note": "Embout plastique 50 x 30 (AA-2390192), monté en usine dans le pied, de la couleur du piètement d'après les photos ; seuls 5 mm dépassent (1030 - 1025)"
+  },
+  {
+   "cle": "pied11",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      20.65,
+      "H"
+     ],
+     [
+      25.65,
+      "H"
+     ],
+     [
+      "zob",
+      0.5
+     ],
+     [
+      "zib",
+      0.5
+     ]
+    ]
+   },
+   "pos": [
+    "xc",
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     10,
+     0,
+     14
+    ]
+   },
+   "note": "Pied tube 50 x 30 incliné de 3,5 degrés (93,5 deg, AA-2392705 / AA-2392703), 1025 mm (103) ou 725 mm (73) + embout 5 mm ; face extérieure à 256.5 mm de l'axe en haut. Renfort soudé dans le tube, non dessiné."
+  },
+  {
+   "cle": "emb11",
+   "id": "pd-pied",
+   "nom": "Embout du pied",
+   "dims": [
+    3.0,
+    0.5,
+    5.0
+   ],
+   "pos": [
+    "xc",
+    0.25,
+    "(zob+zib)/2"
+   ],
+   "fil": "y",
+   "suit": "pied11",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     10,
+     0,
+     14
+    ]
+   },
+   "note": "Embout plastique 50 x 30 (AA-2390192), monté en usine dans le pied, de la couleur du piètement d'après les photos ; seuls 5 mm dépassent (1030 - 1025)"
+  },
+  {
+   "cle": "tb-1",
+   "id": "pd-traverse-basse",
+   "nom": "Traverse basse",
+   "dims": [
+    "Lr",
+    5,
+    2.0
+   ],
+   "pos": [
+    0,
+    22.8,
+    "-zf"
+   ],
+   "fil": "x",
+   "si": "H>90",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     -16
+    ]
+   },
+   "note": "Traverse basse 1046,5 / 1246,5 x 50 x 20 (AA-2392712 / AA-2392704) ; dessus à 253 mm du sol (dessin d'ensemble 103), entre les pieds ; entre par le bas d'après la flèche de la notice"
+  },
+  {
+   "cle": "tb1",
+   "id": "pd-traverse-basse",
+   "nom": "Traverse basse",
+   "dims": [
+    "Lr",
+    5,
+    2.0
+   ],
+   "pos": [
+    0,
+    22.8,
+    "zf"
+   ],
+   "fil": "x",
+   "si": "H>90",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     16
+    ]
+   },
+   "note": "Traverse basse 1046,5 / 1246,5 x 50 x 20 (AA-2392712 / AA-2392704) ; dessus à 253 mm du sol (dessin d'ensemble 103), entre les pieds ; entre par le bas d'après la flèche de la notice"
+  },
+  {
+   "cle": "ch-1-1",
+   "id": "10103471",
+   "nom": "Crochet",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.5,
+    "points": [
+     [
+      1.05,
+      0.6
+     ],
+     [
+      0.85,
+      0.6
+     ],
+     [
+      0.85,
+      0.2
+     ],
+     [
+      -3.188,
+      0.2
+     ],
+     [
+      -4.009,
+      1.021
+     ],
+     [
+      -4.15,
+      0.88
+     ],
+     [
+      -3.27,
+      0.0
+     ],
+     [
+      1.05,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    "-xh",
+    "H-5.2",
+    -6.4
+   ],
+   "fil": "x",
+   "dans": [
+    "rl-1"
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -8,
+     -16,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Crochet 52 x 25 x 10,8 en tôle de 2 mm (AA-2379068) : plaque sous le rail latéral, patte de 6 mm contre la face intérieure du rail, bout relevé à 45 degrés vers l'extérieur ; trou à 10,5 mm de la patte. Couleur du piètement (WHB / BL1 dans Spartacus). Notice p. 5 (étape 3)."
+  },
+  {
+   "cle": "ch-11",
+   "id": "10103471",
+   "nom": "Crochet",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.5,
+    "points": [
+     [
+      1.05,
+      0.6
+     ],
+     [
+      0.85,
+      0.6
+     ],
+     [
+      0.85,
+      0.2
+     ],
+     [
+      -3.188,
+      0.2
+     ],
+     [
+      -4.009,
+      1.021
+     ],
+     [
+      -4.15,
+      0.88
+     ],
+     [
+      -3.27,
+      0.0
+     ],
+     [
+      1.05,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    "-xh",
+    "H-5.2",
+    6.4
+   ],
+   "fil": "x",
+   "dans": [
+    "rl-1"
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -8,
+     -16,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Crochet 52 x 25 x 10,8 en tôle de 2 mm (AA-2379068) : plaque sous le rail latéral, patte de 6 mm contre la face intérieure du rail, bout relevé à 45 degrés vers l'extérieur ; trou à 10,5 mm de la patte. Couleur du piètement (WHB / BL1 dans Spartacus). Notice p. 5 (étape 3)."
+  },
+  {
+   "cle": "ch1-1",
+   "id": "10103471",
+   "nom": "Crochet",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.5,
+    "points": [
+     [
+      -1.05,
+      0.6
+     ],
+     [
+      -0.85,
+      0.6
+     ],
+     [
+      -0.85,
+      0.2
+     ],
+     [
+      3.188,
+      0.2
+     ],
+     [
+      4.009,
+      1.021
+     ],
+     [
+      4.15,
+      0.88
+     ],
+     [
+      3.27,
+      0.0
+     ],
+     [
+      -1.05,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    "xh",
+    "H-5.2",
+    -6.4
+   ],
+   "fil": "x",
+   "dans": [
+    "rl1"
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     8,
+     -16,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Crochet 52 x 25 x 10,8 en tôle de 2 mm (AA-2379068) : plaque sous le rail latéral, patte de 6 mm contre la face intérieure du rail, bout relevé à 45 degrés vers l'extérieur ; trou à 10,5 mm de la patte. Couleur du piètement (WHB / BL1 dans Spartacus). Notice p. 5 (étape 3)."
+  },
+  {
+   "cle": "ch11",
+   "id": "10103471",
+   "nom": "Crochet",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.5,
+    "points": [
+     [
+      -1.05,
+      0.6
+     ],
+     [
+      -0.85,
+      0.6
+     ],
+     [
+      -0.85,
+      0.2
+     ],
+     [
+      3.188,
+      0.2
+     ],
+     [
+      4.009,
+      1.021
+     ],
+     [
+      4.15,
+      0.88
+     ],
+     [
+      3.27,
+      0.0
+     ],
+     [
+      -1.05,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    "xh",
+    "H-5.2",
+    6.4
+   ],
+   "fil": "x",
+   "dans": [
+    "rl1"
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     8,
+     -16,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Crochet 52 x 25 x 10,8 en tôle de 2 mm (AA-2379068) : plaque sous le rail latéral, patte de 6 mm contre la face intérieure du rail, bout relevé à 45 degrés vers l'extérieur ; trou à 10,5 mm de la patte. Couleur du piètement (WHB / BL1 dans Spartacus). Notice p. 5 (étape 3)."
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "-hp",
+    "H-1.65",
+    -22.33
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     0,
+     -6,
+     -8
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du rail avant (trou ø10, filetage dans le plateau) ; notice étape 2 (4x), serrée à l'étape 6"
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "-hp",
+    "H-1.65",
+    22.33
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     0,
+     -6,
+     8
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du rail avant (trou ø10, filetage dans le plateau) ; notice étape 2 (4x), serrée à l'étape 6"
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "hp",
+    "H-1.65",
+    -22.33
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     0,
+     -6,
+     -8
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du rail avant (trou ø10, filetage dans le plateau) ; notice étape 2 (4x), serrée à l'étape 6"
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "hp",
+    "H-1.65",
+    22.33
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     0,
+     -6,
+     8
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du rail avant (trou ø10, filetage dans le plateau) ; notice étape 2 (4x), serrée à l'étape 6"
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "-xh",
+    "H-1.85",
+    -6.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     -6,
+     -6,
+     0
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du crochet, à travers le rail latéral ; notice étape 3 (4x), serrée à l'étape 6"
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "-xh",
+    "H-1.85",
+    6.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     -6,
+     -6,
+     0
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du crochet, à travers le rail latéral ; notice étape 3 (4x), serrée à l'étape 6"
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "xh",
+    "H-1.85",
+    -6.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     6,
+     -6,
+     0
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du crochet, à travers le rail latéral ; notice étape 3 (4x), serrée à l'étape 6"
+  },
+  {
+   "id": "100108",
+   "nom": "Vis M6 x 63 fraisée",
+   "type": "vis",
+   "tete": "fraisee",
+   "d": 0.9,
+   "len": 5.8,
+   "pos": [
+    "xh",
+    "H-1.85",
+    6.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     6,
+     -6,
+     0
+    ]
+   },
+   "note": "Vis M6x63 posée par le dessous du crochet, à travers le rail latéral ; notice étape 3 (4x), serrée à l'étape 6",
+   "etiquette": true
+  },
+  {
+   "id": "10103732",
+   "nom": "Bloc d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-bx",
+    "H-2.5",
+    -19.095
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "oriente": [
+    -1,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.08,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.21,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     8,
+     0,
+     8
+    ],
+    "echelle": 1.6
+   },
+   "note": "Bloc 44,7 x 44,7 x 40 mm (Spartacus BRACE CB LEG) : emprise 44,7 x 44,7 posée en diagonale dans l'angle ; épaisseur 24 mm déduite de la longueur de la vis M10x60 (non cotée) ; trou d'après notice p. 3 et 6"
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle ressort",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    "-(bx+4.815)",
+    "H-2.5",
+    "-23.910"
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5,
+    "depl": [
+     -3,
+     0,
+     -3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Rondelle ressort ø10,2/18,1 x 2,2 entre la tête de vis et le pied (notice, étape de la vis M10)"
+  },
+  {
+   "id": "10106752",
+   "nom": "Vis M10 x 60 à six pans creux",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-(bx+4.893)",
+    "H-2.5",
+    "-23.988"
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     -8,
+     3,
+     -8
+    ],
+    "echelle": 2.2
+   },
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "Vis M10x60 : traverse l'angle du pied à 45 degrés (trou ø13, AA-2392705) et se visse dans le bloc d'angle. Hauteur du trou : 25 mm sous le haut du pied (cote 25 du dessin du pied)"
+  },
+  {
+   "id": "10103732",
+   "nom": "Bloc d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-bx",
+    "H-2.5",
+    19.095
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "oriente": [
+    -1,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.08,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.21,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     8,
+     0,
+     -8
+    ],
+    "echelle": 1.6
+   },
+   "note": "Bloc 44,7 x 44,7 x 40 mm (Spartacus BRACE CB LEG) : emprise 44,7 x 44,7 posée en diagonale dans l'angle ; épaisseur 24 mm déduite de la longueur de la vis M10x60 (non cotée) ; trou d'après notice p. 3 et 6"
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle ressort",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    "-(bx+4.815)",
+    "H-2.5",
+    "23.910"
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5,
+    "depl": [
+     -3,
+     0,
+     3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Rondelle ressort ø10,2/18,1 x 2,2 entre la tête de vis et le pied (notice, étape de la vis M10)"
+  },
+  {
+   "id": "10106752",
+   "nom": "Vis M10 x 60 à six pans creux",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-(bx+4.893)",
+    "H-2.5",
+    "23.988"
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     -8,
+     3,
+     8
+    ],
+    "echelle": 2.2
+   },
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "Vis M10x60 : traverse l'angle du pied à 45 degrés (trou ø13, AA-2392705) et se visse dans le bloc d'angle. Hauteur du trou : 25 mm sous le haut du pied (cote 25 du dessin du pied)"
+  },
+  {
+   "id": "10103732",
+   "nom": "Bloc d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "bx",
+    "H-2.5",
+    -19.095
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "oriente": [
+    1,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.08,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.21,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     -8,
+     0,
+     8
+    ],
+    "echelle": 1.6
+   },
+   "note": "Bloc 44,7 x 44,7 x 40 mm (Spartacus BRACE CB LEG) : emprise 44,7 x 44,7 posée en diagonale dans l'angle ; épaisseur 24 mm déduite de la longueur de la vis M10x60 (non cotée) ; trou d'après notice p. 3 et 6"
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle ressort",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    "(bx+4.815)",
+    "H-2.5",
+    "-23.910"
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5,
+    "depl": [
+     3,
+     0,
+     -3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Rondelle ressort ø10,2/18,1 x 2,2 entre la tête de vis et le pied (notice, étape de la vis M10)"
+  },
+  {
+   "id": "10106752",
+   "nom": "Vis M10 x 60 à six pans creux",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "(bx+4.893)",
+    "H-2.5",
+    "-23.988"
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     8,
+     3,
+     -8
+    ],
+    "echelle": 2.2
+   },
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "Vis M10x60 : traverse l'angle du pied à 45 degrés (trou ø13, AA-2392705) et se visse dans le bloc d'angle. Hauteur du trou : 25 mm sous le haut du pied (cote 25 du dessin du pied)"
+  },
+  {
+   "id": "10103732",
+   "nom": "Bloc d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "bx",
+    "H-2.5",
+    19.095
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "oriente": [
+    1,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.08,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.21,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     -8,
+     0,
+     -8
+    ],
+    "echelle": 1.6
+   },
+   "note": "Bloc 44,7 x 44,7 x 40 mm (Spartacus BRACE CB LEG) : emprise 44,7 x 44,7 posée en diagonale dans l'angle ; épaisseur 24 mm déduite de la longueur de la vis M10x60 (non cotée) ; trou d'après notice p. 3 et 6"
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle ressort",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    "(bx+4.815)",
+    "H-2.5",
+    "23.910"
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5,
+    "depl": [
+     3,
+     0,
+     3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Rondelle ressort ø10,2/18,1 x 2,2 entre la tête de vis et le pied (notice, étape de la vis M10)"
+  },
+  {
+   "id": "10106752",
+   "nom": "Vis M10 x 60 à six pans creux",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "(bx+4.893)",
+    "H-2.5",
+    "23.988"
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     8,
+     3,
+     8
+    ],
+    "echelle": 2.2
+   },
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "note": "Vis M10x60 : traverse l'angle du pied à 45 degrés (trou ø13, AA-2392705) et se visse dans le bloc d'angle. Hauteur du trou : 25 mm sous le haut du pied (cote 25 du dessin du pied)",
+   "etiquette": true
+  },
+  {
+   "id": "105111",
+   "nom": "Vis M6 x 45",
+   "type": "vis",
+   "tete": "euro",
+   "d": 0.9,
+   "len": 4.0,
+   "si": "H>90",
+   "pos": [
+    "-(xi+1)",
+    22.8,
+    "-zf"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     -8,
+     6,
+     0
+    ]
+   },
+   "note": "Vis M6x45 par le côté du pied, à 223 mm du bas du pied (AA-2392705), dans l'about taraudé M6 de la traverse (AA-2392712)"
+  },
+  {
+   "id": "105111",
+   "nom": "Vis M6 x 45",
+   "type": "vis",
+   "tete": "euro",
+   "d": 0.9,
+   "len": 4.0,
+   "si": "H>90",
+   "pos": [
+    "-(xi+1)",
+    22.8,
+    "zf"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     -8,
+     6,
+     0
+    ]
+   },
+   "note": "Vis M6x45 par le côté du pied, à 223 mm du bas du pied (AA-2392705), dans l'about taraudé M6 de la traverse (AA-2392712)"
+  },
+  {
+   "id": "105111",
+   "nom": "Vis M6 x 45",
+   "type": "vis",
+   "tete": "euro",
+   "d": 0.9,
+   "len": 4.0,
+   "si": "H>90",
+   "pos": [
+    "(xi+1)",
+    22.8,
+    "-zf"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     8,
+     6,
+     0
+    ]
+   },
+   "note": "Vis M6x45 par le côté du pied, à 223 mm du bas du pied (AA-2392705), dans l'about taraudé M6 de la traverse (AA-2392712)"
+  },
+  {
+   "id": "105111",
+   "nom": "Vis M6 x 45",
+   "type": "vis",
+   "tete": "euro",
+   "d": 0.9,
+   "len": 4.0,
+   "si": "H>90",
+   "pos": [
+    "(xi+1)",
+    22.8,
+    "zf"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     8,
+     6,
+     0
+    ]
+   },
+   "note": "Vis M6x45 par le côté du pied, à 223 mm du bas du pied (AA-2392705), dans l'about taraudé M6 de la traverse (AA-2392712)"
+  },
+  {
+   "id": "100001",
+   "nom": "Clé six pans 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -18,
+    "H-12",
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 0.4,
+     "len": 4.8,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.4,
+      0,
+      1.2
+     ],
+     "d": 0.4,
+     "len": 2.4,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.4,
+      0,
+      -1.2
+     ],
+     "d": 0.4,
+     "len": 2.4,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": "H>90 ? 1 : 3",
+    "sortie": 0.01,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé en Z (notice p. 3) : L48 d'après Spartacus ; proportions du dessin. Utilisée aux étapes 8 et 6 de la notice (4 mm)",
+   "outil": true
+  },
+  {
+   "id": "100091",
+   "nom": "Clé six pans 8 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    18,
+    "H-12",
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 0.8,
+     "len": 8.8,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -4.4,
+      0,
+      1.75
+     ],
+     "d": 0.8,
+     "len": 3.5,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 0.01,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé en L (notice p. 3) : L88 d'après Spartacus ; utilisée à l'étape 5 de la notice (8 mm)",
+   "outil": true
+  }
+ ]
+}

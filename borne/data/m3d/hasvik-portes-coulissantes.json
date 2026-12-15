@@ -1,0 +1,7626 @@
+{
+ "notice": "AA-2294179-6",
+ "titre": "HASVIK jeu de 2 portes coulissantes pour armoire PAX",
+ "sources": {
+  "cotes": "dessins PDoc 2647883 (ensemble 1998 x 2020,3 x 97), 2593924 (panneau 507,8 x 1961,5 / 2313,5 x 22), 2638644 (cadre 1998 x 2017,3 / 2372,3, rail de 51 mm), 2597745 (portes)",
+  "montage": "notice AA-2294179-6, étapes 1 à 26 et encadrés pages 32-33"
+ },
+ "params": {
+  "H": 201.73,
+  "Hd": 196.15
+ },
+ "calc": {
+  "g236": "Hd>220 ? 1 : 0",
+  "y0": 2.1,
+  "yT": "y0+Hd",
+  "yc": "y0+Hd/2",
+  "yRt": "H-0.3",
+  "lg": "g236 ? 236.0 : 200.7",
+  "lb": "g236 ? 231.5 : 195.8",
+  "la": "g236 ? 231.25 : 196.05"
+ },
+ "etapes": [
+  {
+   "titre": "Régler la hauteur des portes : la clé hexagonale",
+   "notice": "encadré pages 32-33 (information)"
+  },
+  {
+   "titre": "Retirer le cache du dessus du rail",
+   "notice": "étape 26"
+  },
+  {
+   "titre": "Dévisser les 5 vis du profilé en aluminium",
+   "notice": "étape 25"
+  },
+  {
+   "titre": "Retirer le profilé en aluminium du côté droit",
+   "notice": "étape 24"
+  },
+  {
+   "titre": "Dévisser les 8 vis des 2 profilés de côté",
+   "notice": "étape 23 (vis)"
+  },
+  {
+   "titre": "Retirer les 2 profilés de côté",
+   "notice": "étape 23 (profilés)"
+  },
+  {
+   "titre": "Retirer la brosse sur le bord de la porte avant",
+   "notice": "étape 22"
+  },
+  {
+   "titre": "Retirer les 2 joints clipsés sur les profilés de côté",
+   "notice": "étape 21"
+  },
+  {
+   "titre": "Décrocher la porte avant",
+   "notice": "étapes 20 et 19 (réglage du guide) puis 18 (accrochage)"
+  },
+  {
+   "titre": "Retirer les 4 feutres de la porte avant",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer les 2 guides de la porte avant",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer les 2 roulettes de la porte avant",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Décrocher la porte arrière",
+   "notice": "étapes 14 et 13 (réglage du guide) puis 12 (accrochage)"
+  },
+  {
+   "titre": "Retirer les 2 guides de la porte arrière",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Retirer les 2 roulettes de la porte arrière",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Séparer les 2 panneaux de chaque porte",
+   "notice": "étape 9 (excentriques du 2e panneau, pour les 2 portes)"
+  },
+  {
+   "titre": "Retirer excentriques et boulons du 1er panneau",
+   "notice": "étape 8 (pour les 2 portes)"
+  },
+  {
+   "titre": "Retirer les tourillons en bois",
+   "notice": "étape 7 (pour les 2 portes)"
+  },
+  {
+   "titre": "Dévisser les 4 vis sous le rail du bas",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer le rail du bas et ses 2 vis",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Dévisser les vis du rail du haut",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer le rail du haut",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 2 vis qui relient les caissons",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "railH",
+   "id": "10085964",
+   "nom": "Rail du haut (SET TOP RAIL SD 200 GR)",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 194.6,
+    "points": [
+     [
+      -4.85,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-1.8"
+     ],
+     [
+      -4.45,
+      "H-1.8"
+     ],
+     [
+      -4.45,
+      "H-3.1"
+     ],
+     [
+      -4.85,
+      "H-3.1"
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 22,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 3,
+    "depl": [
+     0,
+     34,
+     30
+    ]
+   },
+   "couleur": "#8E9398",
+   "note": "longueur 1998 mm (dessin 2638644) moins les 2 profilés de côté ; profondeur 51 mm (cote 51 du dessin 2638644) ; épaisseurs et hauteur de la section estimées d'après la vignette de la notice p. 9"
+  },
+  {
+   "cle": "railB",
+   "id": "10085965",
+   "nom": "Rail du bas (SET BOTTOM RAIL SD 200 GR)",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 194.6,
+    "points": [
+     [
+      -4.85,
+      0
+     ],
+     [
+      0.25,
+      0
+     ],
+     [
+      0.25,
+      0.9
+     ],
+     [
+      -0.6,
+      0.9
+     ],
+     [
+      -0.6,
+      1.6
+     ],
+     [
+      -1.2,
+      1.6
+     ],
+     [
+      -1.2,
+      0.9
+     ],
+     [
+      -2.7,
+      0.9
+     ],
+     [
+      -2.7,
+      1.6
+     ],
+     [
+      -3.3,
+      1.6
+     ],
+     [
+      -3.3,
+      0.9
+     ],
+     [
+      -4.45,
+      0.9
+     ],
+     [
+      -4.45,
+      1.6
+     ],
+     [
+      -4.85,
+      1.6
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 20,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 3,
+    "depl": [
+     0,
+     -26,
+     30
+    ]
+   },
+   "couleur": "#8E9398",
+   "note": "même longueur que le rail du haut ; 2 nervures = 2 pistes (porte arrière et porte avant) d'après les vignettes p. 17 et 23 ; section estimée"
+  },
+  {
+   "cle": "sL0",
+   "id": "10085854",
+   "nom": "Profilé de côté gauche (COVER PROFILE INNER DOOR 201 G)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      -99.9,
+      -4.85
+     ],
+     [
+      -99.9,
+      -0.25
+     ],
+     [
+      -97.4,
+      -0.25
+     ],
+     [
+      -97.4,
+      -0.45
+     ],
+     [
+      -98.4,
+      -0.45
+     ],
+     [
+      -98.4,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -40,
+     0,
+     14
+    ]
+   },
+   "couleur": "#8E9398",
+   "si": "!g236",
+   "note": "hauteur = hauteur du cadre (dessin 2638644 : 2017,3 / 2372,3) ; section en L estimée d'après l'icône p. 4-5 et la vignette p. 28"
+  },
+  {
+   "cle": "sR0",
+   "id": "10085854",
+   "nom": "Profilé de côté droit (COVER PROFILE INNER DOOR 201 G)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      98.4,
+      -4.85
+     ],
+     [
+      98.4,
+      -0.45
+     ],
+     [
+      97.4,
+      -0.45
+     ],
+     [
+      97.4,
+      -0.25
+     ],
+     [
+      99.9,
+      -0.25
+     ],
+     [
+      99.9,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     40,
+     0,
+     14
+    ]
+   },
+   "couleur": "#8E9398",
+   "si": "!g236",
+   "note": "hauteur = hauteur du cadre (dessin 2638644 : 2017,3 / 2372,3) ; section en L estimée d'après l'icône p. 4-5 et la vignette p. 28"
+  },
+  {
+   "cle": "sL1",
+   "id": "10085944",
+   "nom": "Profilé de côté gauche (COVER PROFILE INNER DOOR 236 G)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      -99.9,
+      -4.85
+     ],
+     [
+      -99.9,
+      -0.25
+     ],
+     [
+      -97.4,
+      -0.25
+     ],
+     [
+      -97.4,
+      -0.45
+     ],
+     [
+      -98.4,
+      -0.45
+     ],
+     [
+      -98.4,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -40,
+     0,
+     14
+    ]
+   },
+   "couleur": "#8E9398",
+   "si": "g236",
+   "note": "hauteur = hauteur du cadre (dessin 2638644 : 2017,3 / 2372,3) ; section en L estimée d'après l'icône p. 4-5 et la vignette p. 28"
+  },
+  {
+   "cle": "sR1",
+   "id": "10085944",
+   "nom": "Profilé de côté droit (COVER PROFILE INNER DOOR 236 G)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      98.4,
+      -4.85
+     ],
+     [
+      98.4,
+      -0.45
+     ],
+     [
+      97.4,
+      -0.45
+     ],
+     [
+      97.4,
+      -0.25
+     ],
+     [
+      99.9,
+      -0.25
+     ],
+     [
+      99.9,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     40,
+     0,
+     14
+    ]
+   },
+   "couleur": "#8E9398",
+   "si": "g236",
+   "note": "hauteur = hauteur du cadre (dessin 2638644 : 2017,3 / 2372,3) ; section en L estimée d'après l'icône p. 4-5 et la vignette p. 28"
+  },
+  {
+   "cle": "alu0",
+   "id": "10109633",
+   "nom": "Profilé en aluminium de droite (COVER PROF SD L=1960,5 ALU)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "la",
+    "points": [
+     [
+      98.4,
+      -0.25
+     ],
+     [
+      99.4,
+      -0.25
+     ],
+     [
+      99.4,
+      1.0
+     ],
+     [
+      98.9,
+      1.0
+     ],
+     [
+      98.9,
+      0.0
+     ],
+     [
+      98.4,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "yc",
+    0
+   ],
+   "matiere": "alu",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     28,
+     0,
+     18
+    ]
+   },
+   "si": "!g236",
+   "note": "longueur L=1960,5 / 2312,5 (désignation Spartacus) ; emplacement : bord droit, derrière la porte avant, d'après la vignette de l'étape 24 ; section en L estimée"
+  },
+  {
+   "cle": "alu1",
+   "id": "10109635",
+   "nom": "Profilé en aluminium de droite (COVER PROF SD L=2312,5 ALU)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "la",
+    "points": [
+     [
+      98.4,
+      -0.25
+     ],
+     [
+      99.4,
+      -0.25
+     ],
+     [
+      99.4,
+      1.0
+     ],
+     [
+      98.9,
+      1.0
+     ],
+     [
+      98.9,
+      0.0
+     ],
+     [
+      98.4,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "yc",
+    0
+   ],
+   "matiere": "alu",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     28,
+     0,
+     18
+    ]
+   },
+   "si": "g236",
+   "note": "longueur L=1960,5 / 2312,5 (désignation Spartacus) ; emplacement : bord droit, derrière la porte avant, d'après la vignette de l'étape 24 ; section en L estimée"
+  },
+  {
+   "cle": "cache",
+   "id": "10055716",
+   "nom": "Cache du dessus du rail (COVER PROFILE TOP L924 ABS GR)",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 92.4,
+    "points": [
+     [
+      -4.85,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-1.3"
+     ],
+     [
+      0.55,
+      "H-1.3"
+     ],
+     [
+      0.55,
+      "H"
+     ],
+     [
+      -4.85,
+      "H"
+     ]
+    ]
+   },
+   "pos": [
+    -22,
+    0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     0,
+     30,
+     16
+    ]
+   },
+   "couleur": "#8E9398",
+   "dans": [
+    "railH"
+   ],
+   "note": "L924 = 92,4 cm (désignation Spartacus) ; position en x relevée sur la vignette de l'étape 26 (à gauche du centre) ; section estimée"
+  },
+  {
+   "cle": "pA1",
+   "id": "pd-panneau",
+   "nom": "Panneau gauche de la porte arrière",
+   "dims": [
+    50.78,
+    "Hd",
+    2.2
+   ],
+   "pos": [
+    -74.51,
+    "yc",
+    1.35
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "!g236",
+     "pts": [
+      [
+       22.93,
+       89.595,
+       -1.1
+      ],
+      [
+       22.93,
+       44.795,
+       -1.1
+      ],
+      [
+       22.93,
+       -0.005,
+       -1.1
+      ],
+      [
+       22.93,
+       -44.805,
+       -1.1
+      ],
+      [
+       22.93,
+       -89.605,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "g236",
+     "pts": [
+      [
+       22.93,
+       105.595,
+       -1.1
+      ],
+      [
+       22.93,
+       67.195,
+       -1.1
+      ],
+      [
+       22.93,
+       22.395,
+       -1.1
+      ],
+      [
+       22.93,
+       -22.405,
+       -1.1
+      ],
+      [
+       22.93,
+       -67.205,
+       -1.1
+      ],
+      [
+       22.93,
+       -105.605,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "note": "507,8 x 1961,5 / 2313,5 x 22 mm (dessin 2593924, détail E) ; le panneau n'est pas détaillé côté face : excentriques à 24,6 mm de l'arête, à 84,8 mm (100,8 mm) des bouts",
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8,
+    "depl": [
+     -50,
+     0,
+     20
+    ]
+   }
+  },
+  {
+   "cle": "pA2",
+   "id": "pd-panneau",
+   "nom": "Panneau droit de la porte arrière",
+   "dims": [
+    50.78,
+    "Hd",
+    2.2
+   ],
+   "pos": [
+    -23.73,
+    "yc",
+    1.35
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "!g236",
+     "pts": [
+      [
+       -22.93,
+       89.595,
+       -1.1
+      ],
+      [
+       -22.93,
+       44.795,
+       -1.1
+      ],
+      [
+       -22.93,
+       -0.005,
+       -1.1
+      ],
+      [
+       -22.93,
+       -44.805,
+       -1.1
+      ],
+      [
+       -22.93,
+       -89.605,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "g236",
+     "pts": [
+      [
+       -22.93,
+       105.595,
+       -1.1
+      ],
+      [
+       -22.93,
+       67.195,
+       -1.1
+      ],
+      [
+       -22.93,
+       22.395,
+       -1.1
+      ],
+      [
+       -22.93,
+       -22.405,
+       -1.1
+      ],
+      [
+       -22.93,
+       -67.205,
+       -1.1
+      ],
+      [
+       -22.93,
+       -105.605,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "note": "507,8 x 1961,5 / 2313,5 x 22 mm (dessin 2593924, détail E) ; le panneau n'est pas détaillé côté face : excentriques à 24,6 mm de l'arête, à 84,8 mm (100,8 mm) des bouts",
+   "suit": "pA1",
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     34,
+     0,
+     0
+    ],
+    "t0": 0.6085,
+    "t1": 0.6496
+   }
+  },
+  {
+   "cle": "pF1",
+   "id": "pd-panneau",
+   "nom": "Panneau gauche de la porte avant",
+   "dims": [
+    50.78,
+    "Hd",
+    2.2
+   ],
+   "pos": [
+    23.73,
+    "yc",
+    3.75
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "!g236",
+     "pts": [
+      [
+       22.93,
+       89.595,
+       -1.1
+      ],
+      [
+       22.93,
+       44.795,
+       -1.1
+      ],
+      [
+       22.93,
+       -0.005,
+       -1.1
+      ],
+      [
+       22.93,
+       -44.805,
+       -1.1
+      ],
+      [
+       22.93,
+       -89.605,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "g236",
+     "pts": [
+      [
+       22.93,
+       105.595,
+       -1.1
+      ],
+      [
+       22.93,
+       67.195,
+       -1.1
+      ],
+      [
+       22.93,
+       22.395,
+       -1.1
+      ],
+      [
+       22.93,
+       -22.405,
+       -1.1
+      ],
+      [
+       22.93,
+       -67.205,
+       -1.1
+      ],
+      [
+       22.93,
+       -105.605,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "note": "507,8 x 1961,5 / 2313,5 x 22 mm (dessin 2593924, détail E) ; le panneau n'est pas détaillé côté face : excentriques à 24,6 mm de l'arête, à 84,8 mm (100,8 mm) des bouts",
+   "demontage": {
+    "etape": 9,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8,
+    "depl": [
+     50,
+     0,
+     44
+    ]
+   }
+  },
+  {
+   "cle": "pF2",
+   "id": "pd-panneau",
+   "nom": "Panneau droit de la porte avant",
+   "dims": [
+    50.78,
+    "Hd",
+    2.2
+   ],
+   "pos": [
+    74.51,
+    "yc",
+    3.75
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "!g236",
+     "pts": [
+      [
+       -22.93,
+       89.595,
+       -1.1
+      ],
+      [
+       -22.93,
+       44.795,
+       -1.1
+      ],
+      [
+       -22.93,
+       -0.005,
+       -1.1
+      ],
+      [
+       -22.93,
+       -44.805,
+       -1.1
+      ],
+      [
+       -22.93,
+       -89.605,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.75,
+     "si": "g236",
+     "pts": [
+      [
+       -22.93,
+       105.595,
+       -1.1
+      ],
+      [
+       -22.93,
+       67.195,
+       -1.1
+      ],
+      [
+       -22.93,
+       22.395,
+       -1.1
+      ],
+      [
+       -22.93,
+       -22.405,
+       -1.1
+      ],
+      [
+       -22.93,
+       -67.205,
+       -1.1
+      ],
+      [
+       -22.93,
+       -105.605,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "note": "507,8 x 1961,5 / 2313,5 x 22 mm (dessin 2593924, détail E) ; le panneau n'est pas détaillé côté face : excentriques à 24,6 mm de l'arête, à 84,8 mm (100,8 mm) des bouts",
+   "suit": "pF1",
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     34,
+     0,
+     0
+    ],
+    "t0": 0.6085,
+    "t1": 0.6496
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 1 (porte arrière)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-8.48",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -51.58,
+    "yT-8.48",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -46.66,
+    "yT-8.48",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 2 (porte arrière)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-53.28",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -51.58,
+    "yT-53.28",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -46.66,
+    "yT-53.28",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 3 (porte arrière)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-98.08",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -51.58,
+    "yT-98.08",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -46.66,
+    "yT-98.08",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 4 (porte arrière)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-142.88",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -51.58,
+    "yT-142.88",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -46.66,
+    "yT-142.88",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 5 (porte arrière)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-187.68",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -51.58,
+    "yT-187.68",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    -46.66,
+    "yT-187.68",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 1 (porte arrière)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-2.08",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 2 (porte arrière)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-66.08",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 3 (porte arrière)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-130.08",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 4 (porte arrière)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-194.08",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 1 (porte arrière)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-10.08",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -51.58,
+    "yT-10.08",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -46.66,
+    "yT-10.08",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 2 (porte arrière)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-48.48",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -51.58,
+    "yT-48.48",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -46.66,
+    "yT-48.48",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 3 (porte arrière)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-93.28",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -51.58,
+    "yT-93.28",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -46.66,
+    "yT-93.28",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 4 (porte arrière)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-138.08",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -51.58,
+    "yT-138.08",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -46.66,
+    "yT-138.08",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 5 (porte arrière)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-182.88",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -51.58,
+    "yT-182.88",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -46.66,
+    "yT-182.88",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 6 (porte arrière)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-221.28",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 6 du panneau 1 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -51.58,
+    "yT-221.28",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 6 du panneau 2 (porte arrière)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    -46.66,
+    "yT-221.28",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 1 (porte arrière)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-3.68",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 2 (porte arrière)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-70.88",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 3 (porte arrière)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-115.68",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 4 (porte arrière)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-160.48",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 5 (porte arrière)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    -49.120000000000005,
+    "yT-227.68",
+    1.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pA1",
+   "ancre": "pA1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 1 (porte avant)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-8.48",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    46.66,
+    "yT-8.48",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    51.58,
+    "yT-8.48",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 2 (porte avant)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-53.28",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    46.66,
+    "yT-53.28",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    51.58,
+    "yT-53.28",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 3 (porte avant)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-98.08",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    46.66,
+    "yT-98.08",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    51.58,
+    "yT-98.08",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 4 (porte avant)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-142.88",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    46.66,
+    "yT-142.88",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    51.58,
+    "yT-142.88",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 5 (porte avant)",
+   "type": "assemblage",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-187.68",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    46.66,
+    "yT-187.68",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "!g236",
+   "pos": [
+    51.58,
+    "yT-187.68",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 1 (porte avant)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-2.08",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 2 (porte avant)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-66.08",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 3 (porte avant)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-130.08",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 4 (porte avant)",
+   "type": "tourillon",
+   "si": "!g236",
+   "pos": [
+    49.120000000000005,
+    "yT-194.08",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 1 (porte avant)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-10.08",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    46.66,
+    "yT-10.08",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 1 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    51.58,
+    "yT-10.08",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 2 (porte avant)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-48.48",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    46.66,
+    "yT-48.48",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 2 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    51.58,
+    "yT-48.48",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 3 (porte avant)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-93.28",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    46.66,
+    "yT-93.28",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 3 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    51.58,
+    "yT-93.28",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 4 (porte avant)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-138.08",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    46.66,
+    "yT-138.08",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 4 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    51.58,
+    "yT-138.08",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 5 (porte avant)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-182.88",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    46.66,
+    "yT-182.88",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 5 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    51.58,
+    "yT-182.88",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "122356",
+   "nom": "Boulon de liaison 6 (porte avant)",
+   "type": "assemblage",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-221.28",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.25,
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "DOWEL ASM D ø6.5x40 : corps de 40 mm, tête à chaque bout (accrochée par l'excentrique de chaque panneau) ; formes des têtes estimées d'après la notice p. 14",
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.5,
+    "depl": [
+     22,
+     0,
+     0
+    ],
+    "echelle": 3,
+    "t0": 0.6378,
+    "t1": 0.6887
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 6 du panneau 1 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    46.66,
+    "yT-221.28",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.4,
+    "depl": [
+     14,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.6261,
+    "t1": 0.673
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique 6 du panneau 2 (porte avant)",
+   "type": "excentrique",
+   "si": "g236",
+   "pos": [
+    51.58,
+    "yT-221.28",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 1.5,
+   "h": 1.4,
+   "matiere": "zinc",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.4,
+    "depl": [
+     1.0,
+     0,
+     -5
+    ],
+    "echelle": 3,
+    "t0": 0.587,
+    "t1": 0.6261
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 1 (porte avant)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-3.68",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 2 (porte avant)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-70.88",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 3 (porte avant)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-115.68",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 4 (porte avant)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-160.48",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois 5 (porte avant)",
+   "type": "tourillon",
+   "si": "g236",
+   "pos": [
+    49.120000000000005,
+    "yT-227.68",
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 5.0,
+   "suit": "pF1",
+   "ancre": "pF1",
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.6,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "10084086",
+   "nom": "Roulette gauche de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -97.10000000000001,
+    "yT-6.5",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      8.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.25,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.6,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      0.64,
+      7.3
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "note": "patte de 3,2 x 8 cm et roue de ø1,6 cm : proportions relevées sur la notice p. 3 (pas de dessin PDoc de cette pièce) ; la roulette de la porte avant a un bras de 5,3 cm qui passe au-dessus de la porte arrière",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     -9,
+     26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5654,
+    "t1": 0.6104
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -98.0,
+    "yT-6.5+1.5",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     -11.7,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5478,
+    "t1": 0.587
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -96.2,
+    "yT-6.5+1.5",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     -6.3,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5478,
+    "t1": 0.587
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -97.1,
+    "yT-6.5+4.0",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5478,
+    "t1": 0.587
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "10084113",
+   "nom": "Guide gauche de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -97.10000000000001,
+    "y0+0.2",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      6.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      3.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      1.5,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.9,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.55,
+      -0.25
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      -0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.0,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "note": "patte de 3,2 x 6 cm avec crochet vers le rail du bas : proportions relevées sur la notice p. 3 (pas de dessin PDoc) ; guide avant : bras de 5,9 cm qui passe sous la porte arrière",
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     -9,
+     -26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5263,
+    "t1": 0.5713
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -98.0,
+    "y0+0.2+4.3",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -11.7,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5087,
+    "t1": 0.5478
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -96.2,
+    "y0+0.2+4.3",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -6.3,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5087,
+    "t1": 0.5478
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -97.1,
+    "y0+0.2+1.8",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5087,
+    "t1": 0.5478
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "10084086",
+   "nom": "Roulette droit de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -1.14,
+    "yT-6.5",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      8.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.25,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.6,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      0.64,
+      7.3
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "note": "patte de 3,2 x 8 cm et roue de ø1,6 cm : proportions relevées sur la notice p. 3 (pas de dessin PDoc de cette pièce) ; la roulette de la porte avant a un bras de 5,3 cm qui passe au-dessus de la porte arrière",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     9,
+     26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5654,
+    "t1": 0.6104
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -2.04,
+    "yT-6.5+1.5",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     6.3,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5478,
+    "t1": 0.587
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -0.24,
+    "yT-6.5+1.5",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     11.7,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5478,
+    "t1": 0.587
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -1.14,
+    "yT-6.5+4.0",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5478,
+    "t1": 0.587
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "10084113",
+   "nom": "Guide droit de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -1.14,
+    "y0+0.2",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      6.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      3.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      1.5,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.9,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.55,
+      -0.25
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      -0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.0,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "pA1",
+   "ancre": "pA1",
+   "note": "patte de 3,2 x 6 cm avec crochet vers le rail du bas : proportions relevées sur la notice p. 3 (pas de dessin PDoc) ; guide avant : bras de 5,9 cm qui passe sous la porte arrière",
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     9,
+     -26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5263,
+    "t1": 0.5713
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -2.04,
+    "y0+0.2+4.3",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     6.3,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5087,
+    "t1": 0.5478
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -0.24,
+    "y0+0.2+4.3",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     11.7,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5087,
+    "t1": 0.5478
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -1.14,
+    "y0+0.2+1.8",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.5087,
+    "t1": 0.5478
+   },
+   "suit": "pA1",
+   "ancre": "pA1"
+  },
+  {
+   "id": "10084121",
+   "nom": "Roulette gauche de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    1.14,
+    "yT-6.5",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      8.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      5.3,
+      0.3
+     ],
+     "pos": [
+      0,
+      2.8,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      5.5,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      5.85,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      5.89,
+      7.3
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "patte de 3,2 x 8 cm et roue de ø1,6 cm : proportions relevées sur la notice p. 3 (pas de dessin PDoc de cette pièce) ; la roulette de la porte avant a un bras de 5,3 cm qui passe au-dessus de la porte arrière",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     -9,
+     26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.448,
+    "t1": 0.493
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    0.24,
+    "yT-6.5+1.5",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     -11.7,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.4304,
+    "t1": 0.4696
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    2.04,
+    "yT-6.5+1.5",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     -6.3,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.4304,
+    "t1": 0.4696
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    1.14,
+    "yT-6.5+4.0",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.4304,
+    "t1": 0.4696
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "10084115",
+   "nom": "Guide gauche de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    1.14,
+    "y0-0.4",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      6.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      3.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      5.95,
+      0.15
+     ],
+     "pos": [
+      0,
+      3.125,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      6.1,
+      -0.25
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      -0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.0,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "patte de 3,2 x 6 cm avec crochet vers le rail du bas : proportions relevées sur la notice p. 3 (pas de dessin PDoc) ; guide avant : bras de 5,9 cm qui passe sous la porte arrière",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4,
+    "depl": [
+     -9,
+     -26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.4089,
+    "t1": 0.4539
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    0.24,
+    "y0-0.4+4.3",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     -11.7,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.3913,
+    "t1": 0.4304
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    2.04,
+    "y0-0.4+4.3",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     -6.3,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.3913,
+    "t1": 0.4304
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    1.14,
+    "y0-0.4+1.8",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.3913,
+    "t1": 0.4304
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre de la roulette gauche (porte avant)",
+   "type": "boite",
+   "pos": [
+    1.14,
+    "yT-2.5",
+    2.45
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "SET PAD FELT 2PCS 100x15x2 GRE : feutre de 100 x 15 x 2 mm (désignation Spartacus) ; collé sur la patte, à hauteur des vis (vignette de l'étape 17)",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     12,
+     -4
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre du guide gauche (porte avant)",
+   "type": "boite",
+   "pos": [
+    1.14,
+    "y0+3.5",
+    2.45
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "SET PAD FELT 2PCS 100x15x2 GRE : feutre de 100 x 15 x 2 mm (désignation Spartacus) ; collé sur la patte, à hauteur des vis (vignette de l'étape 17)",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     -12,
+     -4
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10084121",
+   "nom": "Roulette droit de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    97.10000000000001,
+    "yT-6.5",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      8.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      5.3,
+      0.3
+     ],
+     "pos": [
+      0,
+      2.8,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      5.5,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      5.85,
+      7.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      5.89,
+      7.3
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "patte de 3,2 x 8 cm et roue de ø1,6 cm : proportions relevées sur la notice p. 3 (pas de dessin PDoc de cette pièce) ; la roulette de la porte avant a un bras de 5,3 cm qui passe au-dessus de la porte arrière",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     9,
+     26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.448,
+    "t1": 0.493
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    96.2,
+    "yT-6.5+1.5",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     6.3,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.4304,
+    "t1": 0.4696
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    98.0,
+    "yT-6.5+1.5",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     11.7,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.4304,
+    "t1": 0.4696
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis de la roulette droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    97.1,
+    "yT-6.5+4.0",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.4304,
+    "t1": 0.4696
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "10084115",
+   "nom": "Guide droit de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    97.10000000000001,
+    "y0-0.4",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.2,
+      0.15,
+      6.0
+     ],
+     "pos": [
+      0,
+      0.075,
+      3.0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      5.95,
+      0.15
+     ],
+     "pos": [
+      0,
+      3.125,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      6.1,
+      -0.25
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      -0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.0,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0.9,
+      0.075,
+      6.4
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "patte de 3,2 x 6 cm avec crochet vers le rail du bas : proportions relevées sur la notice p. 3 (pas de dessin PDoc) ; guide avant : bras de 5,9 cm qui passe sous la porte arrière",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4,
+    "depl": [
+     9,
+     -26,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.4089,
+    "t1": 0.4539
+   }
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    96.2,
+    "y0-0.4+4.3",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     6.3,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.3913,
+    "t1": 0.4304
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    98.0,
+    "y0-0.4+4.3",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     11.7,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.3913,
+    "t1": 0.4304
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis du guide droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    97.1,
+    "y0-0.4+1.8",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     -16,
+     -6
+    ],
+    "echelle": 3,
+    "t0": 0.3913,
+    "t1": 0.4304
+   },
+   "suit": "pF1",
+   "ancre": "pF1"
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre de la roulette droit (porte avant)",
+   "type": "boite",
+   "pos": [
+    97.10000000000001,
+    "yT-2.5",
+    2.45
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "SET PAD FELT 2PCS 100x15x2 GRE : feutre de 100 x 15 x 2 mm (désignation Spartacus) ; collé sur la patte, à hauteur des vis (vignette de l'étape 17)",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     12,
+     -4
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre du guide droit (porte avant)",
+   "type": "boite",
+   "pos": [
+    97.10000000000001,
+    "y0+3.5",
+    2.45
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "suit": "pF1",
+   "ancre": "pF1",
+   "note": "SET PAD FELT 2PCS 100x15x2 GRE : feutre de 100 x 15 x 2 mm (désignation Spartacus) ; collé sur la patte, à hauteur des vis (vignette de l'étape 17)",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     -12,
+     -4
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10111137",
+   "nom": "Brosse sur le bord gauche de la porte avant (COVER BRUSH L1958 GR / L2315 GR33)",
+   "type": "boite",
+   "si": "!g236",
+   "pos": [
+    -2.01,
+    "yc",
+    3.0
+   ],
+   "dims": [
+    0.7,
+    "lb",
+    0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6E7378",
+   "note": "7 x 5 mm, L1958 / L2315 (désignation Spartacus : COVER BRUSH 1958x7x5, 2315x7x5 du dessin 2597745) ; emplacement : bord de la porte avant du côté du centre, d'après la vignette de l'étape 22",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -42,
+     0,
+     12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10111140",
+   "nom": "Brosse sur le bord gauche de la porte avant (COVER BRUSH L1958 GR / L2315 GR33)",
+   "type": "boite",
+   "si": "g236",
+   "pos": [
+    -2.01,
+    "yc",
+    3.0
+   ],
+   "dims": [
+    0.7,
+    "lb",
+    0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6E7378",
+   "note": "7 x 5 mm, L1958 / L2315 (désignation Spartacus : COVER BRUSH 1958x7x5, 2315x7x5 du dessin 2597745) ; emplacement : bord de la porte avant du côté du centre, d'après la vignette de l'étape 22",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -42,
+     0,
+     12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109639",
+   "nom": "Joint clipsé sur le profilé de côté gauche (COVER PROF SD BOF PP TP)",
+   "type": "boite",
+   "si": "!g236",
+   "pos": [
+    -98.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sL0",
+   "ancre": "sL0",
+   "note": "L=2007 / 2360 mm (désignation Spartacus, 'Dust cover gasket BOF' du dessin 2638644) ; la notice p. 26 le référence 10109642/10109643 (autre édition), la liste de la notice p. 4-5 donne 10109639/10109638 ; il se clipse sur le profilé de côté",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109639",
+   "nom": "Joint clipsé sur le profilé de côté droit (COVER PROF SD BOF PP TP)",
+   "type": "boite",
+   "si": "!g236",
+   "pos": [
+    98.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sR0",
+   "ancre": "sR0",
+   "note": "L=2007 / 2360 mm (désignation Spartacus, 'Dust cover gasket BOF' du dessin 2638644) ; la notice p. 26 le référence 10109642/10109643 (autre édition), la liste de la notice p. 4-5 donne 10109639/10109638 ; il se clipse sur le profilé de côté",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109638",
+   "nom": "Joint clipsé sur le profilé de côté gauche (COVER PROF SD BOF PP TP)",
+   "type": "boite",
+   "si": "g236",
+   "pos": [
+    -98.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sL1",
+   "ancre": "sL1",
+   "note": "L=2007 / 2360 mm (désignation Spartacus, 'Dust cover gasket BOF' du dessin 2638644) ; la notice p. 26 le référence 10109642/10109643 (autre édition), la liste de la notice p. 4-5 donne 10109639/10109638 ; il se clipse sur le profilé de côté",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109638",
+   "nom": "Joint clipsé sur le profilé de côté droit (COVER PROF SD BOF PP TP)",
+   "type": "boite",
+   "si": "g236",
+   "pos": [
+    98.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sR1",
+   "ancre": "sR1",
+   "note": "L=2007 / 2360 mm (désignation Spartacus, 'Dust cover gasket BOF' du dessin 2638644) ; la notice p. 26 le référence 10109642/10109643 (autre édition), la liste de la notice p. 4-5 donne 10109639/10109638 ; il se clipse sur le profilé de côté",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 1",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "y0+Hd*0.1",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -16,
+     0,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.0783,
+    "t1": 0.133
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 2",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "y0+Hd*0.3",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -16,
+     0,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.0783,
+    "t1": 0.133
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 3",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "y0+Hd*0.5",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -16,
+     0,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.0783,
+    "t1": 0.133
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 4",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "y0+Hd*0.7",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -16,
+     0,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.0783,
+    "t1": 0.133
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 5",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "y0+Hd*0.9",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -16,
+     0,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.0783,
+    "t1": 0.133
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 1",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.125",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 2",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.375",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 3",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.625",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 4",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.875",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 1",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.125",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 2",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.375",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 3",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.625",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 4",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.875",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "!g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 1",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.125",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 2",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.375",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 3",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.625",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté gauche 4",
+   "type": "vis",
+   "pos": [
+    -99.15,
+    "H*0.875",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 1",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.125",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 2",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.375",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 3",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.625",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé de côté droit 4",
+   "type": "vis",
+   "pos": [
+    99.15,
+    "H*0.875",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     12
+    ],
+    "echelle": 3,
+    "t0": 0.1565,
+    "t1": 0.2113
+   },
+   "si": "g236"
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 1",
+   "type": "vis",
+   "pos": [
+    -75,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7826,
+    "t1": 0.8374
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 1",
+   "type": "vis",
+   "pos": [
+    -75,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7043,
+    "t1": 0.7591
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 2",
+   "type": "vis",
+   "pos": [
+    -25,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7826,
+    "t1": 0.8374
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 2",
+   "type": "vis",
+   "pos": [
+    -25,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7043,
+    "t1": 0.7591
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 3",
+   "type": "vis",
+   "pos": [
+    25,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7826,
+    "t1": 0.8374
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 3",
+   "type": "vis",
+   "pos": [
+    25,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7043,
+    "t1": 0.7591
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 4",
+   "type": "vis",
+   "pos": [
+    75,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7826,
+    "t1": 0.8374
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 4",
+   "type": "vis",
+   "pos": [
+    75,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     16,
+     6
+    ],
+    "echelle": 3,
+    "t0": 0.7043,
+    "t1": 0.7591
+   }
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout du rail du haut (gauche)",
+   "type": "vis",
+   "pos": [
+    -95.8,
+    "H-2.45",
+    -4.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 21,
+    "sortie": 4,
+    "depl": [
+     -10,
+     -8,
+     8
+    ],
+    "echelle": 3,
+    "t0": 0.7826,
+    "t1": 0.8374
+   }
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout du rail du bas (gauche)",
+   "type": "vis",
+   "pos": [
+    -95.8,
+    1.2,
+    -4.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4,
+    "depl": [
+     -10,
+     6,
+     8
+    ],
+    "echelle": 3,
+    "t0": 0.7435,
+    "t1": 0.7826
+   }
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout du rail du haut (droite)",
+   "type": "vis",
+   "pos": [
+    95.8,
+    "H-2.45",
+    -4.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 21,
+    "sortie": 4,
+    "depl": [
+     10,
+     -8,
+     8
+    ],
+    "echelle": 3,
+    "t0": 0.7826,
+    "t1": 0.8374
+   }
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout du rail du bas (droite)",
+   "type": "vis",
+   "pos": [
+    95.8,
+    1.2,
+    -4.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4,
+    "depl": [
+     10,
+     6,
+     8
+    ],
+    "echelle": 3,
+    "t0": 0.7435,
+    "t1": 0.7826
+   }
+  },
+  {
+   "id": "114667",
+   "nom": "Vis qui relie les 2 caissons PAX (caisson non dessiné)",
+   "type": "vis",
+   "pos": [
+    0,
+    "H*0.17",
+    -2.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.3,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 23,
+    "sortie": 5,
+    "depl": [
+     -14,
+     0,
+     10
+    ],
+    "echelle": 3
+   },
+   "note": "notice étape 2 : 2 vis ø4 x 33 entre les montants des 2 caissons ; le caisson PAX n'est pas fourni et n'est pas dessiné : position en y d'après la vignette p. 8 (environ 1/6 de la hauteur depuis le haut et le bas)"
+  },
+  {
+   "id": "114667",
+   "nom": "Vis qui relie les 2 caissons PAX (caisson non dessiné)",
+   "type": "vis",
+   "pos": [
+    0,
+    "H*0.83",
+    -2.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.3,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 23,
+    "sortie": 5,
+    "depl": [
+     -14,
+     0,
+     10
+    ],
+    "echelle": 3
+   },
+   "note": "notice étape 2 : 2 vis ø4 x 33 entre les montants des 2 caissons ; le caisson PAX n'est pas fourni et n'est pas dessiné : position en y d'après la vignette p. 8 (environ 1/6 de la hauteur depuis le haut et le bas)"
+  },
+  {
+   "id": "108490",
+   "nom": "Clé à 6 pans de 5 mm (KEY HEXAGON 5MM LSH L76)",
+   "type": "assemblage",
+   "pos": [
+    -30,
+    6,
+    14
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 7.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 2.4,
+     "pos": [
+      -0.95,
+      3.55,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "L76 = 76 mm de long (désignation Spartacus) ; branche courte estimée sur la notice p. 3",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     6,
+     10
+    ],
+    "echelle": 3
+   }
+  }
+ ]
+}

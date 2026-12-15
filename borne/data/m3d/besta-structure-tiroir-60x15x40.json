@@ -1,0 +1,554 @@
+{
+ "notice": "AA-1883075-4",
+ "titre": "BESTÅ structure tiroir 60x15x40",
+ "sources": {
+  "cotes": "dessins PDoc 1883856-3, 1883857-3, 1884318-2, 1883860-4",
+  "montage": "notice AA-1883075-4, étapes 1 à 14"
+ },
+ "params": {
+  "L": 53.65,
+  "H": 15.0,
+  "P": 33.8
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 2 supports de coulisse",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Retirer les 2 caches d'excentrique",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Desserrer les 4 excentriques avant",
+   "notice": "étape 7 (les étapes 4 à 6, façade vendue à part, ne sont pas dessinées)"
+  },
+  {
+   "titre": "Glisser le fond vers l'avant",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 2 côtés",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 2 profilés de l'arrière",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "dos",
+   "id": "pd-arriere",
+   "nom": "Arrière",
+   "dims": [
+    50.9,
+    15.0,
+    1.2
+   ],
+   "pos": [
+    0,
+    7.5,
+    -16.3
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "509 x 150 x 12 mm, feuillure du fond au bas (dessin de l'arrière)."
+  },
+  {
+   "cle": "coteG",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    1.2,
+    14.8,
+    32.4
+   ],
+   "pos": [
+    -26.225,
+    7.6,
+    0.5
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "depl": [
+     -12.0,
+     0,
+     8.0
+    ]
+   },
+   "note": "324 x 148 x 12 mm ; le côté droit est le symétrique du gauche (dessin du côté).",
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "coteD",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    1.2,
+    14.8,
+    32.4
+   ],
+   "pos": [
+    26.225,
+    7.6,
+    0.5
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "depl": [
+     12.0,
+     0,
+     8.0
+    ]
+   },
+   "note": "324 x 148 x 12 mm ; le côté droit est le symétrique du gauche (dessin du côté).",
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "fond",
+   "id": "pd-fond",
+   "nom": "Fond",
+   "dims": [
+    52.45,
+    1.0,
+    33.2
+   ],
+   "pos": [
+    0,
+    0.5,
+    0.3
+   ],
+   "fil": "x",
+   "dans": [
+    "dos",
+    "coteG",
+    "coteD"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 44.0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "524,5 x 332 x 10 mm (dessin du fond) ; glisse dans les rainures des côtés et dans la feuillure de l'arrière.",
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "119030",
+   "type": "excentrique",
+   "nom": "Excentrique ø15",
+   "d": 1.5,
+   "h": 1.2,
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.8,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "copies": [
+    {
+     "pos": [
+      -26.825,
+      6.55,
+      13.3
+     ],
+     "dir": [
+      -1,
+      0,
+      0
+     ],
+     "suit": "coteG",
+     "demontage": {
+      "depl": [
+       -7.0,
+       -1.5,
+       0
+      ]
+     },
+     "etiquette": true
+    },
+    {
+     "pos": [
+      -26.825,
+      12.95,
+      13.3
+     ],
+     "dir": [
+      -1,
+      0,
+      0
+     ],
+     "suit": "coteG",
+     "demontage": {
+      "depl": [
+       -7.0,
+       1.5,
+       0
+      ]
+     }
+    },
+    {
+     "pos": [
+      26.825,
+      6.55,
+      13.3
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "suit": "coteD",
+     "demontage": {
+      "depl": [
+       7.0,
+       -1.5,
+       0
+      ]
+     }
+    },
+    {
+     "pos": [
+      26.825,
+      12.95,
+      13.3
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "suit": "coteD",
+     "demontage": {
+      "depl": [
+       7.0,
+       1.5,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "ECC CASE ø15/12 : trou ø15 x 10,5 à 34 mm du bout du côté, à 63,5 et 127,5 mm du dessous (dessin du côté) ; bout AVANT du côté, il serre le boulon de la façade (vendue à part)."
+  },
+  {
+   "id": "131369",
+   "type": "assemblage",
+   "nom": "Profilé de l'arrière",
+   "matiere": "plastique_blanc",
+   "teinte": true,
+   "demontage": {
+    "etape": 6,
+    "sortie": 0,
+    "echelle": 1.0,
+    "ligne": true
+   },
+   "copies": [
+    {
+     "pos": [
+      -25.525,
+      6.8,
+      -15.3
+     ],
+     "elements": [
+      {
+       "forme": "boite",
+       "dims": [
+        0.15,
+        12.95,
+        3.2
+       ],
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "forme": "boite",
+       "dims": [
+        1.6,
+        12.95,
+        0.15
+       ],
+       "pos": [
+        0.875,
+        0,
+        -1.675
+       ]
+      }
+     ],
+     "demontage": {
+      "depl": [
+       -12.0,
+       0,
+       -4.0
+      ]
+     },
+     "etiquette": true
+    },
+    {
+     "pos": [
+      25.525,
+      6.8,
+      -15.3
+     ],
+     "elements": [
+      {
+       "forme": "boite",
+       "dims": [
+        0.15,
+        12.95,
+        3.2
+       ],
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "forme": "boite",
+       "dims": [
+        1.6,
+        12.95,
+        0.15
+       ],
+       "pos": [
+        -0.875,
+        0,
+        -1.675
+       ]
+      }
+     ],
+     "demontage": {
+      "depl": [
+       12.0,
+       0,
+       -4.0
+      ]
+     }
+    }
+   ],
+   "note": "CONNECTOR DRW BACK H129.5 : profilé métallique de 129,5 mm, 2 par tiroir, sur chaque bout de l'arrière ; forme estimée d'après la page de quincaillerie."
+  },
+  {
+   "id": "139251",
+   "type": "assemblage",
+   "nom": "Cache d'excentrique",
+   "matiere": "plastique_blanc",
+   "teinte": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.1,
+     "pos": [
+      0,
+      0.05,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.4,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.4,
+    "echelle": 2.2
+   },
+   "copies": [
+    {
+     "pos": [
+      -26.825,
+      3.35,
+      13.3
+     ],
+     "dir": [
+      -1,
+      0,
+      0
+     ],
+     "suit": "coteG",
+     "demontage": {
+      "depl": [
+       -7.0,
+       -1.5,
+       0
+      ]
+     },
+     "etiquette": true
+    },
+    {
+     "pos": [
+      26.825,
+      3.35,
+      13.3
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "suit": "coteD",
+     "demontage": {
+      "depl": [
+       7.0,
+       -1.5,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "COVER CAP ø15x8 ø17x1 : se clipse dans le 3e trou ø15 (à 31,5 mm du dessous) du bout avant de chaque côté ; trou choisi d'après la 1re variante de la notice (étapes 4 à 8), incertain."
+  },
+  {
+   "id": "147191",
+   "type": "assemblage",
+   "nom": "Support de coulisse",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BEC4",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.3,
+      5.5
+     ],
+     "pos": [
+      0,
+      0.15,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      0.55,
+      0.3
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      -1.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.8,
+    "echelle": 2.2
+   },
+   "copies": [
+    {
+     "pos": [
+      -26.825,
+      6.8,
+      -2.0
+     ],
+     "dir": [
+      -1,
+      0,
+      0
+     ],
+     "haut": [
+      0,
+      1,
+      0
+     ],
+     "suit": "coteG",
+     "demontage": {
+      "depl": [
+       -8.0,
+       4.0,
+       0
+      ]
+     },
+     "etiquette": true
+    },
+    {
+     "pos": [
+      26.825,
+      6.8,
+      -2.0
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "haut": [
+      0,
+      1,
+      0
+     ],
+     "suit": "coteD",
+     "demontage": {
+      "depl": [
+       8.0,
+       4.0,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "LIFT LOCK ø8/ø6 C/C 32 : 2 tenons à 32 mm l'un de l'autre sur la face extérieure du côté ; POSITION INCERTAINE (la notice la montre sans cote)."
+  }
+ ]
+}

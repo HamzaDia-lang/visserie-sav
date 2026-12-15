@@ -1,0 +1,786 @@
+{
+ "notice": "AA-844377-6",
+ "titre": "KOMPLEMENT séparateur pour structure",
+ "sources": {
+  "cotes": "dessins PDoc AA-2648563 et AA-2689788 (ensemble), AA-2648351 et AA-2647818 (cloison), AA-2646998 (panneau du haut), AA-2647593 (panneau du bas)",
+  "montage": "notice AA-844377-6, étapes 1 à 11 (pages 4 à 9 ; pages 10 à 16 : même suite d'étapes)"
+ },
+ "params": {
+  "L": 50.15,
+  "H": 81.45,
+  "P": 57.3
+ },
+ "calc": {
+  "ycP": "(H-1.8)/2",
+  "hP": "H-1.8"
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 2 vis de fixation du panneau du bas",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Retirer les 3 excentriques du haut",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Soulever le panneau du haut",
+   "notice": "étapes 8 et 9"
+  },
+  {
+   "titre": "Dévisser les 3 boulons du panneau du haut",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer les 3 taquets",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Sortir la cloison du caisson",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 3 excentriques du panneau du bas",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Séparer le panneau du bas de la cloison",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 3 boulons de la cloison",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 3 tourillons",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "cloison",
+   "id": "pd-cloison",
+   "nom": "Cloison (39 mm)",
+   "dims": [
+    3.9,
+    79.65,
+    57.2
+   ],
+   "pos": [
+    -23.125,
+    39.825,
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.95,
+       36.425,
+       -26.25
+      ],
+      [
+       0.95,
+       36.425,
+       3.75
+      ],
+      [
+       0.95,
+       36.425,
+       26.15
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2648351 / AA-2647818 : 572 x 796,5 x 39 ; ø15 prof. 24,5 à 34 du bout, ø6 prof. 16 à 6 du bas",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     0,
+     14
+    ]
+   }
+  },
+  {
+   "cle": "dessus",
+   "id": "pd-panneau-haut",
+   "nom": "Panneau du haut",
+   "dims": [
+    50.15,
+    1.8,
+    57.3
+   ],
+   "pos": [
+    0,
+    80.55,
+    0
+   ],
+   "fil": "z",
+   "note": "AA-2646998 : 501,5 x 573 x 18 ; 6 trous ø5 prof. 13 et 6 trous ø6 prof. 13",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "dessous",
+   "id": "pd-panneau-bas",
+   "nom": "Panneau du bas",
+   "dims": [
+    46.15,
+    1.22,
+    55.9
+   ],
+   "pos": [
+    1.9,
+    0.61,
+    0
+   ],
+   "fil": "z",
+   "suit": "cloison",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.25,
+     "pts": [
+      [
+       -14.4,
+       0.61,
+       0
+      ],
+      [
+       14.4,
+       0.61,
+       0
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2647593 : 461,5 x 559 x 12,2 ; ø12 prof. 10,5 à 34 du bord ; 2 trous ø5 traversants à 86,75 du bord, 288 d'écart",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     14,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "101345",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -21.175,
+    0.61,
+    -11.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "estime": true,
+   "note": "tourillon ø6 x 30 entre la cloison (ø6 prof. 16) et le bout du panneau du bas (ø6 prof. 18) ; position le long de la profondeur non cotée entre les boulons",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     6,
+     -3.375
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101345",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -21.175,
+    0.61,
+    11.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "estime": true,
+   "note": "tourillon ø6 x 30 entre la cloison (ø6 prof. 16) et le bout du panneau du bas (ø6 prof. 18) ; position le long de la profondeur non cotée entre les boulons",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     6,
+     3.525
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101345",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -21.175,
+    0.61,
+    26.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "estime": true,
+   "note": "tourillon ø6 x 30 entre la cloison (ø6 prof. 16) et le bout du panneau du bas (ø6 prof. 18) ; position le long de la profondeur non cotée entre les boulons",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     6,
+     7.949999999999999
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -21.175,
+    1.3,
+    -23.05
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "note": "boulon ø7 x 30,3, filet ø6,2 dans la cloison (ø6 prof. 16 à 55,5 / 291,5 / 515,5 du bord), tige dans le bout du panneau du bas (ø7,5 prof. 34)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     8,
+     10,
+     -6.915
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -23.125,
+    79.65,
+    -23.05
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "note": "boulon ø7 x 30,3, filet dans le panneau du haut (ø5 prof. 13), tige dans le bout de la cloison (ø8 prof. 34)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -8,
+     -10,
+     -6.915
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -21.175,
+    1.3,
+    0.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "note": "boulon ø7 x 30,3, filet ø6,2 dans la cloison (ø6 prof. 16 à 55,5 / 291,5 / 515,5 du bord), tige dans le bout du panneau du bas (ø7,5 prof. 34)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     8,
+     10,
+     0.165
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -23.125,
+    79.65,
+    0.55
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "note": "boulon ø7 x 30,3, filet dans le panneau du haut (ø5 prof. 13), tige dans le bout de la cloison (ø8 prof. 34)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -8,
+     -10,
+     0.165
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -21.175,
+    1.3,
+    22.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cloison",
+   "note": "boulon ø7 x 30,3, filet ø6,2 dans la cloison (ø6 prof. 16 à 55,5 / 291,5 / 515,5 du bord), tige dans le bout du panneau du bas (ø7,5 prof. 34)",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     8,
+     10,
+     6.885
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "118331",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -23.125,
+    79.65,
+    22.95
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "note": "boulon ø7 x 30,3, filet dans le panneau du haut (ø5 prof. 13), tige dans le bout de la cloison (ø8 prof. 34)",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "tours": 3,
+    "depl": [
+     -8,
+     -10,
+     6.885
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "103430",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.175,
+    76.25,
+    -26.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "excentrique ø15 dans le trou ø15 prof. 24,5 à 34 du bout (AA-2648351)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     8,
+     0,
+     -5.25
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "103430",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.175,
+    76.25,
+    3.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "excentrique ø15 dans le trou ø15 prof. 24,5 à 34 du bout (AA-2648351)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     8,
+     0,
+     0.75
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "103430",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -21.175,
+    76.25,
+    26.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "ancre": "cloison",
+   "note": "excentrique ø15 dans le trou ø15 prof. 24,5 à 34 du bout (AA-2648351)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "depl": [
+     8,
+     0,
+     5.23
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "106720",
+   "type": "excentrique",
+   "d": 1.2,
+   "h": 1.1,
+   "pos": [
+    -17.775,
+    1.22,
+    -23.05
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "dessous",
+   "note": "excentrique ø12 dans le trou ø12 prof. 10,5 à 34 du bord (AA-2647593) ; position le long de la profondeur d'après les boulons",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.2,
+    "depl": [
+     0,
+     10,
+     -6.915
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "106720",
+   "type": "excentrique",
+   "d": 1.2,
+   "h": 1.1,
+   "pos": [
+    -17.775,
+    1.22,
+    0.55
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "dessous",
+   "note": "excentrique ø12 dans le trou ø12 prof. 10,5 à 34 du bord (AA-2647593) ; position le long de la profondeur d'après les boulons",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.2,
+    "depl": [
+     0,
+     10,
+     0.165
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "106720",
+   "type": "excentrique",
+   "d": 1.2,
+   "h": 1.1,
+   "pos": [
+    -17.775,
+    1.22,
+    22.95
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "ancre": "dessous",
+   "note": "excentrique ø12 dans le trou ø12 prof. 10,5 à 34 du bord (AA-2647593) ; position le long de la profondeur d'après les boulons",
+   "demontage": {
+    "etape": 7,
+    "sortie": 1.2,
+    "depl": [
+     0,
+     10,
+     6.885
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101558",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    25.075,
+    78.75,
+    -21.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "estime": true,
+   "note": "taquet ø5 (HOLD SHELF) dans la paroi de la structure : lignes de trous 23, 24 et 25 d'après la page 7 ; position le long de la profondeur non cotée",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.4,
+    "depl": [
+     -6,
+     4,
+     -6.3
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101558",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    25.075,
+    78.75,
+    0.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "estime": true,
+   "note": "taquet ø5 (HOLD SHELF) dans la paroi de la structure : lignes de trous 23, 24 et 25 d'après la page 7 ; position le long de la profondeur non cotée",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.4,
+    "depl": [
+     -6,
+     4,
+     0.0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "101558",
+   "type": "taquet",
+   "d": 0.5,
+   "len": 1.1,
+   "pos": [
+    25.075,
+    78.75,
+    21.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "estime": true,
+   "note": "taquet ø5 (HOLD SHELF) dans la paroi de la structure : lignes de trous 23, 24 et 25 d'après la page 7 ; position le long de la profondeur non cotée",
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.4,
+    "depl": [
+     -6,
+     4,
+     6.3
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "109545",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    -12.5,
+    -0.03,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø4,5 x 25 dans le trou ø5 traversant du panneau du bas (86,75 du bord), vers le sol de la structure (non fournie)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "109545",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    16.3,
+    -0.03,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "vis ø4,5 x 25 dans le trou ø5 traversant du panneau du bas (86,75 du bord), vers le sol de la structure (non fournie)",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2.4
+   }
+  }
+ ]
+}
