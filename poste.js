@@ -32,12 +32,25 @@ async function rafraichirDemandes() {
 }
 async function rafraichirTout() { await Promise.all([rafraichirDemandes(), chargerCatalogue()]); }
 let audio = null;
-function bip() {
+/* Son des nouvelles demandes. Sur iPad et iPhone, Safari n'autorise le son qu'après un appui sur l'écran :
+   le son est donc préparé au premier appui (la saisie du code suffit), et réveillé à chaque appui suivant. */
+function sonPret() {
   try {
     audio = audio || new (window.AudioContext || window.webkitAudioContext)();
-    const o = audio.createOscillator(), g = audio.createGain();
-    o.frequency.value = 880; g.gain.value = 0.15; o.connect(g); g.connect(audio.destination);
-    o.start(); o.stop(audio.currentTime + 0.25);
+    if (audio.state !== 'running') audio.resume();
+    if (!audio.ouvert) { const s = audio.createBufferSource(); s.buffer = audio.createBuffer(1, 1, 22050); s.connect(audio.destination); s.start(0); audio.ouvert = true; }
+  } catch (e) { /* son indisponible */ }
+}
+['pointerdown', 'touchend', 'keydown'].forEach(n => document.addEventListener(n, sonPret, { passive: true, capture: true }));
+document.addEventListener('visibilitychange', () => { if (audio && document.visibilityState === 'visible' && audio.state !== 'running') audio.resume().catch(() => {}); });
+function bip() {
+  try {
+    sonPret(); const t = audio.currentTime;
+    [[880, 0], [1175, .2], [880, .55], [1175, .75]].forEach(([f, d]) => {            // deux doubles notes, audibles dans le bruit du SAV
+      const o = audio.createOscillator(), g = audio.createGain(); o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t + d); g.gain.exponentialRampToValueAtTime(0.5, t + d + .02); g.gain.exponentialRampToValueAtTime(0.0001, t + d + .18);
+      o.connect(g); g.connect(audio.destination); o.start(t + d); o.stop(t + d + .2);
+    });
   } catch (e) { /* son indisponible */ }
 }
 
