@@ -660,7 +660,8 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
 <script src="js/fiches.js"></script>
 <script src="js/langue.js"></script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
-<script src="js/images_vis.js" async></script>
+<script>/* images des vis hors comptoir (1,9 Mo) : chargées après l'affichage, pour ne pas ralentir le démarrage */
+window.addEventListener("load",()=>setTimeout(()=>{const s=document.createElement("script");s.src="js/images_vis.js";document.head.appendChild(s);},1500));</script>
 <script type="module" src="js/meuble3d.js"></script>
 <script>/* données lourdes hébergées ailleurs (config.js : donnees) : toutes les adresses relatives qui suivent partent de là */
 if(window.LIAISON&&LIAISON.donnees){const b=document.createElement("base");b.href=LIAISON.donnees;document.head.appendChild(b);}

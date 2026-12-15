@@ -165,5 +165,27 @@
   // La balise <base> est posée par index.html, après le chargement des scripts du site.
   L.donnees = (CFG.donnees && /^https:\/\//i.test(String(CFG.donnees))) ? String(CFG.donnees).replace(/\/*$/, '/') : '';
 
+  /* Copie locale sur la tablette : ce qui a été chargé une fois est resservi sans réseau (sw.js).
+     Au repos sur l'accueil, la borne charge le reste des images et des meubles, un fichier à la fois. */
+  try {
+    if ('serviceWorker' in navigator && window.isSecureContext && !L.donnees) {
+      navigator.serviceWorker.register(new URL('sw.js', location.href.split(/[?#]/)[0]).href).catch(() => {});
+      const repos = () => { const v = document.getElementById('v-splash'); return !!v && v.classList.contains('on') && navigator.onLine !== false; };
+      const chauffer = async () => {
+        await navigator.serviceWorker.ready;
+        const m = await fetch('prechauffe.json', { cache: 'no-store' }).then(r => r.json());
+        let i = (LS.get('chauffe', {})[m.version]) || 0;
+        const pas = async () => {
+          if (i >= m.fichiers.length) return;
+          if (!repos()) return void setTimeout(pas, 5000);
+          try { const u = m.fichiers[i]; if (!(await caches.match(u))) await fetch(u); i++; if (i % 10 === 0 || i === m.fichiers.length) LS.set('chauffe', { [m.version]: i }); setTimeout(pas, 150); }
+          catch (e) { setTimeout(pas, 20000); }
+        };
+        pas();
+      };
+      window.addEventListener('load', () => setTimeout(() => chauffer().catch(() => {}), 15000));
+    }
+  } catch (e) { /* pas de copie locale sur cet appareil : la borne marche comme avant */ }
+
   try { if (navigator.wakeLock) { const garder = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(() => {}); }; garder(); document.addEventListener('visibilitychange', garder); } } catch (e) { /* non disponible */ }
 })();
