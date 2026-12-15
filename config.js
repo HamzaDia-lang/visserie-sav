@@ -11,5 +11,5 @@ window.VISSERIE_CONFIG = {
   cle: "sb_publishable_kJF1Hx3YLT8jXZQ70AjAnQ_TuDQ5KfI",
   // Données lourdes de la borne (images, modèles 3D). Vide : elles sont servies par le site lui-même.
   // Pour les servir depuis Supabase Storage : "https://eoarxregfmsuhaibckbw.supabase.co/storage/v1/object/public/borne/"
-  donnees: "https://donnees.local/borne/"
+  donnees: ""
 };
