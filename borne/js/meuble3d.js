@@ -219,18 +219,18 @@ function construireGenerique(scene, ajouter, F) {
     if (d.cle) parCle[d.cle] = p; p.etiquette = !!d.etiquette; p.outil = !!d.outil; p.panneau = panneau; cadres.push(p);
   });
   /* position finale de chaque pièce (meuble démonté), pour cadrer la caméra et poser les étiquettes */
-  const fin = new Map(); cadres.forEach(p => { const v = p.base.clone().addScaledVector(p.axe, p.sortie || 0).add(p.off); if (p.suit && fin.has(p.suit)) v.add(fin.get(p.suit)).sub(p.suit.base); fin.set(p, v); });
+  const fin = new Map(); const calcFin = () => { fin.clear(); cadres.forEach(p => { const v = p.base.clone().addScaledVector(p.axe, p.sortie || 0).add(p.off); if (p.suit && fin.has(p.suit)) v.add(fin.get(p.suit)).sub(p.suit.base); fin.set(p, v); }); }; calcFin();
   const ancres = {}; const prises = [];
-  [...new Set(cadres.map(p => p.id))].forEach(id => { const L = cadres.filter(p => p.id === id); if (!L.length) return; const imp = L.find(p => p.etiquette); if (imp) { ancres[id] = imp; prises.push(fin.get(imp)); return; }
+  const calcAncres = () => { Object.keys(ancres).forEach(k => delete ancres[k]); prises.length = 0; [...new Set(cadres.map(p => p.id))].forEach(id => { const L = cadres.filter(p => p.id === id); if (!L.length) return; const imp = L.find(p => p.etiquette); if (imp) { ancres[id] = imp; prises.push(fin.get(imp)); return; }
     const tri = L.slice().sort((a, b) => { const A = fin.get(a), B = fin.get(b); return (B.x + .5 * B.z + .15 * B.y) - (A.x + .5 * A.z + .15 * A.y); });
-    ancres[id] = tri.find(p => prises.every(q => q.distanceTo(fin.get(p)) > 9)) || tri[0]; prises.push(fin.get(ancres[id])); });
+    ancres[id] = tri.find(p => prises.every(q => q.distanceTo(fin.get(p)) > 9)) || tri[0]; prises.push(fin.get(ancres[id])); }); }; calcAncres();
   /* boîte de ce qui se VOIT : les zones de toucher (invisibles, larges autour des pièces longues) ne comptent pas,
      sinon un lit ou une étagère en tubes est cadré deux fois trop loin */
   const boiteVue = o => { const bx = new THREE.Box3(); o.updateWorldMatrix(true, true); o.traverse(m => { if (!m.isMesh && !m.isLine) return; const mt = m.material; if (mt && !Array.isArray(mt) && mt.opacity === 0) return; if (m.visible === false) return; bx.expandByObject(m); }); return bx.isEmpty() ? new THREE.Box3().setFromObject(o) : bx; };
   const boite = (etat) => { const b = new THREE.Box3(), L = [], sav = [];
     cadres.forEach(p => { sav.push([p.obj.position.clone(), p.obj.scale.clone()]); if (etat) { p.obj.position.copy(fin.get(p)); if (p.echelle) p.obj.scale.setScalar(p.echelle); } p.obj.updateMatrixWorld(true); if (etat || !p.outil) { const bp = boiteVue(p.obj); if (!bp.isEmpty()) { b.union(bp); L.push(bp); } } });
     cadres.forEach((p, i) => { p.obj.position.copy(sav[i][0]); p.obj.scale.copy(sav[i][1]); p.obj.updateMatrixWorld(true); }); b.L = L; return b; };
-  const b0 = boite(false), b1 = boite(true);
+  const b0 = boite(false); let b1 = boite(true);
   /* la vue 3D de la borne est en hauteur (≈ 0,72) : le champ horizontal est le plus étroit, c'est lui qui fixe la distance */
   /* 16/12 : la forme réelle de la vue est prise en compte dès qu'elle est connue (recadre), pour remplir l'écran sur toutes les tablettes */
   let forme = .72;
@@ -245,6 +245,24 @@ function construireGenerique(scene, ajouter, F) {
     c.addScaledVector(R, (x0 + x1) / 2).addScaledVector(U, (y0 + y1) / 2); let dist = 0;
     pts.forEach(p => { const q = p.clone().sub(c), a = q.dot(d); dist = Math.max(dist, a + Math.abs(q.dot(R)) / th, a + Math.abs(q.dot(U)) / tv); });
     return { cam: c.clone().addScaledVector(d, dist * marge), tgt: c }; };
+  /* 16/12 — aération du démonté. Un meuble haut et étroit (armoire) ne remplissait qu'un quart de la largeur de la vue : les pièces
+     restaient serrées et illisibles sur la tablette. On mesure la silhouette du démonté vue par la caméra ; si elle est bien plus
+     étroite que la vue, on allonge les déplacements des pièces dans le sens où il reste de la place (côtés et profondeur, ou hauteur).
+     Seuls les DÉPLACEMENTS sont allongés : les pièces gardent leur taille, leur sens de sortie et leur ordre.
+     "aere": false dans le modèle coupe ce réglage ; "aere": 1.5 impose un facteur. */
+  if (desc.aere !== false) {
+    const dD = V(...((desc.vue || {}).demonte || [.52, .42, .74])).normalize(), fD = dD.clone().negate();
+    const RD = new THREE.Vector3().crossVectors(fD, V(0, 1, 0)).normalize(), UD = new THREE.Vector3().crossVectors(RD, fD);
+    const mes = b => { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; (b.L && b.L.length ? b.L : [b]).forEach(x => { for (let i = 0; i < 8; i++) { const q = V(i & 1 ? x.max.x : x.min.x, i & 2 ? x.max.y : x.min.y, i & 4 ? x.max.z : x.min.z), a = q.dot(RD), c = q.dot(UD); x0 = Math.min(x0, a); x1 = Math.max(x1, a); y0 = Math.min(y0, c); y1 = Math.max(y1, c); } }); return [x1 - x0, y1 - y0]; };
+    const etirer = (k, vertical) => cadres.forEach(p => { const s = (p.sortie || 0) * (k - 1);
+      if (vertical) { p.off.y = p.off.y * k + p.axe.y * s; } else { p.off.x = p.off.x * k + p.axe.x * s; p.off.z = p.off.z * k + p.axe.z * s; } });
+    const FA = .86 * .96, FV = .84; /* forme moyenne de la vue (tablette en paysage ou en portrait) ; le cadrage exact se refait ensuite */
+    if (typeof desc.aere === 'number') { etirer(desc.aere, false); calcFin(); b1 = boite(true); }
+    else for (let it = 0; it < 3; it++) { const [ex, ey] = mes(b1), rx = ex / FA, ry = ey / FV; let k = 1, vert = false;
+      if (rx < ry * .8) k = Math.min(1.7, ry * .92 / rx); else if (ry < rx * .55) { k = Math.min(1.5, rx * .7 / ry); vert = true; }
+      if (k < 1.06) break; etirer(k, vert); calcFin(); b1 = boite(true); }
+    calcAncres();
+  }
   /* "vue" (facultatif) : sens de la caméra, ex. {"demonte": [.3, .45, .85]} quand un côté cache l'intérieur */
   const VU = desc.vue || {}, A = vise(b0, VU.monte || [.42, .3, .86], 1.1), B = vise(b1, VU.demonte || [.52, .42, .74], 1.16);
   /* la vue change de forme (autre tablette, écran tourné) : les deux cadrages sont recalculés sur place */
@@ -595,10 +613,10 @@ function creer(F, rappels) {
       if (p.outil) p.obj.visible = k > .001;
       /* meuble démonté, rien de choisi : les panneaux s'éclaircissent pour que toute la quincaillerie reste visible, même derrière un côté */
       const pan = p.panneau !== undefined ? p.panneau : (String(p.id || '').startsWith('pd-') || (!p.vis && !estVis(p.id) && !/^\d+$/.test(p.id || '')));
-      const voile = pan && !p.outil && !choix && !fp ? 1 - .4 * ease(clamp((st.eclat - .5) / .45)) : 1;
+      const voile = pan && !p.outil && !choix && !fp ? 1 - .28 * ease(clamp((st.eclat - .5) / .45)) : 1;
       const col = !!COUL(p.id), actif = choix ? choix === p.id : fp ? fp.includes(p.id) : true, op = actif ? voile : (choix ? .14 : .3);
       const pulse = (Math.sin(t * 3.2) + 1) / 2, fort = col && (choix === p.id || st.survol === p.id), visu = F.pieces[p.id] && F.pieces[p.id].genre === 'vis';
-      p.obj.traverse(o => { if (!(o.isMesh || o.isLineSegments) || o.userData.op === undefined) return; const opc = o.isLineSegments && voile < 1 ? 1 + (1 - voile) * 3.4 : op; /* le contour reste net sur un panneau éclairci */ o.userData.op += (opc - o.userData.op) * Math.min(1, dt * 7); o.material.opacity = Math.min(1, o.userData.op * o.userData.ob); o.material.depthWrite = o.userData.op > .98 && o.userData.ob > .98;
+      p.obj.traverse(o => { if (!(o.isMesh || o.isLineSegments) || o.userData.op === undefined) return; const opc = o.isLineSegments && voile < 1 ? 1 + (1 - voile) * 6.4 : op; /* le contour reste net sur un panneau éclairci */ o.userData.op += (opc - o.userData.op) * Math.min(1, dt * 7); o.material.opacity = Math.min(1, o.userData.op * o.userData.ob); o.material.depthWrite = o.userData.op > .98 && o.userData.ob > .98;
         if (o.userData.ombre === undefined) o.userData.ombre = o.castShadow; o.castShadow = o.userData.ombre && o.userData.op > .6 && st.eclat < .55; /* démonté : plus d'ombres portées, elles brouillent les panneaux éclaircis */
         if (col && o.material.emissive) { const base = visu ? st.eclat * (.25 + pulse * .3) : (fp && actif ? .18 + pulse * .12 : 0); o.material.emissiveIntensity = fort ? (visu ? .85 : .32) : (choix ? 0 : base); } }); });
     lignes.forEach(({ l, p }) => { const a = l.geometry.attributes.position, tr = p.ancre ? p.ancre.obj.position.clone().sub(p.ancre.base).add(p.base) : p.base;
