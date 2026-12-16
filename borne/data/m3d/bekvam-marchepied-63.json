@@ -1,0 +1,1867 @@
+{
+ "notice": "AA-498351-9",
+ "titre": "BEKVÄM marchepied 63",
+ "vue": {
+  "demonte": [
+   0.62,
+   0.38,
+   0.7
+  ]
+ },
+ "sources": {
+  "cotes": "dessins PDoc AA-498688-3, AA-498689-5, AA-498690-5, AA-498697-6, AA-498696-2, AA-498695-6, AA-498691-3, AA-498692-2, AA-498693-2, AA-498694-2, AA-498698-3 ; ensemble AA-498686-4 (sans cotes) ; AA-498687 absent",
+  "montage": "notice AA-498351-9, étapes 1 à 6 (p. 5 à p. 11)"
+ },
+ "params": {},
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 2 bras articulés, avec 4 vis et 4 rondelles",
+   "notice": "étape 5 (l'étape 6, le crochet mural, concerne le mur et non le marchepied)"
+  },
+  {
+   "titre": "Retirer les 4 vis, puis le cadre arrière en X",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 4 longues vis, puis l'assise",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 4 vis, puis les 2 charnières",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 4 vis, puis les 2 marches et les 2 jambes",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-assise",
+   "cle": "assise",
+   "nom": "Assise",
+   "pos": [
+    0,
+    62.1,
+    0
+   ],
+   "dims": [
+    37.0,
+    1.8,
+    20.4
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 14.0
+   },
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.265,
+     "pts": [
+      [
+       -15.68,
+       -0.9,
+       2.7
+      ],
+      [
+       -15.68,
+       -0.9,
+       -3.7
+      ],
+      [
+       15.68,
+       -0.9,
+       2.7
+      ],
+      [
+       15.68,
+       -0.9,
+       -3.7
+      ]
+     ]
+    }
+   ],
+   "note": "Assise 370 x 204 x 18 (AA-498688-3) ; 4 perçages ø5,3 x 14 à 313,6 d'écart, rangées à 64 l'une de l'autre et à 75 du bord (le bord avant est choisi : le dessin ne dit pas lequel est l'avant)."
+  },
+  {
+   "id": "pd-jambe-marche-g",
+   "cle": "jambeg",
+   "nom": "Jambe de marches gauche",
+   "pos": [
+    -21.455,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    -5.39
+   ],
+   "forme": "profil",
+   "fil": "y",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      31.935,
+      0.0
+     ],
+     [
+      27.616,
+      0.0
+     ],
+     [
+      4.58,
+      57.273
+     ],
+     [
+      7.21,
+      61.472
+     ]
+    ]
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 19.0
+   },
+   "note": "Jambe 662 de long, 68 degrés au sol, 40 x 20 (AA-498697-6) ; le haut est coupé à 54,2 degrés contre le rail. Inclinaison de face : 5 degrés le long de la jambe (écart des marches 377 / 340 pour 210 de jambe)."
+  },
+  {
+   "id": "pd-jambe-marche-g",
+   "nom": "Rail de côté gauche",
+   "pos": [
+    -15.68,
+    0,
+    0
+   ],
+   "forme": "profil",
+   "fil": "z",
+   "partie": true,
+   "suit": "jambeg",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -5.92,
+      57.2
+     ],
+     [
+      4.7,
+      57.2
+     ],
+     [
+      7.21,
+      61.2
+     ],
+     [
+      -6.6,
+      61.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 5
+   },
+   "note": "Rail 106,2 x 40 x 20 (AA-498698-3), collé à la jambe (AA-498696-2) ; bout avant à 57,8 degrés contre la jambe, bout arrière à 80,3 degrés."
+  },
+  {
+   "id": "pd-jambe-marche-d",
+   "cle": "jambed",
+   "nom": "Jambe de marches droite",
+   "pos": [
+    21.455,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    5.39
+   ],
+   "forme": "profil",
+   "fil": "y",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      31.935,
+      0.0
+     ],
+     [
+      27.616,
+      0.0
+     ],
+     [
+      4.58,
+      57.273
+     ],
+     [
+      7.21,
+      61.472
+     ]
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 19.0
+   },
+   "note": "Jambe 662 de long, 68 degrés au sol, 40 x 20 (AA-498697-6) ; le haut est coupé à 54,2 degrés contre le rail. Inclinaison de face : 5 degrés le long de la jambe (écart des marches 377 / 340 pour 210 de jambe)."
+  },
+  {
+   "id": "pd-jambe-marche-d",
+   "nom": "Rail de côté droite",
+   "pos": [
+    15.68,
+    0,
+    0
+   ],
+   "forme": "profil",
+   "fil": "z",
+   "partie": true,
+   "suit": "jambed",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -5.92,
+      57.2
+     ],
+     [
+      4.7,
+      57.2
+     ],
+     [
+      7.21,
+      61.2
+     ],
+     [
+      -6.6,
+      61.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 5
+   },
+   "note": "Rail 106,2 x 40 x 20 (AA-498698-3), collé à la jambe (AA-498696-2) ; bout avant à 57,8 degrés contre la jambe, bout arrière à 80,3 degrés."
+  },
+  {
+   "id": "pd-marche-basse",
+   "cle": "marchebasse",
+   "nom": "Marche basse",
+   "pos": [
+    0,
+    18.571,
+    22.278
+   ],
+   "dims": [
+    37.7,
+    1.8,
+    8.6
+   ],
+   "fil": "x",
+   "estime": true,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 13.0
+   },
+   "note": "Marche 377 x 86 x 18 (AA-498690-5), posée à 210 (basse) ou 420 (haute) mm de jambe ; elle reste à plat. Position avant-arrière non cotée : centrée sur la jambe."
+  },
+  {
+   "id": "pd-marche-haute",
+   "cle": "marchehaute",
+   "nom": "Marche haute",
+   "pos": [
+    0,
+    38.042,
+    14.412
+   ],
+   "dims": [
+    34.0,
+    1.8,
+    8.6
+   ],
+   "fil": "x",
+   "estime": true,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 13.0
+   },
+   "note": "Marche 340 x 86 x 18 (AA-498699-5), posée à 210 (basse) ou 420 (haute) mm de jambe ; elle reste à plat. Position avant-arrière non cotée : centrée sur la jambe."
+  },
+  {
+   "id": "pd-cadre-arriere",
+   "nom": "Jambe arrière gauche",
+   "pos": [
+    -21.087,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    -5.049
+   ],
+   "forme": "profil",
+   "fil": "y",
+   "estime": true,
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -6.75,
+      61.438
+     ],
+     [
+      -10.79,
+      61.438
+     ],
+     [
+      -19.389,
+      0.0
+     ],
+     [
+      -15.349,
+      0.0
+     ]
+    ]
+   },
+   "note": "Jambe arrière 620 de long, 82 degrés au sol, 40 x 20 (AA-498695-6) ; 10 degrés d'écart entre les 2 jambes, 334 en haut (AA-498691-3). Position avant-arrière : contre le bout arrière du rail (non cotée).",
+   "cle": "cadre",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 14.0
+   }
+  },
+  {
+   "id": "pd-cadre-arriere",
+   "nom": "Jambe arrière droite",
+   "pos": [
+    21.087,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    5.049
+   ],
+   "forme": "profil",
+   "fil": "y",
+   "estime": true,
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -6.75,
+      61.438
+     ],
+     [
+      -10.79,
+      61.438
+     ],
+     [
+      -19.389,
+      0.0
+     ],
+     [
+      -15.349,
+      0.0
+     ]
+    ]
+   },
+   "note": "Jambe arrière 620 de long, 82 degrés au sol, 40 x 20 (AA-498695-6) ; 10 degrés d'écart entre les 2 jambes, 334 en haut (AA-498691-3). Position avant-arrière : contre le bout arrière du rail (non cotée).",
+   "suit": "cadre",
+   "partie": true,
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "id": "pd-cadre-arriere",
+   "nom": "Traverse haute arrière",
+   "pos": [
+    0,
+    58.1,
+    -9.206
+   ],
+   "dims": [
+    29.908,
+    2.0,
+    3.0
+   ],
+   "fil": "x",
+   "partie": true,
+   "suit": "cadre",
+   "estime": true,
+   "demontage": {
+    "etape": 2
+   },
+   "note": "Traverse haute (AA-498694-2 : 297,8 / 304,8), entre les jambes ; hauteur de 20 déduite de la vue de face de AA-498691-3."
+  },
+  {
+   "id": "pd-cadre-arriere",
+   "nom": "Traverse basse arrière",
+   "pos": [
+    0,
+    20.8,
+    -14.446
+   ],
+   "dims": [
+    36.499,
+    2.0,
+    3.0
+   ],
+   "fil": "x",
+   "partie": true,
+   "suit": "cadre",
+   "estime": true,
+   "demontage": {
+    "etape": 2
+   },
+   "note": "Traverse basse (AA-498693-2 : 361 / 368), entre les jambes ; hauteur de 20 déduite de la vue de face de AA-498691-3."
+  },
+  {
+   "id": "pd-cadre-arriere",
+   "nom": "Croix 1",
+   "pos": [
+    1.559,
+    39.45,
+    -11.426
+   ],
+   "dims": [
+    2.5,
+    46.6,
+    0.8
+   ],
+   "rot": [
+    0,
+    0,
+    -43.247
+   ],
+   "fil": "y",
+   "partie": true,
+   "suit": "cadre",
+   "estime": true,
+   "demontage": {
+    "etape": 2
+   },
+   "note": "Croix 466 x 25 x 8 (AA-498692-2) ; les 2 croix vont d'une traverse à l'autre (AA-498691-3), l'une devant l'autre."
+  },
+  {
+   "id": "pd-cadre-arriere",
+   "nom": "Croix 2",
+   "pos": [
+    -1.559,
+    39.45,
+    -12.226
+   ],
+   "dims": [
+    2.5,
+    46.6,
+    0.8
+   ],
+   "rot": [
+    0,
+    0,
+    43.247
+   ],
+   "fil": "y",
+   "partie": true,
+   "suit": "cadre",
+   "estime": true,
+   "demontage": {
+    "etape": 2
+   },
+   "note": "Croix 466 x 25 x 8 (AA-498692-2) ; les 2 croix vont d'une traverse à l'autre (AA-498691-3), l'une devant l'autre."
+  },
+  {
+   "id": "110097",
+   "nom": "Rondelle (bras gauche, avant)",
+   "type": "rondelle",
+   "d": 1.4,
+   "e": 0.1,
+   "matiere": "plastique_noir",
+   "pos": [
+    -19.716,
+    29.55,
+    17.841
+   ],
+   "oriente": [
+    -1,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     0,
+     0.6000000000000001
+    ],
+    "echelle": 2.2
+   },
+   "note": "Rondelle ø14 x 1 entre le bras et la jambe (notice étape 5) ; place sur la jambe : trou de 5,3 à mi-jambe (AA-498697-6) et à 307 du pied (AA-498695-6)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (bras gauche, avant)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -19.766,
+    29.55,
+    17.841
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 14.0,
+    "depl": [
+     0,
+     0,
+     0.8999999999999999
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans le pilote ø5,3 de la jambe, à travers le bras et la rondelle (notice étape 5)."
+  },
+  {
+   "id": "110097",
+   "nom": "Rondelle (bras gauche, arrière)",
+   "type": "rondelle",
+   "d": 1.4,
+   "e": 0.1,
+   "matiere": "plastique_noir",
+   "pos": [
+    -19.451,
+    30.4,
+    -13.095
+   ],
+   "oriente": [
+    -1,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     0,
+     -0.6000000000000001
+    ],
+    "echelle": 2.2
+   },
+   "note": "Rondelle ø14 x 1 entre le bras et la jambe (notice étape 5) ; place sur la jambe : trou de 5,3 à mi-jambe (AA-498697-6) et à 307 du pied (AA-498695-6)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (bras gauche, arrière)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -19.501,
+    30.4,
+    -13.095
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 14.0,
+    "depl": [
+     0,
+     0,
+     -0.8999999999999999
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans le pilote ø5,3 de la jambe, à travers le bras et la rondelle (notice étape 5)."
+  },
+  {
+   "id": "110097",
+   "nom": "Rondelle (bras droit, avant)",
+   "type": "rondelle",
+   "d": 1.4,
+   "e": 0.1,
+   "matiere": "plastique_noir",
+   "pos": [
+    19.716,
+    29.55,
+    17.841
+   ],
+   "oriente": [
+    1,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     0,
+     0.6000000000000001
+    ],
+    "echelle": 2.2
+   },
+   "note": "Rondelle ø14 x 1 entre le bras et la jambe (notice étape 5) ; place sur la jambe : trou de 5,3 à mi-jambe (AA-498697-6) et à 307 du pied (AA-498695-6)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (bras droit, avant)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    19.766,
+    29.55,
+    17.841
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 14.0,
+    "depl": [
+     0,
+     0,
+     0.8999999999999999
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans le pilote ø5,3 de la jambe, à travers le bras et la rondelle (notice étape 5)."
+  },
+  {
+   "id": "110097",
+   "nom": "Rondelle (bras droit, arrière)",
+   "type": "rondelle",
+   "d": 1.4,
+   "e": 0.1,
+   "matiere": "plastique_noir",
+   "pos": [
+    19.451,
+    30.4,
+    -13.095
+   ],
+   "oriente": [
+    1,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     0,
+     -0.6000000000000001
+    ],
+    "echelle": 2.2
+   },
+   "note": "Rondelle ø14 x 1 entre le bras et la jambe (notice étape 5) ; place sur la jambe : trou de 5,3 à mi-jambe (AA-498697-6) et à 307 du pied (AA-498695-6)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (bras droit, arrière)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    19.501,
+    30.4,
+    -13.095
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 14.0,
+    "depl": [
+     0,
+     0,
+     -0.8999999999999999
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans le pilote ø5,3 de la jambe, à travers le bras et la rondelle (notice étape 5)."
+  },
+  {
+   "id": "122128",
+   "nom": "Bras gauche (L)",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -19.916,
+    29.975,
+    2.373
+   ],
+   "oriente": [
+    0,
+    -0.027465130455519245,
+    0.999622762150333
+   ],
+   "haut": [
+    -1,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      12.107,
+      0.3
+     ],
+     "pos": [
+      0,
+      10.171,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      21.841,
+      0.3
+     ],
+     "pos": [
+      0,
+      -5.303,
+      -0.15
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      16.224,
+      0.15
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      -16.224,
+      -0.15
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.9,
+     "pos": [
+      0,
+      4.867,
+      0.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.2,
+      0.9
+     ],
+     "pos": [
+      0,
+      4.867,
+      0.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9.0,
+    "echelle": 1.0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "Bras plié 294 x 15 x 3 (Spartacus F&LS FOLD 294x15x3 L/R) dessiné d'un trou à l'autre ; l'écartement relevé sur les dessins (trou à mi-jambe, trou à 307 du pied) est de 309 mm : le bras est dessiné à cet écartement. Place du genou : proportion de la page 4 de la notice."
+  },
+  {
+   "id": "122148",
+   "nom": "Bras droit (R)",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    19.916,
+    29.975,
+    2.373
+   ],
+   "oriente": [
+    0,
+    -0.027465130455519245,
+    0.999622762150333
+   ],
+   "haut": [
+    1,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      12.107,
+      0.3
+     ],
+     "pos": [
+      0,
+      10.171,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      21.841,
+      0.3
+     ],
+     "pos": [
+      0,
+      -5.303,
+      -0.15
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      16.224,
+      0.15
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      -16.224,
+      -0.15
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.9,
+     "pos": [
+      0,
+      4.867,
+      0.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.2,
+      0.9
+     ],
+     "pos": [
+      0,
+      4.867,
+      0.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9.0,
+    "echelle": 1.0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "Bras plié 294 x 15 x 3 (Spartacus F&LS FOLD 294x15x3 L/R) dessiné d'un trou à l'autre ; l'écartement relevé sur les dessins (trou à mi-jambe, trou à 307 du pied) est de 309 mm : le bras est dessiné à cet écartement. Place du genou : proportion de la page 4 de la notice."
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "outil": true,
+   "estime": true,
+   "pos": [
+    20.666,
+    31.55,
+    19.841
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 6.6,
+     "pos": [
+      0,
+      1.25,
+      3.3
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8.0,
+    "depl": [
+     0,
+     6.0,
+     6.0
+    ],
+    "echelle": 1.8
+   },
+   "note": "Clé en L, branche longue 66 mm (désignation Spartacus KEY HEXAGON 4MM LSH L66) ; branche courte non cotée (proportion du dessin p. 3)."
+  },
+  {
+   "id": "121030",
+   "nom": "Support de clé",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "outil": true,
+   "estime": true,
+   "pos": [
+    20.666,
+    31.55,
+    15.841
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      10.0,
+      1.3
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8.0,
+    "depl": [
+     0,
+     6.0,
+     -6.0
+    ],
+    "echelle": 1.8
+   },
+   "note": "Support de clé plastique (barrette à logements, notice p. 3) ; longueur non cotée : proportion du dessin de la page 3."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (cadre arrière, côté gauche, haut)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -16.706,
+    59.774,
+    -8.97
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 de la jambe arrière (AA-498695-6), à travers l'aile de la charnière (notice étape 4)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (cadre arrière, côté gauche, bas)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -16.986,
+    56.605,
+    -9.416
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 de la jambe arrière (AA-498695-6), à travers l'aile de la charnière (notice étape 4)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (cadre arrière, côté droit, haut)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    16.706,
+    59.774,
+    -8.97
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 de la jambe arrière (AA-498695-6), à travers l'aile de la charnière (notice étape 4)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (cadre arrière, côté droit, bas)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    16.986,
+    56.605,
+    -9.416
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 de la jambe arrière (AA-498695-6), à travers l'aile de la charnière (notice étape 4)."
+  },
+  {
+   "id": "122824",
+   "nom": "Vis 122824 (charnière gauche, avant)",
+   "type": "vis",
+   "len": 5.5,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -15.68,
+    59.75,
+    2.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     -1.5,
+     0,
+     3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 55 : traverse la charnière puis le rail (40, perçages ø7 à 64 d'écart, AA-498698-3) et entre de 14 dans l'assise (perçages ø5,3 x 14, AA-498688-3) ; 40 + 14 + 2 = 56 (notice étape 3)."
+  },
+  {
+   "id": "122824",
+   "nom": "Vis 122824 (charnière gauche, arrière)",
+   "type": "vis",
+   "len": 5.5,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -15.68,
+    59.75,
+    -3.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     -1.5,
+     0,
+     -3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 55 : traverse la charnière puis le rail (40, perçages ø7 à 64 d'écart, AA-498698-3) et entre de 14 dans l'assise (perçages ø5,3 x 14, AA-498688-3) ; 40 + 14 + 2 = 56 (notice étape 3)."
+  },
+  {
+   "id": "122824",
+   "nom": "Vis 122824 (charnière droit, avant)",
+   "type": "vis",
+   "len": 5.5,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.68,
+    59.75,
+    2.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     1.5,
+     0,
+     3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 55 : traverse la charnière puis le rail (40, perçages ø7 à 64 d'écart, AA-498698-3) et entre de 14 dans l'assise (perçages ø5,3 x 14, AA-498688-3) ; 40 + 14 + 2 = 56 (notice étape 3)."
+  },
+  {
+   "id": "122824",
+   "nom": "Vis 122824 (charnière droit, arrière)",
+   "type": "vis",
+   "len": 5.5,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    15.68,
+    59.75,
+    -3.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     1.5,
+     0,
+     -3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 55 : traverse la charnière puis le rail (40, perçages ø7 à 64 d'écart, AA-498698-3) et entre de 14 dans l'assise (perçages ø5,3 x 14, AA-498688-3) ; 40 + 14 + 2 = 56 (notice étape 3)."
+  },
+  {
+   "id": "122127",
+   "nom": "Charnière gauche",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -15.68,
+    57.1,
+    -0.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.2,
+      10.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.2,
+      1.7
+     ],
+     "pos": [
+      -1.45,
+      -1.2,
+      7.7
+     ],
+     "rot": [
+      -22,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.2,
+      1.7
+     ],
+     "pos": [
+      -0.95,
+      0.0,
+      5.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.0,
+      1.7
+     ],
+     "pos": [
+      -1.45,
+      1.1,
+      -8.6
+     ],
+     "rot": [
+      8,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.2,
+      1.7
+     ],
+     "pos": [
+      -0.95,
+      0.0,
+      -5.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "depl": [
+     -0.0,
+     -4.0,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "note": "Charnière HINGE BUTT ANG 17 x 106 x 2 (dessin p. 4 de la notice : plaque de base avec 2 trous et 2 ailes relevées à ses bouts, l'une longue, l'autre courte). Base sous le rail (106,2) ; aile longue sur la jambe avant (notice étape 2), aile courte sur la jambe arrière (étape 4) ; forme et place des ailes : proportions du dessin p. 4, côté de la jambe non précisé."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (charnière gauche, jambe avant haut)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -16.934,
+    57.45,
+    6.57
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 du haut de la jambe avant (AA-498697-6), à travers l'aile de la charnière (notice étape 2)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (charnière gauche, jambe avant bas)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -17.214,
+    54.48,
+    7.77
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 du haut de la jambe avant (AA-498697-6), à travers l'aile de la charnière (notice étape 2)."
+  },
+  {
+   "id": "122127",
+   "nom": "Charnière droit",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    15.68,
+    57.1,
+    -0.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.2,
+      10.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.2,
+      1.7
+     ],
+     "pos": [
+      1.45,
+      -1.2,
+      7.7
+     ],
+     "rot": [
+      -22,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.2,
+      1.7
+     ],
+     "pos": [
+      0.95,
+      0.0,
+      5.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.0,
+      1.7
+     ],
+     "pos": [
+      1.45,
+      1.1,
+      -8.6
+     ],
+     "rot": [
+      8,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.2,
+      1.7
+     ],
+     "pos": [
+      0.95,
+      0.0,
+      -5.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "depl": [
+     0.0,
+     -4.0,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "note": "Charnière HINGE BUTT ANG 17 x 106 x 2 (dessin p. 4 de la notice : plaque de base avec 2 trous et 2 ailes relevées à ses bouts, l'une longue, l'autre courte). Base sous le rail (106,2) ; aile longue sur la jambe avant (notice étape 2), aile courte sur la jambe arrière (étape 4) ; forme et place des ailes : proportions du dessin p. 4, côté de la jambe non précisé."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (charnière droit, jambe avant haut)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    16.934,
+    57.45,
+    6.57
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 du haut de la jambe avant (AA-498697-6), à travers l'aile de la charnière (notice étape 2)."
+  },
+  {
+   "id": "109180",
+   "nom": "Vis 109180 (charnière droit, jambe avant bas)",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    17.214,
+    54.48,
+    7.77
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Vis EUROSCREW ø6,2 x 16 dans les 2 trous ø5,3 du haut de la jambe avant (AA-498697-6), à travers l'aile de la charnière (notice étape 2)."
+  },
+  {
+   "id": "100215",
+   "nom": "Vis d'assemblage (marche basse, côté gauche)",
+   "type": "vis",
+   "len": 6.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -17.902,
+    18.571,
+    22.278
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     0,
+     -3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis ø7 x 60 posée de l'extérieur, à travers la jambe (trou ø7) dans le trou ø6,3 x 50 du bout de la marche (AA-498689-5, AA-498690-5) ; notice étape 1."
+  },
+  {
+   "id": "100215",
+   "nom": "Vis d'assemblage (marche haute, côté gauche)",
+   "type": "vis",
+   "len": 6.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -16.065,
+    38.042,
+    14.412
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     0,
+     3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis ø7 x 60 posée de l'extérieur, à travers la jambe (trou ø7) dans le trou ø6,3 x 50 du bout de la marche (AA-498689-5, AA-498690-5) ; notice étape 1."
+  },
+  {
+   "id": "100215",
+   "nom": "Vis d'assemblage (marche basse, côté droit)",
+   "type": "vis",
+   "len": 6.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    17.902,
+    18.571,
+    22.278
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     0,
+     -3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis ø7 x 60 posée de l'extérieur, à travers la jambe (trou ø7) dans le trou ø6,3 x 50 du bout de la marche (AA-498689-5, AA-498690-5) ; notice étape 1."
+  },
+  {
+   "id": "100215",
+   "nom": "Vis d'assemblage (marche haute, côté droit)",
+   "type": "vis",
+   "len": 6.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    16.065,
+    38.042,
+    14.412
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "tours": 8,
+    "echelle": 2.2,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     0,
+     3.0
+    ]
+   },
+   "estime": true,
+   "note": "Vis ø7 x 60 posée de l'extérieur, à travers la jambe (trou ø7) dans le trou ø6,3 x 50 du bout de la marche (AA-498689-5, AA-498690-5) ; notice étape 1."
+  }
+ ]
+}

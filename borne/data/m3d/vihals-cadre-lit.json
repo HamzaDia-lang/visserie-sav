@@ -1,0 +1,6781 @@
+{
+ "notice": "AA-2573514-1",
+ "titre": "VIHALS cadre de lit",
+ "sources": {
+  "cotes": "dessins PDoc AA-2486353 (ensemble), AA-2485494 (tête de lit), AA-2505364 (pied de lit), AA-2485495 (côté)",
+  "montage": "notice AA-2573514-1, étapes 1 à 16"
+ },
+ "params": {
+  "W": 141.2,
+  "LL": 201.0
+ },
+ "calc": {
+  "xs": "W/2+1.1",
+  "zi": "LL/2",
+  "zh": "LL/2+1.1",
+  "zo": "LL/2+2.2",
+  "hw": "W+4.7",
+  "A": "LL>196 ? 10.9 : 9.1",
+  "Bq": "LL>196 ? 25.6 : 22.4",
+  "o0": "A",
+  "o1": "A+9.6",
+  "o2": "A+9.6+Bq",
+  "o3": "A+44.8+Bq",
+  "o4": "A+83.2+Bq",
+  "o5": "A+118.4+Bq",
+  "o6": "A+118.4+2*Bq",
+  "o7": "A+128+2*Bq",
+  "zt": "zi-3.2",
+  "ze": "zi-0.31*LL",
+  "xe": "W/2-1.7",
+  "dxa": "xe-3.1",
+  "dza": "zt-ze",
+  "DH": "Math.hypot(dxa,dza)",
+  "RISE": 8.45,
+  "SL": "Math.hypot(DH,RISE)",
+  "th": "Math.atan2(RISE,DH)",
+  "NS": "LL>196 ? 28 : 26"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer le sommier à lattes",
+   "notice": "étape 16 (p. 15)"
+  },
+  {
+   "titre": "Retirer les 4 supports de lattes et leurs vis",
+   "notice": "étape 15 (p. 14)"
+  },
+  {
+   "titre": "Retirer les 2 supports de lattes de la poutre",
+   "notice": "étape 14 (p. 13)"
+  },
+  {
+   "titre": "Soulever la poutre centrale",
+   "notice": "étape 13 (p. 13)"
+  },
+  {
+   "titre": "Dévisser les 8 petites vis des barres croisées",
+   "notice": "étape 12 (p. 12)"
+  },
+  {
+   "titre": "Dévisser 8 petites vis et retirer les 4 barres croisées",
+   "notice": "étape 11 (p. 11)"
+  },
+  {
+   "titre": "Dévisser les 2 supports de poutre (tête et pied de lit)",
+   "notice": "étape 10 (p. 10)"
+  },
+  {
+   "titre": "Dévisser les 2 rails des côtés et leurs 16 vis",
+   "notice": "étape 9 (p. 9)"
+  },
+  {
+   "titre": "Dévisser les 4 grandes vis de la tête de lit (clé 4 mm)",
+   "notice": "étape 8 (p. 8)"
+  },
+  {
+   "titre": "Retirer les 4 écrous cylindriques des côtés",
+   "notice": "étape 7 (p. 7)"
+  },
+  {
+   "titre": "Retirer la tête de lit",
+   "notice": "étape 6 (p. 7)"
+  },
+  {
+   "titre": "Desserrer les excentriques (clé 6 mm) et retirer le pied de lit",
+   "notice": "étape 5 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 4 excentriques des côtés",
+   "notice": "étape 4 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 8 tourillons du bout des côtés",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Dévisser les 4 goujons du pied de lit",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Retirer les 6 pieds sous la tête et le pied de lit",
+   "notice": "étape 1 (p. 4)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "head",
+   "id": "pd-tete",
+   "nom": "Tête de lit",
+   "dims": [
+    "hw",
+    65.0,
+    2.2
+   ],
+   "pos": [
+    0,
+    33.3,
+    "-zh"
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 26
+   },
+   "note": "Tête de lit 1459 / 1659 x 650 x 22 (dessin AA-2485494) ; dessous à 8 mm du sol (pieds, dessin AA-2486353)"
+  },
+  {
+   "cle": "foot",
+   "id": "pd-pied",
+   "nom": "Pied de lit",
+   "dims": [
+    "hw",
+    39.35,
+    2.2
+   ],
+   "pos": [
+    0,
+    20.475,
+    "zh"
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 26
+   },
+   "note": "Pied de lit 1459 / 1659 x 393,5 x 22 (dessin AA-2505364) ; dessous à 8 mm du sol"
+  },
+  {
+   "cle": "sideL",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    2.2,
+    14.0,
+    "LL"
+   ],
+   "pos": [
+    "-1*xs",
+    33.0,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -22,
+     0,
+     0
+    ]
+   },
+   "note": "Côté L x 140 x 22 (dessin AA-2485495) ; entre la tête et le pied ; dessus à fleur du haut du pied de lit (dessin AA-2486353 vue de côté) ; L = 1910 / 2010 = longueur intérieure du tableau de l'ensemble"
+  },
+  {
+   "cle": "sideR",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    2.2,
+    14.0,
+    "LL"
+   ],
+   "pos": [
+    "1*xs",
+    33.0,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     22,
+     0,
+     0
+    ]
+   },
+   "note": "Côté L x 140 x 22 (dessin AA-2485495) ; entre la tête et le pied ; dessus à fleur du haut du pied de lit (dessin AA-2486353 vue de côté) ; L = 1910 / 2010 = longueur intérieure du tableau de l'ensemble"
+  },
+  {
+   "id": "10121774",
+   "nom": "Pied sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "-1*(hw/2-6)",
+    0,
+    "-1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     -3,
+     -5
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 42 x 21 x 8 (Spartacus FOOT INS P 42x21x8 PP WHB) avec 2 tenons ø8 x 11,5 (6 trous ø8 x 11,5 sur chaque dessin de panneau) ; blanc ; position le long du bord estimée : la notice (p. 4) n'en montre que l'ordre de grandeur",
+   "suit": "head",
+   "estime": true
+  },
+  {
+   "id": "10121774",
+   "nom": "Pied sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "0*(hw/2-6)",
+    0,
+    "-1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     -3,
+     -5
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 42 x 21 x 8 (Spartacus FOOT INS P 42x21x8 PP WHB) avec 2 tenons ø8 x 11,5 (6 trous ø8 x 11,5 sur chaque dessin de panneau) ; blanc ; position le long du bord estimée : la notice (p. 4) n'en montre que l'ordre de grandeur",
+   "suit": "head",
+   "estime": true
+  },
+  {
+   "id": "10121774",
+   "nom": "Pied sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "1*(hw/2-6)",
+    0,
+    "-1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     -3,
+     -5
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 42 x 21 x 8 (Spartacus FOOT INS P 42x21x8 PP WHB) avec 2 tenons ø8 x 11,5 (6 trous ø8 x 11,5 sur chaque dessin de panneau) ; blanc ; position le long du bord estimée : la notice (p. 4) n'en montre que l'ordre de grandeur",
+   "suit": "head",
+   "estime": true
+  },
+  {
+   "id": "10121774",
+   "nom": "Pied sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "-1*(hw/2-6)",
+    0,
+    "1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     -3,
+     5
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 42 x 21 x 8 (Spartacus FOOT INS P 42x21x8 PP WHB) avec 2 tenons ø8 x 11,5 (6 trous ø8 x 11,5 sur chaque dessin de panneau) ; blanc ; position le long du bord estimée : la notice (p. 4) n'en montre que l'ordre de grandeur",
+   "suit": "foot",
+   "estime": true
+  },
+  {
+   "id": "10121774",
+   "nom": "Pied sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "0*(hw/2-6)",
+    0,
+    "1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     -3,
+     5
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 42 x 21 x 8 (Spartacus FOOT INS P 42x21x8 PP WHB) avec 2 tenons ø8 x 11,5 (6 trous ø8 x 11,5 sur chaque dessin de panneau) ; blanc ; position le long du bord estimée : la notice (p. 4) n'en montre que l'ordre de grandeur",
+   "suit": "foot",
+   "estime": true
+  },
+  {
+   "id": "10121774",
+   "nom": "Pied sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    "1*(hw/2-6)",
+    0,
+    "1*zh"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.4,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     -3,
+     5
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 42 x 21 x 8 (Spartacus FOOT INS P 42x21x8 PP WHB) avec 2 tenons ø8 x 11,5 (6 trous ø8 x 11,5 sur chaque dessin de panneau) ; blanc ; position le long du bord estimée : la notice (p. 4) n'en montre que l'ordre de grandeur",
+   "suit": "foot",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    "-1*xs",
+    29.25,
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     -6,
+     -4.5,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du pied de lit (4 trous ø10,5 x 18,5, dessin AA-2505364), face intérieure du pied ; hauteurs 284,5 et 359,5 du dessous du panneau"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    "-1*xs",
+    36.75,
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     -6,
+     4.5,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du pied de lit (4 trous ø10,5 x 18,5, dessin AA-2505364), face intérieure du pied ; hauteurs 284,5 et 359,5 du dessous du panneau"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    "1*xs",
+    29.25,
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     6,
+     -4.5,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du pied de lit (4 trous ø10,5 x 18,5, dessin AA-2505364), face intérieure du pied ; hauteurs 284,5 et 359,5 du dessous du panneau"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    "1*xs",
+    36.75,
+    "zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     6,
+     4.5,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du pied de lit (4 trous ø10,5 x 18,5, dessin AA-2505364), face intérieure du pied ; hauteurs 284,5 et 359,5 du dessous du panneau"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xs",
+    31.75,
+    "-1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     -5,
+     -3.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xs",
+    34.25,
+    "-1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     -5,
+     3.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xs",
+    31.75,
+    "1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     -5,
+     -3.0,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "-1*xs",
+    34.25,
+    "1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     -5,
+     3.0,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xs",
+    31.75,
+    "-1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     5,
+     -3.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xs",
+    34.25,
+    "-1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     5,
+     3.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xs",
+    31.75,
+    "1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     5,
+     -3.0,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    "1*xs",
+    34.25,
+    "1*(zi-0.65)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3.0,
+    "depl": [
+     5,
+     3.0,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø10 x 40 : 26,5 mm dans le bout du côté (2 trous ø10 x 26,5 à 57,5 et 82,5 du dessous, dessin AA-2485495), 13,5 mm dans la tête ou le pied (trous ø10 x 14,5, dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*(W/2)",
+    29.25,
+    "zi-5.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     10,
+     -7.0,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Excentrique ø35 x 18,5 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trou C du dessin AA-2485495), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "-1*(W/2)",
+    36.75,
+    "zi-5.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     10,
+     7.0,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Excentrique ø35 x 18,5 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trou C du dessin AA-2485495), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*(W/2)",
+    29.25,
+    "zi-5.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -10,
+     -7.0,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Excentrique ø35 x 18,5 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trou C du dessin AA-2485495), en face du goujon"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    "1*(W/2)",
+    36.75,
+    "zi-5.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -10,
+     7.0,
+     6
+    ],
+    "echelle": 2.4
+   },
+   "note": "Excentrique ø35 x 18,5 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trou C du dessin AA-2485495), en face du goujon"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(W/2+0.95)",
+    29.25,
+    "-zi+3.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.78,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     -4.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Écrou M6 ø10 x 16 dans le trou ø10 x 19,5 de la face intérieure du côté, à 35 mm du bout de la tête de lit (trou A du dessin AA-2485495), en face du boulon ; profondeur dans le trou estimée",
+   "suit": "sideL"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(W/2+0.95)",
+    36.75,
+    "-zi+3.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.78,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.4,
+    "depl": [
+     8,
+     4.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Écrou M6 ø10 x 16 dans le trou ø10 x 19,5 de la face intérieure du côté, à 35 mm du bout de la tête de lit (trou A du dessin AA-2485495), en face du boulon ; profondeur dans le trou estimée",
+   "suit": "sideL"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(W/2+0.95)",
+    29.25,
+    "-zi+3.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.78,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     -4.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Écrou M6 ø10 x 16 dans le trou ø10 x 19,5 de la face intérieure du côté, à 35 mm du bout de la tête de lit (trou A du dessin AA-2485495), en face du boulon ; profondeur dans le trou estimée",
+   "suit": "sideR"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(W/2+0.95)",
+    36.75,
+    "-zi+3.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.78,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.4,
+    "depl": [
+     -8,
+     4.0,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Écrou M6 ø10 x 16 dans le trou ø10 x 19,5 de la face intérieure du côté, à 35 mm du bout de la tête de lit (trou A du dessin AA-2485495), en face du boulon ; profondeur dans le trou estimée",
+   "suit": "sideR"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xs",
+    29.25,
+    "-zo"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 7.6,
+    "tours": 8,
+    "depl": [
+     -5,
+     -4.0,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 70 (Spartacus SCREW PF6S M6x70) : passe dans les trous ø7 de la tête (dessin AA-2485494) et se visse dans l'écrou du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xs",
+    36.75,
+    "-zo"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 7.6,
+    "tours": 8,
+    "depl": [
+     -5,
+     4.0,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 70 (Spartacus SCREW PF6S M6x70) : passe dans les trous ø7 de la tête (dessin AA-2485494) et se visse dans l'écrou du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xs",
+    29.25,
+    "-zo"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 7.6,
+    "tours": 8,
+    "depl": [
+     5,
+     -4.0,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 70 (Spartacus SCREW PF6S M6x70) : passe dans les trous ø7 de la tête (dessin AA-2485494) et se visse dans l'écrou du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xs",
+    36.75,
+    "-zo"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 7.6,
+    "tours": 8,
+    "depl": [
+     5,
+     4.0,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 70 (Spartacus SCREW PF6S M6x70) : passe dans les trous ø7 de la tête (dessin AA-2485494) et se visse dans l'écrou du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés"
+  },
+  {
+   "id": "114291",
+   "nom": "Rail porte-lattes",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(W/2)",
+    36.6,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.1,
+      1.7,
+      0
+     ],
+     "dims": [
+      0.2,
+      3.4,
+      "LL-1.0"
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.7,
+      0.1,
+      0
+     ],
+     "dims": [
+      3.4,
+      0.2,
+      "LL-1.0"
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.15,
+      3.45,
+      0
+     ],
+     "dims": [
+      0.3,
+      0.3,
+      "LL-1.0"
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     14,
+     12,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Profilé en L 34 x 34, longueur 2000 (Spartacus PROF LSH L=2000 34X34 GALV) ; vertical contre la face intérieure du côté, dessus à fleur du côté, vis dans la rangée haute de trous ø5 (dessin AA-2485495) ; pour 190 la longueur n'est pas cotée (190 supposé)",
+   "estime": true
+  },
+  {
+   "id": "114291",
+   "nom": "Rail porte-lattes",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(W/2)",
+    36.6,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.1,
+      1.7,
+      0
+     ],
+     "dims": [
+      0.2,
+      3.4,
+      "LL-1.0"
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.7,
+      0.1,
+      0
+     ],
+     "dims": [
+      3.4,
+      0.2,
+      "LL-1.0"
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.15,
+      3.45,
+      0
+     ],
+     "dims": [
+      0.3,
+      0.3,
+      "LL-1.0"
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.0,
+    "depl": [
+     -14,
+     12,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Profilé en L 34 x 34, longueur 2000 (Spartacus PROF LSH L=2000 34X34 GALV) ; vertical contre la face intérieure du côté, dessus à fleur du côté, vis dans la rangée haute de trous ø5 (dessin AA-2485495) ; pour 190 la longueur n'est pas cotée (190 supposé)",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o0"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o1"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o2"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o3"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o4"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o6"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2-0.2)",
+    36.75,
+    "-zi+o7"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o0"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o1"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o2"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o3"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o4"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o6"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2-0.2)",
+    36.75,
+    "-zi+o7"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 19 de la rangée haute du côté (positions A / B du dessin AA-2485495, mesurées depuis le bout de la tête de lit)"
+  },
+  {
+   "id": "10127809",
+   "nom": "Support de poutre",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    0,
+    28.0,
+    "-1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.075,
+      2.5
+     ],
+     "dims": [
+      4.6,
+      0.15,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.225,
+      1.5,
+      2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.225,
+      1.5,
+      2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.5,
+      2.53,
+      0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.5,
+      2.53,
+      0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.1,
+      0.075,
+      3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.1,
+      0.075,
+      3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -3.5,
+      4.5,
+      0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      3.5,
+      4.5,
+      0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     12,
+     10
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Étrier tôle 1,4 mm (Spartacus BRACKET MPL 43 96X50.6 T=1.4) : 43 de large intérieur, 96 d'une patte à l'autre, 50,6 de haut ; fixé sur la tête et sur le pied par 2 vis à 35 mm de part et d'autre de l'axe, à 317 mm du dessous du panneau (trous ø5 x 19, dessins AA-2485494 / AA-2505364) ; hauteur des ailes et du fond estimées",
+   "estime": true
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*3.5",
+    32.5,
+    "-1*zi+1*0.15"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.6,
+    "tours": 6,
+    "depl": [
+     -10,
+     12,
+     12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 2 trous ø5 x 19 du panneau (35 mm de part et d'autre de l'axe, à 317 mm du dessous : dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*3.5",
+    32.5,
+    "-1*zi+1*0.15"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.6,
+    "tours": 6,
+    "depl": [
+     10,
+     12,
+     12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 2 trous ø5 x 19 du panneau (35 mm de part et d'autre de l'axe, à 317 mm du dessous : dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "10127809",
+   "nom": "Support de poutre",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    0,
+    28.0,
+    "1*zi"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.075,
+      -2.5
+     ],
+     "dims": [
+      4.6,
+      0.15,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.225,
+      1.5,
+      -2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.225,
+      1.5,
+      -2.5
+     ],
+     "dims": [
+      0.15,
+      3.0,
+      5.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.5,
+      2.53,
+      -0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.5,
+      2.53,
+      -0.075
+     ],
+     "dims": [
+      2.6,
+      5.06,
+      0.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -3.1,
+      0.075,
+      -3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.1,
+      0.075,
+      -3.2
+     ],
+     "dims": [
+      1.6,
+      0.15,
+      1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -3.5,
+      4.5,
+      -0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      3.5,
+      4.5,
+      -0.1
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     12,
+     -10
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Étrier tôle 1,4 mm (Spartacus BRACKET MPL 43 96X50.6 T=1.4) : 43 de large intérieur, 96 d'une patte à l'autre, 50,6 de haut ; fixé sur la tête et sur le pied par 2 vis à 35 mm de part et d'autre de l'axe, à 317 mm du dessous du panneau (trous ø5 x 19, dessins AA-2485494 / AA-2505364) ; hauteur des ailes et du fond estimées",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "-1*3.5",
+    32.5,
+    "1*zi+-1*0.15"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.6,
+    "tours": 6,
+    "depl": [
+     -10,
+     12,
+     -12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 2 trous ø5 x 19 du panneau (35 mm de part et d'autre de l'axe, à 317 mm du dessous : dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    "1*3.5",
+    32.5,
+    "1*zi+-1*0.15"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2.6,
+    "tours": 6,
+    "depl": [
+     10,
+     12,
+     -12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 2 trous ø5 x 19 du panneau (35 mm de part et d'autre de l'axe, à 317 mm du dessous : dessins AA-2485494 / AA-2505364)"
+  },
+  {
+   "cle": "beam",
+   "id": "pd-poutre",
+   "nom": "Poutre centrale",
+   "dims": [
+    4.25,
+    8.4,
+    "LL-1.0"
+   ],
+   "pos": [
+    0,
+    32.35,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_brut",
+   "couleur": "#C9B48C",
+   "estime": true,
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     22,
+     0
+    ]
+   },
+   "note": "Poutre en pin 'Barre centrale 200' (Spartacus) posée dans les 2 supports (43 mm de large intérieur) ; la section n'est cotée sur aucun dessin : largeur 42,5 d'après le support de lattes 1/42.5x13, hauteur choisie pour que le dessus affleure l'aile des rails ; longueur 200 pour 201 de long (190 pour 191 : non coté)"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(3.1+xe)/2",
+    32.475,
+    "-1*(zt+ze)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos(th)*Math.cos(Math.atan2(-1*dza,-1*dxa))",
+      "(-0.18)*SL*Math.sin(th)",
+      "-(-0.18)*SL*Math.cos(th)*Math.sin(Math.atan2(-1*dza,-1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,-1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos(th)*Math.cos(Math.atan2(-1*dza,-1*dxa))",
+      "(0.27)*SL*Math.sin(th)+0.14",
+      "-(0.27)*SL*Math.cos(th)*Math.sin(Math.atan2(-1*dza,-1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,-1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     14,
+     -4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST) ; part de l'oreille du support de poutre (notice p. 11) vers le rail du côté ; tracé en croix d'après le dessin AA-2486353 ; largeur, épaisseur et point d'arrivée sur le rail estimés",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*3.1",
+    28.3,
+    "-1*zt"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -9,
+     26,
+     -12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xe",
+    36.85,
+    "-1*ze"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xe-0.07*dxa)",
+    "36.85-0.07*RISE",
+    "-1*(ze+0.07*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -6,
+     22,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xe-0.16*dxa)",
+    "36.85-0.16*RISE",
+    "-1*(ze+0.16*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -12,
+     30,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(3.1+xe)/2",
+    32.475,
+    "-1*(zt+ze)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos(th)*Math.cos(Math.atan2(-1*dza,1*dxa))",
+      "(-0.18)*SL*Math.sin(th)",
+      "-(-0.18)*SL*Math.cos(th)*Math.sin(Math.atan2(-1*dza,1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos(th)*Math.cos(Math.atan2(-1*dza,1*dxa))",
+      "(0.27)*SL*Math.sin(th)+0.14",
+      "-(0.27)*SL*Math.cos(th)*Math.sin(Math.atan2(-1*dza,1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(-1*dza,1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     14,
+     -4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST) ; part de l'oreille du support de poutre (notice p. 11) vers le rail du côté ; tracé en croix d'après le dessin AA-2486353 ; largeur, épaisseur et point d'arrivée sur le rail estimés",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*3.1",
+    28.3,
+    "-1*zt"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     9,
+     26,
+     -12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xe",
+    36.85,
+    "-1*ze"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xe-0.07*dxa)",
+    "36.85-0.07*RISE",
+    "-1*(ze+0.07*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     6,
+     22,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xe-0.16*dxa)",
+    "36.85-0.16*RISE",
+    "-1*(ze+0.16*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     12,
+     30,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(3.1+xe)/2",
+    32.475,
+    "1*(zt+ze)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos(th)*Math.cos(Math.atan2(1*dza,-1*dxa))",
+      "(-0.18)*SL*Math.sin(th)",
+      "-(-0.18)*SL*Math.cos(th)*Math.sin(Math.atan2(1*dza,-1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,-1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos(th)*Math.cos(Math.atan2(1*dza,-1*dxa))",
+      "(0.27)*SL*Math.sin(th)+0.14",
+      "-(0.27)*SL*Math.cos(th)*Math.sin(Math.atan2(1*dza,-1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,-1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     14,
+     4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST) ; part de l'oreille du support de poutre (notice p. 11) vers le rail du côté ; tracé en croix d'après le dessin AA-2486353 ; largeur, épaisseur et point d'arrivée sur le rail estimés",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*3.1",
+    28.3,
+    "1*zt"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -9,
+     26,
+     12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xe",
+    36.85,
+    "1*ze"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xe-0.07*dxa)",
+    "36.85-0.07*RISE",
+    "1*(ze+0.07*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -6,
+     22,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(xe-0.16*dxa)",
+    "36.85-0.16*RISE",
+    "1*(ze+0.16*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -12,
+     30,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(3.1+xe)/2",
+    32.475,
+    "1*(zt+ze)/2"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.64",
+      0.15,
+      1.6
+     ],
+     "pos": [
+      "(-0.18)*SL*Math.cos(th)*Math.cos(Math.atan2(1*dza,1*dxa))",
+      "(-0.18)*SL*Math.sin(th)",
+      "-(-0.18)*SL*Math.cos(th)*Math.sin(Math.atan2(1*dza,1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      "SL*0.46",
+      0.13,
+      1.0
+     ],
+     "pos": [
+      "(0.27)*SL*Math.cos(th)*Math.cos(Math.atan2(1*dza,1*dxa))",
+      "(0.27)*SL*Math.sin(th)+0.14",
+      "-(0.27)*SL*Math.cos(th)*Math.sin(Math.atan2(1*dza,1*dxa))"
+     ],
+     "rot": [
+      0,
+      "Math.atan2(1*dza,1*dxa)*180/Math.PI",
+      "th*180/Math.PI"
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     14,
+     4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS L=855-1260 ST) ; part de l'oreille du support de poutre (notice p. 11) vers le rail du côté ; tracé en croix d'après le dessin AA-2486353 ; largeur, épaisseur et point d'arrivée sur le rail estimés",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*3.1",
+    28.3,
+    "1*zt"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     9,
+     26,
+     12
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xe",
+    36.85,
+    "1*ze"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xe-0.07*dxa)",
+    "36.85-0.07*RISE",
+    "1*(ze+0.07*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     6,
+     22,
+     -4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "117327",
+   "nom": "Vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(xe-0.16*dxa)",
+    "36.85-0.16*RISE",
+    "1*(ze+0.16*dza)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     12,
+     30,
+     4
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 (Spartacus SCREW MCX M4x6 TRILOB ZN) ; 8 au total à la notice p. 11 (4 sur les oreilles des supports, 4 aux bouts des barres), 8 à la notice p. 12 (2 par barre) ; positions exactes non cotées",
+   "estime": true
+  },
+  {
+   "id": "10040437",
+   "nom": "Support de lattes (poutre)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    0,
+    36.55,
+    "-1*(zi-6.0)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      4.25,
+      0.3,
+      1.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0.55
+     ],
+     "dims": [
+      4.25,
+      0.8,
+      0.25
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.2,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.2,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     14,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir 42,5 x 13 à 2 ergots (Spartacus HOLD SLAT 1/42.5x13 PP BL1 C2P), posé sur le dessus de la poutre près du support de poutre (notice p. 13) ; forme et position le long de la poutre estimées",
+   "estime": true
+  },
+  {
+   "id": "10040437",
+   "nom": "Support de lattes (poutre)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    0,
+    36.55,
+    "1*(zi-6.0)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "dims": [
+      4.25,
+      0.3,
+      1.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      -0.55
+     ],
+     "dims": [
+      4.25,
+      0.8,
+      0.25
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.2,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.2,
+      -0.6,
+      0
+     ],
+     "d": 0.5,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     14,
+     8
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir 42,5 x 13 à 2 ergots (Spartacus HOLD SLAT 1/42.5x13 PP BL1 C2P), posé sur le dessus de la poutre près du support de poutre (notice p. 13) ; forme et position le long de la poutre estimées",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*xe",
+    36.7,
+    "-1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     -10,
+     12,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) ; posé sur l'aile du rail, une vis M6 x 12 par dessous (notice p. 14) ; position le long du rail estimée",
+   "estime": true
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xe",
+    36.4,
+    "-1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     -10,
+     -10,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 (Spartacus SCREW MRX M6x12) montée par dessous dans l'aile du rail (notice p. 14, loupe) ; position estimée comme celle du support",
+   "estime": true
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*xe",
+    36.7,
+    "1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     -10,
+     12,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) ; posé sur l'aile du rail, une vis M6 x 12 par dessous (notice p. 14) ; position le long du rail estimée",
+   "estime": true
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*xe",
+    36.4,
+    "1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     -10,
+     -10,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 (Spartacus SCREW MRX M6x12) montée par dessous dans l'aile du rail (notice p. 14, loupe) ; position estimée comme celle du support",
+   "estime": true
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*xe",
+    36.7,
+    "-1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     12,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) ; posé sur l'aile du rail, une vis M6 x 12 par dessous (notice p. 14) ; position le long du rail estimée",
+   "estime": true
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xe",
+    36.4,
+    "-1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     10,
+     -10,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 (Spartacus SCREW MRX M6x12) montée par dessous dans l'aile du rail (notice p. 14, loupe) ; position estimée comme celle du support",
+   "estime": true
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*xe",
+    36.7,
+    "1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     12,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) ; posé sur l'aile du rail, une vis M6 x 12 par dessous (notice p. 14) ; position le long du rail estimée",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*xe",
+    36.4,
+    "1*(zi-5.0)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     10,
+     -10,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 (Spartacus SCREW MRX M6x12) montée par dessous dans l'aile du rail (notice p. 14, loupe) ; position estimée comme celle du support",
+   "estime": true
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -97.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -90.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -82.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -75.60000000000001
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -68.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -61.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -54.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -46.800000000000004
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -39.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -32.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -25.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -18.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -10.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -3.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    3.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    10.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    18.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    25.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    32.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    39.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    46.800000000000004
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    54.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    61.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    68.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    75.60000000000001
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    82.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    90.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    97.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL>196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -90.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -82.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -75.60000000000001
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -68.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -61.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -54.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -46.800000000000004
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -39.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -32.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -25.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -18.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -10.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    -3.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    3.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    10.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    18.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    25.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    32.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    39.6
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    46.800000000000004
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    54.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    61.2
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    68.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    75.60000000000001
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    82.8
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "pd-latte",
+   "nom": "Latte du sommier",
+   "dims": [
+    "W-0.4",
+    1.9,
+    5.3
+   ],
+   "pos": [
+    0,
+    37.8,
+    90.0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "si": "LL<=196",
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     50,
+     0
+    ]
+   },
+   "note": "Latte du sommier (pos. 4 du dessin AA-2486353 'EU 2010 Bed frame') : épaisseur 19 mm (support de lattes 'for 19 mm slat') ; nombre, largeur et pas des lattes non cotés : estimés"
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "-(hw/2+22)",
+    20.0,
+    "-(zo+14)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 6.6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.5,
+      6.6,
+      0
+     ],
+     "d": 0.4,
+     "len": 3.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 4 mm (Spartacus KEY HEXAGON 4MM LSH L66 ZN), bras long 66 mm ; bras court et position estimés ; utilisée à la notice p. 8",
+   "outil": true,
+   "estime": true
+  },
+  {
+   "id": "100049",
+   "nom": "Clé hexagonale 6 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "hw/2+22",
+    20.0,
+    "zo+14"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.3,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.75,
+      8.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 3.5,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 0,
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 6 mm (Spartacus KEY HEXAGON 6MM LSH L86 ZN), bras long 86 mm ; bras court et position estimés ; utilisée à la notice p. 6 pour les excentriques",
+   "outil": true,
+   "estime": true
+  }
+ ]
+}

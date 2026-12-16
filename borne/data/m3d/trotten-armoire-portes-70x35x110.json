@@ -1,0 +1,1290 @@
+{
+ "notice": "AA-2241595-6",
+ "titre": "TROTTEN armoire avec portes",
+ "sources": {
+  "cotes": "dessins PDoc 2237897, 2235903, 2235918, 2235913, 2235895, 2235919, 2235921, 2235896, 2235907, 2235899, 2235904",
+  "montage": "notice AA-2241595-6, étapes 1 à 20"
+ },
+ "params": {
+  "L": 70,
+  "H": 110,
+  "P": 35
+ },
+ "calc": {
+  "zp": 14.3,
+  "xp": 33.8,
+  "yp0": 0.8
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 2 plaques de fixation murale",
+   "notice": "étape 20"
+  },
+  {
+   "titre": "Retirer les 2 pivots du haut des portes",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Retirer les deux portes",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer les 2 pivots du bas des portes",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer la tablette du milieu",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Retirer le plateau du bas",
+   "notice": "étape 14 (les languettes de l'étape 13 se plient au tournevis)"
+  },
+  {
+   "titre": "Dévisser les 6 vis du plateau intermédiaire",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Retirer le plateau intermédiaire",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Soulever la partie haute du meuble",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser les 4 vis du dessus avec la clé hexagonale",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Séparer le dessus des deux cadres latéraux",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer le panneau arrière du haut",
+   "notice": "étapes 6 et 7"
+  },
+  {
+   "titre": "Retirer le panneau arrière du bas",
+   "notice": "étapes 4 et 5"
+  },
+  {
+   "titre": "Retirer les deux côtés",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Séparer les deux pieds du cadre de base",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 4 pieds réglables",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "tav",
+   "id": "pd-tube-pied",
+   "nom": "Tube horizontal du pied",
+   "dims": [
+    65.6,
+    2,
+    2
+   ],
+   "pos": [
+    0,
+    13.8,
+    "1*zp"
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 8
+   },
+   "note": "2235903 : tube 698,2 mm hors tout, a 120 mm du bas du poteau ; profondeur du pied non cotee : a 1 a 2 cm pres"
+  },
+  {
+   "cle": "tavg",
+   "id": "pd-poteau",
+   "nom": "Poteau du pied",
+   "dims": [
+    2,
+    21.55,
+    2
+   ],
+   "pos": [
+    "-1*xp",
+    11.575,
+    "1*zp"
+   ],
+   "fil": "y",
+   "suit": "tav",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 0
+   },
+   "note": "2235903 : poteau 215,5 mm ; un poteau a chaque coin du cadre de base (notice p7, p9)"
+  },
+  {
+   "cle": "tavd",
+   "id": "pd-poteau",
+   "nom": "Poteau du pied",
+   "dims": [
+    2,
+    21.55,
+    2
+   ],
+   "pos": [
+    "1*xp",
+    11.575,
+    "1*zp"
+   ],
+   "fil": "y",
+   "suit": "tav",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 0
+   },
+   "note": "2235903 : poteau 215,5 mm ; un poteau a chaque coin du cadre de base (notice p7, p9)"
+  },
+  {
+   "cle": "tar",
+   "id": "pd-tube-pied",
+   "nom": "Tube horizontal du pied",
+   "dims": [
+    65.6,
+    2,
+    2
+   ],
+   "pos": [
+    0,
+    13.8,
+    "-1*zp"
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 8
+   },
+   "note": "2235903 : tube 698,2 mm hors tout, a 120 mm du bas du poteau ; profondeur du pied non cotee : a 1 a 2 cm pres"
+  },
+  {
+   "cle": "targ",
+   "id": "pd-poteau",
+   "nom": "Poteau du pied",
+   "dims": [
+    2,
+    21.55,
+    2
+   ],
+   "pos": [
+    "-1*xp",
+    11.575,
+    "-1*zp"
+   ],
+   "fil": "y",
+   "suit": "tar",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 0
+   },
+   "note": "2235903 : poteau 215,5 mm ; un poteau a chaque coin du cadre de base (notice p7, p9)"
+  },
+  {
+   "cle": "tard",
+   "id": "pd-poteau",
+   "nom": "Poteau du pied",
+   "dims": [
+    2,
+    21.55,
+    2
+   ],
+   "pos": [
+    "1*xp",
+    11.575,
+    "-1*zp"
+   ],
+   "fil": "y",
+   "suit": "tar",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 0
+   },
+   "note": "2235903 : poteau 215,5 mm ; un poteau a chaque coin du cadre de base (notice p7, p9)"
+  },
+  {
+   "cle": "cadre",
+   "id": "pd-cadre-base",
+   "nom": "Cadre de base",
+   "type": "assemblage",
+   "pos": [
+    0,
+    13.825,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      65.76,
+      2.05,
+      2
+     ],
+     "pos": [
+      0,
+      0,
+      16.0
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      65.76,
+      2.05,
+      2
+     ],
+     "pos": [
+      0,
+      0,
+      -16.0
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2.05,
+      30.0
+     ],
+     "pos": [
+      31.880000000000003,
+      0,
+      0
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2.05,
+      30.0
+     ],
+     "pos": [
+      -31.880000000000003,
+      0,
+      0
+     ],
+     "matiere": "bois"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 0,
+    "depl": [
+     0,
+     7,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "cadre 657,6 x 346 x 20,5 (2235921) entre les poteaux des pieds (notice p8) ; hauteur lue sur la vue de face de 2237897 a 1 a 3 cm pres"
+  },
+  {
+   "id": "10046004",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "teinte": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.5,
+    "depl": [
+     0,
+     -2,
+     0
+    ],
+    "echelle": 3,
+    "tours": 4
+   },
+   "copies": [
+    {
+     "pos": [
+      "-1*xp",
+      "yp0",
+      "-1*zp"
+     ],
+     "suit": "targ"
+    },
+    {
+     "pos": [
+      "-1*xp",
+      "yp0",
+      "1*zp"
+     ],
+     "suit": "tavg"
+    },
+    {
+     "pos": [
+      "1*xp",
+      "yp0",
+      "-1*zp"
+     ],
+     "suit": "tard"
+    },
+    {
+     "pos": [
+      "1*xp",
+      "yp0",
+      "1*zp"
+     ],
+     "suit": "tavd"
+    }
+   ],
+   "note": "ø20x8 mm, vis M8x18 (Spartacus 10046004) ; 1 par poteau, dans le bas (notice p7)"
+  },
+  {
+   "cle": "coteG",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    0.2,
+    62.5,
+    34.85
+   ],
+   "pos": [
+    "-1*(L/2-0.2/2)",
+    41.75,
+    0
+   ],
+   "fil": "y",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 13,
+    "depl": [
+     -12,
+     0,
+     0
+    ]
+   },
+   "note": "625 x 348,5 mm (2235913) ; pose sur les poteaux (notice p9) ; haut a 725 mm du sol (vue de face de 2237897)"
+  },
+  {
+   "cle": "coteD",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    0.2,
+    62.5,
+    34.85
+   ],
+   "pos": [
+    "1*(L/2-0.2/2)",
+    41.75,
+    0
+   ],
+   "fil": "y",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 13,
+    "depl": [
+     12,
+     0,
+     0
+    ]
+   },
+   "note": "625 x 348,5 mm (2235913) ; pose sur les poteaux (notice p9) ; haut a 725 mm du sol (vue de face de 2237897)"
+  },
+  {
+   "cle": "arh",
+   "id": "pd-fond",
+   "nom": "Panneau arrière du haut",
+   "dims": [
+    66.35,
+    31.0,
+    0.2
+   ],
+   "pos": [
+    0,
+    57.25,
+    -17.325
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 8,
+    "depl": [
+     0,
+     22,
+     -12
+    ]
+   },
+   "note": "663,5 x 310 mm (2235895), pose par le haut a l'etape 6 (p12), sur le panneau du bas"
+  },
+  {
+   "cle": "arb",
+   "id": "pd-fond",
+   "nom": "Panneau arrière du bas",
+   "dims": [
+    66.35,
+    31.0,
+    0.2
+   ],
+   "pos": [
+    0,
+    26.1,
+    -17.325
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     -14
+    ]
+   },
+   "note": "663,5 x 310 mm (2235895), pose a l'etape 4 (p10) sur le cadre de base"
+  },
+  {
+   "cle": "div",
+   "id": "pd-plateau-inter",
+   "nom": "Plateau intermédiaire",
+   "dims": [
+    69.6,
+    0.2,
+    34.0
+   ],
+   "pos": [
+    0,
+    72.9,
+    0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "note": "A1 700 x 348,5 x 36,7 (2235919), seul plateau epais ; dessine en tole mince, sans son rebord ; pose sur les cotes (notice p16) ; haut a 729 mm (vue de face de 2237897)"
+  },
+  {
+   "cle": "etag",
+   "id": "pd-etagere",
+   "nom": "Tablette du milieu",
+   "dims": [
+    69.55,
+    0.2,
+    30.2
+   ],
+   "pos": [
+    0,
+    42.0,
+    0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 5,
+    "sortie": 6,
+    "depl": [
+     0,
+     8,
+     0
+    ]
+   },
+   "note": "Shelf 695,5 x 302 (2235907), 4 crochets (p20) ; hauteur non cotee"
+  },
+  {
+   "cle": "bas",
+   "id": "pd-plateau-bas",
+   "nom": "Plateau du bas",
+   "dims": [
+    69.5,
+    0.2,
+    30.7
+   ],
+   "pos": [
+    0,
+    15.0,
+    0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "tavg",
+    "tavd",
+    "targ",
+    "tard"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     12,
+     0
+    ]
+   },
+   "note": "Bottom panel A 695 x 334,4, coins decoupes (2235896) ; pose sur le cadre de base (notice p19) ; profondeur reduite pour rester derriere les portes"
+  },
+  {
+   "cle": "frG",
+   "id": "pd-cadre-lat",
+   "nom": "Cadre latéral gauche",
+   "type": "assemblage",
+   "pos": [
+    "-1*33.8",
+    62.95,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      47,
+      2
+     ],
+     "pos": [
+      0,
+      23.5,
+      16.335
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      47,
+      2
+     ],
+     "pos": [
+      0,
+      23.5,
+      -16.335
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2.0,
+      30.7
+     ],
+     "pos": [
+      0,
+      46.0,
+      0
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      1.55,
+      30.7
+     ],
+     "pos": [
+      0,
+      9.175,
+      0
+     ],
+     "matiere": "bois"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 30,
+    "echelle": 1
+   },
+   "note": "2 cadres (nomenclature pos 10), 346,7 x 470 mm (2235918), un de chaque cote (notice p14, p15)"
+  },
+  {
+   "cle": "frD",
+   "id": "pd-cadre-lat",
+   "nom": "Cadre latéral droit",
+   "type": "assemblage",
+   "pos": [
+    "1*33.8",
+    62.95,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      47,
+      2
+     ],
+     "pos": [
+      0,
+      23.5,
+      16.335
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      47,
+      2
+     ],
+     "pos": [
+      0,
+      23.5,
+      -16.335
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2.0,
+      30.7
+     ],
+     "pos": [
+      0,
+      46.0,
+      0
+     ],
+     "matiere": "bois"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      1.55,
+      30.7
+     ],
+     "pos": [
+      0,
+      9.175,
+      0
+     ],
+     "matiere": "bois"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 30,
+    "echelle": 1
+   },
+   "note": "2 cadres (nomenclature pos 10), 346,7 x 470 mm (2235918), un de chaque cote (notice p14, p15)"
+  },
+  {
+   "cle": "lid",
+   "id": "pd-dessus",
+   "nom": "Dessus",
+   "dims": [
+    65.76,
+    2.05,
+    34.6
+   ],
+   "pos": [
+    0,
+    108.975,
+    0
+   ],
+   "fil": "x",
+   "suit": "frG",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "depl": [
+     0,
+     12,
+     0
+    ]
+   },
+   "note": "cadre 657,6 x 346 x 20,5 (2235921) ; 20 mm d'epaisseur au sommet sur la vue de face de 2237897 (une epaisseur de 36,7 serait celle du plateau A1)"
+  },
+  {
+   "cle": "pG",
+   "id": "pd-porte",
+   "nom": "Porte gauche",
+   "dims": [
+    32.25,
+    60,
+    2.05
+   ],
+   "pos": [
+    "-1*16.2",
+    41.4,
+    16.375
+   ],
+   "fil": "y",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 16,
+    "depl": [
+     -6,
+     0,
+     0
+    ]
+   },
+   "note": "600 x 322,5 x 20,5 mm ; bas de porte a 107 mm du sol (vue de face de 2237897) ; notice p22"
+  },
+  {
+   "cle": "pD",
+   "id": "pd-porte",
+   "nom": "Porte droite",
+   "dims": [
+    32.25,
+    60,
+    2.05
+   ],
+   "pos": [
+    "1*16.2",
+    41.4,
+    16.375
+   ],
+   "fil": "y",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 16,
+    "depl": [
+     6,
+     0,
+     0
+    ]
+   },
+   "note": "600 x 322,5 x 20,5 mm ; bas de porte a 107 mm du sol (vue de face de 2237897) ; notice p22"
+  },
+  {
+   "cle": "poig",
+   "id": "pd-poignee",
+   "nom": "Poignée",
+   "dims": [
+    4.1,
+    15,
+    1.9
+   ],
+   "pos": [
+    -2.6,
+    60.9,
+    18.35
+   ],
+   "fil": "y",
+   "suit": "pG",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 0
+   },
+   "note": "150 x 41 mm (2237118), sur le bord droit de la porte gauche (notice p22, p23, p26)"
+  },
+  {
+   "cle": "serr",
+   "id": "10072463",
+   "nom": "Serrure à clé",
+   "type": "cylindre",
+   "d": 1.9,
+   "len": 2.0,
+   "axe": "z",
+   "pos": [
+    -2.2,
+    42.6,
+    17.9
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pG",
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     0,
+     0,
+     3
+    ]
+   },
+   "estime": true,
+   "matiere": "acier",
+   "note": "aucune etape de la notice ne la pose ; elle est dessinee deja en place sur la porte gauche (p22 a p26) ; taille non cotee"
+  },
+  {
+   "id": "100404",
+   "nom": "Vis M4x10",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "div",
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "sortie": 3,
+    "echelle": 3,
+    "depl": [
+     0,
+     2,
+     0
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      -31,
+      71.0,
+      -11
+     ]
+    },
+    {
+     "pos": [
+      -31,
+      71.0,
+      0
+     ]
+    },
+    {
+     "pos": [
+      -31,
+      71.0,
+      11
+     ]
+    },
+    {
+     "pos": [
+      31,
+      71.0,
+      -11
+     ]
+    },
+    {
+     "pos": [
+      31,
+      71.0,
+      0
+     ]
+    },
+    {
+     "pos": [
+      31,
+      71.0,
+      11
+     ]
+    }
+   ],
+   "note": "6 vis sur le plateau, 3 pres de chaque cote (p17) ; sens (dessous ou dessus) et ecartement non prouves"
+  },
+  {
+   "id": "10005716",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "echelle": 3,
+    "depl": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      "-1*33.0",
+      108.9,
+      16.3
+     ],
+     "suit": "frG"
+    },
+    {
+     "pos": [
+      "-1*33.0",
+      108.9,
+      -16.3
+     ],
+     "suit": "frG"
+    },
+    {
+     "pos": [
+      "1*33.0",
+      108.9,
+      16.3
+     ],
+     "suit": "frD"
+    },
+    {
+     "pos": [
+      "1*33.0",
+      108.9,
+      -16.3
+     ],
+     "suit": "frD"
+    }
+   ],
+   "note": "4 vis, une par patte de cadre lateral (p14) ; face de la vis (interieur ou exterieur) non prouvee"
+  },
+  {
+   "id": "130445",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    -33.9,
+    108.5,
+    20
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "frG",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 10.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 4,
+     "pos": [
+      0,
+      5.4,
+      -2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 0,
+    "depl": [
+     0,
+     -4,
+     5
+    ],
+    "echelle": 2
+   },
+   "estime": true,
+   "note": "outil fourni (p14), long 108 mm (Spartacus 130445) ; sans place sur le meuble"
+  },
+  {
+   "id": "151059",
+   "nom": "Pivot du bas de porte",
+   "type": "cylindre",
+   "d": 0.6,
+   "len": 2.0,
+   "axe": "y",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "acier",
+   "demontage": {
+    "etape": 4,
+    "sortie": 3,
+    "echelle": 3,
+    "depl": [
+     0,
+     2,
+     0
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      -33.2,
+      14.0,
+      16.0
+     ]
+    },
+    {
+     "pos": [
+      33.2,
+      14.0,
+      16.0
+     ]
+    }
+   ],
+   "note": "sur le cadre de base, devant, a gauche et a droite (notice p21)"
+  },
+  {
+   "id": "10056123",
+   "nom": "Pivot du haut de porte",
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      2.8,
+      0.9
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.59,
+     "len": 2.4,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "echelle": 3,
+    "depl": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      -34.2,
+      71.4,
+      16.0
+     ]
+    },
+    {
+     "pos": [
+      34.2,
+      71.4,
+      16.0
+     ]
+    }
+   ],
+   "note": "sous le plateau intermediaire, coins avant gauche et droit (notice p23)"
+  },
+  {
+   "id": "114664",
+   "nom": "Plaque de fixation murale",
+   "type": "boite",
+   "dims": [
+    1.9,
+    1.9,
+    0.6
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#2B2B2B",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "echelle": 3,
+    "depl": [
+     0,
+     0,
+     -2
+    ]
+   },
+   "copies": [
+    {
+     "pos": [
+      -30,
+      73.3,
+      -15.5
+     ]
+    },
+    {
+     "pos": [
+      10,
+      73.3,
+      -15.5
+     ]
+    }
+   ],
+   "note": "19 x 6 mm (Spartacus) ; 2 plaques au fond du plateau intermediaire : pres du cote gauche et vers le milieu (p25, p26)"
+  }
+ ]
+}

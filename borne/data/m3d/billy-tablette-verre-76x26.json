@@ -1,0 +1,625 @@
+{
+ "notice": "AA-1158802-2",
+ "titre": "BILLY tablette supplémentaire en verre",
+ "sources": {
+  "cotes": "dessins PDoc AA-1004426 (verre 76x26) et AA-1004430 (verre 36x26) ; pinces et vis : images de la notice p. 2 à 4",
+  "montage": "notice AA-1158802-2, étapes 1 à 3"
+ },
+ "params": {
+  "L": 75.6,
+  "T": 0.5,
+  "P": 26.0,
+  "W": 76
+ },
+ "etapes": [
+  {
+   "titre": "Faire glisser la tablette en verre hors des 4 pinces",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 4 pinces avec leur vis",
+   "notice": "étape 2 (les pinces sont déjà montées sur les vis : étape 1)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-verre",
+   "cle": "verre",
+   "nom": "Tablette en verre",
+   "dims": [
+    "L",
+    "T",
+    "P"
+   ],
+   "pos": [
+    0,
+    3.0,
+    0
+   ],
+   "matiere": "verre",
+   "fil": "x",
+   "si": "L>50",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 10,
+    "depl": [
+     0,
+     6,
+     4
+    ]
+   },
+   "note": "AA-1004426 : 756 x 260 x 5, chant C sur tous les chants"
+  },
+  {
+   "id": "pd-verre",
+   "cle": "verre36",
+   "nom": "Tablette en verre (4 coins de sécurité)",
+   "forme": "profil",
+   "pos": [
+    0,
+    3.0,
+    0
+   ],
+   "matiere": "verre",
+   "si": "L<=50",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 10,
+    "depl": [
+     0,
+     6,
+     4
+    ]
+   },
+   "profil": {
+    "plan": "xz",
+    "ep": "T",
+    "points": [
+     [
+      -17.6,
+      -13.0
+     ],
+     [
+      17.6,
+      -13.0
+     ],
+     [
+      17.8,
+      -12.8
+     ],
+     [
+      17.8,
+      12.8
+     ],
+     [
+      17.6,
+      13.0
+     ],
+     [
+      -17.6,
+      13.0
+     ],
+     [
+      -17.8,
+      12.8
+     ],
+     [
+      -17.8,
+      -12.8
+     ]
+    ]
+   },
+   "note": "AA-1004430 : 356 x 260 x 4 ; 4 coins de sécurité (chanfrein 2 ±1 mm à 45°)"
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis1",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2+0.2)",
+    2.1,
+    "-1*(P/2-3)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "estime": true,
+   "note": "vis ø4,5 x 10 (Spartacus 113928) dans la paroi du meuble ; position le long de la profondeur : près du coin (photos ikea.com), non cotée",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     3,
+     0,
+     -3
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince1",
+   "suit": "vis1",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "-1*(W/2)",
+    3.0,
+    "-1*(P/2-3)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 et 3 : patte contre la paroi, griffe au-dessus et en dessous du verre, plot dessous ; cotes non données (estimées)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis2",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2+0.2)",
+    2.1,
+    "1*(P/2-3)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "estime": true,
+   "note": "vis ø4,5 x 10 (Spartacus 113928) dans la paroi du meuble ; position le long de la profondeur : près du coin (photos ikea.com), non cotée",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     3,
+     0,
+     3
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince2",
+   "suit": "vis2",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "-1*(W/2)",
+    3.0,
+    "1*(P/2-3)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 et 3 : patte contre la paroi, griffe au-dessus et en dessous du verre, plot dessous ; cotes non données (estimées)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis3",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2+0.2)",
+    2.1,
+    "-1*(P/2-3)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "note": "vis ø4,5 x 10 (Spartacus 113928) dans la paroi du meuble ; position le long de la profondeur : près du coin (photos ikea.com), non cotée",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     -3,
+     0,
+     -3
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince3",
+   "suit": "vis3",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "1*(W/2)",
+    3.0,
+    "-1*(P/2-3)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 et 3 : patte contre la paroi, griffe au-dessus et en dessous du verre, plot dessous ; cotes non données (estimées)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis4",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2+0.2)",
+    2.1,
+    "1*(P/2-3)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "note": "vis ø4,5 x 10 (Spartacus 113928) dans la paroi du meuble ; position le long de la profondeur : près du coin (photos ikea.com), non cotée",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     -3,
+     0,
+     3
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince4",
+   "suit": "vis4",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "1*(W/2)",
+    3.0,
+    "1*(P/2-3)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 et 3 : patte contre la paroi, griffe au-dessus et en dessous du verre, plot dessous ; cotes non données (estimées)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": "W>50 ? 2.5 : 1.8"
+   }
+  }
+ ]
+}
