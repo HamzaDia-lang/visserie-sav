@@ -1,0 +1,1874 @@
+{
+ "notice": "AA-2407758-1",
+ "titre": "HAUGA chaise",
+ "sources": {
+  "cotes": "dessins PDoc 2407115 (ensemble), 2407113 (pied arrière), 2407123 (pied avant), 2407112 (traverse du siège latérale), 2407121 (barreau du bas), 2407109 (support d'assise), 2407110 (dossier haut), 2407111 (dossier milieu), 2407117 (traverse du bas), 2407119 (assise), 2407118 (côté pré-assemblé)",
+  "montage": "notice AA-2407758-1, étapes 1 à 7 (p. 4 à 10)"
+ },
+ "params": {
+  "L": 40.0,
+  "H": 87.1,
+  "P": 49.7
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 4 vis à bois des clips du siège",
+   "notice": "étape 7 (p. 10)"
+  },
+  {
+   "titre": "Soulever l'assise",
+   "notice": "étape 6 (p. 9)"
+  },
+  {
+   "titre": "Retirer les 2 vis du bas avec la clé",
+   "notice": "étape 5 (p. 8), 2 vis"
+  },
+  {
+   "titre": "Retirer la traverse du bas",
+   "notice": "étape 5 (p. 8), traverse posée entre les 2 barreaux du bas"
+  },
+  {
+   "titre": "Retirer les 3 vis d'un côté",
+   "notice": "étape 4 (p. 7), 3 vis ; le côté se dit « premier côté vissé après retournement »"
+  },
+  {
+   "titre": "Retirer les 3 vis de l'autre côté",
+   "notice": "étape 3 (p. 6), 3 vis"
+  },
+  {
+   "titre": "Retirer ce côté",
+   "notice": "étape 3 (p. 6), le côté posé sur les barreaux"
+  },
+  {
+   "titre": "Retirer les 4 barreaux, leurs 16 tourillons et l'autre côté",
+   "notice": "étape 2 (p. 5), 16 tourillons"
+  },
+  {
+   "titre": "Retirer les 4 clips des barreaux du siège",
+   "notice": "étape 1 (p. 4), 4 clips"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "bkQ",
+   "id": "pd-cote-g",
+   "nom": "Pied arrière gauche",
+   "forme": "profil",
+   "fil": "y",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -20.27,
+      0.0
+     ],
+     [
+      -16.69,
+      44.1
+     ],
+     [
+      -24.84,
+      87.09
+     ],
+     [
+      -21.91,
+      86.43
+     ],
+     [
+      -13.04,
+      47.1
+     ],
+     [
+      -17.17,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    16.75,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 20,
+    "echelle": 1
+   },
+   "note": "Pied arrière 2407113 : 2 tronçons (860 de long, 52 de large en haut), 30 d'épaisseur ; arêtes relevées sur la vue de côté de l'ensemble 2407115 (870,9 de haut, 445 + 45,7 de profondeur)."
+  },
+  {
+   "cle": "frQ",
+   "id": "pd-cote-g",
+   "partie": true,
+   "nom": "Pied avant gauche",
+   "dims": [
+    3.0,
+    43.6,
+    3.0
+   ],
+   "fil": "y",
+   "pos": [
+    16.75,
+    21.8,
+    22.73
+   ],
+   "suit": "bkQ",
+   "demontage": {
+    "etape": 7,
+    "echelle": 1
+   },
+   "note": "Pied avant 2407123 : 30 x 30, 436 de long ; face avant à 445 du dos du pied arrière (2407115)."
+  },
+  {
+   "cle": "trQ",
+   "id": "pd-cote-g",
+   "partie": true,
+   "nom": "Traverse du siège gauche",
+   "forme": "profil",
+   "fil": "z",
+   "dans": [
+    "bkQ",
+    "frQ"
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      21.23,
+      43.6
+     ],
+     [
+      -13.453,
+      42.381
+     ],
+     [
+      -13.892,
+      37.381
+     ],
+     [
+      21.23,
+      38.6
+     ]
+    ]
+   },
+   "pos": [
+    16.75,
+    0,
+    0
+   ],
+   "suit": "bkQ",
+   "demontage": {
+    "etape": 7,
+    "echelle": 1
+   },
+   "note": "Side Rail 2407112 : 50 de haut, 20 d'épaisseur, pente de 2° (dessus à 436 devant, 424 derrière), corps de 349,3 + tenons de 24 dans les pieds."
+  },
+  {
+   "cle": "bsQ",
+   "id": "pd-cote-g",
+   "partie": true,
+   "nom": "Barreau du bas gauche",
+   "dims": [
+    2.0,
+    3.0,
+    37.3
+   ],
+   "fil": "z",
+   "dans": [
+    "bkQ",
+    "frQ"
+   ],
+   "pos": [
+    16.75,
+    12.0,
+    2.58
+   ],
+   "suit": "bkQ",
+   "demontage": {
+    "etape": 7,
+    "echelle": 1
+   },
+   "note": "Side Leg Support 2407121 : 374,6 + tenons de 24, 30 de haut, 20 d'épaisseur ; bas à 105,1 du sol (2407115) ; trou ø7 à 185,8 de l'extrémité avant, soit 213,7 du dos du pied arrière."
+  },
+  {
+   "cle": "bkP",
+   "id": "pd-cote-d",
+   "nom": "Pied arrière droit",
+   "forme": "profil",
+   "fil": "y",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -20.27,
+      0.0
+     ],
+     [
+      -16.69,
+      44.1
+     ],
+     [
+      -24.84,
+      87.09
+     ],
+     [
+      -21.91,
+      86.43
+     ],
+     [
+      -13.04,
+      47.1
+     ],
+     [
+      -17.17,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    -16.75,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "echelle": 1
+   },
+   "note": "Pied arrière 2407113 : 2 tronçons (860 de long, 52 de large en haut), 30 d'épaisseur ; arêtes relevées sur la vue de côté de l'ensemble 2407115 (870,9 de haut, 445 + 45,7 de profondeur)."
+  },
+  {
+   "cle": "frP",
+   "id": "pd-cote-d",
+   "partie": true,
+   "nom": "Pied avant droit",
+   "dims": [
+    3.0,
+    43.6,
+    3.0
+   ],
+   "fil": "y",
+   "pos": [
+    -16.75,
+    21.8,
+    22.73
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "echelle": 1
+   },
+   "note": "Pied avant 2407123 : 30 x 30, 436 de long ; face avant à 445 du dos du pied arrière (2407115)."
+  },
+  {
+   "cle": "trP",
+   "id": "pd-cote-d",
+   "partie": true,
+   "nom": "Traverse du siège droit",
+   "forme": "profil",
+   "fil": "z",
+   "dans": [
+    "bkP",
+    "frP"
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      21.23,
+      43.6
+     ],
+     [
+      -13.453,
+      42.381
+     ],
+     [
+      -13.892,
+      37.381
+     ],
+     [
+      21.23,
+      38.6
+     ]
+    ]
+   },
+   "pos": [
+    -16.75,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "echelle": 1
+   },
+   "note": "Side Rail 2407112 : 50 de haut, 20 d'épaisseur, pente de 2° (dessus à 436 devant, 424 derrière), corps de 349,3 + tenons de 24 dans les pieds."
+  },
+  {
+   "cle": "bsP",
+   "id": "pd-cote-d",
+   "partie": true,
+   "nom": "Barreau du bas droit",
+   "dims": [
+    2.0,
+    3.0,
+    37.3
+   ],
+   "fil": "z",
+   "dans": [
+    "bkP",
+    "frP"
+   ],
+   "pos": [
+    -16.75,
+    12.0,
+    2.58
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "echelle": 1
+   },
+   "note": "Side Leg Support 2407121 : 374,6 + tenons de 24, 30 de haut, 20 d'épaisseur ; bas à 105,1 du sol (2407115) ; trou ø7 à 185,8 de l'extrémité avant, soit 213,7 du dos du pied arrière."
+  },
+  {
+   "cle": "bUp",
+   "id": "pd-dossier-haut",
+   "nom": "Barreau haut du dossier",
+   "forme": "profil",
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -15.25,
+      -2.8
+     ],
+     [
+      15.25,
+      -2.8
+     ],
+     [
+      15.25,
+      2.8
+     ],
+     [
+      6.88,
+      2.8
+     ],
+     {
+      "q": [
+       4.0,
+       4.4,
+       0.0,
+       4.4
+      ]
+     },
+     {
+      "q": [
+       -4.0,
+       4.4,
+       -6.88,
+       2.8
+      ]
+     },
+     [
+      -15.25,
+      2.8
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    82.8,
+    -22.552
+   ],
+   "rot": [
+    -11.7,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "echelle": 1
+   },
+   "note": "Backrest - Upper 2407110 : 305 x 56 (72 au centre), 18 d'épaisseur ; collé à plat dans le dessin sans le léger cintre R1303 (flèche de 9 mm, non reproduite). Hauteur : trou ø7 du pied à 30,3 du haut (2407113 détail A), vue de côté 2407115."
+  },
+  {
+   "cle": "bMid",
+   "id": "pd-dossier-milieu",
+   "nom": "Barreau du milieu du dossier",
+   "forme": "profil",
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 5.3,
+    "points": [
+     [
+      -15.25,
+      -0.01
+     ],
+     {
+      "q": [
+       0.0,
+       -1.79,
+       15.25,
+       -0.01
+      ]
+     },
+     [
+      15.25,
+      1.79
+     ],
+     {
+      "q": [
+       0.0,
+       0.01,
+       -15.25,
+       1.79
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    67.5,
+    -20.282
+   ],
+   "rot": [
+    -11.7,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "echelle": 1
+   },
+   "note": "Backrest - Middle 2407111 : 305 x 53 x 18, cintre R1303 (flèche 9 mm, centre vers l'arrière d'après la vue du dessous 2407115). Hauteur : paire de trous ø8 à 170 du haut du pied (2407113 détail A) et vue de face 2407115."
+  },
+  {
+   "cle": "sAR",
+   "id": "pd-support-assise",
+   "nom": "Support d'assise arrière",
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ],
+   "fil": "x",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    0,
+    39.9,
+    -15.352
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "echelle": 1
+   },
+   "note": "Seat Support 2407109 : 305 x 50 x 20 ; trou ø7 à 25 du haut, vu sur la vue de côté 2407115 (ø7 repéré à 399 derrière et 410,5 devant)."
+  },
+  {
+   "cle": "sAV",
+   "id": "pd-support-assise",
+   "nom": "Support d'assise avant",
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ],
+   "fil": "x",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    0,
+    41.05,
+    22.73
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "echelle": 1
+   },
+   "note": "Seat Support 2407109 : 305 x 50 x 20 ; trou ø7 à 25 du haut, vu sur la vue de côté 2407115 (ø7 repéré à 399 derrière et 410,5 devant)."
+  },
+  {
+   "cle": "tb",
+   "id": "pd-traverse-bas",
+   "nom": "Traverse du bas",
+   "dims": [
+    31.5,
+    2.7,
+    2.0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    0,
+    12.0,
+    2.65
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     6
+    ],
+    "echelle": 1
+   },
+   "note": "Middle Rail 2407117 : 315 (entre les faces intérieures des 2 barreaux du bas), 20 x 27, trou ø5,5 profond de 53 à chaque bout ; à la hauteur et à la place du trou ø7 des barreaux du bas (2407121 : 185,8 de l'avant)."
+  },
+  {
+   "cle": "as",
+   "id": "pd-assise",
+   "nom": "Assise",
+   "forme": "profil",
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.3,
+    "points": [
+     [
+      -20.0,
+      20.66
+     ],
+     [
+      20.0,
+      20.66
+     ],
+     [
+      18.55,
+      -16.99
+     ],
+     [
+      15.2,
+      -16.99
+     ],
+     [
+      15.2,
+      -20.64
+     ],
+     [
+      -15.2,
+      -20.64
+     ],
+     [
+      -15.2,
+      -16.99
+     ],
+     [
+      -18.55,
+      -16.99
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    43.623,
+    4.18
+   ],
+   "rot": [
+    -2.0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 28,
+    "echelle": 1
+   },
+   "note": "Seat 2407119 : 400 devant, 371 puis 304 derrière, 413 de profondeur, 13 d'épaisseur ; pente de 2° (dessus à 450,2 devant, 2407115 ; pente 2° du Side Rail 2407112)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau haut du dossier, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    81.233,
+    -22.227
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bUp",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau haut du dossier, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    84.367,
+    -22.876
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bUp",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau haut du dossier, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    81.233,
+    -22.227
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau haut du dossier, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    84.367,
+    -22.876
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau du milieu du dossier, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    65.933,
+    -19.068
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bMid",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau du milieu du dossier, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    69.067,
+    -19.717
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bMid",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau du milieu du dossier, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    65.933,
+    -19.068
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, barreau du milieu du dossier, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    69.067,
+    -19.717
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise arrière, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    38.3,
+    -15.352
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sAR",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise arrière, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    41.5,
+    -15.352
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sAR",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise arrière, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    38.3,
+    -15.352
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise arrière, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    41.5,
+    -15.352
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise avant, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    39.45,
+    22.73
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sAV",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise avant, côté gauche",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    15.25,
+    42.65,
+    22.73
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sAV",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise avant, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    39.45,
+    22.73
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "101350",
+   "type": "tourillon",
+   "nom": "Tourillon, support d'assise avant, côté droit",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -15.25,
+    42.65,
+    22.73
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "tours": 0,
+    "echelle": 2.2
+   },
+   "note": "Tourillon ø8 x 30 (notice p. 3 et 5, étape 2 : 16x) : 2 trous ø8 par bout de barreau, à 16 du trou ø7 central (dessins 2407109 : 4x ø8 prof. 23 ; 2407110 et 2407111 : 4x ø8 prof. 16 ; pieds : 2407113 détails A et B, 2407123 : 2x ø8 prof. 8)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, haut du pied arrière, côté droit",
+   "pos": [
+    -14.75,
+    82.8,
+    -22.552
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étapes 3 et 4 (p. 6 et 7, 3x chacune) : trou ø7 traversant du pied (2407113 détails A et B ; 2407123 : « 2x ø8 + ø7 »), tête à l'extérieur, taraudage ø5,5 profond de 42/43 dans le bout du barreau (2407109, 2407110)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, pied arrière, support arrière, côté droit",
+   "pos": [
+    -14.75,
+    39.9,
+    -15.352
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étapes 3 et 4 (p. 6 et 7, 3x chacune) : trou ø7 traversant du pied (2407113 détails A et B ; 2407123 : « 2x ø8 + ø7 »), tête à l'extérieur, taraudage ø5,5 profond de 42/43 dans le bout du barreau (2407109, 2407110)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, pied avant, support avant, côté droit",
+   "pos": [
+    -14.75,
+    41.05,
+    22.73
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bkP",
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étapes 3 et 4 (p. 6 et 7, 3x chacune) : trou ø7 traversant du pied (2407113 détails A et B ; 2407123 : « 2x ø8 + ø7 »), tête à l'extérieur, taraudage ø5,5 profond de 42/43 dans le bout du barreau (2407109, 2407110)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, barreau du bas, côté droit",
+   "pos": [
+    -14.25,
+    12.0,
+    2.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bsP",
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étape 5 (p. 8, 2x) : trou ø7 à mi-longueur du barreau du bas (2407121, 185,8 de l'avant), tête à l'extérieur, taraudage ø5,5 profond de 53 dans la traverse du bas (2407117)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, haut du pied arrière, côté gauche",
+   "pos": [
+    14.75,
+    82.8,
+    -22.552
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkQ",
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étapes 3 et 4 (p. 6 et 7, 3x chacune) : trou ø7 traversant du pied (2407113 détails A et B ; 2407123 : « 2x ø8 + ø7 »), tête à l'extérieur, taraudage ø5,5 profond de 42/43 dans le bout du barreau (2407109, 2407110)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, pied arrière, support arrière, côté gauche",
+   "pos": [
+    14.75,
+    39.9,
+    -15.352
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkQ",
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étapes 3 et 4 (p. 6 et 7, 3x chacune) : trou ø7 traversant du pied (2407113 détails A et B ; 2407123 : « 2x ø8 + ø7 »), tête à l'extérieur, taraudage ø5,5 profond de 42/43 dans le bout du barreau (2407109, 2407110)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, pied avant, support avant, côté gauche",
+   "pos": [
+    14.75,
+    41.05,
+    22.73
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bkQ",
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étapes 3 et 4 (p. 6 et 7, 3x chacune) : trou ø7 traversant du pied (2407113 détails A et B ; 2407123 : « 2x ø8 + ø7 »), tête à l'extérieur, taraudage ø5,5 profond de 42/43 dans le bout du barreau (2407109, 2407110)."
+  },
+  {
+   "id": "104322",
+   "type": "vis",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir",
+   "nom": "Vis ø7 x 70, barreau du bas, côté gauche",
+   "pos": [
+    14.25,
+    12.0,
+    2.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bsQ",
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "tours": 4,
+    "echelle": 2.2
+   },
+   "note": "Étape 5 (p. 8, 2x) : trou ø7 à mi-longueur du barreau du bas (2407121, 185,8 de l'avant), tête à l'extérieur, taraudage ø5,5 profond de 53 dans la traverse du bas (2407117)."
+  },
+  {
+   "id": "122620",
+   "type": "assemblage",
+   "nom": "Clip du siège, support avant droit",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.3,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.15,
+      0.0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.3
+     ],
+     "pos": [
+      0,
+      1.0,
+      0.85
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.32,
+     "pos": [
+      0,
+      1.15,
+      0.85
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "pos": [
+    -10.4,
+    42.5,
+    21.73
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "sAV",
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "tours": 4,
+    "echelle": 2.4
+   },
+   "note": "Étape 1 (p. 4, 4x) : tige ø5,5 x 10 dans le trou ø6 prof. 12 de la face large du support (2407109 : à 48,5 et 256,5 du bout, 10,5 du bord), face tournée vers l'intérieur d'après la vue du dessous 2407115 (clips repère 8)."
+  },
+  {
+   "id": "122925",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "nom": "Vis à bois ø5,5 x 12, clip avant droit",
+   "pos": [
+    -10.4,
+    43.45,
+    20.53
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "sAV",
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "tours": 4,
+    "echelle": 2.5
+   },
+   "note": "Étape 7 (p. 10, 4x) : la vis traverse le clip du dessus et se visse dans le dessous de l'assise (vue du dessous 2407115, repère 9)."
+  },
+  {
+   "id": "122620",
+   "type": "assemblage",
+   "nom": "Clip du siège, support avant gauche",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.3,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.15,
+      0.0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.3
+     ],
+     "pos": [
+      0,
+      1.0,
+      0.85
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.32,
+     "pos": [
+      0,
+      1.15,
+      0.85
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "pos": [
+    10.4,
+    42.5,
+    21.73
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "sAV",
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "tours": 4,
+    "echelle": 2.4
+   },
+   "note": "Étape 1 (p. 4, 4x) : tige ø5,5 x 10 dans le trou ø6 prof. 12 de la face large du support (2407109 : à 48,5 et 256,5 du bout, 10,5 du bord), face tournée vers l'intérieur d'après la vue du dessous 2407115 (clips repère 8)."
+  },
+  {
+   "id": "122925",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "nom": "Vis à bois ø5,5 x 12, clip avant gauche",
+   "pos": [
+    10.4,
+    43.45,
+    20.53
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "sAV",
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "tours": 4,
+    "echelle": 2.5
+   },
+   "note": "Étape 7 (p. 10, 4x) : la vis traverse le clip du dessus et se visse dans le dessous de l'assise (vue du dessous 2407115, repère 9)."
+  },
+  {
+   "id": "122620",
+   "type": "assemblage",
+   "nom": "Clip du siège, support arrière droit",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.3,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.15,
+      0.0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.3
+     ],
+     "pos": [
+      0,
+      1.0,
+      0.85
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.32,
+     "pos": [
+      0,
+      1.15,
+      0.85
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "pos": [
+    -10.4,
+    41.35,
+    -14.352
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "sAR",
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "tours": 4,
+    "echelle": 2.4
+   },
+   "note": "Étape 1 (p. 4, 4x) : tige ø5,5 x 10 dans le trou ø6 prof. 12 de la face large du support (2407109 : à 48,5 et 256,5 du bout, 10,5 du bord), face tournée vers l'intérieur d'après la vue du dessous 2407115 (clips repère 8)."
+  },
+  {
+   "id": "122925",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "nom": "Vis à bois ø5,5 x 12, clip arrière droit",
+   "pos": [
+    -10.4,
+    42.3,
+    -13.152
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "sAR",
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "tours": 4,
+    "echelle": 2.5
+   },
+   "note": "Étape 7 (p. 10, 4x) : la vis traverse le clip du dessus et se visse dans le dessous de l'assise (vue du dessous 2407115, repère 9)."
+  },
+  {
+   "id": "122620",
+   "type": "assemblage",
+   "nom": "Clip du siège, support arrière gauche",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.3,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.15,
+      0.0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.3
+     ],
+     "pos": [
+      0,
+      1.0,
+      0.85
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.9,
+      0.85,
+      0.4
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEDE8"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.32,
+     "pos": [
+      0,
+      1.15,
+      0.85
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "pos": [
+    10.4,
+    41.35,
+    -14.352
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "sAR",
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "tours": 4,
+    "echelle": 2.4
+   },
+   "note": "Étape 1 (p. 4, 4x) : tige ø5,5 x 10 dans le trou ø6 prof. 12 de la face large du support (2407109 : à 48,5 et 256,5 du bout, 10,5 du bord), face tournée vers l'intérieur d'après la vue du dessous 2407115 (clips repère 8)."
+  },
+  {
+   "id": "122925",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "nom": "Vis à bois ø5,5 x 12, clip arrière gauche",
+   "pos": [
+    10.4,
+    42.3,
+    -13.152
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "sAR",
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "tours": 4,
+    "echelle": 2.5
+   },
+   "note": "Étape 7 (p. 10, 4x) : la vis traverse le clip du dessus et se visse dans le dessous de l'assise (vue du dessous 2407115, repère 9)."
+  },
+  {
+   "id": "10083377",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.5,
+     "pos": [
+      1.0,
+      3.0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.5,
+     "pos": [
+      -1.0,
+      -3.0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "pos": [
+    27.0,
+    14.0,
+    6.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "estime": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 0.01,
+    "echelle": 1.6
+   },
+   "etiquette": true,
+   "note": "Clé fournie (notice p. 3), KEY HEXAGON 4MM SSH L60 ZN (Spartacus) ; forme en Z de la notice, position libre près du meuble."
+  }
+ ]
+}
