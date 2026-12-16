@@ -224,17 +224,21 @@ function construireGenerique(scene, ajouter, F) {
   [...new Set(cadres.map(p => p.id))].forEach(id => { const L = cadres.filter(p => p.id === id); if (!L.length) return; const imp = L.find(p => p.etiquette); if (imp) { ancres[id] = imp; prises.push(fin.get(imp)); return; }
     const tri = L.slice().sort((a, b) => { const A = fin.get(a), B = fin.get(b); return (B.x + .5 * B.z + .15 * B.y) - (A.x + .5 * A.z + .15 * A.y); });
     ancres[id] = tri.find(p => prises.every(q => q.distanceTo(fin.get(p)) > 9)) || tri[0]; prises.push(fin.get(ancres[id])); });
+  /* boîte de ce qui se VOIT : les zones de toucher (invisibles, larges autour des pièces longues) ne comptent pas,
+     sinon un lit ou une étagère en tubes est cadré deux fois trop loin */
+  const boiteVue = o => { const bx = new THREE.Box3(); o.updateWorldMatrix(true, true); o.traverse(m => { if (!m.isMesh && !m.isLine) return; const mt = m.material; if (mt && !Array.isArray(mt) && mt.opacity === 0) return; if (m.visible === false) return; bx.expandByObject(m); }); return bx.isEmpty() ? new THREE.Box3().setFromObject(o) : bx; };
   const boite = (etat) => { const b = new THREE.Box3(), L = [], sav = [];
-    cadres.forEach(p => { sav.push([p.obj.position.clone(), p.obj.scale.clone()]); if (etat) { p.obj.position.copy(fin.get(p)); if (p.echelle) p.obj.scale.setScalar(p.echelle); } p.obj.updateMatrixWorld(true); if (etat || !p.outil) { const bp = new THREE.Box3().setFromObject(p.obj); if (!bp.isEmpty()) { b.union(bp); L.push(bp); } } });
+    cadres.forEach(p => { sav.push([p.obj.position.clone(), p.obj.scale.clone()]); if (etat) { p.obj.position.copy(fin.get(p)); if (p.echelle) p.obj.scale.setScalar(p.echelle); } p.obj.updateMatrixWorld(true); if (etat || !p.outil) { const bp = boiteVue(p.obj); if (!bp.isEmpty()) { b.union(bp); L.push(bp); } } });
     cadres.forEach((p, i) => { p.obj.position.copy(sav[i][0]); p.obj.scale.copy(sav[i][1]); p.obj.updateMatrixWorld(true); }); b.L = L; return b; };
   const b0 = boite(false), b1 = boite(true);
   /* la vue 3D de la borne est en hauteur (≈ 0,72) : le champ horizontal est le plus étroit, c'est lui qui fixe la distance */
-  const demiH = Math.atan(Math.tan(17 * Math.PI / 180) * .72);
+  /* 16/12 : la forme réelle de la vue est prise en compte dès qu'elle est connue (recadre), pour remplir l'écran sur toutes les tablettes */
+  let forme = .72;
   /* cadrage exact : on projette les 8 coins de la boîte et on recule juste assez pour qu'ils tiennent tous dans le champ */
   /* cadrage serré : on projette les coins de CHAQUE pièce (pas ceux de la boîte d'ensemble, souvent vide aux coins),
      on recentre sur la silhouette, puis on recule juste assez pour que tout tienne dans le champ */
   const vise = (b, dir, marge) => { const d = V(...dir).normalize(), f = d.clone().negate();
-    const R = new THREE.Vector3().crossVectors(f, V(0, 1, 0)).normalize(), U = new THREE.Vector3().crossVectors(R, f), tv = Math.tan(17 * Math.PI / 180) * .84, th = Math.tan(demiH); /* .84 : en haut le bandeau, en bas les boutons */
+    const R = new THREE.Vector3().crossVectors(f, V(0, 1, 0)).normalize(), U = new THREE.Vector3().crossVectors(R, f), tv = Math.tan(17 * Math.PI / 180) * .84, th = Math.tan(17 * Math.PI / 180) * forme * .96; /* .84 : en haut le bandeau, en bas les boutons */
     const pts = []; (b.L && b.L.length ? b.L : [b]).forEach(x => { for (let i = 0; i < 8; i++) pts.push(V(i & 1 ? x.max.x : x.min.x, i & 2 ? x.max.y : x.min.y, i & 4 ? x.max.z : x.min.z)); });
     const c = b.getCenter(new THREE.Vector3()); let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
     pts.forEach(p => { const q = p.clone().sub(c), x = q.dot(R), y = q.dot(U); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
@@ -242,8 +246,12 @@ function construireGenerique(scene, ajouter, F) {
     pts.forEach(p => { const q = p.clone().sub(c), a = q.dot(d); dist = Math.max(dist, a + Math.abs(q.dot(R)) / th, a + Math.abs(q.dot(U)) / tv); });
     return { cam: c.clone().addScaledVector(d, dist * marge), tgt: c }; };
   /* "vue" (facultatif) : sens de la caméra, ex. {"demonte": [.3, .45, .85]} quand un côté cache l'intérieur */
-  const VU = desc.vue || {}, A = vise(b0, VU.monte || [.42, .3, .86], 1.1), B = vise(b1, VU.demonte || [.52, .42, .74], 1.1);
-  return { CAM0: A.cam, TGT0: A.tgt, CAM1: B.cam, TGT1: B.tgt, sol: desc.sol !== undefined ? desc.sol : Math.min(40, Math.max(0, -b1.min.y + 3)), ancres,
+  const VU = desc.vue || {}, A = vise(b0, VU.monte || [.42, .3, .86], 1.1), B = vise(b1, VU.demonte || [.52, .42, .74], 1.16);
+  /* la vue change de forme (autre tablette, écran tourné) : les deux cadrages sont recalculés sur place */
+  const recadre = a => { a = Math.max(.5, Math.min(1.7, a)); if (Math.abs(a - forme) < .02) return false; forme = a;
+    const A2 = vise(b0, VU.monte || [.42, .3, .86], 1.1), B2 = vise(b1, VU.demonte || [.52, .42, .74], 1.16);
+    A.cam.copy(A2.cam); A.tgt.copy(A2.tgt); B.cam.copy(B2.cam); B.tgt.copy(B2.tgt); return true; };
+  return { recadre, CAM0: A.cam, TGT0: A.tgt, CAM1: B.cam, TGT1: B.tgt, sol: desc.sol !== undefined ? desc.sol : Math.min(40, Math.max(0, -b1.min.y + 3)), ancres,
     cadre(_, { camera, controls, sol, contact }) { const e = Math.max(b1.max.x - b1.min.x, b1.max.z - b1.min.z, b1.max.y);
       /* meuble haut (colonne, armoire) : lumière plus haute, sinon son ombre au sol part loin derrière et ressemble à un panneau gris qui flotte */
       if (b0.max.y > 150) sol.position.set(140, 300 * b0.max.y / 150, 190);
@@ -467,6 +475,11 @@ function creer(F, rappels) {
   const ajouter = (obj, cfg) => { scene.add(obj); obj.position.copy(cfg.base); const p = Object.assign({ obj, off: V(0, 0, 0), t0: 0, t1: 1 }, cfg); if (p.suit && !p.ancre) p.ancre = p.suit;
     obj.traverse(o => { if ((o.isMesh || o.isLineSegments) && o.material.opacity !== 0) { o.userData.ob = o.material.opacity; o.material = o.material.clone(); o.material.transparent = true; o.userData.op = 1; } });
     if (obj.isMesh && !p.vis && obj.userData.teinte === 'bois' && !obj.children.some(c => c.isLineSegments)) { obj.geometry.computeBoundingBox(); const bb = obj.geometry.boundingBox, sz = bb.getSize(new THREE.Vector3()), l = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(sz.x, sz.y, sz.z)), new THREE.LineBasicMaterial({ color: 0x4a5260, transparent: true, opacity: .32 })); bb.getCenter(l.position); l.userData.ob = .32; l.userData.op = 1; obj.add(l); }
+    /* 16/12 : toute pièce détachée faite de plusieurs formes (tube, support, cadre, verre) reçoit aussi un contour.
+       Sans lui, une pièce blanche ou transparente disparaît sur le fond clair une fois le meuble démonté. */
+    else if (!p.vis && String(p.id || '').startsWith('pd-')) { let deja = false; obj.traverse(o => { if (o.isLineSegments) deja = true; });
+      if (!deja) { const ms = []; obj.traverse(o => { if (o.isMesh && o.material && o.material.opacity !== 0 && o.geometry) ms.push(o); });
+        if (ms.length <= 40) ms.forEach(m => { const l = new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry, 35), new THREE.LineBasicMaterial({ color: 0x4a5260, transparent: true, opacity: .32 })); l.userData.ob = .32; l.userData.op = 1; l.raycast = () => {}; m.add(l); }); } }
     obj.userData.p = p; pieces.push(p); return p; };
   const M = MODELES[F.modele](scene, ajouter, F);
   if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact });
@@ -564,7 +577,10 @@ function creer(F, rappels) {
     if (!el.isConnected || st.pause || document.hidden) return;   // la borne affiche autre chose : on ne calcule rien, on ne dessine rien
     /* rien ne bouge sous le doigt : 30 images par seconde suffisent (pulsation des vis, rotation lente) */
     if (!st.vol && !st.glisse && st.eclat === st.cible && performance.now() - geste > 1500) { saut = !saut; if (saut) return; }
-    const W = el.clientWidth, H = el.clientHeight; if (W + 'x' + H !== taille && W && H) { taille = W + 'x' + H; renderer.setSize(W, H); camera.aspect = W / H; camera.updateProjectionMatrix(); }
+    const W = el.clientWidth, H = el.clientHeight; if (W + 'x' + H !== taille && W && H) { taille = W + 'x' + H; renderer.setSize(W, H); camera.aspect = W / H; camera.updateProjectionMatrix();
+      /* le cadrage suit la forme de la vue ; la caméra n'est replacée que si le client ne l'a pas déplacée */
+      if (M.recadre && M.recadre(W / H)) { if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact });
+        if (!st.touche && !st.choix && !st.focus) { st.vol = null; const dem = st.cible >= 1; camera.position.copy(dem ? M.CAM1 : M.CAM0); controls.target.copy(dem ? M.TGT1 : M.TGT0); } } }
     const dt = Math.min(horloge.getDelta(), .05), t = horloge.elapsedTime;
     if (!st.glisse) st.eclat += Math.sign(st.cible - st.eclat) * Math.min(Math.abs(st.cible - st.eclat), dt / 2.8);
     if (st.apres && st.eclat >= 1) { const f = st.apres; st.apres = null; f(); }
