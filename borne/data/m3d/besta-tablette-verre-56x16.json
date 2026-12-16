@@ -1,0 +1,650 @@
+{
+ "notice": "AA-1323584-2",
+ "titre": "BESTÅ tablette en verre",
+ "sources": {
+  "cotes": "dessins PDoc AA-709779-3 (verre 56x16) et AA-200154-7 (verre 56x36) ; pinces et vis : images de la notice p. 2 à 4",
+  "montage": "notice AA-1323584-2, étapes 1 à 3 (p. 3 pour 56x36, p. 4 pour 56x16)"
+ },
+ "params": {
+  "L": 55.6,
+  "T": 0.4,
+  "P": 16.4,
+  "W": 56
+ },
+ "etapes": [
+  {
+   "titre": "Desserrer les plots et faire glisser le verre vers l'avant",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 4 pinces avec leur vis",
+   "notice": "étape 2 (pinces préparées à l'étape 1)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-verre",
+   "cle": "verre16",
+   "nom": "Tablette en verre",
+   "forme": "profil",
+   "pos": [
+    0,
+    3.0,
+    0
+   ],
+   "matiere": "verre",
+   "si": "P<20",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 10,
+    "depl": [
+     0,
+     6,
+     4
+    ]
+   },
+   "profil": {
+    "plan": "xz",
+    "ep": "T",
+    "points": [
+     [
+      -27.6,
+      -8.2
+     ],
+     [
+      27.6,
+      -8.2
+     ],
+     [
+      27.8,
+      -7.999999999999999
+     ],
+     [
+      27.8,
+      7.999999999999999
+     ],
+     [
+      27.6,
+      8.2
+     ],
+     [
+      -27.6,
+      8.2
+     ],
+     [
+      -27.8,
+      7.999999999999999
+     ],
+     [
+      -27.8,
+      -7.999999999999999
+     ]
+    ]
+   },
+   "note": "AA-709779-3 : 556 x 164 x 4 ; 4 coins de sécurité (chanfrein 2 ±1 mm à 45°), chant 4 mm (détail C/A)"
+  },
+  {
+   "id": "pd-verre",
+   "cle": "verre36",
+   "nom": "Tablette en verre",
+   "forme": "profil",
+   "pos": [
+    0,
+    3.0,
+    0
+   ],
+   "matiere": "verre",
+   "si": "P>=20",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 10,
+    "depl": [
+     0,
+     6,
+     4
+    ]
+   },
+   "profil": {
+    "plan": "xz",
+    "ep": "T",
+    "points": [
+     [
+      -27.6,
+      -17.8
+     ],
+     [
+      27.6,
+      -17.8
+     ],
+     [
+      27.8,
+      -17.6
+     ],
+     [
+      27.8,
+      17.6
+     ],
+     [
+      27.6,
+      17.8
+     ],
+     [
+      -27.6,
+      17.8
+     ],
+     [
+      -27.8,
+      17.6
+     ],
+     [
+      -27.8,
+      -17.6
+     ]
+    ]
+   },
+   "note": "AA-200154-7 : 556 x 356 x 4 ; 4 coins de sécurité (chanfrein 2 ±1 mm à 45°), chant 4 mm (détail C/A)"
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis1",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2+0.2)",
+    2.1,
+    "-1*(P/2-1.6)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "notice p.3-4 étape 2 : 2 vis par paroi du meuble, face intérieure, au niveau des coins du verre ; hauteur libre (le meuble n'est pas fourni)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     3,
+     0,
+     -3
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince1",
+   "suit": "vis1",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "-1*(W/2)",
+    3.0,
+    "-1*(P/2-1.6)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 : patte contre la paroi, griffe au-dessus du verre, plot dessous ; cotes de la pince non données (proportions de l'image)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis2",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "-1*(W/2+0.2)",
+    2.1,
+    "1*(P/2-1.6)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "notice p.3-4 étape 2 : 2 vis par paroi du meuble, face intérieure, au niveau des coins du verre ; hauteur libre (le meuble n'est pas fourni)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     3,
+     0,
+     3
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince2",
+   "suit": "vis2",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "-1*(W/2)",
+    3.0,
+    "1*(P/2-1.6)"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 : patte contre la paroi, griffe au-dessus du verre, plot dessous ; cotes de la pince non données (proportions de l'image)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis3",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2+0.2)",
+    2.1,
+    "-1*(P/2-1.6)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "note": "notice p.3-4 étape 2 : 2 vis par paroi du meuble, face intérieure, au niveau des coins du verre ; hauteur libre (le meuble n'est pas fourni)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     -3,
+     0,
+     -3
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince3",
+   "suit": "vis3",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "1*(W/2)",
+    3.0,
+    "-1*(P/2-1.6)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 : patte contre la paroi, griffe au-dessus du verre, plot dessous ; cotes de la pince non données (proportions de l'image)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "113928",
+   "type": "vis",
+   "cle": "vis4",
+   "len": 1.0,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    "1*(W/2+0.2)",
+    2.1,
+    "1*(P/2-1.6)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "note": "notice p.3-4 étape 2 : 2 vis par paroi du meuble, face intérieure, au niveau des coins du verre ; hauteur libre (le meuble n'est pas fourni)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.2,
+    "tours": 3,
+    "depl": [
+     -3,
+     0,
+     3
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "114996",
+   "type": "assemblage",
+   "cle": "pince4",
+   "suit": "vis4",
+   "nom": "Pince pour tablette en verre",
+   "pos": [
+    "1*(W/2)",
+    3.0,
+    "1*(P/2-1.6)"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      2.2
+     ],
+     "pos": [
+      0,
+      0.15,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.1,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.85,
+      -0.375
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.4,
+     "pos": [
+      0,
+      1.0,
+      -0.7
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "note": "pince en C d'après l'image p. 2 : patte contre la paroi, griffe au-dessus du verre, plot dessous ; cotes de la pince non données (proportions de l'image)",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   }
+  }
+ ]
+}
