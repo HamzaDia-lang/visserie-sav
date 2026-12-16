@@ -253,7 +253,8 @@ button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .kb button:active{transform:scale(.92) translateY(2px);box-shadow:0 0 0 var(--line);transition-duration:.08s}
 .kb button i{position:absolute;width:12px;height:12px;border-radius:50%;background:rgba(0,88,163,.18);transform:scale(0);pointer-events:none;animation:ripple .55s var(--ease) forwards}
 .kb .k-del{grid-column:span 3;color:var(--muted)}.kb .k-del svg{width:28px;height:22px}
-.kb .k-sp{grid-column:span 10;font-size:14px;color:var(--muted)}
+.kb .k-sp{grid-column:span 7;font-size:14px;color:var(--muted)}
+.kb .k-ok{grid-column:span 3;font-size:16px;font-weight:700;background:#0058a3;color:#fff;box-shadow:0 2px 0 #00467f,0 8px 18px -12px rgba(15,28,46,.35)}
 
 /* ===== vue meuble ===== */
 #v-meuble{padding-top:74px;padding-bottom:22px}
@@ -414,11 +415,8 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
 .sx-kb.off{max-height:0;opacity:0;padding:0 12px}
 .kb{max-width:980px;margin:0 auto;gap:8px}
 .kb button{height:clamp(46px,6.4vh,58px);font-size:20px;border-radius:14px}
-.kb .k-sp{grid-column:span 10}
+.kb .k-sp{grid-column:span 7}
 .kb .k-del{grid-column:span 3}
-.kb-hide{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 10px;border:0;background:var(--card);color:var(--ink,#111);font-weight:700;font-size:15px;cursor:pointer;padding:10px 22px;min-height:44px;border-radius:999px;box-shadow:0 2px 0 var(--line),0 8px 18px -12px rgba(15,28,46,.35)}
-.kb-hide svg{width:20px;height:20px}
-.kind.k3d{margin-left:6px;background:#0058a3;color:#fff}
 #d-q{cursor:text}
 #v-search .kb{grid-template-columns:repeat(10,minmax(0,1fr))}
 
@@ -472,7 +470,6 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
   .disp.txt{height:52px}
   .types{margin-top:8px}.type{padding:8px 14px;font-size:14px}
   .sx-kb{padding:8px}.kb{gap:6px}.kb button{height:38px;font-size:17px}
-  .kb-hide{margin-bottom:6px;padding:6px 16px;min-height:38px}
   .tile{min-height:80px}.tile.mb{min-height:96px}.tile .tv{width:60px;height:60px}.tile.mb .tv{width:74px;height:74px}
 }
 @media (orientation:portrait){
@@ -606,7 +603,7 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
           <div class="types" id="types"></div>
         </div>
         <div class="sx-res s" id="found"></div>
-        <div class="sx-kb s off" id="kbWrap"><button class="kb-hide" type="button" id="kbHide" aria-label="Fermer le clavier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span>Fermer le clavier</span></button><div class="kb" id="kb"></div></div>
+        <div class="sx-kb s off" id="kbWrap"><div class="kb" id="kb"></div></div>
       </div>
     </section>
 
@@ -984,16 +981,24 @@ $("found").addEventListener("click",e=>{const b=e.target.closest("button");if(!b
   else if(b.dataset.ref){S.ref=b.dataset.ref;paint("ref");openPart("v-search");}});
 TYPES.forEach(t=>{const b=document.createElement("button");b.type="button";b.className="type";b.dataset.t=t;b.textContent=t;b.addEventListener("click",()=>{S.q=window.LANGUE?LANGUE.t(t):t;kbShow(false);paintQ(true);touch();});$("types").appendChild(b);});
 function kbShow(v){const av=!$("kbWrap").classList.contains("off");$("kbWrap").classList.toggle("off",!v);$("v-search").classList.toggle("kb-off",!v);if(av!==!!v&&!S.q)paintQ();}
-$("kbHide").addEventListener("click",()=>{kbShow(false);touch();});
-$("found").addEventListener("pointerdown",()=>{if(!$("kbWrap").classList.contains("off"))kbShow(false);},{passive:true});
-$("found").addEventListener("scroll",()=>{if(!$("kbWrap").classList.contains("off"))kbShow(false);},{passive:true});
+/* Le clavier se range tout seul, sans que le client ait à y penser :
+   - il fait défiler les résultats pour de bon (plus de 28 px au doigt, ou 28 px de défilement) : il regarde, il n'écrit plus ;
+   - il touche « Rechercher » ; il choisit un type de meuble ; il ouvre un résultat (au retour, le clavier est resté rangé).
+   Un simple effleurement des résultats ne le ferme pas : seul un vrai geste compte. */
+(function(){const f=$("found");let y0=null,s0=0;const ouvert=()=>!$("kbWrap").classList.contains("off");
+  f.addEventListener("pointerdown",e=>{y0=e.clientY;s0=f.scrollTop;},{passive:true});
+  f.addEventListener("pointermove",e=>{if(y0!==null&&ouvert()&&Math.abs(e.clientY-y0)>28){kbShow(false);y0=null;}},{passive:true});
+  ["pointerup","pointercancel","pointerleave"].forEach(n=>f.addEventListener(n,()=>{y0=null;},{passive:true}));
+  f.addEventListener("scroll",()=>{if(ouvert()&&Math.abs(f.scrollTop-s0)>28)kbShow(false);},{passive:true});
+  f.addEventListener("click",e=>{if(e.target.closest("[data-mb],[data-cat],[data-pd],[data-ref]"))kbShow(false);},true);})();
 $("d-q").addEventListener("click",()=>{kbShow(true);touch();});
 $("qClear").addEventListener("click",()=>{S.q="";paintQ();touch();});
 (function(){const kb=$("kb"),rows="1234567890AZERTYUIOPQSDFGHJKLMWXCVBN".split("");
   const add=(x,cls,html)=>{const b=document.createElement("button");b.type="button";if(cls)b.className=cls;b.innerHTML=html||x;
     b.addEventListener("pointerdown",e=>{const r=b.getBoundingClientRect(),i=document.createElement("i");i.style.left=(e.clientX-r.left-6)+"px";i.style.top=(e.clientY-r.top-6)+"px";b.appendChild(i);setTimeout(()=>i.remove(),600);});
     b.addEventListener("click",()=>typeQ(x));kb.appendChild(b);};
-  rows.forEach(l=>add(l));add("-","k-tir","-");add("del","k-del",ICON.del);add(" ","k-sp","Espace");})();
+  rows.forEach(l=>add(l));add("-","k-tir","-");add("del","k-del",ICON.del);add(" ","k-sp","Espace");
+  const ok=document.createElement("button");ok.type="button";ok.className="k-ok";ok.id="kbOk";ok.textContent="Rechercher";ok.addEventListener("click",()=>{kbShow(false);$("found").scrollTop=0;touch();});kb.appendChild(ok);})();
 function typeQ(x){kbShow(true);if(x==="del")S.q=S.q.slice(0,-1);else if(S.q.length<24)S.q+=(S.q?x.toLowerCase():x);paintQ(x!=="del");touch();}
 $("c-num").addEventListener("click",()=>{S.ref="";paint("ref");go("v-ref");});
 $("c-mb").addEventListener("click",()=>{S.q="";kbShow(false);paintQ();go("v-search");});

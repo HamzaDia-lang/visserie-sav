@@ -65,7 +65,7 @@
     "Pièce détachée": "Spare part",
     /* recherche */
     "Quel meuble montez-vous ?": "Which furniture are you assembling?",
-    "Effacer": "Clear", "Masquer le clavier": "Hide the keyboard", "Fermer le clavier": "Close the keyboard", "Démontage 3D": "3D disassembly", "Touchez ici pour écrire": "Tap here to type", "Espace": "Space",
+    "Effacer": "Clear", "Masquer le clavier": "Hide the keyboard", "Rechercher": "Search", "Démontage 3D": "3D disassembly", "Touchez ici pour écrire": "Tap here to type", "Espace": "Space",
     "Meuble, pièce ou référence": "Furniture, part or reference",
     "Meubles enregistrés": "Furniture on file", "Meuble": "Furniture", "Visserie": "Fittings",
     "Vérifiez l'orthographe ou la référence, essayez son type (étagère, armoire…) ou demandez à un collaborateur.": "Check the spelling or the reference, try its type (shelving unit, wardrobe…) or ask a co-worker.",
