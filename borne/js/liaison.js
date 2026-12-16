@@ -170,6 +170,15 @@
   try {
     if ('serviceWorker' in navigator && window.isSecureContext && !L.donnees) {
       navigator.serviceWorker.register(new URL('sw.js', location.href.split(/[?#]/)[0]).href).catch(() => {});
+      /* Nouvelle version mise en ligne : la copie neuve vient de prendre la main. La page affichée date de l'ancienne :
+         on la recharge tout de suite si personne ne s'en sert (accueil), sinon au prochain retour à l'accueil. */
+      const avait = !!navigator.serviceWorker.controller; let fait = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!avait || fait) return; fait = true;
+        const acc = document.getElementById('v-splash');
+        if (acc && acc.classList.contains('on')) L.recharger();
+        else { try { S.recharge = true; } catch (e) { setTimeout(() => L.recharger(), 60000); } }
+      });
       const repos = () => { const v = document.getElementById('v-splash'); return !!v && v.classList.contains('on') && navigator.onLine !== false; };
       const chauffer = async () => {
         await navigator.serviceWorker.ready;

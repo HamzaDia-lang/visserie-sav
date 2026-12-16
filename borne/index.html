@@ -416,7 +416,10 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
 .kb button{height:clamp(46px,6.4vh,58px);font-size:20px;border-radius:14px}
 .kb .k-sp{grid-column:span 10}
 .kb .k-del{grid-column:span 3}
-.kb-hide{display:block;margin:10px auto 0;border:0;background:transparent;color:var(--muted);font-weight:600;font-size:14px;cursor:pointer;padding:6px 14px}
+.kb-hide{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 10px;border:0;background:var(--card);color:var(--ink,#111);font-weight:700;font-size:15px;cursor:pointer;padding:10px 22px;min-height:44px;border-radius:999px;box-shadow:0 2px 0 var(--line),0 8px 18px -12px rgba(15,28,46,.35)}
+.kb-hide svg{width:20px;height:20px}
+.kind.k3d{margin-left:6px;background:#0058a3;color:#fff}
+#d-q{cursor:text}
 #v-search .kb{grid-template-columns:repeat(10,minmax(0,1fr))}
 
 /* ===== meuble : panneau plus lisible ===== */
@@ -469,7 +472,7 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
   .disp.txt{height:52px}
   .types{margin-top:8px}.type{padding:8px 14px;font-size:14px}
   .sx-kb{padding:8px}.kb{gap:6px}.kb button{height:38px;font-size:17px}
-  .kb-hide{margin-top:4px;padding:2px 10px}
+  .kb-hide{margin-bottom:6px;padding:6px 16px;min-height:38px}
   .tile{min-height:80px}.tile.mb{min-height:96px}.tile .tv{width:60px;height:60px}.tile.mb .tv{width:74px;height:74px}
 }
 @media (orientation:portrait){
@@ -603,7 +606,7 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
           <div class="types" id="types"></div>
         </div>
         <div class="sx-res s" id="found"></div>
-        <div class="sx-kb s" id="kbWrap"><div class="kb" id="kb"></div><button class="kb-hide" type="button" id="kbHide">Masquer le clavier</button></div>
+        <div class="sx-kb s off" id="kbWrap"><button class="kb-hide" type="button" id="kbHide" aria-label="Fermer le clavier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span>Fermer le clavier</span></button><div class="kb" id="kb"></div></div>
       </div>
     </section>
 
@@ -959,14 +962,14 @@ function chercher(q){if(window.LANGUE)q=LANGUE.requete(q);const n=sansAcc(q).tri
     out.cat.sort((x,y)=>(sansAcc(y.n||"")===mots[0])-(sansAcc(x.n||"")===mots[0])||(y.g==="O")-(x.g==="O")||(x.n||"").localeCompare(y.n||"")||(x.t||"").localeCompare(y.t||""));}
   return out;}
 function paintQ(added){const g=$("g-q");g.innerHTML="";
-  if(!S.q){const p=document.createElement("span");p.className="ph";p.textContent="Meuble, pièce ou référence";g.appendChild(p);}
+  if(!S.q){const p=document.createElement("span");p.className="ph";p.textContent=$("kbWrap").classList.contains("off")?"Touchez ici pour écrire":"Meuble, pièce ou référence";g.appendChild(p);}
   else[...S.q].forEach((c,i)=>{const s=document.createElement("span");s.textContent=c===" "?" ":c;if(!(added&&i===S.q.length-1))s.style.animation="none";g.appendChild(s);});
   const c=document.createElement("span");c.className="caret";g.appendChild(c);$("d-q").classList.toggle("live",!!S.q);$("qClear").classList.toggle("on",!!S.q);
   document.querySelectorAll("#types .type").forEach(b=>b.classList.toggle("on",sansAcc(b.dataset.t)===sansAcc(S.q)||(!!window.LANGUE&&sansAcc(LANGUE.t(b.dataset.t))===sansAcc(S.q))));
   const r=chercher(S.q),box=$("found");let h="";
   const n=r.meubles.length+r.pd.length+r.vis.length+r.cat.length;
   h+='<div class="sx-count">'+(S.q?(n?n+" résultat"+(n>1?"s":"")+" pour « "+escH(S.q)+" »":""):"Meubles enregistrés")+'</div><div class="tiles">';
-  h+=r.meubles.map((F,i)=>{const v=F.variantes?F.variantes[F._v||0]:null;return '<button class="tile mb" type="button" data-mb="'+F.ref+'" data-v="'+(F._v||0)+'" style="animation-delay:'+i*.04+'s"><span class="tv">'+photoTile(F)+'</span><span class="tt"><span class="kind">Meuble</span><b>'+escH(F.nom)+'</b><small>'+escH(F.type)+', '+escH(v?v.couleur:F.couleur)+(F.variantes&&F.variantes.length>1?' · '+F.variantes.length+' couleurs':'')+'</small><small class="mono">'+(v?v.ref:F.ref)+'</small></span></button>';}).join("");
+  h+=r.meubles.map((F,i)=>{const v=F.variantes?F.variantes[F._v||0]:null;return '<button class="tile mb" type="button" data-mb="'+F.ref+'" data-v="'+(F._v||0)+'" style="animation-delay:'+i*.04+'s"><span class="tv">'+photoTile(F)+'</span><span class="tt"><span class="kind">Meuble</span>'+(F.m3dSrc?'<span class="kind k3d">Démontage 3D</span>':'')+'<b>'+escH(F.nom)+'</b><small>'+escH(F.type)+', '+escH(v?v.couleur:F.couleur)+(F.variantes&&F.variantes.length>1?' · '+F.variantes.length+' couleurs':'')+'</small><small class="mono">'+(v?v.ref:F.ref)+'</small></span></button>';}).join("");
   h+=r.cat.slice(0,40).map((m,i)=>'<button class="tile mb" type="button" data-cat="'+m.a+'" style="animation-delay:'+Math.min(i,12)*.04+'s"><span class="tv">'+vg(m,84)+'</span><span class="tt"><span class="kind">Meuble</span><b>'+escH(m.n||m.r)+'</b><small>'+escH([m.t,m.c].filter(Boolean).join(", "))+'</small><small class="mono">'+m.r+(m.d?' · '+escH(m.d):'')+'</small></span></button>').join("");
   if(r.cat.length>40)h+='<div class="sx-plus">… et '+(r.cat.length-40)+' autres. Ajoutez la couleur ou la dimension pour affiner.</div>';
   h+=r.pd.slice(0,6).map(([F,p,vi],i)=>{const v=(F.variantes||[])[vi],x=v&&v.pd&&v.pd[p.id];return '<button class="tile" type="button" data-pd="'+F.ref+'|'+p.id+'|'+(vi||0)+'" style="animation-delay:'+(i+r.meubles.length)*.04+'s"><span class="tv">'+svgPanneau(p,60)+'</span><span class="tt"><span class="kind pd">Pièce détachée</span><b>'+escH(p.nom)+'</b><small>'+escH(F.nom+(v?" "+v.couleur:""))+' · '+escH(p.dim)+'</small>'+(x?'<small class="mono">'+escH(x[0])+'</small>':'')+'</span></button>';}).join("");
@@ -980,10 +983,12 @@ $("found").addEventListener("click",e=>{const b=e.target.closest("button");if(!b
   else if(b.dataset.pd){const [m,id,vi]=b.dataset.pd.split("|");S.mb=m;S.vars[m]=+(vi||0);openPd(FI(m),id,"v-search");}
   else if(b.dataset.ref){S.ref=b.dataset.ref;paint("ref");openPart("v-search");}});
 TYPES.forEach(t=>{const b=document.createElement("button");b.type="button";b.className="type";b.dataset.t=t;b.textContent=t;b.addEventListener("click",()=>{S.q=window.LANGUE?LANGUE.t(t):t;kbShow(false);paintQ(true);touch();});$("types").appendChild(b);});
-function kbShow(v){$("kbWrap").classList.toggle("off",!v);$("v-search").classList.toggle("kb-off",!v);}
+function kbShow(v){const av=!$("kbWrap").classList.contains("off");$("kbWrap").classList.toggle("off",!v);$("v-search").classList.toggle("kb-off",!v);if(av!==!!v&&!S.q)paintQ();}
 $("kbHide").addEventListener("click",()=>{kbShow(false);touch();});
+$("found").addEventListener("pointerdown",()=>{if(!$("kbWrap").classList.contains("off"))kbShow(false);},{passive:true});
+$("found").addEventListener("scroll",()=>{if(!$("kbWrap").classList.contains("off"))kbShow(false);},{passive:true});
 $("d-q").addEventListener("click",()=>{kbShow(true);touch();});
-$("qClear").addEventListener("click",()=>{S.q="";kbShow(true);paintQ();touch();});
+$("qClear").addEventListener("click",()=>{S.q="";paintQ();touch();});
 (function(){const kb=$("kb"),rows="1234567890AZERTYUIOPQSDFGHJKLMWXCVBN".split("");
   const add=(x,cls,html)=>{const b=document.createElement("button");b.type="button";if(cls)b.className=cls;b.innerHTML=html||x;
     b.addEventListener("pointerdown",e=>{const r=b.getBoundingClientRect(),i=document.createElement("i");i.style.left=(e.clientX-r.left-6)+"px";i.style.top=(e.clientY-r.top-6)+"px";b.appendChild(i);setTimeout(()=>i.remove(),600);});
@@ -991,7 +996,7 @@ $("qClear").addEventListener("click",()=>{S.q="";kbShow(true);paintQ();touch();}
   rows.forEach(l=>add(l));add("-","k-tir","-");add("del","k-del",ICON.del);add(" ","k-sp","Espace");})();
 function typeQ(x){kbShow(true);if(x==="del")S.q=S.q.slice(0,-1);else if(S.q.length<24)S.q+=(S.q?x.toLowerCase():x);paintQ(x!=="del");touch();}
 $("c-num").addEventListener("click",()=>{S.ref="";paint("ref");go("v-ref");});
-$("c-mb").addEventListener("click",()=>{S.q="";kbShow(true);paintQ();go("v-search");});
+$("c-mb").addEventListener("click",()=>{S.q="";kbShow(false);paintQ();go("v-search");});
 
 /* ----- page du meuble : 3D + pièces + notice ----- */
 S.mb=null;S.mOng="pieces";S.mPage=null;S.mNote=null;
