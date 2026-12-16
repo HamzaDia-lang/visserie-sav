@@ -2,7 +2,7 @@
    Tout fichier déjà chargé est resservi depuis la tablette : la borne s'ouvre vite et tient avec un wifi faible.
    La page elle-même est toujours redemandée au site d'abord (4 s au plus), pour prendre les mises à jour.
    À chaque mise en ligne, VERSION change : la tablette repart avec une copie neuve et jette l'ancienne. */
-const VERSION = '20261216-034826', CACHE = 'borne-' + VERSION;
+const VERSION = '20261216-042505', CACHE = 'borne-' + VERSION;
 const DEBUT = ['./', 'js/liaison.js', 'js/fiches.js', 'js/langue.js', 'js/meuble3d.js', 'js/images_vis.js', 'data/catalogue.json', 'data/en.json',
   'lib/three/build/three.module.js', 'lib/three/examples/jsm/controls/OrbitControls.js', 'lib/three/examples/jsm/geometries/RoundedBoxGeometry.js', 'lib/three/examples/jsm/environments/RoomEnvironment.js', 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js'];
 const AILLEURS = ['cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
