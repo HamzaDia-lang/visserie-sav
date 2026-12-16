@@ -270,11 +270,16 @@ function construireGenerique(scene, ajouter, F) {
     const A2 = vise(b0, VU.monte || [.42, .3, .86], 1.1), B2 = vise(b1, VU.demonte || [.52, .42, .74], 1.16);
     A.cam.copy(A2.cam); A.tgt.copy(A2.tgt); B.cam.copy(B2.cam); B.tgt.copy(B2.tgt); return true; };
   return { recadre, CAM0: A.cam, TGT0: A.tgt, CAM1: B.cam, TGT1: B.tgt, sol: desc.sol !== undefined ? desc.sol : Math.min(40, Math.max(0, -b1.min.y + 3)), ancres,
-    cadre(_, { camera, controls, sol, contact }) { const e = Math.max(b1.max.x - b1.min.x, b1.max.z - b1.min.z, b1.max.y);
+    cadre(_, { camera, controls, sol, contact, plan }) { const e = Math.max(b1.max.x - b1.min.x, b1.max.z - b1.min.z, b1.max.y);
       /* meuble haut (colonne, armoire) : lumière plus haute, sinon son ombre au sol part loin derrière et ressemble à un panneau gris qui flotte */
       if (b0.max.y > 150) sol.position.set(140, 300 * b0.max.y / 150, 190);
       controls.maxDistance = Math.max(650, A.cam.distanceTo(A.tgt) * 2.2, B.cam.distanceTo(B.tgt) * 1.6); camera.far = Math.max(3000, controls.maxDistance * 3); camera.updateProjectionMatrix();
       Object.assign(sol.shadow.camera, { left: -Math.max(180, e), right: Math.max(180, e), top: Math.max(260, b1.max.y + 60), bottom: -Math.max(80, e * .5), far: Math.max(800, e * 4) }); sol.shadow.camera.updateProjectionMatrix();
+      /* 16/12 — meuble sur pieds (table, chaise, bureau) : l'ombre nette du plateau tombait au sol entre les pieds et ressemblait à une
+         tablette basse qui n'existe pas. Plus le dessous de la première grande pièce est haut, plus cette ombre s'efface (12 cm : entière,
+         37 cm et plus : aucune). L'ombre douce de contact, elle, reste : elle suffit à poser le meuble au sol. */
+      if (plan) { const aire = (b0.max.x - b0.min.x) * (b0.max.z - b0.min.z); let bas = 1e9; (b0.L || []).forEach(x => { if ((x.max.x - x.min.x) * (x.max.z - x.min.z) > aire * .25) bas = Math.min(bas, x.min.y); });
+        const vide = bas === 1e9 ? 0 : bas - b0.min.y; plan.material.opacity = .10 * (1 - Math.max(0, Math.min(1, (vide - 12) / 25))); }
       contact.scale.set(Math.max(.4, (b0.max.x - b0.min.x + 40) / 150), Math.max(.4, (b0.max.z - b0.min.z + 40) / 95), 1); contact.position.x = (b0.min.x + b0.max.x) / 2; contact.position.z = (b0.min.z + b0.max.z) / 2; } };
 }
 
@@ -500,7 +505,7 @@ function creer(F, rappels) {
         if (ms.length <= 40) ms.forEach(m => { const l = new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry, 35), new THREE.LineBasicMaterial({ color: 0x4a5260, transparent: true, opacity: .32 })); l.userData.ob = .32; l.userData.op = 1; l.raycast = () => {}; m.add(l); }); } }
     obj.userData.p = p; pieces.push(p); return p; };
   const M = MODELES[F.modele](scene, ajouter, F);
-  if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact });
+  if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact, plan });
   camera.position.copy(M.CAM0); controls.target.copy(M.TGT0);
   const COUL = id => F.pieces[id] && (F.pieces[id].mural || F.pieces[id].genre === 'pd') ? F.pieces[id].couleur : null;
   pieces.filter(p => p.vis && p.ligne !== false).forEach(p => { const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints([p.base.clone(), p.base.clone()]), new THREE.LineDashedMaterial({ color: new THREE.Color(COUL(p.id) || '#999'), dashSize: 1.4, gapSize: 1, transparent: true, opacity: 0, depthWrite: false })); scene.add(l); lignes.push({ l, p }); });
@@ -511,13 +516,36 @@ function creer(F, rappels) {
     const d = document.createElement('div'); d.className = 'm3d-etiq off'; d.style.setProperty('--c', COUL(id)); const p = F.pieces[id];
     d.textContent = p.genre === 'vis' ? id + (p.place ? ' · ' + p.place : '') : p.nom; el.appendChild(d);
     const trait = document.createElementNS(NS, 'line'), point = document.createElementNS(NS, 'circle'); trait.setAttribute('stroke', COUL(id)); point.setAttribute('fill', COUL(id)); point.setAttribute('r', '3.6');
-    trait.style.opacity = point.style.opacity = 0; calque.append(trait, point);
+    trait.style.opacity = point.style.opacity = 0; calque.append(trait, point); d.dataset.id = id;
     etiquettes.push({ el: d, id, cible, txt0: d.textContent, trait, point }); });
+  /* 16/12 — zone touchée : les pièces qui ne sont pas au comptoir ont aussi une étiquette (grise), montrée seulement dans la zone */
+  Object.keys(F.pieces).filter(id => !COUL(id) && F.pieces[id].genre === 'vis').forEach(id => { const cible = pieces.find(p => p.id === id); if (!cible) return;
+    const d = document.createElement('div'); d.className = 'm3d-etiq off'; d.style.setProperty('--c', '#7b8494'); const nom = ''; /* le nom est dans la liste à côté : l'étiquette reste courte pour tenir à côté du meuble */ d.textContent = nom + id; d.dataset.id = id; el.appendChild(d);
+    const trait = document.createElementNS(NS, 'line'), point = document.createElementNS(NS, 'circle'); trait.setAttribute('stroke', '#7b8494'); point.setAttribute('fill', '#7b8494'); point.setAttribute('r', '3.6');
+    trait.style.opacity = point.style.opacity = 0; calque.append(trait, point);
+    etiquettes.push({ el: d, id, cible, txt0: nom + id, nom, trait, point, zs: true }); });
 
-  const st = { eclat: 0, cible: 0, touche: false, glisse: false, vol: null, apres: null, choix: null, focus: null, survol: null };
+  const st = { eclat: 0, cible: 0, touche: false, glisse: false, vol: null, apres: null, choix: null, focus: null, survol: null, zone: null };
   const voler = (p, t, d = 1.1) => { st.vol = { p0: camera.position.clone(), t0: controls.target.clone(), p1: p.clone(), t1: t.clone(), k: 0, d }; };
   const demonter = cb => { if (st.cible < 1) voler(M.CAM1, M.TGT1, 2.6); st.cible = 1; st.apres = cb || null; };
-  const remonter = () => { fermerMenu(); st.cible = 0; st.touche = false; voler(M.CAM0, M.TGT0, 2.4); rappels.choisir(null); };
+  const remonter = () => { fermerMenu(); finZone(); st.cible = 0; st.touche = false; voler(M.CAM0, M.TGT0, 2.4); rappels.choisir(null); };
+  /* 16/12 — ZONE TOUCHÉE. Sur un meuble démonté, toute la quincaillerie est visible d'un coup : sur un gros meuble, c'est trop.
+     Le client touche une pièce (panneau, porte, tiroir) : la vue s'approche, cette pièce reste nette, sa quincaillerie seule reste
+     allumée avec ses étiquettes, le reste s'efface. Il touche une vis ou une étiquette : sa fiche. Il touche à côté : tout revient.
+     Quincaillerie d'une pièce = celle qui la suit au démontage ("suit", "ancre") ou qui la touche quand le meuble est monté. */
+  const ZONE_MIN = 1, bz = new THREE.Box3();
+  const boiteP = (o, b) => { b.makeEmpty(); o.updateWorldMatrix(true, true); o.traverse(m => { if (m.isMesh && m.visible !== false && m.userData.ob !== undefined) b.expandByObject(m); }); return b; };
+  const bb0 = new Map(); pieces.forEach(p => bb0.set(p, boiteP(p.obj, new THREE.Box3())));
+  const quinc = p => !p.outil && !!(F.pieces[p.id] && F.pieces[p.id].genre === 'vis');
+  const zoneDe = X => { const B = bb0.get(X).clone().expandByScalar(.6); return pieces.filter(h => quinc(h) && (h.suit === X || h.ancre === X || (!bb0.get(h).isEmpty() && B.intersectsBox(bb0.get(h))))); };
+  const finZone = () => { if (!st.zone) return false; st.zone = null; el.classList.remove('zone'); etiquettes.forEach(e => { e.w = 0; }); if (rappels.zone) rappels.zone(); return true; };
+  const entrerZone = (X, Z) => { const cib = {}; cib[X.id] = X; Z.forEach(h => { if (!cib[h.id] || (M.ancres && M.ancres[h.id] === h)) cib[h.id] = h; });
+    st.zone = { pan: X, set: new Set(Z), cib }; el.classList.add('zone'); etiquettes.forEach(e => { e.w = 0; }); st.touche = true;
+    const b = boiteP(X.obj, new THREE.Box3()); Z.forEach(h => b.expandByPoint(h.obj.getWorldPosition(new THREE.Vector3())));
+    const sph = b.getBoundingSphere(new THREE.Sphere()), dir = camera.position.clone().sub(controls.target).normalize();
+    const dist = Math.max(110, sph.radius * 3.3 / Math.min(1, camera.aspect * .95) * 1.12), c = sph.center.clone(); c.y -= dist * .03; voler(c.clone().add(dir.multiplyScalar(dist)), c); if (rappels.zone) rappels.zone(); };
+  /* une pièce détachée touchée : sa zone d'abord ; touchée une 2e fois (ou sans quincaillerie) : sa fiche */
+  const versPiece = X => { if (st.zone && st.zone.pan === X) return rappels.choisir(X.id); const Z = zoneDe(X); if (Z.length < ZONE_MIN) return rappels.choisir(X.id); entrerZone(X, Z); };
   const viser = id => { st.touche = true; const pts = pieces.filter(p => p.id === id).map(p => p.obj.getWorldPosition(new THREE.Vector3())); if (!pts.length) return;
     const sph = new THREE.Sphere().setFromPoints(pts), dir = camera.position.clone().sub(controls.target).normalize();
     const dist = Math.max(110, sph.radius * 3.4 + (F.pieces[id] && F.pieces[id].genre === 'pd' ? 120 : 0)); const c = sph.center.clone(); c.y -= dist * .04; voler(c.clone().add(dir.multiplyScalar(dist)), c); };
@@ -528,10 +556,20 @@ function creer(F, rappels) {
      - un panneau seul → le panneau. */
   const estVis = id => !!(F.pieces[id] && F.pieces[id].genre === 'vis'), rac = o => { while (o && !o.userData.p) o = o.parent; return o; }, v3 = new THREE.Vector3();
   const toucher = e => { const r = renderer.domElement.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top; pt.x = (mx / r.width) * 2 - 1; pt.y = -(my / r.height) * 2 + 1; ray.setFromCamera(pt, camera);
-    const hits = ray.intersectObjects(pieces.filter(p => p.obj.visible).map(p => p.obj), true), vus = new Set(); let vis = null, pan = null, premier = null;
-    for (const h of hits) { const x = rac(h.object); if (!x || vus.has(x)) continue; vus.add(x); if (!premier) premier = x; const id = x.userData.p.id;
-      if (estVis(id)) { vis = x; break; } if (!pan && F.pieces[id]) pan = x; if (vus.size >= 8) break; }
-    if (!vis && st.eclat > .95) { let dm = 26; pieces.forEach(p => { if (!estVis(p.id) || !p.obj.visible) return; p.obj.getWorldPosition(v3).project(camera); if (v3.z > 1) return;
+    const hits = ray.intersectObjects(pieces.filter(p => p.obj.visible).map(p => p.obj), true), vus = new Set(), zs = st.zone && st.zone.set; let vis = null, pan = null, premier = null;
+    /* Chaque vis a autour d'elle une zone de toucher invisible, large. Sur un gros meuble démonté ces zones couvrent presque toute la vue :
+       le doigt posé sur un panneau ouvrait la fiche d'une vis voisine. Hors zone ouverte, une vis touchée seulement par sa zone invisible
+       ne compte donc que si le doigt n'est sur aucune pièce, ou s'il est à moins de 24 px d'elle. Touchée sur son dessin, elle compte toujours. */
+    let vS = null, dS = 1e9, tS = 0, tPan = 0;
+    for (const h of hits) { const x = rac(h.object); if (!x) continue; if (!premier) premier = x; const id = x.userData.p.id;
+      if (estVis(id)) { if (zs && !zs.has(x.userData.p)) continue;
+        if (!zs && h.object.userData.ob === undefined) { x.getWorldPosition(v3).project(camera); const d = Math.hypot((v3.x + 1) / 2 * r.width - mx, (1 - v3.y) / 2 * r.height - my); if (d < dS) { dS = d; vS = x; tS = h.distance; } continue; }
+        vis = x; break; }
+      if (vus.has(x)) continue; vus.add(x); if (!pan && F.pieces[id]) { pan = x; tPan = h.distance; } if (vus.size >= 8) break; }
+    if (!vis && vS && (!pan || dS < 24)) { vis = vS; if (pan && tPan > tS) pan = null; /* la vis est devant la pièce : c'est elle que le client vise */ }
+    /* vis « à moins de 26 px » : seulement si le doigt n'est sur aucune pièce (ou dans une zone ouverte). Sur une pièce, le doigt
+       ouvre la zone de cette pièce : sur un gros meuble, la vis voisine prise à sa place n'était presque jamais celle que le client visait. */
+    if (!vis && (!pan || zs) && st.eclat > .95) { let dm = 26; pieces.forEach(p => { if (!estVis(p.id) || !p.obj.visible || (zs && !zs.has(p))) return; p.obj.getWorldPosition(v3).project(camera); if (v3.z > 1) return;
       const d = Math.hypot((v3.x + 1) / 2 * r.width - mx, (1 - v3.y) / 2 * r.height - my); if (d < dm) { dm = d; vis = p.obj; } }); }
     return { vis, pan, premier, un: vis || pan || premier, mx, my }; };
   const menu = document.createElement('div'); menu.className = 'm3d-choix'; el.appendChild(menu);
@@ -539,15 +577,18 @@ function creer(F, rappels) {
   const nomDe = id => { const p = F.pieces[id], e = etiquettes.find(x => x.id === id); return p.genre === 'vis' ? p.nom + ' ' + (e ? e.el.textContent.split(' · ')[0] : id) : p.nom; };
   const ouvrirMenu = (ids, x, y) => { menu.innerHTML = '<p>' + esc3(F.txt.quoi || 'Que cherchez-vous ?') + '</p>' + ids.map(id => '<button data-id="' + esc3(id) + '"><i style="background:' + (COUL(id) || '#8a909b') + '"></i><span>' + esc3(nomDe(id)) + '</span></button>').join('');
     menu.style.display = 'flex'; const w = menu.offsetWidth, h = menu.offsetHeight; menu.style.left = Math.max(8, Math.min(el.clientWidth - w - 8, x - w / 2)) + 'px'; menu.style.top = Math.max(8, Math.min(el.clientHeight - h - 74, y + 16)) + 'px'; };
-  menu.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; fermerMenu(); rappels.choisir(b.dataset.id); });
+  menu.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; fermerMenu(); const X = menu._pan; if (X && X.id === b.dataset.id) versPiece(X); else rappels.choisir(b.dataset.id); });
+  /* en zone, les étiquettes se touchent comme les pièces */
+  el.addEventListener('click', e => { const t = e.target.closest('.m3d-etiq'); if (t && st.zone && t.dataset.id) rappels.choisir(t.dataset.id); });
   const cv = renderer.domElement, p0 = {};
   cv.addEventListener('pointerdown', e => { p0.x = e.clientX; p0.y = e.clientY; fermerMenu(); });
   /* dernier geste du client : pendant un geste (et 1,5 s après) la vue est dessinée à chaque image, sinon une image sur deux */
   let geste = performance.now(), saut = false; ['pointerdown', 'pointermove', 'wheel', 'touchstart', 'touchmove'].forEach(n => cv.addEventListener(n, () => { geste = performance.now(); }, { passive: true }));
   cv.addEventListener('pointerup', e => { if (Math.hypot(e.clientX - p0.x, e.clientY - p0.y) > 6) { st.touche = true; st.vol = null; return; }
-    const c = toucher(e); if (!c.un) return; if (st.cible < 1 || st.eclat < .95) { demonter(); return; }
-    if (c.vis && c.pan) return ouvrirMenu([c.vis.userData.p.id, c.pan.userData.p.id], c.mx, c.my);
-    const o = c.vis || c.pan; if (o) rappels.choisir(o.userData.p.id); });
+    const c = toucher(e); if (!c.un) { if (finZone()) voler(M.CAM1, M.TGT1, 1.1); return; } if (st.cible < 1 || st.eclat < .95) { demonter(); return; }
+    if (st.zone) { if (c.vis) return rappels.choisir(c.vis.userData.p.id); if (c.pan) versPiece(c.pan.userData.p); else if (finZone()) voler(M.CAM1, M.TGT1, 1.1); return; }
+    if (c.vis && c.pan) { menu._pan = c.pan.userData.p; return ouvrirMenu([c.vis.userData.p.id, c.pan.userData.p.id], c.mx, c.my); }
+    if (c.vis) rappels.choisir(c.vis.userData.p.id); else if (c.pan) versPiece(c.pan.userData.p); });
   cv.addEventListener('wheel', () => { st.touche = true; st.vol = null; }, { passive: true });
   cv.addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; const o = toucher(e).un; st.survol = o ? o.userData.p.id : null; cv.style.cursor = o ? 'pointer' : 'grab'; });
   cv.addEventListener('pointerleave', () => { st.survol = null; });
@@ -566,27 +607,33 @@ function creer(F, rappels) {
     return x1 > x0 ? { x0: Math.max(0, x0), y0: Math.max(0, y0), x1: Math.min(W, x1), y1: Math.min(H, y1) } : null; };
   function placer(W, H, choix, fp) {
     const vues = [];
-    etiquettes.forEach(e => { let ok = st.eclat > .9 && (choix ? choix === e.id : fp ? fp.includes(e.id) : false) || (st.survol === e.id && st.eclat > .9);
-      if (ok) { e.cible.obj.getWorldPosition(vv).project(camera); ok = vv.z < 1; e.ax = (vv.x + 1) / 2 * W; e.ay = (1 - vv.y) / 2 * H; }
+    const zn = st.zone;
+    etiquettes.forEach(e => { let ok = zn ? st.eclat > .9 && !!zn.cib[e.id] : !e.zs && (st.eclat > .9 && (choix ? choix === e.id : fp ? fp.includes(e.id) : false) || (st.survol === e.id && st.eclat > .9));
+      e.c = (zn && zn.cib[e.id]) || e.cible;
+      if (ok) { if (zn && e.c === zn.pan) boiteP(e.c.obj, bz).getCenter(vv); else e.c.obj.getWorldPosition(vv); vv.project(camera); ok = vv.z < 1; e.ax = (vv.x + 1) / 2 * W; e.ay = (1 - vv.y) / 2 * H; }
       e.el.classList.toggle('off', !ok); e.trait.style.opacity = e.point.style.opacity = ok ? .95 : 0;
       if (ok) { if (!e.w) { e.w = e.el.offsetWidth; e.h = e.el.offsetHeight; } vues.push(e); } });
     if (!vues.length) return vues;
     /* zone à ne pas couvrir : tout le meuble ; s'il remplit la vue (zoom), seulement les pièces étiquetées */
     const libre = Z => Z && vues.every(e => Z.x0 - 18 >= e.w || W - Z.x1 - 18 >= e.w || Z.y0 - 14 >= e.h);
-    let Z = zone(pans, W, H); if (!libre(Z)) Z = zone(vues.map(e => e.cible), W, H) || { x0: W / 2, x1: W / 2, y0: H / 2, y1: H / 2 };
+    let Z = zone(zn ? [zn.pan, ...zn.set] : pans, W, H); if (!libre(Z)) Z = zone(vues.map(e => e.c), W, H) || { x0: W / 2, x1: W / 2, y0: H / 2, y1: H / 2 };
     const cx = (Z.x0 + Z.x1) / 2, col = { g: [], d: [], h: [] };
     vues.forEach(e => { const g = Z.x0 - 18 >= e.w, d = W - Z.x1 - 18 >= e.w; e.cote = e.ax < cx ? (g ? 'g' : d ? 'd' : 'h') : (d ? 'd' : g ? 'g' : 'h'); col[e.cote].push(e); });
-    ['g', 'd'].forEach(c => { const L = col[c].sort((a, b) => a.ay - b.ay); let y = 8;
+    /* la consigne du haut est affichée (zone touchée) : les étiquettes restent en dessous */
+    const haut = consigne.classList.contains('off') ? 6 : consigne.offsetTop + consigne.offsetHeight + 8;
+    ['g', 'd'].forEach(c => { const L = col[c].sort((a, b) => a.ay - b.ay); let y = haut + 2;
       L.forEach(e => { e.lx = c === 'g' ? Math.max(6, Z.x0 - 14 - e.w) : Math.min(W - 6 - e.w, Z.x1 + 14); e.ly = Math.max(y, e.ay - e.h / 2); y = e.ly + e.h + 6; });
-      let lim = H - BAS; for (let i = L.length - 1; i >= 0; i--) { const e = L[i]; e.ly = Math.max(6, Math.min(e.ly, lim - e.h)); lim = e.ly - 6; } });
+      let lim = H - BAS; for (let i = L.length - 1; i >= 0; i--) { const e = L[i]; e.ly = Math.max(haut, Math.min(e.ly, lim - e.h)); lim = e.ly - 6; } });
     let x = 6, rang = 0; col.h.sort((a, b) => a.ax - b.ax).forEach(e => { if (x + e.w > W - 6) { rang++; x = 6; }
-      e.lx = Math.max(x, Math.min(W - 6 - e.w, e.ax - e.w / 2)); x = e.lx + e.w + 8; e.ly = Math.max(6, Z.y0 - 14 - e.h - rang * (e.h + 6)); });
+      e.lx = Math.max(x, Math.min(W - 6 - e.w, e.ax - e.w / 2)); x = e.lx + e.w + 8; e.ly = Math.max(haut + (zn ? rang * (e.h + 6) : 0), Z.y0 - 14 - e.h - rang * (e.h + 6)); });
     vues.forEach(e => { e.el.style.left = e.lx + 'px'; e.el.style.top = e.ly + 'px';
       e.trait.setAttribute('x1', e.cote === 'g' ? e.lx + e.w : e.cote === 'd' ? e.lx : e.lx + e.w / 2); e.trait.setAttribute('y1', e.cote === 'h' ? e.ly + e.h : e.ly + e.h / 2);
       e.trait.setAttribute('x2', e.ax); e.trait.setAttribute('y2', e.ay); e.point.setAttribute('cx', e.ax); e.point.setAttribute('cy', e.ay); });
     return vues;
   }
   const consigne = el.querySelector('.m3d-consigne');
+  /* zone ouverte : toucher la consigne ramène aussi la vue d'ensemble (sur un petit écran il reste peu de vide « à côté ») */
+  consigne.addEventListener('click', () => { if (finZone()) voler(M.CAM1, M.TGT1, 1.1); });
   const horloge = new THREE.Clock(); let taille = '', grain = null;
   let vivant = true;
   function boucle() {
@@ -597,14 +644,15 @@ function creer(F, rappels) {
     if (!st.vol && !st.glisse && st.eclat === st.cible && performance.now() - geste > 1500) { saut = !saut; if (saut) return; }
     const W = el.clientWidth, H = el.clientHeight; if (W + 'x' + H !== taille && W && H) { taille = W + 'x' + H; renderer.setSize(W, H); camera.aspect = W / H; camera.updateProjectionMatrix();
       /* le cadrage suit la forme de la vue ; la caméra n'est replacée que si le client ne l'a pas déplacée */
-      if (M.recadre && M.recadre(W / H)) { if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact });
+      if (M.recadre && M.recadre(W / H)) { if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact, plan });
         if (!st.touche && !st.choix && !st.focus) { st.vol = null; const dem = st.cible >= 1; camera.position.copy(dem ? M.CAM1 : M.CAM0); controls.target.copy(dem ? M.TGT1 : M.TGT0); } } }
     const dt = Math.min(horloge.getDelta(), .05), t = horloge.elapsedTime;
     if (!st.glisse) st.eclat += Math.sign(st.cible - st.eclat) * Math.min(Math.abs(st.cible - st.eclat), dt / 2.8);
     if (st.apres && st.eclat >= 1) { const f = st.apres; st.apres = null; f(); }
     if (M.sol) { const ds = M.sol * ease(clamp(st.eclat / .3)); plan.position.y = -ds; contact.position.y = .06 - ds; }
     cur.value = Math.round(st.eclat * 100); bouton.textContent = st.cible > .5 ? F.txt.remonter : F.txt.demonter;
-    const choix = st.choix, fp = st.focus;
+    if (st.zone && (st.cible < 1 || st.eclat < .9)) finZone();
+    const choix = st.choix, fp = st.focus, zn = st.zone;
     pieces.forEach(p => { const k = clamp((st.eclat - p.t0) / (p.t1 - p.t0));
       if (p.vis) { const k1 = easeOut(clamp(k / .45)), k2 = ease(clamp((k - .45) / .55)); p.obj.position.copy(p.base).addScaledVector(p.axe, p.sortie * k1).addScaledVector(p.off, k2); if (p.obj.userData.rot) p.obj.userData.rot.rotation.y = -k1 * Math.PI * (p.tours ?? 6); if (p.echelle) p.obj.scale.setScalar(1 + (p.echelle - 1) * k2); }
       else { const kk = ease(k); p.obj.position.copy(p.base).addScaledVector(p.off, kk); if (p.echelle) p.obj.scale.setScalar(1 + (p.echelle - 1) * kk); }
@@ -613,21 +661,23 @@ function creer(F, rappels) {
       if (p.outil) p.obj.visible = k > .001;
       /* meuble démonté, rien de choisi : les panneaux s'éclaircissent pour que toute la quincaillerie reste visible, même derrière un côté */
       const pan = p.panneau !== undefined ? p.panneau : (String(p.id || '').startsWith('pd-') || (!p.vis && !estVis(p.id) && !/^\d+$/.test(p.id || '')));
-      const voile = pan && !p.outil && !choix && !fp ? 1 - .28 * ease(clamp((st.eclat - .5) / .45)) : 1;
-      const col = !!COUL(p.id), actif = choix ? choix === p.id : fp ? fp.includes(p.id) : true, op = actif ? voile : (choix ? .14 : .3);
+      const dansZ = zn && (p === zn.pan || zn.set.has(p));
+      const voile = zn ? (p === zn.pan ? .7 : 1) : pan && !p.outil && !choix && !fp ? 1 - .28 * ease(clamp((st.eclat - .5) / .45)) : 1;
+      const col = !!COUL(p.id), actif = zn ? dansZ : choix ? choix === p.id : fp ? fp.includes(p.id) : true, op = zn ? (p === zn.pan ? voile : dansZ ? 1 : pan ? .13 : .05) : actif ? voile : (choix ? .14 : .3);
       const pulse = (Math.sin(t * 3.2) + 1) / 2, fort = col && (choix === p.id || st.survol === p.id), visu = F.pieces[p.id] && F.pieces[p.id].genre === 'vis';
       p.obj.traverse(o => { if (!(o.isMesh || o.isLineSegments) || o.userData.op === undefined) return; const opc = o.isLineSegments && voile < 1 ? 1 + (1 - voile) * 6.4 : op; /* le contour reste net sur un panneau éclairci */ o.userData.op += (opc - o.userData.op) * Math.min(1, dt * 7); o.material.opacity = Math.min(1, o.userData.op * o.userData.ob); o.material.depthWrite = o.userData.op > .98 && o.userData.ob > .98;
         if (o.userData.ombre === undefined) o.userData.ombre = o.castShadow; o.castShadow = o.userData.ombre && o.userData.op > .6 && st.eclat < .55; /* démonté : plus d'ombres portées, elles brouillent les panneaux éclaircis */
-        if (col && o.material.emissive) { const base = visu ? st.eclat * (.25 + pulse * .3) : (fp && actif ? .18 + pulse * .12 : 0); o.material.emissiveIntensity = fort ? (visu ? .85 : .32) : (choix ? 0 : base); } }); });
+        if (col && o.material.emissive) { const base = visu ? st.eclat * (.25 + pulse * .3) : (fp && actif ? .18 + pulse * .12 : 0); o.material.emissiveIntensity = zn && !dansZ ? 0 : fort ? (visu ? .85 : .32) : (choix ? 0 : base); } }); });
     lignes.forEach(({ l, p }) => { const a = l.geometry.attributes.position, tr = p.ancre ? p.ancre.obj.position.clone().sub(p.ancre.base).add(p.base) : p.base;
       a.setXYZ(0, tr.x, tr.y, tr.z); a.setXYZ(1, p.obj.position.x, p.obj.position.y, p.obj.position.z); a.needsUpdate = true; l.computeLineDistances();
-      l.material.opacity = clamp((st.eclat - .3) / .4) * ((!choix && (!fp || fp.includes(p.id))) || choix === p.id ? .9 : .08); });
+      l.material.opacity = clamp((st.eclat - .3) / .4) * (zn ? (zn.set.has(p) ? .9 : 0) : (!choix && (!fp || fp.includes(p.id))) || choix === p.id ? .9 : .08); });
     if (st.vol) { const v = st.vol; v.k = Math.min(1, v.k + dt / v.d); const k = ease(v.k); camera.position.lerpVectors(v.p0, v.p1, k); controls.target.lerpVectors(v.t0, v.t1, k); if (v.k >= 1) st.vol = null; }
     controls.autoRotate = !st.touche && st.eclat === 0 && !st.vol; controls.update(); renderer.render(scene, camera);
     const vues = placer(W, H, choix, fp);
     /* consigne en haut : « Touchez le meuble… » monté ; « Touchez une pièce… » démonté sans étiquette ; rien sinon */
-    const etat = st.cible < .5 ? 0 : !vues.length && F.txt.piece && st.eclat > .9 ? 1 : 2;
-    if (etat !== st.cons) { st.cons = etat; consigne.classList.toggle('off', etat === 2); if (etat < 2) consigne.lastChild.textContent = etat ? F.txt.piece : F.txt.toucher; }
+    const etat = st.cible < .5 ? 0 : zn ? 3 : !vues.length && F.txt.piece && st.eclat > .9 ? 1 : 2;
+    if (etat !== st.cons) { st.cons = etat; consigne.classList.toggle('off', etat === 2); consigne.classList.toggle('z', etat === 3);
+      if (etat !== 2) consigne.lastChild.textContent = etat === 3 ? (F.txt.zone || 'Touchez une vis ou son étiquette. À côté : tout revoir.') : etat ? F.txt.piece : F.txt.toucher; }
   }
   boucle();
   // le navigateur a repris la carte graphique (trop de vues 3D, veille de la tablette) : cette vue est morte, la suivante sera refaite
@@ -642,6 +692,12 @@ function creer(F, rappels) {
     get vivant() { return vivant; },
     /* la borne montre un autre écran : la vue ne dessine plus rien tant qu'elle n'est pas rappelée */
     pause(v) { st.pause = !!v; if (!v) geste = performance.now(); },
+    /* zone touchée en cours : la pièce et les références de sa quincaillerie (pour la liste de la borne), ou null */
+    /* contrôle (essais) : combien de pièces détachées ont une zone, et quelle quincaillerie n'est dans aucune zone */
+    diagZones() { const pd = pieces.filter(p => F.pieces[p.id] && F.pieces[p.id].genre === 'pd' && !p.outil), dans = new Set(), vides = [];
+      pd.forEach(X => { const Z = zoneDe(X); if (!Z.length) vides.push(X.id); Z.forEach(h => dans.add(h)); }); const q = pieces.filter(quinc);
+      return { pd: pd.length, pdSansZone: vides, quinc: q.length, quincHorsZone: [...new Set(q.filter(h => !dans.has(h)).map(h => h.id))], boitesVides: pieces.filter(p => bb0.get(p).isEmpty()).map(p => p.id) }; },
+    zoneInfo() { return st.zone ? { id: st.zone.pan.id, ids: [...new Set([...st.zone.set].map(h => h.id))] } : null; },
     /* les images des pièces, une à la fois, pour ne jamais bloquer les appuis du client ; fin(images) ou fin(null) si la vue a disparu */
     vignettesLent(fin) { const out = {}, file = pieces.filter(p => p.id); let i = 0;
       const pas = () => { if (!vivant) return fin(null); while (i < file.length && out[file[i].id]) i++;
@@ -654,7 +710,7 @@ function creer(F, rappels) {
     /* couleur choisie par le client : panneaux à la bonne teinte, vis zinguées ou noires */
     teinte(v) { if (!v) return; const col = new THREE.Color(v.hex), zinc = v.vis === '104321';
       /* étiquettes des vis : la référence réelle de cette couleur (table visMap, Spartacus) */
-      etiquettes.forEach(e => { const m = v.visMap && v.visMap[e.id]; e.el.textContent = m ? m.ref + (m.place ? ' · ' + m.place : '') : e.txt0; e.w = 0; });
+      etiquettes.forEach(e => { const m = v.visMap && v.visMap[e.id]; e.el.textContent = m ? (e.zs ? e.nom + m.ref : m.ref + (m.place ? ' · ' + m.place : '')) : e.txt0; e.w = 0; });
       scene.traverse(o => { if (!o.isMesh || !o.userData.teinte) return;
         if (o.userData.teinte === 'bois') { if (!o.userData.map0) o.userData.map0 = o.material.map; const m = v.bois ? (grain || (grain = texGrain())) : o.userData.map0;
           if (o.material.map !== m) { o.material.map = m; o.material.needsUpdate = true; }
@@ -665,7 +721,7 @@ function creer(F, rappels) {
     sync(choix, focus) {
       const fkey = focus ? focus.join(',') : '';
       if (choix !== st.choix) { fermerMenu(); st.choix = choix; if (choix) { if (st.cible < 1) demonter(() => viser(choix)); else viser(choix); } else if (st.cible >= 1) voler(M.CAM1, M.TGT1, 1.1); }
-      if (fkey !== st.fkey) { st.fkey = fkey; st.focus = focus; if (focus && !choix) { if (st.cible < 1) demonter(); else voler(M.CAM1, M.TGT1, 1.2); } }
+      if (fkey !== st.fkey) { st.fkey = fkey; st.focus = focus; if (focus) finZone(); if (focus && !choix) { if (st.cible < 1) demonter(); else voler(M.CAM1, M.TGT1, 1.2); } }
     }
   };
 }
