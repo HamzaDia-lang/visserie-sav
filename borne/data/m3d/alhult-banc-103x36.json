@@ -1,0 +1,5979 @@
+{
+ "notice": "AA-2539430",
+ "titre": "ÅLHULT banc 103x36",
+ "sources": {
+  "cotes": "dessins PDoc AA-2529547, 548, 550, 551, 552, 553",
+  "montage": "notice AA-2539430-3, étapes 1 à 11"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 4 patins sous les pieds",
+   "notice": "étape 11 (p. 14)"
+  },
+  {
+   "titre": "Dévisser les 8 écrous et rondelles avec la clé",
+   "notice": "étape 10 (p. 13)"
+  },
+  {
+   "titre": "Retirer les 4 pieds",
+   "notice": "étape 10 (p. 13)"
+  },
+  {
+   "titre": "Sur chaque pied : retirer les 2 tiges filetées et l'écrou barillet",
+   "notice": "étape 9 (p. 12)"
+  },
+  {
+   "titre": "Retirer les 4 grandes vis sous le plateau",
+   "notice": "étape 8 (p. 11)"
+  },
+  {
+   "titre": "Séparer le plateau de la ceinture",
+   "notice": "étape 7 (p. 10)"
+  },
+  {
+   "titre": "Retirer les 4 tourillons des ceintures courtes",
+   "notice": "étape 6 (p. 9)"
+  },
+  {
+   "titre": "Tourner les 2 excentriques et les retirer",
+   "notice": "étape 5 (p. 8)"
+  },
+  {
+   "titre": "Ceintures courtes : retirer les 8 vis des plaques d'angle",
+   "notice": "étape 4 (p. 7)"
+  },
+  {
+   "titre": "Retirer les 2 ceintures courtes",
+   "notice": "étape 4 (p. 7)"
+  },
+  {
+   "titre": "Écarter les 2 ceintures longues et libérer la traverse",
+   "notice": "étape 3 (p. 7)"
+  },
+  {
+   "titre": "Ceintures longues : retirer les 8 vis des plaques d'angle",
+   "notice": "étape 2 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 4 plaques d'angle",
+   "notice": "étape 2 (p. 6)"
+  },
+  {
+   "titre": "Dévisser les 2 goujons des ceintures longues",
+   "notice": "étape 1 (p. 5)"
+  }
+ ],
+ "vue": {
+  "demonte": [
+   0.55,
+   0.45,
+   0.7
+  ]
+ },
+ "pieces": [
+  {
+   "cle": "plateau",
+   "id": "pd-plateau",
+   "nom": "Plateau",
+   "dims": [
+    103.4,
+    1.9,
+    36
+   ],
+   "pos": [
+    0,
+    44.05,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     7,
+     0
+    ]
+   },
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.4,
+     "pts": [
+      [
+       -49.0,
+       -0.95,
+       -3.2
+      ],
+      [
+       -49.0,
+       -0.95,
+       3.2
+      ],
+      [
+       49.0,
+       -0.95,
+       -3.2
+      ],
+      [
+       49.0,
+       -0.95,
+       3.2
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.15,
+     "pts": [
+      [
+       -49.0,
+       -0.95,
+       0
+      ],
+      [
+       49.0,
+       -0.95,
+       0
+      ],
+      [
+       0,
+       -0.95,
+       -9.6
+      ],
+      [
+       0,
+       -0.95,
+       9.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "ca",
+   "id": "pd-ceinture-longue",
+   "nom": "Ceinture longue",
+   "dims": [
+    91.4,
+    6,
+    2
+   ],
+   "pos": [
+    0,
+    40.1,
+    -15.3
+   ],
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 8
+   },
+   "fil": "x",
+   "dans": [
+    "pp-1-1",
+    "pp1-1"
+   ],
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "cv",
+   "id": "pd-ceinture-longue",
+   "nom": "Ceinture longue",
+   "dims": [
+    91.4,
+    6,
+    2
+   ],
+   "pos": [
+    0,
+    40.1,
+    15.3
+   ],
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   },
+   "fil": "x",
+   "dans": [
+    "pp-11",
+    "pp11"
+   ],
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "lg",
+   "id": "pd-ceinture-courte",
+   "nom": "Ceinture courte",
+   "dims": [
+    2,
+    6,
+    24
+   ],
+   "pos": [
+    -49.0,
+    40.1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 9
+   },
+   "fil": "z",
+   "dans": [
+    "pp-1-1",
+    "pp-11"
+   ],
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "ld",
+   "id": "pd-ceinture-courte",
+   "nom": "Ceinture courte",
+   "dims": [
+    2,
+    6,
+    24
+   ],
+   "pos": [
+    49.0,
+    40.1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 9
+   },
+   "fil": "z",
+   "dans": [
+    "pp1-1",
+    "pp11"
+   ],
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "tr",
+   "id": "pd-traverse",
+   "nom": "Traverse",
+   "dims": [
+    2,
+    4.6,
+    28.6
+   ],
+   "pos": [
+    0,
+    40.8,
+    0
+   ],
+   "demontage": {
+    "etape": 11
+   },
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#262524",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -1.0,
+       0,
+       -10.9
+      ],
+      [
+       -1.0,
+       0,
+       10.9
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.3,
+     "pts": [
+      [
+       0,
+       -2.3,
+       -9.6
+      ],
+      [
+       0,
+       -2.3,
+       9.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "pp11",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    48.45,
+    21.7,
+    14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 42.8,
+    "points": [
+     [
+      2.75,
+      2.75
+     ],
+     [
+      -0.45,
+      2.75
+     ],
+     [
+      -2.75,
+      -0.45
+     ],
+     [
+      -2.75,
+      -2.75
+     ],
+     [
+      2.75,
+      -2.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0.707,
+     0,
+     0.707
+    ],
+    "sortie": 12
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "pp11b",
+   "id": "pd-pied",
+   "nom": "Bas du pied",
+   "forme": "profil",
+   "pos": [
+    48.45,
+    18.7,
+    14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 36.8,
+    "points": [
+     [
+      -0.45,
+      2.75
+     ],
+     [
+      -2.75,
+      2.75
+     ],
+     [
+      -2.75,
+      -0.45
+     ]
+    ]
+   },
+   "suit": "pp11",
+   "partie": true,
+   "dans": [
+    "pp11"
+   ],
+   "demontage": {
+    "etape": 3
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "pp-11",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    -48.45,
+    21.7,
+    14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 42.8,
+    "points": [
+     [
+      -2.75,
+      2.75
+     ],
+     [
+      0.45,
+      2.75
+     ],
+     [
+      2.75,
+      -0.45
+     ],
+     [
+      2.75,
+      -2.75
+     ],
+     [
+      -2.75,
+      -2.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     -0.707,
+     0,
+     0.707
+    ],
+    "sortie": 12
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "pp-11b",
+   "id": "pd-pied",
+   "nom": "Bas du pied",
+   "forme": "profil",
+   "pos": [
+    -48.45,
+    18.7,
+    14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 36.8,
+    "points": [
+     [
+      0.45,
+      2.75
+     ],
+     [
+      2.75,
+      2.75
+     ],
+     [
+      2.75,
+      -0.45
+     ]
+    ]
+   },
+   "suit": "pp-11",
+   "partie": true,
+   "dans": [
+    "pp-11"
+   ],
+   "demontage": {
+    "etape": 3
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "pp-1-1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    -48.45,
+    21.7,
+    -14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 42.8,
+    "points": [
+     [
+      -2.75,
+      -2.75
+     ],
+     [
+      0.45,
+      -2.75
+     ],
+     [
+      2.75,
+      0.45
+     ],
+     [
+      2.75,
+      2.75
+     ],
+     [
+      -2.75,
+      2.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     -0.707,
+     0,
+     -0.707
+    ],
+    "sortie": 12
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "pp-1-1b",
+   "id": "pd-pied",
+   "nom": "Bas du pied",
+   "forme": "profil",
+   "pos": [
+    -48.45,
+    18.7,
+    -14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 36.8,
+    "points": [
+     [
+      0.45,
+      -2.75
+     ],
+     [
+      2.75,
+      -2.75
+     ],
+     [
+      2.75,
+      0.45
+     ]
+    ]
+   },
+   "suit": "pp-1-1",
+   "partie": true,
+   "dans": [
+    "pp-1-1"
+   ],
+   "demontage": {
+    "etape": 3
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "pp1-1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    48.45,
+    21.7,
+    -14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 42.8,
+    "points": [
+     [
+      2.75,
+      -2.75
+     ],
+     [
+      -0.45,
+      -2.75
+     ],
+     [
+      -2.75,
+      0.45
+     ],
+     [
+      -2.75,
+      2.75
+     ],
+     [
+      2.75,
+      2.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0.707,
+     0,
+     -0.707
+    ],
+    "sortie": 12
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "cle": "pp1-1b",
+   "id": "pd-pied",
+   "nom": "Bas du pied",
+   "forme": "profil",
+   "pos": [
+    48.45,
+    18.7,
+    -14.75
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 36.8,
+    "points": [
+     [
+      -0.45,
+      -2.75
+     ],
+     [
+      -2.75,
+      -2.75
+     ],
+     [
+      -2.75,
+      0.45
+     ]
+    ]
+   },
+   "suit": "pp1-1",
+   "partie": true,
+   "dans": [
+    "pp1-1"
+   ],
+   "demontage": {
+    "etape": 3
+   },
+   "teinte": false,
+   "couleur": "#262524"
+  },
+  {
+   "id": "117559",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    48.45,
+    0.3,
+    14.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 5.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.4,
+     "pos": [
+      0,
+      -0.7,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.91,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -1.24,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "couleur": "#d9d6cc",
+   "etiquette": true
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "pos": [
+    49.2,
+    40.0,
+    15.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.22,
+      0.18,
+      0.22
+     ],
+     "pos": [
+      0,
+      2.95,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp11",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    47.468,
+    41.6,
+    13.768
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp11",
+   "etiquette": true
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    46.018,
+    41.6,
+    12.318
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté",
+   "etiquette": true
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    45.714,
+    41.6,
+    12.014
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté",
+   "etiquette": true
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    47.468,
+    38.4,
+    13.768
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp11"
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    46.018,
+    38.4,
+    12.318
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    45.714,
+    38.4,
+    12.014
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "117559",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    -48.45,
+    0.3,
+    14.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 5.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.4,
+     "pos": [
+      0,
+      -0.7,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.91,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -1.24,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "couleur": "#d9d6cc"
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "pos": [
+    -49.2,
+    40.0,
+    15.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.22,
+      0.18,
+      0.22
+     ],
+     "pos": [
+      0,
+      2.95,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp-11",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    -47.468,
+    41.6,
+    13.768
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp-11"
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -46.018,
+    41.6,
+    12.318
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -45.714,
+    41.6,
+    12.014
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    -47.468,
+    38.4,
+    13.768
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp-11"
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -46.018,
+    38.4,
+    12.318
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -45.714,
+    38.4,
+    12.014
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "117559",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    -48.45,
+    0.3,
+    -14.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 5.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.4,
+     "pos": [
+      0,
+      -0.7,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.91,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -1.24,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "couleur": "#d9d6cc"
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "pos": [
+    -49.2,
+    40.0,
+    -15.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.22,
+      0.18,
+      0.22
+     ],
+     "pos": [
+      0,
+      2.95,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp-1-1",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    -47.468,
+    41.6,
+    -13.768
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp-1-1"
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -46.018,
+    41.6,
+    -12.318
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -45.714,
+    41.6,
+    -12.014
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    -47.468,
+    38.4,
+    -13.768
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp-1-1"
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -46.018,
+    38.4,
+    -12.318
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -45.714,
+    38.4,
+    -12.014
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "117559",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    48.45,
+    0.3,
+    -14.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 5.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.4,
+     "pos": [
+      0,
+      -0.7,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.91,
+      0
+     ]
+    },
+    {
+     "forme": "cone",
+     "d": 0.95,
+     "d2": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      -1.24,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "couleur": "#d9d6cc"
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "pos": [
+    49.2,
+    40.0,
+    -15.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.22,
+      0.18,
+      0.22
+     ],
+     "pos": [
+      0,
+      2.95,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.24,
+      0.8,
+      0.8
+     ],
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp1-1",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    47.468,
+    41.6,
+    -13.768
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp1-1"
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    46.018,
+    41.6,
+    -12.318
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    45.714,
+    41.6,
+    -12.014
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100037",
+   "nom": "Tige filetée",
+   "type": "assemblage",
+   "pos": [
+    47.468,
+    38.4,
+    -13.768
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -2.27,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.89,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.51,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -1.13,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      -0.37,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.01,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.39,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      0.77,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.53,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      1.91,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.29,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.12,
+     "pos": [
+      0,
+      2.67,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "suit": "pp1-1"
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    46.018,
+    38.4,
+    -12.318
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.22,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    45.714,
+    38.4,
+    -12.014
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.66,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "estime": "place le long de la tige : creux de la plaque d'angle non coté"
+  },
+  {
+   "id": "111656",
+   "nom": "Grande vis à bois",
+   "type": "vis",
+   "pos": [
+    -49.0,
+    41.5,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 6.0,
+   "d": 0.45,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 7,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "111656",
+   "nom": "Grande vis à bois",
+   "type": "vis",
+   "pos": [
+    49.0,
+    41.5,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 6.0,
+   "d": 0.45,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 7,
+    "echelle": 1.8
+   },
+   "etiquette": true
+  },
+  {
+   "id": "111656",
+   "nom": "Grande vis à bois",
+   "type": "vis",
+   "pos": [
+    0,
+    41.5,
+    -9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 6.0,
+   "d": 0.45,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 7,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "111656",
+   "nom": "Grande vis à bois",
+   "type": "vis",
+   "pos": [
+    0,
+    41.5,
+    9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 6.0,
+   "d": 0.45,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 7,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    42.1,
+    41.6,
+    13.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cv",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    47.35,
+    41.6,
+    8.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ld",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    42.1,
+    38.4,
+    13.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cv",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    47.35,
+    38.4,
+    8.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ld",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -42.1,
+    41.6,
+    13.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cv",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -47.35,
+    41.6,
+    8.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lg",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -42.1,
+    38.4,
+    13.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cv",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -47.35,
+    38.4,
+    8.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lg",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -42.1,
+    41.6,
+    -13.65
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ca",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -47.35,
+    41.6,
+    -8.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lg",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -42.1,
+    38.4,
+    -13.65
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ca",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    -47.35,
+    38.4,
+    -8.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lg",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    42.1,
+    41.6,
+    -13.65
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ca",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    47.35,
+    41.6,
+    -8.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ld",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    42.1,
+    38.4,
+    -13.65
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ca",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "Vis Euro",
+   "type": "vis",
+   "pos": [
+    47.35,
+    38.4,
+    -8.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "ld",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "120171",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "pos": [
+    48.0,
+    40.0,
+    14.3
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -0.08,
+      0,
+      -5.9
+     ],
+     "rot": [
+      0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.08,
+      -0.75,
+      -5.9
+     ],
+     "rot": [
+      0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.08,
+      0.75,
+      -5.9
+     ],
+     "rot": [
+      0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -0.44,
+      0,
+      -3.6
+     ],
+     "rot": [
+      0,
+      -117.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.44,
+      -0.75,
+      -3.6
+     ],
+     "rot": [
+      0,
+      -117.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.44,
+      0.75,
+      -3.6
+     ],
+     "rot": [
+      0,
+      -117.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.05,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -1.85,
+      0,
+      -1.85
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -1.85,
+      -0.75,
+      -1.85
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -1.85,
+      0.75,
+      -1.85
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -3.6,
+      0,
+      -0.44
+     ],
+     "rot": [
+      0,
+      -152.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -3.6,
+      -0.75,
+      -0.44
+     ],
+     "rot": [
+      0,
+      -152.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -3.6,
+      0.75,
+      -0.44
+     ],
+     "rot": [
+      0,
+      -152.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -5.9,
+      0,
+      -0.08
+     ],
+     "rot": [
+      0,
+      -180.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -5.9,
+      -0.75,
+      -0.08
+     ],
+     "rot": [
+      0,
+      -180.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -5.9,
+      0.75,
+      -0.08
+     ],
+     "rot": [
+      0,
+      -180.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      -1.85,
+      1.6,
+      -1.85
+     ],
+     "rot": [
+      90,
+      0,
+      45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -0.08,
+      1.6,
+      -5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -5.9,
+      1.6,
+      -0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      -1.85,
+      -1.6,
+      -1.85
+     ],
+     "rot": [
+      90,
+      0,
+      45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -0.08,
+      -1.6,
+      -5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -5.9,
+      -1.6,
+      -0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "suit": "cv",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true
+  },
+  {
+   "id": "120171",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "pos": [
+    -48.0,
+    40.0,
+    14.3
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      0.08,
+      0,
+      -5.9
+     ],
+     "rot": [
+      0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.08,
+      -0.75,
+      -5.9
+     ],
+     "rot": [
+      0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.08,
+      0.75,
+      -5.9
+     ],
+     "rot": [
+      0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      0.44,
+      0,
+      -3.6
+     ],
+     "rot": [
+      0,
+      -62.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.44,
+      -0.75,
+      -3.6
+     ],
+     "rot": [
+      0,
+      -62.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.44,
+      0.75,
+      -3.6
+     ],
+     "rot": [
+      0,
+      -62.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.05,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      1.85,
+      0,
+      -1.85
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      1.85,
+      -0.75,
+      -1.85
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      1.85,
+      0.75,
+      -1.85
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      3.6,
+      0,
+      -0.44
+     ],
+     "rot": [
+      0,
+      -27.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      3.6,
+      -0.75,
+      -0.44
+     ],
+     "rot": [
+      0,
+      -27.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      3.6,
+      0.75,
+      -0.44
+     ],
+     "rot": [
+      0,
+      -27.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      5.9,
+      0,
+      -0.08
+     ],
+     "rot": [
+      0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      5.9,
+      -0.75,
+      -0.08
+     ],
+     "rot": [
+      0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      5.9,
+      0.75,
+      -0.08
+     ],
+     "rot": [
+      0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      1.85,
+      1.6,
+      -1.85
+     ],
+     "rot": [
+      90,
+      0,
+      -45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      0.08,
+      1.6,
+      -5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      5.9,
+      1.6,
+      -0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      1.85,
+      -1.6,
+      -1.85
+     ],
+     "rot": [
+      90,
+      0,
+      -45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      0.08,
+      -1.6,
+      -5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      5.9,
+      -1.6,
+      -0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "suit": "cv",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "120171",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "pos": [
+    -48.0,
+    40.0,
+    -14.3
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      0.08,
+      0,
+      5.9
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.08,
+      -0.75,
+      5.9
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.08,
+      0.75,
+      5.9
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      0.44,
+      0,
+      3.6
+     ],
+     "rot": [
+      0,
+      62.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.44,
+      -0.75,
+      3.6
+     ],
+     "rot": [
+      0,
+      62.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      0.44,
+      0.75,
+      3.6
+     ],
+     "rot": [
+      0,
+      62.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.05,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      1.85,
+      0,
+      1.85
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      1.85,
+      -0.75,
+      1.85
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      1.85,
+      0.75,
+      1.85
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      3.6,
+      0,
+      0.44
+     ],
+     "rot": [
+      0,
+      27.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      3.6,
+      -0.75,
+      0.44
+     ],
+     "rot": [
+      0,
+      27.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      3.6,
+      0.75,
+      0.44
+     ],
+     "rot": [
+      0,
+      27.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      5.9,
+      0,
+      0.08
+     ],
+     "rot": [
+      0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      5.9,
+      -0.75,
+      0.08
+     ],
+     "rot": [
+      0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      5.9,
+      0.75,
+      0.08
+     ],
+     "rot": [
+      0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      1.85,
+      1.6,
+      1.85
+     ],
+     "rot": [
+      90,
+      0,
+      45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      0.08,
+      1.6,
+      5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      5.9,
+      1.6,
+      0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      1.85,
+      -1.6,
+      1.85
+     ],
+     "rot": [
+      90,
+      0,
+      45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      0.08,
+      -1.6,
+      5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      5.9,
+      -1.6,
+      0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "suit": "ca",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "120171",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "pos": [
+    48.0,
+    40.0,
+    -14.3
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -0.08,
+      0,
+      5.9
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.08,
+      -0.75,
+      5.9
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.08,
+      0.75,
+      5.9
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -0.44,
+      0,
+      3.6
+     ],
+     "rot": [
+      0,
+      117.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.44,
+      -0.75,
+      3.6
+     ],
+     "rot": [
+      0,
+      117.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -0.44,
+      0.75,
+      3.6
+     ],
+     "rot": [
+      0,
+      117.216,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.05,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -1.85,
+      0,
+      1.85
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -1.85,
+      -0.75,
+      1.85
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.673,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -1.85,
+      0.75,
+      1.85
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.654,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -3.6,
+      0,
+      0.44
+     ],
+     "rot": [
+      0,
+      152.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -3.6,
+      -0.75,
+      0.44
+     ],
+     "rot": [
+      0,
+      152.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.417,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -3.6,
+      0.75,
+      0.44
+     ],
+     "rot": [
+      0,
+      152.784,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.28,
+      5.5,
+      0.15
+     ],
+     "pos": [
+      -5.9,
+      0,
+      0.08
+     ],
+     "rot": [
+      0,
+      -180.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -5.9,
+      -0.75,
+      0.08
+     ],
+     "rot": [
+      0,
+      -180.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.88,
+      0.2,
+      0.28
+     ],
+     "pos": [
+      -5.9,
+      0.75,
+      0.08
+     ],
+     "rot": [
+      0,
+      -180.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      -1.85,
+      1.6,
+      1.85
+     ],
+     "rot": [
+      90,
+      0,
+      -45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -0.08,
+      1.6,
+      5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -5.9,
+      1.6,
+      0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.2,
+     "pos": [
+      -1.85,
+      -1.6,
+      1.85
+     ],
+     "rot": [
+      90,
+      0,
+      -45
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -0.08,
+      -1.6,
+      5.9
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      -5.9,
+      -1.6,
+      0.08
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "suit": "ca",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -49.0,
+    42.8,
+    -3.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.8,
+   "matiere": "bois_clair",
+   "suit": "lg",
+   "demontage": {
+    "etape": 7,
+    "sortie": 4,
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -49.0,
+    42.8,
+    3.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.8,
+   "matiere": "bois_clair",
+   "suit": "lg",
+   "demontage": {
+    "etape": 7,
+    "sortie": 4,
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    49.0,
+    42.8,
+    -3.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.8,
+   "matiere": "bois_clair",
+   "suit": "ld",
+   "demontage": {
+    "etape": 7,
+    "sortie": 4,
+    "echelle": 2.6
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    49.0,
+    42.8,
+    3.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.8,
+   "matiere": "bois_clair",
+   "suit": "ld",
+   "demontage": {
+    "etape": 7,
+    "sortie": 4,
+    "echelle": 2.6
+   },
+   "etiquette": true
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "pos": [
+    0,
+    40.8,
+    -14.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.7,
+   "suit": "ca",
+   "demontage": {
+    "etape": 14,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "pos": [
+    -1.0,
+    40.8,
+    -10.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 1.5,
+   "h": 1.3,
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "pos": [
+    0,
+    40.8,
+    14.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.7,
+   "suit": "cv",
+   "demontage": {
+    "etape": 14,
+    "sortie": 5,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "113434",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "pos": [
+    -1.0,
+    40.8,
+    10.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 1.5,
+   "h": 1.3,
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.8,
+    "tours": 1
+   },
+   "etiquette": true
+  },
+  {
+   "id": "120202",
+   "nom": "Clé à tube de 13",
+   "type": "assemblage",
+   "pos": [
+    10,
+    0.9,
+    30
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.75,
+     "len": 1.8,
+     "pos": [
+      -4.1,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 7.0,
+     "pos": [
+      2.6,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "outil": true
+  }
+ ]
+}
