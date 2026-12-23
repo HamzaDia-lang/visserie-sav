@@ -1,0 +1,2239 @@
+{
+ "notice": "AA-2394270-1",
+ "titre": "MITTZON piètement de table de conférence ronde 76x76x73",
+ "sources": {
+  "cotes": "dessins PDoc AA-2390191, 2390193, 2390195, 2390192, 2390196, 2390290",
+  "montage": "notice AA-2394270-1, étapes 2 à 11"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Décrocher les 2 volets de feutre aux bouts du cache-câbles",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Dévisser les 4 vis du cache-câbles",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer le cache-câbles",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les 4 clips du boîtier",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Sortir le boîtier à câbles et séparer ses 2 moitiés",
+   "notice": "étapes 8 et 7"
+  },
+  {
+   "titre": "Dévisser les 4 vis d'angle, retirer les rondelles et les blocs",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 4 pieds",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Dévisser les 8 vis des rails",
+   "notice": "étapes 6 et 3"
+  },
+  {
+   "titre": "Retirer les 4 rails",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "ra",
+   "id": "pd-rail",
+   "nom": "Rail",
+   "dims": [
+    61.45,
+    5.0,
+    2.0
+   ],
+   "pos": [
+    0,
+    70.5,
+    -32.0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     -20,
+     -14
+    ]
+   },
+   "fil": "x",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "rb",
+   "id": "pd-rail",
+   "nom": "Rail",
+   "dims": [
+    61.45,
+    5.0,
+    2.0
+   ],
+   "pos": [
+    0,
+    70.5,
+    32.0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     -20,
+     14
+    ]
+   },
+   "fil": "x",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "rc",
+   "id": "pd-rail",
+   "nom": "Rail",
+   "dims": [
+    2.0,
+    5.0,
+    61.45
+   ],
+   "pos": [
+    -32.0,
+    70.5,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     -14,
+     -20,
+     0
+    ]
+   },
+   "fil": "z",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "rd",
+   "id": "pd-rail",
+   "nom": "Rail",
+   "dims": [
+    2.0,
+    5.0,
+    61.45
+   ],
+   "pos": [
+    32.0,
+    70.5,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     14,
+     -20,
+     0
+    ]
+   },
+   "fil": "z",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "p00",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    72.6,
+    3.0
+   ],
+   "pos": [
+    -33.706,
+    36.75,
+    -33.706
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     -6,
+     0,
+     -6
+    ]
+   },
+   "fil": "y",
+   "rot": [
+    0,
+    135.0,
+    3.5
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ]
+  },
+  {
+   "cle": "p00e",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    0.5,
+    3.0
+   ],
+   "pos": [
+    -35.274,
+    0.25,
+    -35.274
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "fil": "y",
+   "partie": true,
+   "suit": "p00",
+   "rot": [
+    0,
+    135.0,
+    0
+   ],
+   "dans": [
+    "p00"
+   ]
+  },
+  {
+   "cle": "p10",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    72.6,
+    3.0
+   ],
+   "pos": [
+    33.706,
+    36.75,
+    -33.706
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     6,
+     0,
+     -6
+    ]
+   },
+   "fil": "y",
+   "rot": [
+    0,
+    45.0,
+    3.5
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ]
+  },
+  {
+   "cle": "p10e",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    0.5,
+    3.0
+   ],
+   "pos": [
+    35.274,
+    0.25,
+    -35.274
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "fil": "y",
+   "partie": true,
+   "suit": "p10",
+   "rot": [
+    0,
+    45.0,
+    0
+   ],
+   "dans": [
+    "p10"
+   ]
+  },
+  {
+   "cle": "p01",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    72.6,
+    3.0
+   ],
+   "pos": [
+    -33.706,
+    36.75,
+    33.706
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     -6,
+     0,
+     6
+    ]
+   },
+   "fil": "y",
+   "rot": [
+    0,
+    -135.0,
+    3.5
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ]
+  },
+  {
+   "cle": "p01e",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    0.5,
+    3.0
+   ],
+   "pos": [
+    -35.274,
+    0.25,
+    35.274
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "fil": "y",
+   "partie": true,
+   "suit": "p01",
+   "rot": [
+    0,
+    -135.0,
+    0
+   ],
+   "dans": [
+    "p01"
+   ]
+  },
+  {
+   "cle": "p11",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    72.6,
+    3.0
+   ],
+   "pos": [
+    33.706,
+    36.75,
+    33.706
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     6,
+     0,
+     6
+    ]
+   },
+   "fil": "y",
+   "rot": [
+    0,
+    -45.0,
+    3.5
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ]
+  },
+  {
+   "cle": "p11e",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "dims": [
+    5.0,
+    0.5,
+    3.0
+   ],
+   "pos": [
+    35.274,
+    0.25,
+    35.274
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "fil": "y",
+   "partie": true,
+   "suit": "p11",
+   "rot": [
+    0,
+    -45.0,
+    0
+   ],
+   "dans": [
+    "p11"
+   ]
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    -16.0,
+    71.15,
+    -32.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "ra",
+   "dans": [
+    "ra"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    16.0,
+    71.15,
+    -32.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "ra",
+   "dans": [
+    "ra"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    -16.0,
+    71.15,
+    32.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "rb",
+   "dans": [
+    "rb"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    16.0,
+    71.15,
+    32.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "rb",
+   "dans": [
+    "rb"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    -32.0,
+    71.15,
+    -16.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "rc",
+   "dans": [
+    "rc"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    -32.0,
+    71.15,
+    16.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "rc",
+   "dans": [
+    "rc"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    32.0,
+    71.15,
+    -16.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "rd",
+   "dans": [
+    "rd"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100108",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 6.3,
+   "d": 0.6,
+   "pos": [
+    32.0,
+    71.15,
+    16.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "rd",
+   "dans": [
+    "rd"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10103732",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -29.628,
+    70.5,
+    -29.628
+   ],
+   "oriente": [
+    -1,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "suit": "p00",
+   "dans": [
+    "p00",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.3,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.21,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "130912",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    -28.701,
+    70.5,
+    -28.701
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "suit": "p00",
+   "dans": [
+    "p00",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 14,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "10106752",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -28.624,
+    70.5,
+    -28.624
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "p00",
+   "dans": [
+    "p00",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 20,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10103732",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    29.628,
+    70.5,
+    -29.628
+   ],
+   "oriente": [
+    1,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "suit": "p10",
+   "dans": [
+    "p10",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.3,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.21,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "130912",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    28.701,
+    70.5,
+    -28.701
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "suit": "p10",
+   "dans": [
+    "p10",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 14,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "10106752",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    28.624,
+    70.5,
+    -28.624
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "p10",
+   "dans": [
+    "p10",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 20,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10103732",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -29.628,
+    70.5,
+    29.628
+   ],
+   "oriente": [
+    -1,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "suit": "p01",
+   "dans": [
+    "p01",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.3,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.21,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "130912",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    -28.701,
+    70.5,
+    28.701
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "suit": "p01",
+   "dans": [
+    "p01",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 14,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "10106752",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -28.624,
+    70.5,
+    28.624
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "p01",
+   "dans": [
+    "p01",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 20,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10103732",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    29.628,
+    70.5,
+    29.628
+   ],
+   "oriente": [
+    1,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "suit": "p11",
+   "dans": [
+    "p11",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      6.3,
+      2.4,
+      4.0
+     ],
+     "arrondi": 0.12
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.21,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.06,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "130912",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    28.701,
+    70.5,
+    28.701
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "suit": "p11",
+   "dans": [
+    "p11",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 14,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "10106752",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    28.624,
+    70.5,
+    28.624
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "suit": "p11",
+   "dans": [
+    "p11",
+    "ra",
+    "rb",
+    "rc",
+    "rd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "d": 0.95,
+     "len": 6.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "d": 1.6,
+     "len": 1.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.02,
+      0
+     ],
+     "d": 0.8,
+     "len": 0.06,
+     "segments": 6,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 20,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10107992",
+   "type": "assemblage",
+   "cle": "couv",
+   "pos": [
+    0,
+    73.0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      50.0,
+      0.4,
+      19.6
+     ],
+     "pos": [
+      0,
+      -7.3,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      50.0,
+      7.5,
+      0.4
+     ],
+     "pos": [
+      0,
+      -3.75,
+      -9.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      50.0,
+      7.5,
+      0.4
+     ],
+     "pos": [
+      0,
+      -3.75,
+      9.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      50.0,
+      0.4,
+      2.0
+     ],
+     "pos": [
+      0,
+      -0.2,
+      -10.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      50.0,
+      0.4,
+      2.0
+     ],
+     "pos": [
+      0,
+      -0.2,
+      10.8
+     ]
+    }
+   ],
+   "estime": true,
+   "dans": [
+    "ra",
+    "rb"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 12,
+    "echelle": 1
+   },
+   "matiere": "tissu",
+   "teinte": true
+  },
+  {
+   "id": "10107992",
+   "type": "assemblage",
+   "partie": true,
+   "suit": "couv",
+   "pos": [
+    -24.55,
+    68.6,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      4.5,
+      19.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#333336"
+    }
+   ],
+   "matiere": "tissu",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "115461",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.2,
+   "d": 0.6,
+   "pos": [
+    -16.0,
+    73.0,
+    -10.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "couv",
+   "estime": true,
+   "dans": [],
+   "demontage": {
+    "etape": 2,
+    "sortie": 20,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115461",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.2,
+   "d": 0.6,
+   "pos": [
+    16.0,
+    73.0,
+    -10.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "couv",
+   "estime": true,
+   "dans": [],
+   "demontage": {
+    "etape": 2,
+    "sortie": 20,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10107992",
+   "type": "assemblage",
+   "partie": true,
+   "suit": "couv",
+   "pos": [
+    24.55,
+    68.6,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      4.5,
+      19.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#333336"
+    }
+   ],
+   "matiere": "tissu",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "115461",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.2,
+   "d": 0.6,
+   "pos": [
+    -16.0,
+    73.0,
+    10.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "couv",
+   "estime": true,
+   "dans": [],
+   "demontage": {
+    "etape": 2,
+    "sortie": 20,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "115461",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.2,
+   "d": 0.6,
+   "pos": [
+    16.0,
+    73.0,
+    10.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "couv",
+   "estime": true,
+   "dans": [],
+   "demontage": {
+    "etape": 2,
+    "sortie": 20,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10095808",
+   "type": "assemblage",
+   "cle": "bt0",
+   "pos": [
+    0,
+    73.35,
+    -1.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "estime": true,
+   "teinte": true,
+   "matiere": "plastique_blanc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      30.0,
+      0.3,
+      2.9
+     ],
+     "pos": [
+      0,
+      -2.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      30.0,
+      4.3,
+      0.3
+     ],
+     "pos": [
+      0,
+      0,
+      -1.35
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.3,
+      2.9
+     ],
+     "pos": [
+      -14.85,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.3,
+      2.9
+     ],
+     "pos": [
+      14.85,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.6,
+      0.25
+     ],
+     "pos": [
+      -8.0,
+      -2.3,
+      -1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.6,
+      0.25
+     ],
+     "pos": [
+      8.0,
+      -2.3,
+      -1.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 16,
+    "depl": [
+     0,
+     -4,
+     -6
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10095808",
+   "type": "assemblage",
+   "cle": "bt1",
+   "pos": [
+    0,
+    73.35,
+    1.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "estime": true,
+   "teinte": true,
+   "matiere": "plastique_blanc",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      30.0,
+      0.3,
+      2.9
+     ],
+     "pos": [
+      0,
+      -2.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      30.0,
+      4.3,
+      0.3
+     ],
+     "pos": [
+      0,
+      0,
+      1.35
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.3,
+      2.9
+     ],
+     "pos": [
+      -14.85,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.3,
+      2.9
+     ],
+     "pos": [
+      14.85,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.6,
+      0.25
+     ],
+     "pos": [
+      -8.0,
+      -2.3,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.6,
+      0.25
+     ],
+     "pos": [
+      8.0,
+      -2.3,
+      1.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 16,
+    "depl": [
+     0,
+     -4,
+     6
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10095882",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#9A9DA0",
+   "pos": [
+    -8.0,
+    72.0,
+    -3.3
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bt0",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0,
+      -1.0,
+      0.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10095882",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#9A9DA0",
+   "pos": [
+    8.0,
+    72.0,
+    -3.3
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "bt0",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0,
+      -1.0,
+      0.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10095882",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#9A9DA0",
+   "pos": [
+    -8.0,
+    72.0,
+    3.3
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bt1",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0,
+      -1.0,
+      -0.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10095882",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#9A9DA0",
+   "pos": [
+    8.0,
+    72.0,
+    3.3
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "bt1",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.46,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0,
+      -1.0,
+      -0.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100001",
+   "type": "assemblage",
+   "outil": true,
+   "matiere": "acier",
+   "pos": [
+    -20,
+    45,
+    20
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 4.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.4,
+     "pos": [
+      2.4,
+      0,
+      1.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.4,
+     "pos": [
+      -2.4,
+      0,
+      -1.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.01,
+    "echelle": 2.0
+   }
+  },
+  {
+   "id": "100091",
+   "type": "assemblage",
+   "outil": true,
+   "matiere": "acier",
+   "pos": [
+    20,
+    45,
+    20
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 8.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 3.5,
+     "pos": [
+      -4.4,
+      0,
+      1.75
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 0.01,
+    "echelle": 2.0
+   }
+  }
+ ]
+}
