@@ -1,0 +1,624 @@
+{
+ "notice": "AA-2165497-3",
+ "titre": "EKET porte vitrée 31x31",
+ "sources": {
+  "cotes": "dessins PDoc 2092940 et 2213465",
+  "montage": "notice AA-2165497, étapes 1 à 8"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Dévisser la vis du bouton, à l'intérieur de la porte",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer le bouton et sa rondelle",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Desserrer les 2 charnières et sortir la porte en verre",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Décoller les 2 patins des coins de la porte",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer les 2 vis de la charnière du bas",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer la charnière du bas",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 2 vis de la charnière du haut",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer la charnière du haut (montage en miroir : à droite)",
+   "notice": "étape 4"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "porte",
+   "id": "pd-porte",
+   "nom": "Porte en verre",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.5,
+    "points": [
+     [
+      -15.05,
+      -15.55
+     ],
+     [
+      15.05,
+      -15.55
+     ],
+     {
+      "q": [
+       15.55,
+       -15.55,
+       15.55,
+       -15.05
+      ]
+     },
+     [
+      15.55,
+      15.05
+     ],
+     {
+      "q": [
+       15.55,
+       15.55,
+       15.05,
+       15.55
+      ]
+     },
+     [
+      -15.05,
+      15.55
+     ],
+     {
+      "q": [
+       -15.55,
+       15.55,
+       -15.55,
+       15.05
+      ]
+     },
+     [
+      -15.55,
+      -15.05
+     ],
+     {
+      "q": [
+       -15.55,
+       -15.55,
+       -15.05,
+       -15.55
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    15.75,
+    1.45
+   ],
+   "matiere": "verre",
+   "couleur": "#cfe3e8",
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     7
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "ch",
+   "id": "10041276",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#a9adb1",
+   "pos": [
+    -15.73,
+    30.7,
+    -0.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      2.6,
+      0.5
+     ],
+     "pos": [
+      1.3000000000000007,
+      -0.5,
+      2.75
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      2.6,
+      0.3
+     ],
+     "pos": [
+      1.3000000000000007,
+      -0.5,
+      1.7
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.18,
+      2.6,
+      1.3
+     ],
+     "pos": [
+      0.09,
+      -0.5,
+      2.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      1.6,
+      4.35
+     ],
+     "pos": [
+      0.16,
+      0,
+      -0.33000000000000007
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.6,
+     "pos": [
+      0.5,
+      0,
+      1.25
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.12,
+     "pos": [
+      1.1799999999999997,
+      -0.5,
+      1.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#4a4f55"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 1.0
+   }
+  },
+  {
+   "cle": "cb",
+   "id": "10039967",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#a9adb1",
+   "pos": [
+    -15.73,
+    0.8,
+    -0.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      2.6,
+      0.5
+     ],
+     "pos": [
+      1.3000000000000007,
+      0.5,
+      2.75
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      2.6,
+      0.3
+     ],
+     "pos": [
+      1.3000000000000007,
+      0.5,
+      1.7
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.18,
+      2.6,
+      1.3
+     ],
+     "pos": [
+      0.09,
+      0.5,
+      2.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      1.6,
+      4.35
+     ],
+     "pos": [
+      0.16,
+      0,
+      -0.33000000000000007
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.6,
+     "pos": [
+      0.5,
+      0,
+      1.25
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.12,
+     "pos": [
+      1.1799999999999997,
+      0.5,
+      1.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#4a4f55"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 4,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.0
+   }
+  },
+  {
+   "id": "108445",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    -16.01,
+    30.7,
+    -1.5999999999999999
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "ch",
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "108445",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    -16.01,
+    30.7,
+    -2.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "ch",
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "108445",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    -16.01,
+    0.8,
+    -1.5999999999999999
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cb",
+   "demontage": {
+    "etape": 5,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "108445",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.35,
+   "tete": "euro",
+   "pos": [
+    -16.01,
+    0.8,
+    -2.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cb",
+   "demontage": {
+    "etape": 5,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10039951",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "couleur": "#2b2d30",
+   "pos": [
+    -14.55,
+    30.3,
+    1.14
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "10039951",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "couleur": "#2b2d30",
+   "pos": [
+    -14.55,
+    1.2,
+    1.14
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.5
+   }
+  },
+  {
+   "cle": "bouton",
+   "id": "10040290",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#8b8f94",
+   "pos": [
+    12.75,
+    15.75,
+    2.5
+   ],
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "porte",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104704",
+   "type": "rondelle",
+   "d": 0.9,
+   "e": 0.1,
+   "matiere": "plastique_blanc",
+   "couleur": "#e8e4d8",
+   "pos": [
+    12.75,
+    15.75,
+    1.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "102930",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    12.75,
+    15.75,
+    1.6999999999999997
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7,
+    "echelle": 1.8
+   }
+  }
+ ]
+}
