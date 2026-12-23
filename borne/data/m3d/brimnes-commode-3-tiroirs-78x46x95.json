@@ -16,11 +16,11 @@
    "notice": "étape 33"
   },
   {
-   "titre": "Dévisser la vis avant de la barre sous le tiroir",
+   "titre": "Dévisser la vis arrière de la barre sous le tiroir",
    "notice": "étape 32"
   },
   {
-   "titre": "Retirer la barre sous le tiroir et sa vis arrière",
+   "titre": "Retirer la barre sous le tiroir et sa vis avant",
    "notice": "étape 31"
   },
   {
@@ -766,17 +766,17 @@
    ],
    "trous": [
     {
-     "normale": "+y",
+     "normale": "-y",
      "r": 0.75,
      "pts": [
       [
        -34,
-       0.8,
+       -0.8,
        -1.6
       ],
       [
        34,
-       0.8,
+       -0.8,
        -1.6
       ]
      ]
@@ -810,7 +810,7 @@
       [
        -37.4,
        0,
-       1.4
+       1.6
       ]
      ]
     },
@@ -821,13 +821,12 @@
       [
        37.4,
        0,
-       1.4
+       1.6
       ]
      ]
     }
    ],
-   "note": "AA-2504420 : 748 x 16 x 65 posée à plat ; goujon des côtés à 391 mm de l'avant et 52 mm au-dessus du bas du côté ; excentriques ø15 à 34 mm des bouts ; face des excentriques non précisée (dessus supposé)",
-   "estime": true,
+   "note": "AA-2504420 : 748 x 16 x 65 posée à plat ; goujon des côtés à 391 mm de l'avant et 52 mm au-dessus du bas du côté ; excentriques ø15 à 34 mm des bouts, sous la traverse (notice étapes 6 et 12)",
    "demontage": {
     "etape": 30,
     "sortie": 4,
@@ -860,18 +859,18 @@
    ],
    "trous": [
     {
-     "normale": "+z",
+     "normale": "-z",
      "r": 0.75,
      "pts": [
       [
        -34,
        -11.175,
-       0.8
+       -0.8
       ],
       [
        34,
        -11.175,
-       0.8
+       -0.8
       ]
      ]
     },
@@ -930,7 +929,7 @@
      ]
     }
    ],
-   "note": "AA-2504421 : 748 x 287,5 x 16 ; tourillons à 64 et 256 mm du bas, goujon à 32 mm du bas, excentriques ø15 sur la face intérieure à 34 mm des bouts ; z : s 3 à 19 mm (dessin 2504408)",
+   "note": "AA-2504421 : 748 x 287,5 x 16 ; tourillons à 64 et 256 mm du bas, goujon à 32 mm du bas, excentriques ø15 sur la face ARRIÈRE à 34 mm des bouts (notice étapes 10 et 12, meuble vu de derrière) ; z : s 3 à 19 mm (dessin 2504408)",
    "demontage": {
     "etape": 26,
     "sortie": 4,
@@ -963,18 +962,18 @@
    ],
    "trous": [
     {
-     "normale": "+z",
+     "normale": "-z",
      "r": 0.75,
      "pts": [
       [
        -34,
        -11.175,
-       0.8
+       -0.8
       ],
       [
        34,
        -11.175,
-       0.8
+       -0.8
       ]
      ]
     },
@@ -1033,7 +1032,7 @@
      ]
     }
    ],
-   "note": "AA-2504421 : 748 x 287,5 x 16 ; tourillons à 64 et 256 mm du bas, goujon à 32 mm du bas, excentriques ø15 sur la face intérieure à 34 mm des bouts ; z : s 3 à 19 mm (dessin 2504408)",
+   "note": "AA-2504421 : 748 x 287,5 x 16 ; tourillons à 64 et 256 mm du bas, goujon à 32 mm du bas, excentriques ø15 sur la face ARRIÈRE à 34 mm des bouts (notice étapes 10 et 12, meuble vu de derrière) ; z : s 3 à 19 mm (dessin 2504408)",
    "demontage": {
     "etape": 26,
     "sortie": 4,
@@ -1066,18 +1065,18 @@
    ],
    "trous": [
     {
-     "normale": "+z",
+     "normale": "-z",
      "r": 0.75,
      "pts": [
       [
        -34,
        -11.175,
-       0.8
+       -0.8
       ],
       [
        34,
        -11.175,
-       0.8
+       -0.8
       ]
      ]
     },
@@ -1136,7 +1135,7 @@
      ]
     }
    ],
-   "note": "AA-2504421 : 748 x 287,5 x 16 ; tourillons à 64 et 256 mm du bas, goujon à 32 mm du bas, excentriques ø15 sur la face intérieure à 34 mm des bouts ; z : s 3 à 19 mm (dessin 2504408)",
+   "note": "AA-2504421 : 748 x 287,5 x 16 ; tourillons à 64 et 256 mm du bas, goujon à 32 mm du bas, excentriques ø15 sur la face ARRIÈRE à 34 mm des bouts (notice étapes 10 et 12, meuble vu de derrière) ; z : s 3 à 19 mm (dessin 2504408)",
    "demontage": {
     "etape": 26,
     "sortie": 4,
@@ -1455,6 +1454,22 @@
        -17.6
       ]
      ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.6,
+       -9.54,
+       12.75
+      ],
+      [
+       -0.6,
+       -9.54,
+       -16.05
+      ]
+     ]
     }
    ],
    "note": "AA-2075171 : 385 x 206 x 12 ; excentriques ø15 à 34 mm du bout avant (face extérieure), goujons ø8 à 44 / 172 mm, tourillons à 12 / 140 mm, trous ø7 à 16,5 mm du bout arrière ; bas à 29 mm au-dessus du bas de la façade",
@@ -1553,6 +1568,22 @@
        -17.6
       ]
      ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.6,
+       -9.54,
+       12.75
+      ],
+      [
+       0.6,
+       -9.54,
+       -16.05
+      ]
+     ]
     }
    ],
    "note": "AA-2075171 : 385 x 206 x 12 ; excentriques ø15 à 34 mm du bout avant (face extérieure), goujons ø8 à 44 / 172 mm, tourillons à 12 / 140 mm, trous ø7 à 16,5 mm du bout arrière ; bas à 29 mm au-dessus du bas de la façade",
@@ -1625,7 +1656,7 @@
      ]
     }
    ],
-   "note": "AA-2075178 : 705 x 220 x 12 ; trous ø6 en bout à 49 et 177 mm du bas ; ø3 prof. 5 sur le chant du bas (vis 105344) ; pose : glissée par l'arrière entre les côtés (étape 26), s 67,5 à 79,5 (trou ø7 des côtés à 16,5 mm du bout arrière)",
+   "note": "AA-2075178 : 705 x 220 x 12 ; trous ø6 en bout à 49 et 177 mm du bas ; ø3 prof. 5 sur la face arrière à 20 mm du bas (vis 105344) ; pose : glissée par l'arrière entre les côtés (étape 26), s 67,5 à 79,5 (trou ø7 des côtés à 16,5 mm du bout arrière)",
    "demontage": {
     "etape": 9,
     "sortie": 2,
@@ -1647,7 +1678,7 @@
    ],
    "pos": [
     0,
-    10.55,
+    9.28,
     3.1
    ],
    "fil": "z",
@@ -1663,8 +1694,7 @@
     "fB0",
     "arr0"
    ],
-   "note": "AA-2504417 : 722 x 374 x 3 ; logé dans les rainures des côtés, de la façade et de l'arrière ; hauteur de la rainure non cotée (côté + 10,5 mm supposé)",
-   "estime": true,
+   "note": "AA-2504417 : 722 x 374 x 3 ; logé dans les rainures des côtés, de la façade et de l'arrière ; rainure de l'arrière à 10-14,4 mm de son bas (2075178) et de la traverse du bas à 24-28 mm (2504422) : fond à 25-28 mm du bas de la façade",
    "demontage": {
     "etape": 10,
     "sortie": 5,
@@ -1980,6 +2010,22 @@
        -17.6
       ]
      ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.6,
+       -9.54,
+       12.75
+      ],
+      [
+       -0.6,
+       -9.54,
+       -16.05
+      ]
+     ]
     }
    ],
    "note": "AA-2075171 : 385 x 206 x 12 ; excentriques ø15 à 34 mm du bout avant (face extérieure), goujons ø8 à 44 / 172 mm, tourillons à 12 / 140 mm, trous ø7 à 16,5 mm du bout arrière ; bas à 29 mm au-dessus du bas de la façade",
@@ -2078,6 +2124,22 @@
        -17.6
       ]
      ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.6,
+       -9.54,
+       12.75
+      ],
+      [
+       0.6,
+       -9.54,
+       -16.05
+      ]
+     ]
     }
    ],
    "note": "AA-2075171 : 385 x 206 x 12 ; excentriques ø15 à 34 mm du bout avant (face extérieure), goujons ø8 à 44 / 172 mm, tourillons à 12 / 140 mm, trous ø7 à 16,5 mm du bout arrière ; bas à 29 mm au-dessus du bas de la façade",
@@ -2150,7 +2212,7 @@
      ]
     }
    ],
-   "note": "AA-2075178 : 705 x 220 x 12 ; trous ø6 en bout à 49 et 177 mm du bas ; ø3 prof. 5 sur le chant du bas (vis 105344) ; pose : glissée par l'arrière entre les côtés (étape 26), s 67,5 à 79,5 (trou ø7 des côtés à 16,5 mm du bout arrière)",
+   "note": "AA-2075178 : 705 x 220 x 12 ; trous ø6 en bout à 49 et 177 mm du bas ; ø3 prof. 5 sur la face arrière à 20 mm du bas (vis 105344) ; pose : glissée par l'arrière entre les côtés (étape 26), s 67,5 à 79,5 (trou ø7 des côtés à 16,5 mm du bout arrière)",
    "demontage": {
     "etape": 9,
     "sortie": 2,
@@ -2172,7 +2234,7 @@
    ],
    "pos": [
     0,
-    39.35,
+    38.08,
     3.1
    ],
    "fil": "z",
@@ -2188,8 +2250,7 @@
     "fB1",
     "arr1"
    ],
-   "note": "AA-2504417 : 722 x 374 x 3 ; logé dans les rainures des côtés, de la façade et de l'arrière ; hauteur de la rainure non cotée (côté + 10,5 mm supposé)",
-   "estime": true,
+   "note": "AA-2504417 : 722 x 374 x 3 ; logé dans les rainures des côtés, de la façade et de l'arrière ; rainure de l'arrière à 10-14,4 mm de son bas (2075178) et de la traverse du bas à 24-28 mm (2504422) : fond à 25-28 mm du bas de la façade",
    "demontage": {
     "etape": 10,
     "sortie": 5,
@@ -2506,6 +2567,22 @@
        -17.6
       ]
      ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.6,
+       -9.54,
+       12.75
+      ],
+      [
+       -0.6,
+       -9.54,
+       -16.05
+      ]
+     ]
     }
    ],
    "note": "AA-2075171 : 385 x 206 x 12 ; excentriques ø15 à 34 mm du bout avant (face extérieure), goujons ø8 à 44 / 172 mm, tourillons à 12 / 140 mm, trous ø7 à 16,5 mm du bout arrière ; bas à 29 mm au-dessus du bas de la façade",
@@ -2604,6 +2681,22 @@
        -17.6
       ]
      ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.6,
+       -9.54,
+       12.75
+      ],
+      [
+       0.6,
+       -9.54,
+       -16.05
+      ]
+     ]
     }
    ],
    "note": "AA-2075171 : 385 x 206 x 12 ; excentriques ø15 à 34 mm du bout avant (face extérieure), goujons ø8 à 44 / 172 mm, tourillons à 12 / 140 mm, trous ø7 à 16,5 mm du bout arrière ; bas à 29 mm au-dessus du bas de la façade",
@@ -2676,7 +2769,7 @@
      ]
     }
    ],
-   "note": "AA-2075178 : 705 x 220 x 12 ; trous ø6 en bout à 49 et 177 mm du bas ; ø3 prof. 5 sur le chant du bas (vis 105344) ; pose : glissée par l'arrière entre les côtés (étape 26), s 67,5 à 79,5 (trou ø7 des côtés à 16,5 mm du bout arrière)",
+   "note": "AA-2075178 : 705 x 220 x 12 ; trous ø6 en bout à 49 et 177 mm du bas ; ø3 prof. 5 sur la face arrière à 20 mm du bas (vis 105344) ; pose : glissée par l'arrière entre les côtés (étape 26), s 67,5 à 79,5 (trou ø7 des côtés à 16,5 mm du bout arrière)",
    "demontage": {
     "etape": 9,
     "sortie": 2,
@@ -2698,7 +2791,7 @@
    ],
    "pos": [
     0,
-    68.15,
+    66.88,
     3.1
    ],
    "fil": "z",
@@ -2714,8 +2807,7 @@
     "fB2",
     "arr2"
    ],
-   "note": "AA-2504417 : 722 x 374 x 3 ; logé dans les rainures des côtés, de la façade et de l'arrière ; hauteur de la rainure non cotée (côté + 10,5 mm supposé)",
-   "estime": true,
+   "note": "AA-2504417 : 722 x 374 x 3 ; logé dans les rainures des côtés, de la façade et de l'arrière ; rainure de l'arrière à 10-14,4 mm de son bas (2075178) et de la traverse du bas à 24-28 mm (2504422) : fond à 25-28 mm du bas de la façade",
    "demontage": {
     "etape": 10,
     "sortie": 5,
@@ -2992,8 +3084,8 @@
     38.4
    ],
    "pos": [
-    -36.4,
-    12.5,
+    -36.38,
+    10.26,
     2.05
    ],
    "matiere": "plastique_gris",
@@ -3010,7 +3102,7 @@
     0,
     1
    ],
-   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; hauteur et position le long du côté non cotées",
+   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; trous ø5 du côté à 7,6 mm du bas, 65 et 353 mm de l'avant (2075171 / 2075172)",
    "demontage": {
     "etape": 6,
     "sortie": 1.2,
@@ -3030,8 +3122,8 @@
    "tete": "euro",
    "pos": [
     -36.6,
-    12.5,
-    14.05
+    10.26,
+    14.8
    ],
    "dir": [
     -1,
@@ -3058,8 +3150,8 @@
    "tete": "euro",
    "pos": [
     -36.6,
-    12.5,
-    -9.95
+    10.26,
+    -14.0
    ],
    "dir": [
     -1,
@@ -3344,8 +3436,8 @@
     38.4
    ],
    "pos": [
-    36.4,
-    12.5,
+    36.38,
+    10.26,
     2.05
    ],
    "matiere": "plastique_gris",
@@ -3362,7 +3454,7 @@
     0,
     1
    ],
-   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; hauteur et position le long du côté non cotées",
+   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; trous ø5 du côté à 7,6 mm du bas, 65 et 353 mm de l'avant (2075171 / 2075172)",
    "demontage": {
     "etape": 6,
     "sortie": 1.2,
@@ -3382,8 +3474,8 @@
    "tete": "euro",
    "pos": [
     36.6,
-    12.5,
-    14.05
+    10.26,
+    14.8
    ],
    "dir": [
     1,
@@ -3410,8 +3502,8 @@
    "tete": "euro",
    "pos": [
     36.6,
-    12.5,
-    -9.95
+    10.26,
+    -14.0
    ],
    "dir": [
     1,
@@ -3557,41 +3649,84 @@
   {
    "cle": "bar0",
    "id": "123771",
-   "type": "boite",
-   "dims": [
-    1.5,
-    0.1,
-    36.2
-   ],
+   "type": "assemblage",
+   "nom": "Barre du tiroir 1",
    "pos": [
     0,
-    10.2,
-    3.175
+    9.05,
+    2.575
    ],
-   "matiere": "acier",
    "dir": [
     0,
     -1,
     0
    ],
-   "haut": [
+   "oriente": [
     0,
-    0,
-    1
+    1,
+    0
    ],
    "suit": "fB0",
-   "nom": "Barre du tiroir 1",
-   "estime": true,
-   "note": "BRACE L=375x15x1 : posée sous le fond, au milieu (étape 31, tiroir retourné) ; languettes pliées non dessinées ; hauteur sous le fond supposée",
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.1,
+      37.45
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.35,
+      0.1
+     ],
+     "pos": [
+      0,
+      -0.675,
+      18.675
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.65,
+      0.1
+     ],
+     "pos": [
+      0,
+      0.825,
+      -18.675
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "dans": [
+    "fd0",
+    "arr0",
+    "fB0"
+   ],
+   "note": "BRACE L=375x15x1 : de la façade (s 442) à la face arrière de l'arrière (s 67,5)",
    "demontage": {
     "etape": 4,
-    "sortie": 0,
+    "sortie": 1,
     "depl": [
      0,
      -7,
      0
     ],
-    "echelle": 1.4
+    "echelle": 1
    }
   },
   {
@@ -3602,8 +3737,8 @@
    "tete": "euro",
    "pos": [
     0,
-    9.6,
-    21.900000000000002
+    8.3,
+    21.2
    ],
    "dir": [
     0,
@@ -3611,14 +3746,14 @@
     -1
    ],
    "suit": "fB0",
-   "note": "étape 32 : vis dans la partie basse de la façade ; hauteur supposée",
+   "note": "étape 31 : face arrière de la traverse du bas de la façade, trou ø3 à 7 mm sous la rainure du fond (2504422, W78)",
    "demontage": {
-    "etape": 3,
+    "etape": 4,
     "sortie": 2.4,
     "depl": [
      0,
-     -3,
-     -8
+     -6,
+     -6
     ],
     "echelle": 2.4
    }
@@ -3631,23 +3766,23 @@
    "tete": "euro",
    "pos": [
     0,
-    9.0,
-    -14.35
+    10.1,
+    -16.25
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "arr0",
-   "note": "étape 31 : vis dans le chant du bas de l'arrière (trou ø3 prof. 5, dessin 2075178) ; hauteur supposée",
+   "note": "étape 32 : face arrière de l'arrière du tiroir, trou ø3 à 20 mm du bas (2075178)",
    "demontage": {
-    "etape": 4,
+    "etape": 3,
     "sortie": 2.4,
     "depl": [
      0,
-     -4,
-     8
+     -3,
+     -6
     ],
     "echelle": 2.4
    }
@@ -3918,8 +4053,8 @@
     38.4
    ],
    "pos": [
-    -36.4,
-    41.3,
+    -36.38,
+    39.06,
     2.05
    ],
    "matiere": "plastique_gris",
@@ -3936,7 +4071,7 @@
     0,
     1
    ],
-   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; hauteur et position le long du côté non cotées",
+   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; trous ø5 du côté à 7,6 mm du bas, 65 et 353 mm de l'avant (2075171 / 2075172)",
    "demontage": {
     "etape": 6,
     "sortie": 1.2,
@@ -3956,8 +4091,8 @@
    "tete": "euro",
    "pos": [
     -36.6,
-    41.3,
-    14.05
+    39.06,
+    14.8
    ],
    "dir": [
     -1,
@@ -3984,8 +4119,8 @@
    "tete": "euro",
    "pos": [
     -36.6,
-    41.3,
-    -9.95
+    39.06,
+    -14.0
    ],
    "dir": [
     -1,
@@ -4270,8 +4405,8 @@
     38.4
    ],
    "pos": [
-    36.4,
-    41.3,
+    36.38,
+    39.06,
     2.05
    ],
    "matiere": "plastique_gris",
@@ -4288,7 +4423,7 @@
     0,
     1
    ],
-   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; hauteur et position le long du côté non cotées",
+   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; trous ø5 du côté à 7,6 mm du bas, 65 et 353 mm de l'avant (2075171 / 2075172)",
    "demontage": {
     "etape": 6,
     "sortie": 1.2,
@@ -4308,8 +4443,8 @@
    "tete": "euro",
    "pos": [
     36.6,
-    41.3,
-    14.05
+    39.06,
+    14.8
    ],
    "dir": [
     1,
@@ -4336,8 +4471,8 @@
    "tete": "euro",
    "pos": [
     36.6,
-    41.3,
-    -9.95
+    39.06,
+    -14.0
    ],
    "dir": [
     1,
@@ -4483,41 +4618,84 @@
   {
    "cle": "bar1",
    "id": "123771",
-   "type": "boite",
-   "dims": [
-    1.5,
-    0.1,
-    36.2
-   ],
+   "type": "assemblage",
+   "nom": "Barre du tiroir 2",
    "pos": [
     0,
-    39.0,
-    3.175
+    37.85,
+    2.575
    ],
-   "matiere": "acier",
    "dir": [
     0,
     -1,
     0
    ],
-   "haut": [
+   "oriente": [
     0,
-    0,
-    1
+    1,
+    0
    ],
    "suit": "fB1",
-   "nom": "Barre du tiroir 2",
-   "estime": true,
-   "note": "BRACE L=375x15x1 : posée sous le fond, au milieu (étape 31, tiroir retourné) ; languettes pliées non dessinées ; hauteur sous le fond supposée",
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.1,
+      37.45
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.35,
+      0.1
+     ],
+     "pos": [
+      0,
+      -0.675,
+      18.675
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.65,
+      0.1
+     ],
+     "pos": [
+      0,
+      0.825,
+      -18.675
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "dans": [
+    "fd1",
+    "arr1",
+    "fB1"
+   ],
+   "note": "BRACE L=375x15x1 : de la façade (s 442) à la face arrière de l'arrière (s 67,5)",
    "demontage": {
     "etape": 4,
-    "sortie": 0,
+    "sortie": 1,
     "depl": [
      0,
      -7,
      0
     ],
-    "echelle": 1.4
+    "echelle": 1
    }
   },
   {
@@ -4528,8 +4706,8 @@
    "tete": "euro",
    "pos": [
     0,
-    38.4,
-    21.900000000000002
+    37.1,
+    21.2
    ],
    "dir": [
     0,
@@ -4537,14 +4715,14 @@
     -1
    ],
    "suit": "fB1",
-   "note": "étape 32 : vis dans la partie basse de la façade ; hauteur supposée",
+   "note": "étape 31 : face arrière de la traverse du bas de la façade, trou ø3 à 7 mm sous la rainure du fond (2504422, W78)",
    "demontage": {
-    "etape": 3,
+    "etape": 4,
     "sortie": 2.4,
     "depl": [
      0,
-     -3,
-     -8
+     -6,
+     -6
     ],
     "echelle": 2.4
    }
@@ -4557,23 +4735,23 @@
    "tete": "euro",
    "pos": [
     0,
-    37.8,
-    -14.35
+    38.9,
+    -16.25
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "arr1",
-   "note": "étape 31 : vis dans le chant du bas de l'arrière (trou ø3 prof. 5, dessin 2075178) ; hauteur supposée",
+   "note": "étape 32 : face arrière de l'arrière du tiroir, trou ø3 à 20 mm du bas (2075178)",
    "demontage": {
-    "etape": 4,
+    "etape": 3,
     "sortie": 2.4,
     "depl": [
      0,
-     -4,
-     8
+     -3,
+     -6
     ],
     "echelle": 2.4
    }
@@ -4844,8 +5022,8 @@
     38.4
    ],
    "pos": [
-    -36.4,
-    70.1,
+    -36.38,
+    67.86,
     2.05
    ],
    "matiere": "plastique_gris",
@@ -4862,7 +5040,7 @@
     0,
     1
    ],
-   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; hauteur et position le long du côté non cotées",
+   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; trous ø5 du côté à 7,6 mm du bas, 65 et 353 mm de l'avant (2075171 / 2075172)",
    "demontage": {
     "etape": 6,
     "sortie": 1.2,
@@ -4882,8 +5060,8 @@
    "tete": "euro",
    "pos": [
     -36.6,
-    70.1,
-    14.05
+    67.86,
+    14.8
    ],
    "dir": [
     -1,
@@ -4910,8 +5088,8 @@
    "tete": "euro",
    "pos": [
     -36.6,
-    70.1,
-    -9.95
+    67.86,
+    -14.0
    ],
    "dir": [
     -1,
@@ -5196,8 +5374,8 @@
     38.4
    ],
    "pos": [
-    36.4,
-    70.1,
+    36.38,
+    67.86,
     2.05
    ],
    "matiere": "plastique_gris",
@@ -5214,7 +5392,7 @@
     0,
     1
    ],
-   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; hauteur et position le long du côté non cotées",
+   "note": "SET SLIDE RS 385 : rail fixé sur la face extérieure du côté du tiroir (notice étape 29) ; forme simplifiée ; trous ø5 du côté à 7,6 mm du bas, 65 et 353 mm de l'avant (2075171 / 2075172)",
    "demontage": {
     "etape": 6,
     "sortie": 1.2,
@@ -5234,8 +5412,8 @@
    "tete": "euro",
    "pos": [
     36.6,
-    70.1,
-    14.05
+    67.86,
+    14.8
    ],
    "dir": [
     1,
@@ -5262,8 +5440,8 @@
    "tete": "euro",
    "pos": [
     36.6,
-    70.1,
-    -9.95
+    67.86,
+    -14.0
    ],
    "dir": [
     1,
@@ -5409,41 +5587,84 @@
   {
    "cle": "bar2",
    "id": "123771",
-   "type": "boite",
-   "dims": [
-    1.5,
-    0.1,
-    36.2
-   ],
+   "type": "assemblage",
+   "nom": "Barre du tiroir 3",
    "pos": [
     0,
-    67.8,
-    3.175
+    66.65,
+    2.575
    ],
-   "matiere": "acier",
    "dir": [
     0,
     -1,
     0
    ],
-   "haut": [
+   "oriente": [
     0,
-    0,
-    1
+    1,
+    0
    ],
    "suit": "fB2",
-   "nom": "Barre du tiroir 3",
-   "estime": true,
-   "note": "BRACE L=375x15x1 : posée sous le fond, au milieu (étape 31, tiroir retourné) ; languettes pliées non dessinées ; hauteur sous le fond supposée",
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.1,
+      37.45
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.35,
+      0.1
+     ],
+     "pos": [
+      0,
+      -0.675,
+      18.675
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.65,
+      0.1
+     ],
+     "pos": [
+      0,
+      0.825,
+      -18.675
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "dans": [
+    "fd2",
+    "arr2",
+    "fB2"
+   ],
+   "note": "BRACE L=375x15x1 : de la façade (s 442) à la face arrière de l'arrière (s 67,5)",
    "demontage": {
     "etape": 4,
-    "sortie": 0,
+    "sortie": 1,
     "depl": [
      0,
      -7,
      0
     ],
-    "echelle": 1.4
+    "echelle": 1
    }
   },
   {
@@ -5454,8 +5675,8 @@
    "tete": "euro",
    "pos": [
     0,
-    67.2,
-    21.900000000000002
+    65.9,
+    21.2
    ],
    "dir": [
     0,
@@ -5463,14 +5684,14 @@
     -1
    ],
    "suit": "fB2",
-   "note": "étape 32 : vis dans la partie basse de la façade ; hauteur supposée",
+   "note": "étape 31 : face arrière de la traverse du bas de la façade, trou ø3 à 7 mm sous la rainure du fond (2504422, W78)",
    "demontage": {
-    "etape": 3,
+    "etape": 4,
     "sortie": 2.4,
     "depl": [
      0,
-     -3,
-     -8
+     -6,
+     -6
     ],
     "echelle": 2.4
    }
@@ -5483,23 +5704,23 @@
    "tete": "euro",
    "pos": [
     0,
-    66.6,
-    -14.35
+    67.7,
+    -16.25
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "arr2",
-   "note": "étape 31 : vis dans le chant du bas de l'arrière (trou ø3 prof. 5, dessin 2075178) ; hauteur supposée",
+   "note": "étape 32 : face arrière de l'arrière du tiroir, trou ø3 à 20 mm du bas (2075178)",
    "demontage": {
-    "etape": 4,
+    "etape": 3,
     "sortie": 2.4,
     "depl": [
      0,
-     -4,
-     8
+     -3,
+     -6
     ],
     "echelle": 2.4
    }
@@ -6678,12 +6899,12 @@
    "pos": [
     -34,
     64.25,
-    -21.0
+    -22.6
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "fond0",
    "demontage": {
@@ -6692,7 +6913,7 @@
     "depl": [
      0,
      3,
-     9
+     -9
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6706,12 +6927,12 @@
    "pos": [
     -34,
     35.5,
-    -21.0
+    -22.6
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "fond1",
    "demontage": {
@@ -6720,7 +6941,7 @@
     "depl": [
      0,
      0,
-     7
+     -7
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6734,12 +6955,12 @@
    "pos": [
     -34,
     6.75,
-    -21.0
+    -22.6
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "fond2",
    "demontage": {
@@ -6748,7 +6969,7 @@
     "depl": [
      0,
      -3,
-     5
+     -5
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6761,24 +6982,23 @@
    "h": 1.25,
    "pos": [
     -34,
-    6.3,
+    4.7,
     -18.0
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "railBas",
-   "estime": true,
-   "note": "face des excentriques de la traverse basse non précisée (dessin 2504420 : excentrique ø15 sur une grande face, côté dessus supposé)",
+   "note": "notice étapes 6 et 12 : excentrique entré par le dessous du meuble ; AA-2504420 : trou A ø15 à 34 mm du bout",
    "demontage": {
     "etape": 29,
     "sortie": 1.8,
     "depl": [
      -3,
-     6,
-     5
+     -4,
+     9
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6792,12 +7012,12 @@
    "pos": [
     34,
     64.25,
-    -21.0
+    -22.6
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "fond0",
    "demontage": {
@@ -6806,7 +7026,7 @@
     "depl": [
      0,
      3,
-     9
+     -9
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6820,12 +7040,12 @@
    "pos": [
     34,
     35.5,
-    -21.0
+    -22.6
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "fond1",
    "demontage": {
@@ -6834,7 +7054,7 @@
     "depl": [
      0,
      0,
-     7
+     -7
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6848,12 +7068,12 @@
    "pos": [
     34,
     6.75,
-    -21.0
+    -22.6
    ],
    "dir": [
     0,
     0,
-    1
+    -1
    ],
    "suit": "fond2",
    "demontage": {
@@ -6862,7 +7082,7 @@
     "depl": [
      0,
      -3,
-     5
+     -5
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6875,24 +7095,23 @@
    "h": 1.25,
    "pos": [
     34,
-    6.3,
+    4.7,
     -18.0
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "railBas",
-   "estime": true,
-   "note": "face des excentriques de la traverse basse non précisée (dessin 2504420 : excentrique ø15 sur une grande face, côté dessus supposé)",
+   "note": "notice étapes 6 et 12 : excentrique entré par le dessous du meuble ; AA-2504420 : trou A ø15 à 34 mm du bout",
    "demontage": {
     "etape": 23,
     "sortie": 1.8,
     "depl": [
      3,
-     6,
-     5
+     -4,
+     9
     ],
     "echelle": 2.0,
     "tours": 1
@@ -6906,7 +7125,7 @@
    "pos": [
     -37.4,
     5.5,
-    -14.999999999999998
+    -14.8
    ],
    "dir": [
     -1,
@@ -6914,8 +7133,7 @@
     0
    ],
    "suit": "railBas",
-   "estime": true,
-   "note": "étape 5 : 1 tourillon par bout de la traverse basse (trou C ø6 prof. 20) ; position le long du bout supposée",
+   "note": "étape 5 : AA-2504420, trou C ø6 prof. 20 à 16,5 mm du chant opposé aux goujons",
    "demontage": {
     "etape": 30,
     "sortie": 2.4,
@@ -7151,7 +7369,7 @@
    "pos": [
     37.4,
     5.5,
-    -14.999999999999998
+    -14.8
    ],
    "dir": [
     1,
@@ -7159,8 +7377,7 @@
     0
    ],
    "suit": "railBas",
-   "estime": true,
-   "note": "étape 5 : 1 tourillon par bout de la traverse basse (trou C ø6 prof. 20) ; position le long du bout supposée",
+   "note": "étape 5 : AA-2504420, trou C ø6 prof. 20 à 16,5 mm du chant opposé aux goujons",
    "demontage": {
     "etape": 30,
     "sortie": 2.4,
