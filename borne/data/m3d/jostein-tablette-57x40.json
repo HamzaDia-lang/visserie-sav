@@ -1,0 +1,1028 @@
+{
+ "notice": "AA-2317049-3",
+ "titre": "JOSTEIN tablette 57x40",
+ "sources": {
+  "cotes": "dessins PDoc 2302673, 2302674, 2302675, 2302808",
+  "montage": "notice AA-2317049-3, étapes 1 et 2"
+ },
+ "params": {
+  "L": 57,
+  "H": 1.5,
+  "P": 40,
+  "fil": 0
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 2 vis d'un côté",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 2 vis de l'autre côté",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "m1",
+   "id": "pd-tablette",
+   "nom": "Tablette métal",
+   "si": "!fil",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "profil": {
+    "plan": "zy",
+    "ep": 57,
+    "points": [
+     [
+      -20,
+      0
+     ],
+     [
+      -18.5,
+      0
+     ],
+     [
+      -18.5,
+      1.4
+     ],
+     [
+      18.5,
+      1.4
+     ],
+     [
+      18.5,
+      0
+     ],
+     [
+      20,
+      0
+     ],
+     [
+      20,
+      1.5
+     ],
+     [
+      -20,
+      1.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Chant",
+   "si": "!fil",
+   "dims": [
+    0.2,
+    1.5,
+    37
+   ],
+   "pos": [
+    -28.4,
+    0.75,
+    0
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "dans": [
+    "m1"
+   ],
+   "cle": "c0",
+   "partie": true
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Chant",
+   "si": "!fil",
+   "dims": [
+    0.2,
+    1.5,
+    37
+   ],
+   "pos": [
+    28.4,
+    0.75,
+    0
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "dans": [
+    "m1"
+   ],
+   "cle": "c1",
+   "partie": true
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Renfort dessus",
+   "si": "!fil",
+   "dims": [
+    56.3,
+    0.1,
+    2.5
+   ],
+   "pos": [
+    0,
+    0.18,
+    0
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "dans": [
+    "m1"
+   ],
+   "cle": "r0",
+   "partie": true
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Renfort flanc",
+   "si": "!fil",
+   "dims": [
+    56.3,
+    1.17,
+    0.06
+   ],
+   "pos": [
+    0,
+    0.815,
+    -1.22
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "dans": [
+    "m1"
+   ],
+   "cle": "rf0",
+   "partie": true
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Renfort flanc",
+   "si": "!fil",
+   "dims": [
+    56.3,
+    1.17,
+    0.06
+   ],
+   "pos": [
+    0,
+    0.815,
+    1.22
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "dans": [
+    "m1"
+   ],
+   "cle": "rf1",
+   "partie": true
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Renfort aile",
+   "si": "!fil",
+   "dims": [
+    56.3,
+    0.06,
+    1.0
+   ],
+   "pos": [
+    0,
+    1.37,
+    -1.75
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "dans": [
+    "m1"
+   ],
+   "cle": "ra0",
+   "partie": true
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Renfort aile",
+   "si": "!fil",
+   "dims": [
+    56.3,
+    0.06,
+    1.0
+   ],
+   "pos": [
+    0,
+    1.37,
+    1.75
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "dans": [
+    "m1"
+   ],
+   "cle": "ra1",
+   "partie": true
+  },
+  {
+   "cle": "g1",
+   "id": "pd-grille",
+   "nom": "Tablette en fil de fer",
+   "si": "fil",
+   "forme": "profil",
+   "pos": [
+    0,
+    0.75,
+    0
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#EEEEEA",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      -28.5,
+      -20
+     ],
+     [
+      28.5,
+      -20
+     ],
+     [
+      28.5,
+      -18.5
+     ],
+     [
+      -28.49,
+      -18.5
+     ],
+     [
+      -28.49,
+      18.5
+     ],
+     [
+      28.5,
+      18.5
+     ],
+     [
+      28.5,
+      20
+     ],
+     [
+      -28.5,
+      20
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.3,
+     "pts": [
+      [
+       -2.25,
+       0.1,
+       -18.49
+      ],
+      [
+       2.25,
+       0.1,
+       -18.49
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Cadre",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.6,
+     "points": [
+      [
+       -9.7,
+       0.9,
+       17.4
+      ],
+      [
+       -9.739,
+       0.9,
+       17.647
+      ],
+      [
+       -9.853,
+       0.9,
+       17.87
+      ],
+      [
+       -10.03,
+       0.9,
+       18.047
+      ],
+      [
+       -10.253,
+       0.9,
+       18.161
+      ],
+      [
+       -10.5,
+       0.9,
+       18.2
+      ],
+      [
+       -27.4,
+       0.9,
+       18.2
+      ],
+      [
+       -27.647,
+       0.9,
+       18.161
+      ],
+      [
+       -27.87,
+       0.9,
+       18.047
+      ],
+      [
+       -28.047,
+       0.9,
+       17.87
+      ],
+      [
+       -28.161,
+       0.9,
+       17.647
+      ],
+      [
+       -28.2,
+       0.9,
+       17.4
+      ],
+      [
+       -28.2,
+       0.9,
+       -17.4
+      ],
+      [
+       -28.161,
+       0.9,
+       -17.647
+      ],
+      [
+       -28.047,
+       0.9,
+       -17.87
+      ],
+      [
+       -27.87,
+       0.9,
+       -18.047
+      ],
+      [
+       -27.647,
+       0.9,
+       -18.161
+      ],
+      [
+       -27.4,
+       0.9,
+       -18.2
+      ],
+      [
+       -10.5,
+       0.9,
+       -18.2
+      ],
+      [
+       -10.253,
+       0.9,
+       -18.161
+      ],
+      [
+       -10.03,
+       0.9,
+       -18.047
+      ],
+      [
+       -9.853,
+       0.9,
+       -17.87
+      ],
+      [
+       -9.739,
+       0.9,
+       -17.647
+      ],
+      [
+       -9.7,
+       0.9,
+       -17.4
+      ]
+     ],
+     "droit": true,
+     "ferme": true,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Cadre",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.6,
+     "points": [
+      [
+       28.2,
+       0.9,
+       17.4
+      ],
+      [
+       28.161,
+       0.9,
+       17.647
+      ],
+      [
+       28.047,
+       0.9,
+       17.87
+      ],
+      [
+       27.87,
+       0.9,
+       18.047
+      ],
+      [
+       27.647,
+       0.9,
+       18.161
+      ],
+      [
+       27.4,
+       0.9,
+       18.2
+      ],
+      [
+       10.5,
+       0.9,
+       18.2
+      ],
+      [
+       10.253,
+       0.9,
+       18.161
+      ],
+      [
+       10.03,
+       0.9,
+       18.047
+      ],
+      [
+       9.853,
+       0.9,
+       17.87
+      ],
+      [
+       9.739,
+       0.9,
+       17.647
+      ],
+      [
+       9.7,
+       0.9,
+       17.4
+      ],
+      [
+       9.7,
+       0.9,
+       -17.4
+      ],
+      [
+       9.739,
+       0.9,
+       -17.647
+      ],
+      [
+       9.853,
+       0.9,
+       -17.87
+      ],
+      [
+       10.03,
+       0.9,
+       -18.047
+      ],
+      [
+       10.253,
+       0.9,
+       -18.161
+      ],
+      [
+       10.5,
+       0.9,
+       -18.2
+      ],
+      [
+       27.4,
+       0.9,
+       -18.2
+      ],
+      [
+       27.647,
+       0.9,
+       -18.161
+      ],
+      [
+       27.87,
+       0.9,
+       -18.047
+      ],
+      [
+       28.047,
+       0.9,
+       -17.87
+      ],
+      [
+       28.161,
+       0.9,
+       -17.647
+      ],
+      [
+       28.2,
+       0.9,
+       -17.4
+      ]
+     ],
+     "droit": true,
+     "ferme": true,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Fil",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.33,
+     "points": [
+      [
+       -28.2,
+       1.33,
+       -13.799999999999999
+      ],
+      [
+       28.2,
+       1.33,
+       -13.799999999999999
+      ]
+     ],
+     "droit": true,
+     "ferme": false,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Fil",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.33,
+     "points": [
+      [
+       -28.2,
+       1.33,
+       -9.2
+      ],
+      [
+       28.2,
+       1.33,
+       -9.2
+      ]
+     ],
+     "droit": true,
+     "ferme": false,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Fil",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.33,
+     "points": [
+      [
+       -28.2,
+       1.33,
+       -4.6
+      ],
+      [
+       28.2,
+       1.33,
+       -4.6
+      ]
+     ],
+     "droit": true,
+     "ferme": false,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Fil",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.33,
+     "points": [
+      [
+       -28.2,
+       1.33,
+       0.0
+      ],
+      [
+       28.2,
+       1.33,
+       0.0
+      ]
+     ],
+     "droit": true,
+     "ferme": false,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Fil",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.33,
+     "points": [
+      [
+       -28.2,
+       1.33,
+       4.6
+      ],
+      [
+       28.2,
+       1.33,
+       4.6
+      ]
+     ],
+     "droit": true,
+     "ferme": false,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Fil",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.33,
+     "points": [
+      [
+       -28.2,
+       1.33,
+       9.2
+      ],
+      [
+       28.2,
+       1.33,
+       9.2
+      ]
+     ],
+     "droit": true,
+     "ferme": false,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-grille",
+   "partie": true,
+   "nom": "Fil",
+   "si": "fil",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.33,
+     "points": [
+      [
+       -28.2,
+       1.33,
+       13.799999999999999
+      ],
+      [
+       28.2,
+       1.33,
+       13.799999999999999
+      ]
+     ],
+     "droit": true,
+     "ferme": false,
+     "matiere": "plastique_blanc",
+     "couleur": "#EEEEEA"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10083605",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    28.8,
+    0.75,
+    -19.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "10083605",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    28.8,
+    0.75,
+    19.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4,
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "10083605",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    -28.8,
+    0.75,
+    -19.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "10083605",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    -28.8,
+    0.75,
+    19.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100092",
+   "type": "assemblage",
+   "pos": [
+    33,
+    0.5,
+    14
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 6.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.6,
+     "pos": [
+      1.3,
+      0,
+      -3.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1.3
+   }
+  }
+ ]
+}
