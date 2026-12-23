@@ -1,0 +1,19970 @@
+{
+"notice": "AA-2605735-3",
+"titre": "LEIRSUND sommier à lattes",
+"sources": {
+"cotes": "dessins PDoc AA-965596-17, AA-951321-15, AA-951243-9, AA-1501901-10, AA-2723277-2, AA-2723431-1, AA-1214378-3, AA-2723643-1",
+"montage": "notice AA-2605735-3, étapes 1 à 13"
+},
+"params": {
+"L": 80
+},
+"calc": {
+"h": "L/2-0.2",
+"hs": "L/2-3.8",
+"f": "1.9*Math.pow((L-0.4)/79.6,2)",
+"fs": "f*(hs/h)*(hs/h)",
+"ys": "5.76+f-fs-0.8",
+"xc": "L>85 ? 17.3 : 12.2",
+"yc": "5.76+f*(1-(xc/h)*(xc/h))"
+},
+"etapes": [
+{
+"titre": "Retirer les 2 vis et rondelles de la sangle, par dessous",
+"notice": "étape 13 (p. 12)"
+},
+{
+"titre": "Sortir les 15 lattes foncées d'un bout",
+"notice": "étape 11 (p. 11)"
+},
+{
+"titre": "Sortir les 9 lattes claires",
+"notice": "étape 10 (p. 10)"
+},
+{
+"titre": "Sortir les 6 doubles lattes avec leurs curseurs",
+"notice": "étape 9 (p. 9)"
+},
+{
+"titre": "Retirer le curseur d'un côté sur les 6 doubles lattes",
+"notice": "étape 8 (p. 9)"
+},
+{
+"titre": "Retirer le 2e curseur sur les 6 doubles lattes",
+"notice": "étapes 6 et 7 (p. 8)"
+},
+{
+"titre": "Séparer les 2 lattes de chaque double latte",
+"notice": "étape 5 (p. 8)"
+},
+{
+"titre": "Sortir les 6 lattes claires suivantes",
+"notice": "étape 4 (p. 7)"
+},
+{
+"titre": "Sortir les 6 dernières lattes foncées",
+"notice": "étape 3 (p. 6)"
+},
+{
+"titre": "Retirer la sangle textile",
+"notice": "étape 3 (p. 6)"
+},
+{
+"titre": "Dévisser les 6 vis du grand côté droit avec la clé",
+"notice": "étapes 12 et 2 (p. 11 et 5) : serrage puis pose"
+},
+{
+"titre": "Retirer le grand côté droit",
+"notice": "étape 2 (p. 5)"
+},
+{
+"titre": "Dévisser les 6 vis du grand côté gauche",
+"notice": "étape 1 (p. 4)"
+},
+{
+"titre": "Retirer le grand côté gauche : les 3 traverses sont libres",
+"notice": "étape 1 (p. 4)"
+}
+],
+"pieces": [
+{
+"cle": "rd",
+"id": "pd-longeron-d",
+"nom": "Grand côté droit",
+"dims": [
+2.0,
+4.0,
+198.5
+],
+"pos": [
+"1*(L/2-1)",
+2.0,
+0
+],
+"fil": "z",
+"teinte": false,
+"couleur": "#E4CFA8",
+"trous": [
+{
+"normale": "+x",
+"r": 0.275,
+"pts": [
+[
+1.0,
+0.8,
+-96.55
+],
+[
+1.0,
+0.8,
+-94.35
+],
+[
+1.0,
+0.8,
+96.55
+],
+[
+1.0,
+0.8,
+94.35
+],
+[
+1.0,
+-0.8,
+-26.750000000000007
+],
+[
+1.0,
+-0.8,
+-24.550000000000004
+]
+]
+},
+{
+"normale": "-x",
+"r": 0.275,
+"pts": [
+[
+-1.0,
+0.8,
+-96.55
+],
+[
+-1.0,
+0.8,
+-94.35
+],
+[
+-1.0,
+0.8,
+96.55
+],
+[
+-1.0,
+0.8,
+94.35
+],
+[
+-1.0,
+-0.8,
+-26.750000000000007
+],
+[
+-1.0,
+-0.8,
+-24.550000000000004
+]
+]
+}
+],
+"demontage": {
+"etape": 12,
+"dir": [
+1,
+0,
+0
+],
+"sortie": 0,
+"depl": [
+15,
+0,
+0
+]
+},
+"note": "1985 x 40 x 20 ; 6 trous ø5,5 : bouts à 12 du haut, à 27 et 49 du bout ; milieu à 12 du bas, B = 736 (AA-951321)"
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+-83.21
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+-70.41
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+-57.61
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+-44.81
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+-32.01
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+-19.21
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+-6.41
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+6.39
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+19.19
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+31.99
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+44.79
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+57.59
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+70.39
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-d",
+"partie": true,
+"nom": "Grand côté droit",
+"type": "assemblage",
+"pos": [
+"1*(L/2-1)",
+4.0,
+83.19
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"-0.0+-1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+-1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+-5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rd",
+"demontage": {
+"etape": 12,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"cle": "rg",
+"id": "pd-longeron-g",
+"nom": "Grand côté gauche (miroir)",
+"dims": [
+2.0,
+4.0,
+198.5
+],
+"pos": [
+"-1*(L/2-1)",
+2.0,
+0
+],
+"fil": "z",
+"teinte": false,
+"couleur": "#E4CFA8",
+"trous": [
+{
+"normale": "+x",
+"r": 0.275,
+"pts": [
+[
+1.0,
+0.8,
+-96.55
+],
+[
+1.0,
+0.8,
+-94.35
+],
+[
+1.0,
+0.8,
+96.55
+],
+[
+1.0,
+0.8,
+94.35
+],
+[
+1.0,
+-0.8,
+-26.750000000000007
+],
+[
+1.0,
+-0.8,
+-24.550000000000004
+]
+]
+},
+{
+"normale": "-x",
+"r": 0.275,
+"pts": [
+[
+-1.0,
+0.8,
+-96.55
+],
+[
+-1.0,
+0.8,
+-94.35
+],
+[
+-1.0,
+0.8,
+96.55
+],
+[
+-1.0,
+0.8,
+94.35
+],
+[
+-1.0,
+-0.8,
+-26.750000000000007
+],
+[
+-1.0,
+-0.8,
+-24.550000000000004
+]
+]
+}
+],
+"demontage": {
+"etape": 14,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": 0,
+"depl": [
+-15,
+0,
+0
+]
+},
+"note": "1985 x 40 x 20 ; 6 trous ø5,5 : bouts à 12 du haut, à 27 et 49 du bout ; milieu à 12 du bas, B = 736 (AA-951321)"
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+-83.21
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+-70.41
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+-57.61
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+-44.81
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+-32.01
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+-19.21
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+-6.41
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+6.39
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+19.19
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+31.99
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+44.79
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+57.59
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+70.39
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"id": "pd-longeron-g",
+"partie": true,
+"nom": "Grand côté gauche (miroir)",
+"type": "assemblage",
+"pos": [
+"-1*(L/2-1)",
+4.0,
+83.19
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+-3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+-1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+1.0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+-0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+0.95
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0.0+1*0.835",
+2.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+"0+1*0.835",
+1.66,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.6,
+0.2,
+2.9
+],
+"rot": [
+0,
+0,
+5.4
+]
+},
+{
+"forme": "boite",
+"pos": [
+-1.7,
+2.16,
+3.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.22,
+1.0,
+2.9
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+2.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+0.45,
+4.995
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+1.15,
+0.22
+],
+"rot": [
+-35,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+3.045
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+-45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+-0.2,
+1.22,
+4.945
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.6,
+0.85,
+0.22
+],
+"rot": [
+45,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0.08,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+2.0,
+0.16,
+10.87
+]
+},
+{
+"forme": "boite",
+"pos": [
+1.02,
+-0.75,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+0.2,
+1.75,
+6.8
+]
+}
+],
+"suit": "rg",
+"demontage": {
+"etape": 14,
+"echelle": 1,
+"ligne": false
+}
+},
+{
+"cle": "t1",
+"id": "pd-traverse",
+"nom": "Traverse",
+"dims": [
+"L-4",
+2.0,
+4.0
+],
+"pos": [
+0,
+2.8,
+-95.45
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"trous": [
+{
+"normale": "+y",
+"r": 0.15,
+"pts": [
+[
+0,
+1.0,
+0
+]
+]
+},
+{
+"normale": "-y",
+"r": 0.15,
+"pts": [
+[
+0,
+-1.0,
+0
+]
+]
+}
+],
+"demontage": {
+"etape": 14,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 0,
+"depl": [
+0,
+0,
+0
+]
+},
+"note": "Bouts : axe à 12 du haut du côté ; milieu : à 12 du bas (AA-951321)"
+},
+{
+"cle": "tm",
+"id": "pd-traverse",
+"nom": "Traverse",
+"dims": [
+"L-4",
+2.0,
+4.0
+],
+"pos": [
+0,
+1.2,
+-25.65
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"trous": [
+{
+"normale": "+y",
+"r": 0.15,
+"pts": [
+[
+0,
+1.0,
+0
+]
+]
+},
+{
+"normale": "-y",
+"r": 0.15,
+"pts": [
+[
+0,
+-1.0,
+0
+]
+]
+}
+],
+"demontage": {
+"etape": 14,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 0,
+"depl": [
+0,
+0,
+0
+]
+},
+"note": "Bouts : axe à 12 du haut du côté ; milieu : à 12 du bas (AA-951321)"
+},
+{
+"cle": "t2",
+"id": "pd-traverse",
+"nom": "Traverse",
+"dims": [
+"L-4",
+2.0,
+4.0
+],
+"pos": [
+0,
+2.8,
+95.45
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"trous": [
+{
+"normale": "+y",
+"r": 0.15,
+"pts": [
+[
+0,
+1.0,
+0
+]
+]
+},
+{
+"normale": "-y",
+"r": 0.15,
+"pts": [
+[
+0,
+-1.0,
+0
+]
+]
+}
+],
+"demontage": {
+"etape": 14,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 0,
+"depl": [
+0,
+0,
+0
+]
+},
+"note": "Bouts : axe à 12 du haut du côté ; milieu : à 12 du bas (AA-951321)"
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"1*(L/2-2.5)",
+2.8,
+-96.55
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 11,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"1*(L/2-2.5)",
+2.8,
+-94.35
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 11,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"1*(L/2-2.5)",
+1.2,
+-26.75
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 11,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"1*(L/2-2.5)",
+1.2,
+-24.55
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 11,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"1*(L/2-2.5)",
+2.8,
+94.35
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 11,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"1*(L/2-2.5)",
+2.8,
+96.55
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 11,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"-1*(L/2-2.5)",
+2.8,
+-96.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 13,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"-1*(L/2-2.5)",
+2.8,
+-94.35
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 13,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"-1*(L/2-2.5)",
+1.2,
+-26.75
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 13,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"-1*(L/2-2.5)",
+1.2,
+-24.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 13,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"-1*(L/2-2.5)",
+2.8,
+94.35
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 13,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100229",
+"nom": "Vis d'assemblage",
+"type": "vis",
+"len": 5.0,
+"d": 0.7,
+"tete": "fraisee",
+"pos": [
+"-1*(L/2-2.5)",
+2.8,
+96.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 13,
+"sortie": 23,
+"tours": 8,
+"echelle": 2.4
+}
+},
+{
+"id": "100006",
+"nom": "Clé six pans 3 mm",
+"type": "assemblage",
+"outil": true,
+"pos": [
+"L/2+0.05",
+2.8,
+96.55
+],
+"dir": [
+1,
+0,
+0
+],
+"elements": [
+{
+"forme": "courbe",
+"d": 0.34,
+"droit": true,
+"matiere": "acier",
+"points": [
+[
+0,
+-0.02,
+0
+],
+[
+0,
+1.6,
+0
+],
+[
+0,
+2.0,
+0.4
+],
+[
+0,
+2.0,
+7.0
+]
+]
+}
+],
+"demontage": {
+"etape": 11,
+"sortie": 24,
+"depl": [
+0,
+3,
+6
+],
+"echelle": 1.6,
+"ligne": false
+}
+},
+{
+"id": "100823",
+"nom": "Rondelle",
+"type": "rondelle",
+"d": 1.6,
+"e": 0.1,
+"pos": [
+0,
+1.57,
+-95.45
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 2.5,
+"depl": [
+0,
+0,
+-12
+],
+"echelle": 3.2
+}
+},
+{
+"id": "109049",
+"nom": "Vis à tête cylindrique",
+"type": "vis",
+"len": 1.6,
+"d": 0.4,
+"tete": "euro",
+"pos": [
+0,
+2.32,
+-95.45
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 6,
+"depl": [
+0,
+0,
+-12
+],
+"tours": 6,
+"echelle": 3.2
+}
+},
+{
+"id": "100823",
+"nom": "Rondelle",
+"type": "rondelle",
+"d": 1.6,
+"e": 0.1,
+"pos": [
+0,
+1.57,
+95.45
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 2.5,
+"depl": [
+0,
+0,
+12
+],
+"echelle": 3.2
+}
+},
+{
+"id": "109049",
+"nom": "Vis à tête cylindrique",
+"type": "vis",
+"len": 1.6,
+"d": 0.4,
+"tete": "euro",
+"pos": [
+0,
+2.32,
+95.45
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 6,
+"depl": [
+0,
+0,
+12
+],
+"tours": 6,
+"echelle": 3.2
+}
+},
+{
+"cle": "la0",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-87.205
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 9,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-18
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-87.205
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la0",
+"demontage": {
+"etape": 9
+}
+},
+{
+"cle": "la1",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-83.21
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 9,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-18
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-83.21
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la1",
+"demontage": {
+"etape": 9
+}
+},
+{
+"cle": "la2",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-79.215
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 9,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-18
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-79.215
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la2",
+"demontage": {
+"etape": 9
+}
+},
+{
+"cle": "la3",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-74.405
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 9,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-18
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-74.405
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la3",
+"demontage": {
+"etape": 9
+}
+},
+{
+"cle": "la4",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-70.41
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 9,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-18
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-70.41
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la4",
+"demontage": {
+"etape": 9
+}
+},
+{
+"cle": "la5",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-66.415
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 9,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-18
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-66.415
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la5",
+"demontage": {
+"etape": 9
+}
+},
+{
+"cle": "la6",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-61.605
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 8,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-9
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-61.605
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la6",
+"demontage": {
+"etape": 8
+}
+},
+{
+"cle": "la7",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-57.61
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 8,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-9
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-57.61
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la7",
+"demontage": {
+"etape": 8
+}
+},
+{
+"cle": "la8",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-53.615
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 8,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-9
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-53.615
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la8",
+"demontage": {
+"etape": 8
+}
+},
+{
+"cle": "la9",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-48.805
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 8,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-9
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-48.805
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la9",
+"demontage": {
+"etape": 8
+}
+},
+{
+"cle": "la10",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-44.81
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 8,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-9
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-44.81
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la10",
+"demontage": {
+"etape": 8
+}
+},
+{
+"cle": "la11",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-40.815
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 8,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+-9
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-40.815
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la11",
+"demontage": {
+"etape": 8
+}
+},
+{
+"cle": "la12",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-36.005
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 4,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+26,
+0
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-36.005
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la12",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-latte-courte",
+"nom": "Petite latte (sous la grande)",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(hs)",
+0
+],
+{
+"q": [
+0,
+"2*(fs)+0",
+"hs",
+0
+]
+},
+[
+"hs",
+0.8
+],
+{
+"q": [
+0,
+"2*(fs)+0.8",
+"-(hs)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+"ys",
+-36.005
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"suit": "la12",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+-1,
+0
+],
+"sortie": 9
+},
+"note": "724 / 824 x 25 x 8 (AA-2723277)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"1*xc",
+"yc",
+-36.005
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la12",
+"estime": true,
+"demontage": {
+"etape": 5,
+"dir": [
+1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"-1*xc",
+"yc",
+-36.005
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la12",
+"estime": true,
+"demontage": {
+"etape": 6,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"cle": "la13",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-32.01
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 4,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+26,
+0
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-32.01
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la13",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-latte-courte",
+"nom": "Petite latte (sous la grande)",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(hs)",
+0
+],
+{
+"q": [
+0,
+"2*(fs)+0",
+"hs",
+0
+]
+},
+[
+"hs",
+0.8
+],
+{
+"q": [
+0,
+"2*(fs)+0.8",
+"-(hs)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+"ys",
+-32.01
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"suit": "la13",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+-1,
+0
+],
+"sortie": 9
+},
+"note": "724 / 824 x 25 x 8 (AA-2723277)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"1*xc",
+"yc",
+-32.01
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la13",
+"estime": true,
+"demontage": {
+"etape": 5,
+"dir": [
+1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"-1*xc",
+"yc",
+-32.01
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la13",
+"estime": true,
+"demontage": {
+"etape": 6,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"cle": "la14",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-28.015
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 4,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+26,
+0
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-28.015
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la14",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-latte-courte",
+"nom": "Petite latte (sous la grande)",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(hs)",
+0
+],
+{
+"q": [
+0,
+"2*(fs)+0",
+"hs",
+0
+]
+},
+[
+"hs",
+0.8
+],
+{
+"q": [
+0,
+"2*(fs)+0.8",
+"-(hs)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+"ys",
+-28.015
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"suit": "la14",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+-1,
+0
+],
+"sortie": 9
+},
+"note": "724 / 824 x 25 x 8 (AA-2723277)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"1*xc",
+"yc",
+-28.015
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la14",
+"estime": true,
+"demontage": {
+"etape": 5,
+"dir": [
+1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"-1*xc",
+"yc",
+-28.015
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la14",
+"estime": true,
+"demontage": {
+"etape": 6,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"cle": "la15",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-23.205
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 4,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+26,
+0
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-23.205
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la15",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-latte-courte",
+"nom": "Petite latte (sous la grande)",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(hs)",
+0
+],
+{
+"q": [
+0,
+"2*(fs)+0",
+"hs",
+0
+]
+},
+[
+"hs",
+0.8
+],
+{
+"q": [
+0,
+"2*(fs)+0.8",
+"-(hs)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+"ys",
+-23.205
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"suit": "la15",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+-1,
+0
+],
+"sortie": 9
+},
+"note": "724 / 824 x 25 x 8 (AA-2723277)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"1*xc",
+"yc",
+-23.205
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la15",
+"estime": true,
+"demontage": {
+"etape": 5,
+"dir": [
+1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"-1*xc",
+"yc",
+-23.205
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la15",
+"estime": true,
+"demontage": {
+"etape": 6,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"cle": "la16",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-19.21
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 4,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+26,
+0
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-19.21
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la16",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-latte-courte",
+"nom": "Petite latte (sous la grande)",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(hs)",
+0
+],
+{
+"q": [
+0,
+"2*(fs)+0",
+"hs",
+0
+]
+},
+[
+"hs",
+0.8
+],
+{
+"q": [
+0,
+"2*(fs)+0.8",
+"-(hs)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+"ys",
+-19.21
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"suit": "la16",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+-1,
+0
+],
+"sortie": 9
+},
+"note": "724 / 824 x 25 x 8 (AA-2723277)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"1*xc",
+"yc",
+-19.21
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la16",
+"estime": true,
+"demontage": {
+"etape": 5,
+"dir": [
+1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"-1*xc",
+"yc",
+-19.21
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la16",
+"estime": true,
+"demontage": {
+"etape": 6,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"cle": "la17",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-15.215
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 4,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+26,
+0
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-15.215
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la17",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-latte-courte",
+"nom": "Petite latte (sous la grande)",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(hs)",
+0
+],
+{
+"q": [
+0,
+"2*(fs)+0",
+"hs",
+0
+]
+},
+[
+"hs",
+0.8
+],
+{
+"q": [
+0,
+"2*(fs)+0.8",
+"-(hs)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+"ys",
+-15.215
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#DCC69C",
+"suit": "la17",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+-1,
+0
+],
+"sortie": 9
+},
+"note": "724 / 824 x 25 x 8 (AA-2723277)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"1*xc",
+"yc",
+-15.215
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la17",
+"estime": true,
+"demontage": {
+"etape": 5,
+"dir": [
+1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"id": "pd-curseur",
+"nom": "Curseur de réglage",
+"type": "assemblage",
+"pos": [
+"-1*xc",
+"yc",
+-15.215
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"pos": [
+0,
+1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+-1.02,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+0.22,
+3.0
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+},
+{
+"forme": "boite",
+"pos": [
+0,
+0,
+-1.4
+],
+"matiere": "plastique_noir",
+"couleur": "#26272A",
+"dims": [
+3.0,
+1.9,
+0.22
+]
+}
+],
+"suit": "la17",
+"estime": true,
+"demontage": {
+"etape": 6,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": "h-xc+5",
+"echelle": 1.25
+},
+"note": "Place le long de la latte non cotée (réglable par le client) : lue sur la vue de dessus (AA-965596 / AA-2723643)"
+},
+{
+"cle": "la18",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-10.405
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-10.405
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la18",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la19",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-6.41
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-6.41
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la19",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la20",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-2.415
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+-2.415
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la20",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la21",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+2.395
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+2.395
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la21",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la22",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+6.39
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+6.39
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la22",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la23",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+10.385
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+10.385
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la23",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la24",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+15.195
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+15.195
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la24",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la25",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+19.19
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+19.19
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la25",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la26",
+"id": "pd-latte-claire",
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+23.185
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 3,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+8
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-claire",
+"partie": true,
+"nom": "Grande latte gris clair",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+23.185
+],
+"matiere": "plastique_gris",
+"couleur": "#C6C9CB",
+"suit": "la26",
+"demontage": {
+"etape": 3
+}
+},
+{
+"cle": "la27",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+27.995
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+27.995
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la27",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la28",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+31.99
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+31.99
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la28",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la29",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+35.985
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+35.985
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la29",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la30",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+40.795
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+40.795
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la30",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la31",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+44.79
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+44.79
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la31",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la32",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+48.785
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+48.785
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la32",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la33",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+53.595
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+53.595
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la33",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la34",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+57.59
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+57.59
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la34",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la35",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+61.585
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+61.585
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la35",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la36",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+66.395
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+66.395
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la36",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la37",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+70.39
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+70.39
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la37",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la38",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+74.385
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+74.385
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la38",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la39",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+79.195
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+79.195
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la39",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la40",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+83.19
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+83.19
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la40",
+"demontage": {
+"etape": 2
+}
+},
+{
+"cle": "la41",
+"id": "pd-latte-foncee",
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0
+],
+{
+"q": [
+0,
+"2*(f)+0",
+"h",
+0
+]
+},
+[
+"h",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"-(h)",
+0.8
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+87.185
+],
+"fil": "x",
+"teinte": false,
+"couleur": "#E4CFA8",
+"demontage": {
+"etape": 2,
+"dir": [
+0,
+1,
+0
+],
+"sortie": 4,
+"depl": [
+0,
+10,
+17
+]
+},
+"note": "796 / 896 x 25 x 8 (AA-1501901) ; cintre d'après la hauteur 85,15 (AA-965596)"
+},
+{
+"id": "pd-latte-foncee",
+"partie": true,
+"nom": "Grande latte gris foncé",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 2.5,
+"points": [
+[
+"-(h)",
+0.8
+],
+{
+"q": [
+0,
+"2*(f)+0.8",
+"h",
+0.8
+]
+},
+[
+"h",
+0.8700000000000001
+],
+{
+"q": [
+0,
+"2*(f)+0.8700000000000001",
+"-(h)",
+0.8700000000000001
+]
+}
+]
+},
+"pos": [
+0,
+5.76,
+87.185
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3B3E",
+"suit": "la41",
+"demontage": {
+"etape": 2
+}
+},
+{
+"id": "pd-sangle",
+"nom": "Sangle textile",
+"type": "assemblage",
+"pos": [
+0,
+0,
+0
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+176.88
+],
+"pos": [
+0,
+8.6,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.16
+],
+"pos": [
+0,
+6.325,
+-92.98
+],
+"rot": [
+-26.62,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+2.33,
+0.14
+],
+"pos": [
+0,
+2.885,
+-97.52
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.2
+],
+"pos": [
+0,
+1.72,
+-92.42
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.16
+],
+"pos": [
+0,
+6.325,
+92.98
+],
+"rot": [
+26.62,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+2.33,
+0.14
+],
+"pos": [
+0,
+2.885,
+97.52
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.2
+],
+"pos": [
+0,
+1.72,
+92.42
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+}
+],
+"si": "L<85",
+"demontage": {
+"etape": 10,
+"sortie": 6,
+"depl": [
+0,
+36,
+0
+],
+"echelle": 1,
+"ligne": false
+},
+"note": "A = 2218 (AA-1214378), largeur lue sur le dessin ; pliage aux bouts d'après la photo"
+},
+{
+"id": "pd-sangle",
+"nom": "Sangle textile",
+"type": "assemblage",
+"pos": [
+0,
+0,
+0
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+176.88
+],
+"pos": [
+0,
+9.107,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.39
+],
+"pos": [
+0,
+6.579,
+-92.98
+],
+"rot": [
+-29.12,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+2.33,
+0.14
+],
+"pos": [
+0,
+2.885,
+-97.52
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.2
+],
+"pos": [
+0,
+1.72,
+-92.42
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.39
+],
+"pos": [
+0,
+6.579,
+92.98
+],
+"rot": [
+29.12,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+2.33,
+0.14
+],
+"pos": [
+0,
+2.885,
+97.52
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+0.14,
+10.2
+],
+"pos": [
+0,
+1.72,
+92.42
+],
+"rot": [
+0,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#3B3A39"
+}
+],
+"si": "L>85",
+"demontage": {
+"etape": 10,
+"sortie": 6,
+"depl": [
+0,
+36,
+0
+],
+"echelle": 1,
+"ligne": false
+},
+"note": "A = 2218 (AA-1214378), largeur lue sur le dessin ; pliage aux bouts d'après la photo"
+}
+]
+}
