@@ -1,0 +1,836 @@
+{
+ "notice": "AA-2048643",
+ "titre": "TORNVIKEN boîte 16x34x15",
+ "sources": {
+  "cotes": "dessins PDoc 2027583, 2027608, 2027609, 2027582, 2027607",
+  "montage": "notice AA-2048643, étapes 1 à 10"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Décoller les 2 feutres sous la boîte (les 2 autres : dans le meuble)",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer les 2 excentriques de l'arrière avec le tournevis",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer l'arrière de la boîte",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Faire glisser le fond vers l'arrière",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 2 excentriques de la façade",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 2 côtés",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 8 tourillons des côtés",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 4 goujons de la façade et de l'arrière",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "facade",
+   "id": "pd-facade",
+   "nom": "Façade",
+   "pos": [
+    0,
+    0,
+    16.25
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 8
+   },
+   "teinte": false,
+   "couleur": "#EDE8DB",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -8.1,
+      0
+     ],
+     [
+      8.1,
+      0
+     ],
+     [
+      8.1,
+      15
+     ],
+     [
+      2.525,
+      15
+     ],
+     {
+      "q": [
+       2.0,
+       15,
+       2.0,
+       14.475
+      ]
+     },
+     [
+      1.932,
+      13.957
+     ],
+     [
+      1.732,
+      13.475
+     ],
+     [
+      1.414,
+      13.061
+     ],
+     [
+      1.0,
+      12.743
+     ],
+     [
+      0.518,
+      12.543
+     ],
+     [
+      0.0,
+      12.475
+     ],
+     [
+      -0.518,
+      12.543
+     ],
+     [
+      -1.0,
+      12.743
+     ],
+     [
+      -1.414,
+      13.061
+     ],
+     [
+      -1.732,
+      13.475
+     ],
+     [
+      -1.932,
+      13.957
+     ],
+     [
+      -2.0,
+      14.475
+     ],
+     {
+      "q": [
+       -2.0,
+       15,
+       -2.525,
+       15
+      ]
+     },
+     [
+      -8.1,
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "cle": "cg",
+   "id": "pd-cote",
+   "nom": "Côté",
+   "pos": [
+    -7.35,
+    7.35,
+    -0.25
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     -10,
+     0,
+     0
+    ]
+   },
+   "teinte": false,
+   "couleur": "#EDE8DB",
+   "dims": [
+    1.3,
+    14.7,
+    31.2
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.66,
+       0.35,
+       12.2
+      ],
+      [
+       0.66,
+       0.35,
+       -12.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "cd",
+   "id": "pd-cote",
+   "nom": "Côté",
+   "pos": [
+    7.35,
+    7.35,
+    -0.25
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     10,
+     0,
+     0
+    ]
+   },
+   "teinte": false,
+   "couleur": "#EDE8DB",
+   "dims": [
+    1.3,
+    14.7,
+    31.2
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.66,
+       0.35,
+       12.2
+      ],
+      [
+       -0.66,
+       0.35,
+       -12.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "arr",
+   "id": "pd-arriere",
+   "nom": "Arrière",
+   "pos": [
+    0,
+    7.35,
+    -16.5
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     0,
+     -12
+    ]
+   },
+   "teinte": false,
+   "couleur": "#EDE8DB",
+   "dims": [
+    16.0,
+    14.7,
+    1.3
+   ]
+  },
+  {
+   "cle": "fond",
+   "id": "pd-fond",
+   "nom": "Fond",
+   "pos": [
+    0,
+    0.975,
+    -0.25
+   ],
+   "dims": [
+    14.2,
+    0.3,
+    32.2
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#EDE8DB",
+   "dans": [
+    "facade",
+    "cg",
+    "cd",
+    "arr"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 14,
+    "depl": [
+     0,
+     -9,
+     0
+    ]
+   }
+  },
+  {
+   "id": "112608",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#9A9A98",
+   "pos": [
+    -7.35,
+    -0.1,
+    -0.25
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.2,
+      32.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     -10,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "119030",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.15,
+   "pos": [
+    -6.699999999999999,
+    7.7,
+    -12.45
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cg",
+   "couleur": "#E8E8E4",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "119030",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.15,
+   "pos": [
+    -6.699999999999999,
+    7.7,
+    11.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cg",
+   "couleur": "#E8E8E4",
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -7.35,
+    4.5,
+    15.049999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cg",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -7.35,
+    4.5,
+    -15.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cg",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -7.35,
+    10.9,
+    15.049999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cg",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    -7.35,
+    10.9,
+    -15.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cg",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -7.35,
+    7.7,
+    15.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "facade",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -7.35,
+    7.7,
+    -15.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "arr",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "112608",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#9A9A98",
+   "pos": [
+    7.35,
+    -0.1,
+    -0.25
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.2,
+      32.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     10,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "119030",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.15,
+   "pos": [
+    6.699999999999999,
+    7.7,
+    -12.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cd",
+   "couleur": "#E8E8E4",
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "119030",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.15,
+   "pos": [
+    6.699999999999999,
+    7.7,
+    11.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cd",
+   "couleur": "#E8E8E4",
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    7.35,
+    4.5,
+    15.049999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cd",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    7.35,
+    4.5,
+    -15.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cd",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    7.35,
+    10.9,
+    15.049999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cd",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101375",
+   "type": "tourillon",
+   "d": 0.5,
+   "len": 3.0,
+   "pos": [
+    7.35,
+    10.9,
+    -15.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cd",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.6,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    7.35,
+    7.7,
+    15.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "facade",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "112996",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    7.35,
+    7.7,
+    -15.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "arr",
+   "demontage": {
+    "etape": 8,
+    "sortie": 2.4,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "131330",
+   "type": "assemblage",
+   "pos": [
+    13.5,
+    1.3,
+    12
+   ],
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "matiere": "plastique_blanc",
+     "couleur": "#D9DCE0",
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 3.9,
+     "pos": [
+      0,
+      2.35,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "couleur": "#D9DCE0",
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 1.4,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.0,
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      0.5,
+      0.18
+     ],
+     "pos": [
+      0,
+      -4.2,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  }
+ ]
+}

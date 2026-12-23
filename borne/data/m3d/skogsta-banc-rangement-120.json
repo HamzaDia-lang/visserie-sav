@@ -1,0 +1,2063 @@
+{
+ "notice": "AA-2550317-3",
+ "titre": "SKOGSTA banc avec rangement 120",
+ "sources": {
+  "cotes": "dessins PDoc AA-2528098 à 2528115",
+  "montage": "notice AA-2550317-3, étapes 1 à 10"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 6 vis des 2 longerons sous l'assise",
+   "notice": "étapes 10 et 9 (p. 12 et 11)"
+  },
+  {
+   "titre": "Retirer les 2 longerons",
+   "notice": "étape 9 (p. 11)"
+  },
+  {
+   "titre": "Retirer les 4 petits tourillons de l'assise",
+   "notice": "étape 8 (p. 10)"
+  },
+  {
+   "titre": "Retirer les 4 vis des cadres de pieds et soulever l'assise",
+   "notice": "étape 7 (p. 9)"
+  },
+  {
+   "titre": "Côté droit : retirer la grande vis et son écrou",
+   "notice": "étape 6 (p. 8)"
+  },
+  {
+   "titre": "Retirer le cadre de pieds droit",
+   "notice": "étape 6 (p. 8)"
+  },
+  {
+   "titre": "Retirer les 2 lattes du dos",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Retirer les 8 tourillons des lattes",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Côté gauche : retirer la grande vis et son écrou",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Retirer le cadre de pieds gauche",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 3 vis de la traverse sous la tablette",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Retirer la traverse",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Retirer les 2 tourillons sous la tablette",
+   "notice": "étape 1 (p. 3)"
+  }
+ ],
+ "vue": {
+  "demonte": [
+   0.45,
+   0.34,
+   0.82
+  ]
+ },
+ "pieces": [
+  {
+   "cle": "assise",
+   "id": "pd-assise",
+   "nom": "Assise",
+   "dims": [
+    120,
+    1.8,
+    19.75
+   ],
+   "pos": [
+    0,
+    44.1,
+    10.125
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "as2",
+   "id": "pd-assise",
+   "nom": "Assise, moitié arrière",
+   "dims": [
+    120,
+    1.8,
+    19.75
+   ],
+   "pos": [
+    0,
+    44.1,
+    -10.125
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 4
+   },
+   "suit": "assise",
+   "partie": true
+  },
+  {
+   "cle": "asbav",
+   "id": "pd-assise",
+   "nom": "Assise, cadre du dessous",
+   "forme": "profil",
+   "pos": [
+    0,
+    42.3,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      -60,
+      0.25
+     ],
+     [
+      -47.3,
+      0.25
+     ],
+     [
+      -47.3,
+      14.2
+     ],
+     [
+      47.3,
+      14.2
+     ],
+     [
+      47.3,
+      0.25
+     ],
+     [
+      60,
+      0.25
+     ],
+     [
+      60,
+      20
+     ],
+     [
+      -60,
+      20
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 4
+   },
+   "suit": "assise",
+   "partie": true,
+   "dans": [
+    "assise",
+    "as2"
+   ]
+  },
+  {
+   "cle": "asbar",
+   "id": "pd-assise",
+   "nom": "Assise, cadre du dessous",
+   "forme": "profil",
+   "pos": [
+    0,
+    42.3,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      -60,
+      -0.25
+     ],
+     [
+      -47.3,
+      -0.25
+     ],
+     [
+      -47.3,
+      -14.2
+     ],
+     [
+      47.3,
+      -14.2
+     ],
+     [
+      47.3,
+      -0.25
+     ],
+     [
+      60,
+      -0.25
+     ],
+     [
+      60,
+      -20
+     ],
+     [
+      -60,
+      -20
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 4
+   },
+   "suit": "assise",
+   "partie": true,
+   "dans": [
+    "assise",
+    "as2"
+   ]
+  },
+  {
+   "cle": "renfg",
+   "id": "pd-assise",
+   "nom": "Renfort d'assise",
+   "dims": [
+    4,
+    1.8,
+    27
+   ],
+   "pos": [
+    -30.2,
+    42.3,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 4
+   },
+   "suit": "assise",
+   "partie": true,
+   "dans": [
+    "asbav",
+    "asbar"
+   ]
+  },
+  {
+   "cle": "renfd",
+   "id": "pd-assise",
+   "nom": "Renfort d'assise",
+   "dims": [
+    4,
+    1.8,
+    27
+   ],
+   "pos": [
+    30.2,
+    42.3,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 4
+   },
+   "suit": "assise",
+   "partie": true,
+   "dans": [
+    "asbav",
+    "asbar"
+   ]
+  },
+  {
+   "cle": "cg",
+   "id": "pd-cadre-g",
+   "nom": "Cadre de pieds gauche",
+   "forme": "profil",
+   "pos": [
+    0,
+    20.7,
+    18.083
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xy",
+    "ep": 4,
+    "points": [
+     [
+      -58.01,
+      -20.902
+     ],
+     [
+      -53.95,
+      -20.902
+     ],
+     [
+      -46.65,
+      20.902
+     ],
+     [
+      -50.71,
+      20.902
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -17,
+     0,
+     0
+    ]
+   },
+   "rot": [
+    -7.979,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "cgpar",
+   "id": "pd-cadre-g",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    0,
+    20.7,
+    -18.083
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xy",
+    "ep": 4,
+    "points": [
+     [
+      -58.01,
+      -20.902
+     ],
+     [
+      -53.95,
+      -20.902
+     ],
+     [
+      -46.65,
+      20.902
+     ],
+     [
+      -50.71,
+      20.902
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "rot": [
+    7.979,
+    0,
+    0
+   ],
+   "suit": "cg",
+   "partie": true
+  },
+  {
+   "cle": "cgth",
+   "id": "pd-cadre-g",
+   "nom": "Traverse haute",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 26.9,
+    "points": [
+     [
+      -50.298,
+      37.4
+     ],
+     [
+      -48.471,
+      37.4
+     ],
+     [
+      -47.765,
+      41.4
+     ],
+     [
+      -49.593,
+      41.4
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "suit": "cg",
+   "partie": true,
+   "dans": [
+    "cg",
+    "cgpar"
+   ]
+  },
+  {
+   "cle": "cgph",
+   "id": "pd-cadre-g",
+   "nom": "Porte-tablette",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 32.7,
+    "points": [
+     [
+      -54.054,
+      21.57
+     ],
+     [
+      -55.061,
+      15.858
+     ],
+     [
+      -53.19,
+      16.188
+     ],
+     [
+      -52.183,
+      21.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "suit": "cg",
+   "partie": true,
+   "dans": [
+    "cg",
+    "cgpar"
+   ]
+  },
+  {
+   "cle": "cgtb",
+   "id": "pd-cadre-g",
+   "nom": "Traverse basse",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 34.7,
+    "points": [
+     [
+      -55.296,
+      14.53
+     ],
+     [
+      -56.303,
+      8.818
+     ],
+     [
+      -52.856,
+      9.426
+     ],
+     [
+      -52.124,
+      12.36
+     ],
+     [
+      -53.952,
+      12.36
+     ],
+     [
+      -53.61,
+      14.3
+     ],
+     [
+      -53.621,
+      14.825
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "suit": "cg",
+   "partie": true,
+   "dans": [
+    "cg",
+    "cgpar"
+   ]
+  },
+  {
+   "cle": "cd",
+   "id": "pd-cadre-d",
+   "nom": "Cadre de pieds droit",
+   "forme": "profil",
+   "pos": [
+    0,
+    20.7,
+    18.083
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xy",
+    "ep": 4,
+    "points": [
+     [
+      58.01,
+      -20.902
+     ],
+     [
+      53.95,
+      -20.902
+     ],
+     [
+      46.65,
+      20.902
+     ],
+     [
+      50.71,
+      20.902
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     17,
+     0,
+     0
+    ]
+   },
+   "rot": [
+    -7.979,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "cdpar",
+   "id": "pd-cadre-d",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    0,
+    20.7,
+    -18.083
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xy",
+    "ep": 4,
+    "points": [
+     [
+      58.01,
+      -20.902
+     ],
+     [
+      53.95,
+      -20.902
+     ],
+     [
+      46.65,
+      20.902
+     ],
+     [
+      50.71,
+      20.902
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 6
+   },
+   "rot": [
+    7.979,
+    0,
+    0
+   ],
+   "suit": "cd",
+   "partie": true
+  },
+  {
+   "cle": "cdth",
+   "id": "pd-cadre-d",
+   "nom": "Traverse haute",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 26.9,
+    "points": [
+     [
+      50.298,
+      37.4
+     ],
+     [
+      48.471,
+      37.4
+     ],
+     [
+      47.765,
+      41.4
+     ],
+     [
+      49.593,
+      41.4
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "cd",
+   "partie": true,
+   "dans": [
+    "cd",
+    "cdpar"
+   ]
+  },
+  {
+   "cle": "cdph",
+   "id": "pd-cadre-d",
+   "nom": "Porte-tablette",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 32.7,
+    "points": [
+     [
+      54.054,
+      21.57
+     ],
+     [
+      55.061,
+      15.858
+     ],
+     [
+      53.19,
+      16.188
+     ],
+     [
+      52.183,
+      21.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "cd",
+   "partie": true,
+   "dans": [
+    "cd",
+    "cdpar"
+   ]
+  },
+  {
+   "cle": "cdtb",
+   "id": "pd-cadre-d",
+   "nom": "Traverse basse",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 34.7,
+    "points": [
+     [
+      55.296,
+      14.53
+     ],
+     [
+      56.303,
+      8.818
+     ],
+     [
+      52.856,
+      9.426
+     ],
+     [
+      52.124,
+      12.36
+     ],
+     [
+      53.952,
+      12.36
+     ],
+     [
+      53.61,
+      14.3
+     ],
+     [
+      53.621,
+      14.825
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "cd",
+   "partie": true,
+   "dans": [
+    "cd",
+    "cdpar"
+   ]
+  },
+  {
+   "cle": "tab",
+   "id": "pd-tablette",
+   "nom": "Tablette",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "zy",
+    "ep": 106.4,
+    "points": [
+     [
+      -16.5,
+      12.36
+     ],
+     [
+      -5.8,
+      12.36
+     ],
+     [
+      -5.8,
+      13.16
+     ],
+     [
+      -5.48,
+      13.16
+     ],
+     [
+      -5.48,
+      12.36
+     ],
+     [
+      5.48,
+      12.36
+     ],
+     [
+      5.48,
+      13.16
+     ],
+     [
+      5.8,
+      13.16
+     ],
+     [
+      5.8,
+      12.36
+     ],
+     [
+      16.5,
+      12.36
+     ],
+     [
+      16.5,
+      14.16
+     ],
+     [
+      -16.5,
+      14.16
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 13
+   },
+   "dans": [
+    "cgtb",
+    "cdtb",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "cle": "trav",
+   "id": "pd-traverse",
+   "nom": "Traverse sous la tablette",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 4,
+    "points": [
+     [
+      -52.124,
+      12.36
+     ],
+     [
+      52.124,
+      12.36
+     ],
+     [
+      52.83,
+      8.36
+     ],
+     [
+      49.13,
+      8.36
+     ],
+     [
+      49.13,
+      10.06
+     ],
+     [
+      39.63,
+      8.36
+     ],
+     [
+      -39.63,
+      8.36
+     ],
+     [
+      -49.13,
+      10.06
+     ],
+     [
+      -49.13,
+      8.36
+     ],
+     [
+      -52.83,
+      8.36
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     0,
+     2,
+     26
+    ]
+   },
+   "dans": [
+    "cgtb",
+    "cdtb",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "cle": "lgav",
+   "id": "pd-longeron",
+   "nom": "Longeron avant",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    15.6
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -47.355,
+      37.4
+     ],
+     [
+      47.355,
+      37.4
+     ],
+     [
+      46.65,
+      41.4
+     ],
+     [
+      -46.65,
+      41.4
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     22
+    ]
+   },
+   "dans": [
+    "cg",
+    "cd",
+    "cgpar",
+    "cdpar",
+    "cgpav",
+    "cdpav"
+   ]
+  },
+  {
+   "cle": "lgar",
+   "id": "pd-longeron",
+   "nom": "Longeron arrière",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -15.6
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -47.355,
+      37.4
+     ],
+     [
+      47.355,
+      37.4
+     ],
+     [
+      46.65,
+      41.4
+     ],
+     [
+      -46.65,
+      41.4
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     -22
+    ]
+   },
+   "dans": [
+    "cg",
+    "cd",
+    "cgpar",
+    "cdpar",
+    "cgpav",
+    "cdpav"
+   ]
+  },
+  {
+   "cle": "lath",
+   "id": "pd-latte-haute",
+   "nom": "Latte du dos, haute",
+   "forme": "profil",
+   "pos": [
+    0,
+    18.63,
+    -19.393
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -51.171,
+      -2.9
+     ],
+     [
+      51.171,
+      -2.9
+     ],
+     [
+      50.159,
+      2.9
+     ],
+     [
+      -50.159,
+      2.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0.985,
+     -0.174,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -2.96,
+     6,
+     -15
+    ]
+   },
+   "rot": [
+    7.979,
+    0,
+    0
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "cgpar",
+    "cdpar",
+    "cgtb",
+    "cdtb",
+    "cgph",
+    "cdph"
+   ]
+  },
+  {
+   "cle": "latb",
+   "id": "pd-latte-basse",
+   "nom": "Latte du dos, basse",
+   "forme": "profil",
+   "pos": [
+    0,
+    11.52,
+    -20.39
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -52.425,
+      -2.9
+     ],
+     [
+      52.425,
+      -2.9
+     ],
+     [
+      51.412,
+      2.9
+     ],
+     [
+      -51.412,
+      2.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0.985,
+     -0.174,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -2.96,
+     3,
+     -15
+    ]
+   },
+   "rot": [
+    7.979,
+    0,
+    0
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "cgpar",
+    "cdpar",
+    "cgtb",
+    "cdtb",
+    "cgph",
+    "cdph"
+   ]
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    -38.4,
+    40.4,
+    15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lgav",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    0,
+    40.4,
+    15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lgav",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    38.4,
+    40.4,
+    15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lgav",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    -38.4,
+    40.4,
+    -15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lgar",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    0,
+    40.4,
+    -15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lgar",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    38.4,
+    40.4,
+    -15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "lgar",
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "128995",
+   "nom": "Petit tourillon",
+   "type": "tourillon",
+   "pos": [
+    -22.4,
+    41.4,
+    15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.8,
+   "suit": "assise",
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "128995",
+   "nom": "Petit tourillon",
+   "type": "tourillon",
+   "pos": [
+    22.4,
+    41.4,
+    15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.8,
+   "suit": "assise",
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "128995",
+   "nom": "Petit tourillon",
+   "type": "tourillon",
+   "pos": [
+    -22.4,
+    41.4,
+    -15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.8,
+   "suit": "assise",
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "128995",
+   "nom": "Petit tourillon",
+   "type": "tourillon",
+   "pos": [
+    22.4,
+    41.4,
+    -15.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.8,
+   "suit": "assise",
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    -49.0,
+    40.4,
+    -8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cg",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    -49.0,
+    40.4,
+    8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cg",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    49.0,
+    40.4,
+    -8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cd",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100259",
+   "nom": "Vis 100259",
+   "type": "vis",
+   "pos": [
+    49.0,
+    40.4,
+    8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 5,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "cd",
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "105237",
+   "nom": "Vis 105237",
+   "type": "vis",
+   "pos": [
+    -51.858,
+    9.838,
+    0
+   ],
+   "dir": [
+    0.985,
+    -0.174,
+    0
+   ],
+   "len": 6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "trav",
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 2.2,
+    "depl": [
+     0,
+     -4.5,
+     7
+    ]
+   }
+  },
+  {
+   "id": "100505",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "pos": [
+    -53.582,
+    10.142,
+    0
+   ],
+   "dir": [
+    -0.174,
+    -0.985,
+    0
+   ],
+   "oriente": [
+    -0.174,
+    -0.985,
+    0
+   ],
+   "haut": [
+    0.985,
+    -0.174,
+    0
+   ],
+   "suit": "cg",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.02,
+      0.12,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.96,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.02,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "105237",
+   "nom": "Vis 105237",
+   "type": "vis",
+   "pos": [
+    51.858,
+    9.838,
+    0
+   ],
+   "dir": [
+    -0.985,
+    -0.174,
+    0
+   ],
+   "len": 6,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "trav",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 2.2,
+    "depl": [
+     0,
+     -4.5,
+     7
+    ]
+   },
+   "etiquette": true
+  },
+  {
+   "id": "100505",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "pos": [
+    53.582,
+    10.142,
+    0
+   ],
+   "dir": [
+    0.174,
+    -0.985,
+    0
+   ],
+   "oriente": [
+    0.174,
+    -0.985,
+    0
+   ],
+   "haut": [
+    -0.985,
+    -0.174,
+    0
+   ],
+   "suit": "cd",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.02,
+      0.12,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.96,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.02,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#1a1c1f"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5,
+    "echelle": 2.4
+   },
+   "etiquette": true
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -50.392,
+    20.18,
+    -19.176
+   ],
+   "dir": [
+    -0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "lath",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -50.938,
+    17.08,
+    -19.61
+   ],
+   "dir": [
+    -0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "lath",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    50.392,
+    20.18,
+    -19.176
+   ],
+   "dir": [
+    0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "lath",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    50.938,
+    17.08,
+    -19.61
+   ],
+   "dir": [
+    0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "lath",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -51.645,
+    13.07,
+    -20.172
+   ],
+   "dir": [
+    -0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "latb",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -52.192,
+    9.97,
+    -20.607
+   ],
+   "dir": [
+    -0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "latb",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    51.645,
+    13.07,
+    -20.172
+   ],
+   "dir": [
+    0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "latb",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "101352",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    52.192,
+    9.97,
+    -20.607
+   ],
+   "dir": [
+    0.985,
+    0.174,
+    0
+   ],
+   "len": 4,
+   "d": 0.8,
+   "suit": "latb",
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "10093063",
+   "nom": "Vis 10093063",
+   "type": "vis",
+   "pos": [
+    -38,
+    11.76,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 4,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "trav",
+   "demontage": {
+    "etape": 11,
+    "sortie": 6,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "10093063",
+   "nom": "Vis 10093063",
+   "type": "vis",
+   "pos": [
+    0,
+    11.76,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 4,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "trav",
+   "demontage": {
+    "etape": 11,
+    "sortie": 6,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "10093063",
+   "nom": "Vis 10093063",
+   "type": "vis",
+   "pos": [
+    38,
+    11.76,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 4,
+   "d": 0.62,
+   "tete": "euro",
+   "suit": "trav",
+   "demontage": {
+    "etape": 11,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "128995",
+   "nom": "Petit tourillon",
+   "type": "tourillon",
+   "pos": [
+    -16,
+    12.36,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.8,
+   "suit": "tab",
+   "demontage": {
+    "etape": 13,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "128995",
+   "nom": "Petit tourillon",
+   "type": "tourillon",
+   "pos": [
+    16,
+    12.36,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.8,
+   "suit": "tab",
+   "demontage": {
+    "etape": 13,
+    "sortie": 5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale",
+   "type": "assemblage",
+   "pos": [
+    30,
+    0.3,
+    29
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.45,
+     "droit": true,
+     "points": [
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       0.5,
+       0
+      ],
+      [
+       0.15,
+       0.15,
+       0
+      ],
+      [
+       0.5,
+       0,
+       0
+      ],
+      [
+       6.3,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "echelle": 1.8
+   }
+  }
+ ]
+}
