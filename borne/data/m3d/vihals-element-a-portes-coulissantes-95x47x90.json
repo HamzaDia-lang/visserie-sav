@@ -1,0 +1,9633 @@
+{
+ "notice": [
+  "AA-2277298-4"
+ ],
+ "titre": "VIHALS élément à portes coulissantes 95x47x90",
+ "sources": {
+  "cotes": "PDoc 2273209, 2273207, 2273213, 2273211, 2273210, 2273206, 2273208, 2273447",
+  "montage": "notice AA-2277298-4, étapes 1 à 28"
+ },
+ "params": {
+  "L": 95.2,
+  "H": 90,
+  "P": 47
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 4 tablettes (les 2 du bas sont réglables en hauteur)",
+   "notice": "étape 28"
+  },
+  {
+   "titre": "Dévisser les 4 vis et retirer les 2 poignées",
+   "notice": "étape 27"
+  },
+  {
+   "titre": "Retirer les 2 butoirs et leurs 4 chevilles",
+   "notice": "étape 26"
+  },
+  {
+   "titre": "Retirer la porte de devant (droite)",
+   "notice": "étape 25"
+  },
+  {
+   "titre": "Retirer la porte de derrière (gauche)",
+   "notice": "étape 24"
+  },
+  {
+   "titre": "Retirer les 4 roulettes et leurs 8 chevilles",
+   "notice": "étape 23"
+  },
+  {
+   "titre": "Retirer les 4 guides du haut et leurs 8 chevilles",
+   "notice": "étape 22"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 amortisseurs du haut",
+   "notice": "étape 21"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 amortisseurs du bas",
+   "notice": "étape 20"
+  },
+  {
+   "titre": "Retirer les 2 profilés du haut",
+   "notice": "étape 19"
+  },
+  {
+   "titre": "Retirer les 2 profilés du bas",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Retirer les 16 taquets (hauteur réglable)",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer les 2 caches",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Dévisser les 2 vis murales et les rondelles",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Retirer les 2 attaches murales",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les 6 attaches du fond sur les côtés",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les 10 chevilles du panneau arrière",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer le panneau arrière",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Dévisser les 4 grandes vis avec la clé",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Séparer le panneau du bas",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 6 pieds",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer le côté droit",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer le côté gauche",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer la séparation du dessus",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "bas",
+   "id": "pd-fond-bas",
+   "nom": "Panneau du bas",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      -47.6,
+      23.5
+     ],
+     [
+      47.6,
+      23.5
+     ],
+     [
+      47.6,
+      -23.5
+     ],
+     [
+      46.4,
+      -23.5
+     ],
+     {
+      "q": [
+       44.1,
+       -21.6,
+       40.5,
+       -21.6
+      ]
+     },
+     [
+      -40.5,
+      -21.6
+     ],
+     {
+      "q": [
+       -44.1,
+       -21.6,
+       -46.4,
+       -23.5
+      ]
+     },
+     [
+      -47.6,
+      -23.5
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    1.7,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 20,
+    "depl": [
+     0,
+     -14,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "bas_i",
+   "id": "pd-fond-bas",
+   "partie": true,
+   "suit": "bas",
+   "dans": [
+    "bas"
+   ],
+   "nom": "Panneau du bas (arrière)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 0.55,
+    "points": [
+     [
+      46.4,
+      -23.5
+     ],
+     {
+      "q": [
+       44.1,
+       -21.6,
+       40.5,
+       -21.6
+      ]
+     },
+     [
+      -40.5,
+      -21.6
+     ],
+     {
+      "q": [
+       -44.1,
+       -21.6,
+       -46.4,
+       -23.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    1.075,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 20
+   }
+  },
+  {
+   "cle": "haut",
+   "id": "pd-dessus",
+   "nom": "Dessus",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      -47.6,
+      23.5
+     ],
+     [
+      47.6,
+      23.5
+     ],
+     [
+      47.6,
+      -23.5
+     ],
+     [
+      46.4,
+      -23.5
+     ],
+     {
+      "q": [
+       44.1,
+       -21.6,
+       40.5,
+       -21.6
+      ]
+     },
+     [
+      -40.5,
+      -21.6
+     ],
+     {
+      "q": [
+       -44.1,
+       -21.6,
+       -46.4,
+       -23.5
+      ]
+     },
+     [
+      -47.6,
+      -23.5
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    89.1,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 24,
+    "depl": [
+     0,
+     18,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "haut_i",
+   "id": "pd-dessus",
+   "partie": true,
+   "suit": "haut",
+   "dans": [
+    "haut"
+   ],
+   "nom": "Dessus (arrière)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 0.55,
+    "points": [
+     [
+      46.4,
+      -23.5
+     ],
+     {
+      "q": [
+       44.1,
+       -21.6,
+       40.5,
+       -21.6
+      ]
+     },
+     [
+      -40.5,
+      -21.6
+     ],
+     {
+      "q": [
+       -44.1,
+       -21.6,
+       -46.4,
+       -23.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    89.725,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 24
+   }
+  },
+  {
+   "cle": "cg",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    1.6,
+    85.6,
+    46.8
+   ],
+   "pos": [
+    -46.65,
+    45.4,
+    -0.05
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.18,
+     "pts": [
+      [
+       0.8,
+       -11.25,
+       15.3
+      ],
+      [
+       0.8,
+       -6.25,
+       15.3
+      ],
+      [
+       0.8,
+       -1.25,
+       15.3
+      ],
+      [
+       0.8,
+       28.75,
+       15.3
+      ],
+      [
+       0.8,
+       -11.25,
+       -17.2
+      ],
+      [
+       0.8,
+       -6.25,
+       -17.2
+      ],
+      [
+       0.8,
+       -1.25,
+       -17.2
+      ],
+      [
+       0.8,
+       28.75,
+       -17.2
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "haut",
+    "bas"
+   ],
+   "demontage": {
+    "etape": 23,
+    "depl": [
+     -28,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-cote-g",
+   "partie": true,
+   "suit": "cg",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    -46.65,
+    2.15,
+    17.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg"
+   ],
+   "demontage": {
+    "etape": 23
+   }
+  },
+  {
+   "id": "pd-cote-g",
+   "partie": true,
+   "suit": "cg",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    -46.65,
+    2.15,
+    -19.65
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg"
+   ],
+   "demontage": {
+    "etape": 23
+   }
+  },
+  {
+   "id": "pd-cote-g",
+   "partie": true,
+   "suit": "cg",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    -46.65,
+    88.65,
+    17.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg"
+   ],
+   "demontage": {
+    "etape": 23
+   }
+  },
+  {
+   "id": "pd-cote-g",
+   "partie": true,
+   "suit": "cg",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    -46.65,
+    88.65,
+    -19.65
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg"
+   ],
+   "demontage": {
+    "etape": 23
+   }
+  },
+  {
+   "cle": "cd",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    1.6,
+    85.6,
+    46.8
+   ],
+   "pos": [
+    46.65,
+    45.4,
+    -0.05
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.18,
+     "pts": [
+      [
+       -0.8,
+       -11.25,
+       15.3
+      ],
+      [
+       -0.8,
+       -6.25,
+       15.3
+      ],
+      [
+       -0.8,
+       -1.25,
+       15.3
+      ],
+      [
+       -0.8,
+       28.75,
+       15.3
+      ],
+      [
+       -0.8,
+       -11.25,
+       -17.2
+      ],
+      [
+       -0.8,
+       -6.25,
+       -17.2
+      ],
+      [
+       -0.8,
+       -1.25,
+       -17.2
+      ],
+      [
+       -0.8,
+       28.75,
+       -17.2
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "haut",
+    "bas"
+   ],
+   "demontage": {
+    "etape": 22,
+    "depl": [
+     28,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "partie": true,
+   "suit": "cd",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    46.65,
+    2.15,
+    17.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 22
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "partie": true,
+   "suit": "cd",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    46.65,
+    2.15,
+    -19.65
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 22
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "partie": true,
+   "suit": "cd",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    46.65,
+    88.65,
+    17.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 22
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "partie": true,
+   "suit": "cd",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    46.65,
+    88.65,
+    -19.65
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 22
+   }
+  },
+  {
+   "cle": "sep",
+   "id": "pd-separation",
+   "nom": "Séparation",
+   "dims": [
+    1.8,
+    85.6,
+    39.85
+   ],
+   "pos": [
+    0.0,
+    45.4,
+    -1.675
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.18,
+     "pts": [
+      [
+       0.9,
+       -11.25,
+       16.925
+      ],
+      [
+       0.9,
+       -6.25,
+       16.925
+      ],
+      [
+       0.9,
+       -1.25,
+       16.925
+      ],
+      [
+       0.9,
+       28.75,
+       16.925
+      ],
+      [
+       0.9,
+       -11.25,
+       -15.575
+      ],
+      [
+       0.9,
+       -6.25,
+       -15.575
+      ],
+      [
+       0.9,
+       -1.25,
+       -15.575
+      ],
+      [
+       0.9,
+       28.75,
+       -15.575
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.18,
+     "pts": [
+      [
+       -0.9,
+       -11.25,
+       16.925
+      ],
+      [
+       -0.9,
+       -6.25,
+       16.925
+      ],
+      [
+       -0.9,
+       -1.25,
+       16.925
+      ],
+      [
+       -0.9,
+       28.75,
+       16.925
+      ],
+      [
+       -0.9,
+       -11.25,
+       -15.575
+      ],
+      [
+       -0.9,
+       -6.25,
+       -15.575
+      ],
+      [
+       -0.9,
+       -1.25,
+       -15.575
+      ],
+      [
+       -0.9,
+       28.75,
+       -15.575
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "haut",
+    "bas"
+   ],
+   "demontage": {
+    "etape": 24,
+    "depl": [
+     0,
+     -4,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-separation",
+   "partie": true,
+   "suit": "sep",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    0.0,
+    2.15,
+    16.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "sep"
+   ],
+   "demontage": {
+    "etape": 24
+   }
+  },
+  {
+   "id": "pd-separation",
+   "partie": true,
+   "suit": "sep",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    0.0,
+    2.15,
+    -18.65
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "sep"
+   ],
+   "demontage": {
+    "etape": 24
+   }
+  },
+  {
+   "id": "pd-separation",
+   "partie": true,
+   "suit": "sep",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    0.0,
+    88.65,
+    16.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "sep"
+   ],
+   "demontage": {
+    "etape": 24
+   }
+  },
+  {
+   "id": "pd-separation",
+   "partie": true,
+   "suit": "sep",
+   "nom": "tourillon d'usine",
+   "type": "cylindre",
+   "d": 1.1,
+   "len": 0.9,
+   "matiere": "acier",
+   "pos": [
+    0.0,
+    88.65,
+    -16.15
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "sep"
+   ],
+   "demontage": {
+    "etape": 24
+   }
+  },
+  {
+   "cle": "dos",
+   "id": "pd-panneau-arriere",
+   "nom": "Panneau arrière",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.25,
+    "points": [
+     [
+      -46.55,
+      -42.75
+     ],
+     [
+      -39.75,
+      -43.95
+     ],
+     [
+      39.75,
+      -43.95
+     ],
+     [
+      46.55,
+      -42.75
+     ],
+     [
+      46.55,
+      42.75
+     ],
+     [
+      39.75,
+      43.95
+     ],
+     [
+      -39.75,
+      43.95
+     ],
+     [
+      -46.55,
+      42.75
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    45.4,
+    -21.725
+   ],
+   "fil": "y",
+   "dans": [
+    "haut",
+    "bas",
+    "haut_i",
+    "bas_i",
+    "cg",
+    "cd",
+    "sep"
+   ],
+   "demontage": {
+    "etape": 18,
+    "depl": [
+     0,
+     6,
+     -34
+    ]
+   }
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -32.5,
+    2.05,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    -32.5,
+    2.05,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -32.5,
+    88.75,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    -32.5,
+    88.75,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.5,
+    2.05,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    -7.5,
+    2.05,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.5,
+    88.75,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    -7.5,
+    88.75,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.5,
+    2.05,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    7.5,
+    2.05,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.5,
+    88.75,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    7.5,
+    88.75,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    32.5,
+    2.05,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    32.5,
+    2.05,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    32.5,
+    88.75,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    32.5,
+    88.75,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    0.0,
+    21.15,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    0.0,
+    21.15,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151708",
+   "type": "assemblage",
+   "nom": "douille à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    0.0,
+    61.15,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3.2,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "151707",
+   "type": "clou",
+   "d": 1.0,
+   "len": 2.1,
+   "pos": [
+    0.0,
+    61.15,
+    -22.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "dans": [
+    "dos",
+    "sep",
+    "bas",
+    "haut",
+    "bas_i",
+    "haut_i"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "10093081",
+   "type": "assemblage",
+   "nom": "attache du fond",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    9.15,
+    -22.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.2,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.3,
+      0.8
+     ],
+     "pos": [
+      0.25,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      0.8
+     ],
+     "pos": [
+      0.15,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cg",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093082",
+   "type": "assemblage",
+   "nom": "goupille de l'attache",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.45,
+    9.15,
+    -22.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.45,
+      0.45
+     ],
+     "pos": [
+      -0.55,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cg",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093081",
+   "type": "assemblage",
+   "nom": "attache du fond",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    39.15,
+    -22.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.2,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.3,
+      0.8
+     ],
+     "pos": [
+      0.25,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      0.8
+     ],
+     "pos": [
+      0.15,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cg",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093082",
+   "type": "assemblage",
+   "nom": "goupille de l'attache",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.45,
+    39.15,
+    -22.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.45,
+      0.45
+     ],
+     "pos": [
+      -0.55,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cg",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093081",
+   "type": "assemblage",
+   "nom": "attache du fond",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    74.15,
+    -22.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.2,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.3,
+      0.8
+     ],
+     "pos": [
+      0.25,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      0.8
+     ],
+     "pos": [
+      0.15,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cg",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093082",
+   "type": "assemblage",
+   "nom": "goupille de l'attache",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.45,
+    74.15,
+    -22.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.45,
+      0.45
+     ],
+     "pos": [
+      -0.55,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cg",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093081",
+   "type": "assemblage",
+   "nom": "attache du fond",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    9.15,
+    -22.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.2,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.3,
+      0.8
+     ],
+     "pos": [
+      -0.25,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      0.8
+     ],
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cd",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093082",
+   "type": "assemblage",
+   "nom": "goupille de l'attache",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.45,
+    9.15,
+    -22.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.45,
+      0.45
+     ],
+     "pos": [
+      0.55,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cd",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093081",
+   "type": "assemblage",
+   "nom": "attache du fond",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    39.15,
+    -22.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.2,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.3,
+      0.8
+     ],
+     "pos": [
+      -0.25,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      0.8
+     ],
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cd",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093082",
+   "type": "assemblage",
+   "nom": "goupille de l'attache",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.45,
+    39.15,
+    -22.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.45,
+      0.45
+     ],
+     "pos": [
+      0.55,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cd",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093081",
+   "type": "assemblage",
+   "nom": "attache du fond",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    74.15,
+    -22.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.2,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.3,
+      0.8
+     ],
+     "pos": [
+      -0.25,
+      -0.5,
+      0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      0.8
+     ],
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cd",
+    "dos"
+   ]
+  },
+  {
+   "id": "10093082",
+   "type": "assemblage",
+   "nom": "goupille de l'attache",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.45,
+    74.15,
+    -22.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.45,
+      0.45
+     ],
+     "pos": [
+      0.55,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "cd",
+    "dos"
+   ]
+  },
+  {
+   "id": "150688",
+   "type": "assemblage",
+   "nom": "attache murale à 2 picots",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -43.35,
+    85.4,
+    -22.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.05
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      3.0,
+      0.2
+     ],
+     "pos": [
+      -1.25,
+      0,
+      0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      3.6,
+      0.9
+     ],
+     "pos": [
+      -2.4,
+      0,
+      0.05
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.2,
+     "pos": [
+      -3.1,
+      1.25,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.2,
+     "pos": [
+      -3.1,
+      -1.25,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 6,
+    "depl": [
+     0,
+     8,
+     -4
+    ],
+    "echelle": 2
+   },
+   "dans": [
+    "cg",
+    "dos"
+   ]
+  },
+  {
+   "id": "126916",
+   "type": "rondelle",
+   "d": 2.5,
+   "e": 0.15,
+   "pos": [
+    -43.35,
+    85.4,
+    -21.53
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "dos"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 7,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158469",
+   "type": "vis",
+   "d": 0.5,
+   "len": 8,
+   "tete": "euro",
+   "pos": [
+    -43.35,
+    85.4,
+    -25.44
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "dos"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 17,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10005905",
+   "type": "assemblage",
+   "nom": "cache rond",
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -43.35,
+    85.4,
+    -21.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.3,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.5,
+     "pos": [
+      0,
+      0.25,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 25,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "150688",
+   "type": "assemblage",
+   "nom": "attache murale à 2 picots",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    43.35,
+    85.4,
+    -22.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.05
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      3.0,
+      0.2
+     ],
+     "pos": [
+      1.25,
+      0,
+      0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      3.6,
+      0.9
+     ],
+     "pos": [
+      2.4,
+      0,
+      0.05
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.2,
+     "pos": [
+      3.1,
+      1.25,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.2,
+     "pos": [
+      3.1,
+      -1.25,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 6,
+    "depl": [
+     0,
+     8,
+     -4
+    ],
+    "echelle": 2
+   },
+   "dans": [
+    "cd",
+    "dos"
+   ]
+  },
+  {
+   "id": "126916",
+   "type": "rondelle",
+   "d": 2.5,
+   "e": 0.15,
+   "pos": [
+    43.35,
+    85.4,
+    -21.53
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "dos"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 7,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158469",
+   "type": "vis",
+   "d": 0.5,
+   "len": 8,
+   "tete": "euro",
+   "pos": [
+    43.35,
+    85.4,
+    -25.44
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "dos"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 17,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10005905",
+   "type": "assemblage",
+   "nom": "cache rond",
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    43.35,
+    85.4,
+    -21.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.3,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.5,
+     "pos": [
+      0,
+      0.25,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 25,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10077982",
+   "type": "vis",
+   "d": 0.7,
+   "len": 3.3,
+   "tete": "euro",
+   "pos": [
+    -46.65,
+    1.85,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "bas",
+    "bas_i",
+    "cg"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10077982",
+   "type": "vis",
+   "d": 0.7,
+   "len": 3.3,
+   "tete": "euro",
+   "pos": [
+    -46.65,
+    88.95,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "haut",
+    "haut_i",
+    "cg"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10077982",
+   "type": "vis",
+   "d": 0.7,
+   "len": 3.3,
+   "tete": "euro",
+   "pos": [
+    46.65,
+    1.85,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "bas",
+    "bas_i",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10077982",
+   "type": "vis",
+   "d": 0.7,
+   "len": 3.3,
+   "tete": "euro",
+   "pos": [
+    46.65,
+    88.95,
+    -21.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "haut",
+    "haut_i",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "100092",
+   "type": "assemblage",
+   "outil": true,
+   "nom": "clé hexagonale",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    46.65,
+    88.95,
+    -35.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 6.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 2.4,
+     "pos": [
+      0,
+      1.2,
+      -3.3
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 19,
+    "depl": [
+     6,
+     6,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "10061178",
+   "type": "assemblage",
+   "nom": "pied",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -43.6,
+    0.8,
+    22.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.2,
+      0.8,
+      2.8
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      -1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10061178",
+   "type": "assemblage",
+   "nom": "pied",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -43.6,
+    0.8,
+    -20.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.2,
+      0.8,
+      2.8
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      -1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10061178",
+   "type": "assemblage",
+   "nom": "pied",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0.0,
+    0.8,
+    17.3
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.2,
+      0.8,
+      2.8
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      -1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10061178",
+   "type": "assemblage",
+   "nom": "pied",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0.0,
+    0.8,
+    -17.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.2,
+      0.8,
+      2.8
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      -1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10061178",
+   "type": "assemblage",
+   "nom": "pied",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    43.6,
+    0.8,
+    22.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.2,
+      0.8,
+      2.8
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      -1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10061178",
+   "type": "assemblage",
+   "nom": "pied",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    43.6,
+    0.8,
+    -20.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.2,
+      0.8,
+      2.8
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      -1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.1,
+     "pos": [
+      1.25,
+      0.55,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 3,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "cle": "tab0",
+   "nom": "Tablette réglable",
+   "dims": [
+    44.95,
+    1.8,
+    39.7
+   ],
+   "pos": [
+    -23.375,
+    39.15,
+    -1.7
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     -3,
+     42
+    ]
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "cle": "tab1",
+   "nom": "Tablette réglable",
+   "dims": [
+    44.95,
+    1.8,
+    39.7
+   ],
+   "pos": [
+    23.375,
+    39.15,
+    -1.7
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     -3,
+     42
+    ]
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "cle": "tab2",
+   "nom": "Tablette réglable",
+   "dims": [
+    44.95,
+    1.8,
+    39.7
+   ],
+   "pos": [
+    -23.375,
+    74.15,
+    -1.7
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     3,
+     42
+    ]
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "cle": "tab3",
+   "nom": "Tablette réglable",
+   "dims": [
+    44.95,
+    1.8,
+    39.7
+   ],
+   "pos": [
+    23.375,
+    74.15,
+    -1.7
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     3,
+     42
+    ]
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    39.15,
+    15.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cg",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    39.15,
+    -17.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cg",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    74.15,
+    15.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cg",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    74.15,
+    -17.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cg",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -0.9,
+    39.15,
+    15.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -0.9,
+    39.15,
+    -17.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -0.9,
+    74.15,
+    15.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -0.9,
+    74.15,
+    -17.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0.9,
+    39.15,
+    15.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0.9,
+    39.15,
+    -17.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0.9,
+    74.15,
+    15.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0.9,
+    74.15,
+    -17.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "sep",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    39.15,
+    15.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cd",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    39.15,
+    -17.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cd",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    74.15,
+    15.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cd",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     26
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10051660",
+   "type": "assemblage",
+   "nom": "taquet de tablette",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    74.15,
+    -17.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      1.1
+     ],
+     "pos": [
+      -0.47,
+      -0.4,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.2,
+     "pos": [
+      -0.47,
+      0.3,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -0.1,
+      -0.95,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "cd",
+    "tab0",
+    "tab1",
+    "tab2",
+    "tab3"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.2,
+    "depl": [
+     0,
+     -7,
+     32
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "pbav",
+   "id": "157975",
+   "type": "assemblage",
+   "nom": "profilé du bas (avant)",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0,
+    1.89,
+    22.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.1,
+      1.05
+     ],
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.72,
+      0.1
+     ],
+     "pos": [
+      0,
+      0.36,
+      -0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.72,
+      -0.62
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.72,
+      0.1
+     ],
+     "pos": [
+      0,
+      0.36,
+      0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.72,
+      0.62
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.3,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2,
+    "depl": [
+     0,
+     6,
+     34
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "cle": "pbar",
+   "id": "157975",
+   "type": "assemblage",
+   "nom": "profilé du bas (arrière)",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0,
+    1.89,
+    19.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.1,
+      1.05
+     ],
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.72,
+      0.1
+     ],
+     "pos": [
+      0,
+      0.36,
+      -0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.72,
+      -0.62
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.72,
+      0.1
+     ],
+     "pos": [
+      0,
+      0.36,
+      0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      0.72,
+      0.62
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.3,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2,
+    "depl": [
+     0,
+     12,
+     34
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "cle": "phav",
+   "id": "157976",
+   "type": "assemblage",
+   "nom": "profilé du haut (avant)",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0,
+    89.17,
+    22.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.1,
+      1.05
+     ],
+     "pos": [
+      0,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.97,
+      0.1
+     ],
+     "pos": [
+      0,
+      -0.485,
+      -0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      -0.97,
+      -0.62
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.97,
+      0.1
+     ],
+     "pos": [
+      0,
+      -0.485,
+      0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      -0.97,
+      0.62
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2,
+    "depl": [
+     0,
+     -4,
+     36
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "cle": "phar",
+   "id": "157976",
+   "type": "assemblage",
+   "nom": "profilé du haut (arrière)",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0,
+    89.17,
+    19.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.1,
+      1.05
+     ],
+     "pos": [
+      0,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.97,
+      0.1
+     ],
+     "pos": [
+      0,
+      -0.485,
+      -0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      -0.97,
+      -0.62
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.97,
+      0.1
+     ],
+     "pos": [
+      0,
+      -0.485,
+      0.48
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      91.7,
+      0.08,
+      0.25
+     ],
+     "pos": [
+      0,
+      -0.97,
+      0.62
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2,
+    "depl": [
+     0,
+     -11,
+     36
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "cle": "r192160g",
+   "id": "192160",
+   "type": "assemblage",
+   "nom": "amortisseur du bas",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -40.66,
+    2.3,
+    19.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbar"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      10.38,
+      0.65,
+      0.85
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.3,
+      0.85
+     ],
+     "pos": [
+      4.4,
+      0.47,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 3,
+    "depl": [
+     0,
+     8,
+     18
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "d": 0.35,
+   "len": 1.6,
+   "tete": "fraisee",
+   "pos": [
+    -40.66,
+    1.83,
+    19.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "r192160g",
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "r192160g",
+    "pbar"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "r192159g",
+   "id": "192159",
+   "type": "assemblage",
+   "nom": "amortisseur du haut",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -40.66,
+    88.7,
+    19.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "phar"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      10.38,
+      0.65,
+      0.85
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.3,
+      0.85
+     ],
+     "pos": [
+      4.4,
+      -0.47,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3,
+    "depl": [
+     0,
+     -7,
+     20
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "d": 0.35,
+   "len": 1.6,
+   "tete": "fraisee",
+   "pos": [
+    -40.66,
+    89.16,
+    19.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "r192159g",
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "r192159g",
+    "phar"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "r192160d",
+   "id": "192160",
+   "type": "assemblage",
+   "nom": "amortisseur du bas",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    40.66,
+    2.3,
+    22.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      10.38,
+      0.65,
+      0.85
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.3,
+      0.85
+     ],
+     "pos": [
+      -4.4,
+      0.47,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 3,
+    "depl": [
+     0,
+     8,
+     18
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "d": 0.35,
+   "len": 1.6,
+   "tete": "fraisee",
+   "pos": [
+    40.66,
+    1.83,
+    22.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "r192160d",
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "r192160d",
+    "pbav"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "r192159d",
+   "id": "192159",
+   "type": "assemblage",
+   "nom": "amortisseur du haut",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    40.66,
+    88.7,
+    22.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "phav"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      10.38,
+      0.65,
+      0.85
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.3,
+      0.85
+     ],
+     "pos": [
+      -4.4,
+      -0.47,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3,
+    "depl": [
+     0,
+     -7,
+     20
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109535",
+   "type": "vis",
+   "d": 0.35,
+   "len": 1.6,
+   "tete": "fraisee",
+   "pos": [
+    40.66,
+    89.16,
+    22.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "r192159d",
+   "estime": true,
+   "note": "position le long du profilé : contre le côté d'après les flèches p.28/29, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "r192159d",
+    "phav"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "pd",
+   "id": "pd-porte",
+   "nom": "Porte coulissante",
+   "dims": [
+    46.6,
+    84.8,
+    1.6
+   ],
+   "pos": [
+    22.55,
+    45.3,
+    22.2
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 2.1,
+     "pts": [
+      [
+       -12.3,
+       41.05,
+       -0.8
+      ],
+      [
+       -12.3,
+       -41.05,
+       -0.8
+      ],
+      [
+       12.3,
+       41.05,
+       -0.8
+      ],
+      [
+       12.3,
+       -41.05,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "fermée contre le côté (vue de face PDoc 2273209) ; place dans l'épaisseur centrée sur la rainure, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar"
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     42,
+     0,
+     52
+    ]
+   }
+  },
+  {
+   "cle": "150521-pd-110",
+   "id": "150521",
+   "type": "assemblage",
+   "nom": "roulette de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    10.25,
+    4.25,
+    21.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.6,
+     "pos": [
+      0,
+      -1.0,
+      -0.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.35,
+    4.25,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pd-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pd-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    13.15,
+    4.25,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pd-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pd-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "192157-pd-110",
+   "id": "192157",
+   "type": "assemblage",
+   "nom": "guide de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    10.25,
+    86.35,
+    21.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      1.9,
+      0.7
+     ],
+     "pos": [
+      0,
+      1.45,
+      -0.8
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.4,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.35,
+    86.35,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pd-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pd-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    13.15,
+    86.35,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pd-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pd-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "150521-pd-356",
+   "id": "150521",
+   "type": "assemblage",
+   "nom": "roulette de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    34.85,
+    4.25,
+    21.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.6,
+     "pos": [
+      0,
+      -1.0,
+      -0.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    31.95,
+    4.25,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pd-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pd-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    37.75,
+    4.25,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pd-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pd-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "192157-pd-356",
+   "id": "192157",
+   "type": "assemblage",
+   "nom": "guide de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    34.85,
+    86.35,
+    21.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      1.9,
+      0.7
+     ],
+     "pos": [
+      0,
+      1.45,
+      -0.8
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.4,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    31.95,
+    86.35,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pd-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pd-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    37.75,
+    86.35,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pd-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pd-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "poipd",
+   "id": "10078838",
+   "type": "assemblage",
+   "nom": "poignée",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    45.85,
+    45.3,
+    22.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      3.5,
+      1.95
+     ],
+     "pos": [
+      0.08,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      3.5,
+      0.12
+     ],
+     "pos": [
+      -0.75,
+      0,
+      -0.87
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      3.5,
+      0.12
+     ],
+     "pos": [
+      -0.35,
+      0,
+      0.87
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.45,
+      3.5,
+      1.2
+     ],
+     "pos": [
+      0.15,
+      0,
+      1.5
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "146114",
+   "type": "vis",
+   "d": 0.5,
+   "len": 1.0,
+   "tete": "euro",
+   "pos": [
+    44.98,
+    46.55,
+    21.78
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "poipd"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "146114",
+   "type": "vis",
+   "d": 0.5,
+   "len": 1.0,
+   "tete": "euro",
+   "pos": [
+    44.98,
+    44.05,
+    21.78
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "poipd"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "pg",
+   "id": "pd-porte",
+   "nom": "Porte coulissante",
+   "dims": [
+    46.6,
+    84.8,
+    1.6
+   ],
+   "pos": [
+    -22.55,
+    45.3,
+    19.6
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 2.1,
+     "pts": [
+      [
+       -12.3,
+       41.05,
+       -0.8
+      ],
+      [
+       -12.3,
+       -41.05,
+       -0.8
+      ],
+      [
+       12.3,
+       41.05,
+       -0.8
+      ],
+      [
+       12.3,
+       -41.05,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "fermée contre le côté (vue de face PDoc 2273209) ; place dans l'épaisseur centrée sur la rainure, non cotée",
+   "dans": [
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar"
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     -42,
+     0,
+     44
+    ]
+   }
+  },
+  {
+   "cle": "150521-pg-110",
+   "id": "150521",
+   "type": "assemblage",
+   "nom": "roulette de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -34.85,
+    4.25,
+    18.8
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pg",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.6,
+     "pos": [
+      0,
+      -1.0,
+      -0.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -37.75,
+    4.25,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pg-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pg-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -31.95,
+    4.25,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pg-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pg-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "192157-pg-110",
+   "id": "192157",
+   "type": "assemblage",
+   "nom": "guide de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -34.85,
+    86.35,
+    18.8
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pg",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      1.9,
+      0.7
+     ],
+     "pos": [
+      0,
+      1.45,
+      -0.8
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.4,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": true
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -37.75,
+    86.35,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pg-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pg-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -31.95,
+    86.35,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pg-110",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pg-110"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "150521-pg-356",
+   "id": "150521",
+   "type": "assemblage",
+   "nom": "roulette de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -10.25,
+    4.25,
+    18.8
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pg",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.6,
+     "pos": [
+      0,
+      -1.0,
+      -0.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -13.15,
+    4.25,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pg-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pg-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.35,
+    4.25,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "150521-pg-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "150521-pg-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "192157-pg-356",
+   "id": "192157",
+   "type": "assemblage",
+   "nom": "guide de porte",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -10.25,
+    86.35,
+    18.8
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pg",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      8.0,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 4.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      -2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.25,
+     "pos": [
+      2.9,
+      0,
+      -0.62
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      1.9,
+      0.7
+     ],
+     "pos": [
+      0,
+      1.45,
+      -0.8
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.4,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     12,
+     0
+    ],
+    "echelle": 1.2
+   },
+   "etiquette": false
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -13.15,
+    86.35,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pg-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pg-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.35,
+    86.35,
+    18.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "192157-pg-356",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "192157-pg-356"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "poipg",
+   "id": "10078838",
+   "type": "assemblage",
+   "nom": "poignée",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -45.85,
+    45.3,
+    19.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pg",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      3.5,
+      1.95
+     ],
+     "pos": [
+      -0.08,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      3.5,
+      0.12
+     ],
+     "pos": [
+      0.75,
+      0,
+      -0.87
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      3.5,
+      0.12
+     ],
+     "pos": [
+      0.35,
+      0,
+      0.87
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.45,
+      3.5,
+      1.2
+     ],
+     "pos": [
+      -0.15,
+      0,
+      1.5
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "146114",
+   "type": "vis",
+   "d": 0.5,
+   "len": 1.0,
+   "tete": "euro",
+   "pos": [
+    -44.98,
+    46.55,
+    19.18
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pg",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "poipg"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "146114",
+   "type": "vis",
+   "d": 0.5,
+   "len": 1.0,
+   "tete": "euro",
+   "pos": [
+    -44.98,
+    44.05,
+    19.18
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pg",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pg",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "poipg"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "but713",
+   "id": "192161",
+   "type": "assemblage",
+   "nom": "butoir à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    42.25,
+    71.35,
+    21.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.4,
+      0.2,
+      1.8
+     ],
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.25,
+     "pos": [
+      -1.0,
+      -0.62,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.25,
+     "pos": [
+      1.0,
+      -0.62,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.9,
+      1.6
+     ],
+     "pos": [
+      -0.4,
+      0.6,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.9,
+      1.6
+     ],
+     "pos": [
+      0.4,
+      0.6,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -8
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    43.25,
+    71.35,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "but713",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "but713"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    41.25,
+    71.35,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "but713",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "but713"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "but192",
+   "id": "192161",
+   "type": "assemblage",
+   "nom": "butoir à enfoncer",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    42.25,
+    19.25,
+    21.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.4,
+      0.2,
+      1.8
+     ],
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.25,
+     "pos": [
+      -1.0,
+      -0.62,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.05,
+     "len": 1.25,
+     "pos": [
+      1.0,
+      -0.62,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.9,
+      1.6
+     ],
+     "pos": [
+      -0.4,
+      0.6,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.9,
+      1.6
+     ],
+     "pos": [
+      0.4,
+      0.6,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -8
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    43.25,
+    19.25,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "but192",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "but192"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "192158",
+   "type": "assemblage",
+   "nom": "cheville fendue",
+   "oriente": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    41.25,
+    19.25,
+    21.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "but192",
+   "estime": true,
+   "note": "portée par une porte : position sur la porte prouvée par ses perçages (PDoc 2273208), profondeur de la porte estimée",
+   "dans": [
+    "pd",
+    "haut",
+    "bas",
+    "cg",
+    "cd",
+    "pbav",
+    "pbar",
+    "phav",
+    "phar",
+    "r192160g",
+    "r192160d",
+    "r192159g",
+    "r192159d",
+    "but192"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.48,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "100049",
+   "type": "assemblage",
+   "outil": true,
+   "nom": "clé de réglage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    34.85,
+    10,
+    13.399999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pd",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 8.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 3.0,
+     "pos": [
+      0,
+      1.5,
+      -4.3
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     8,
+     0,
+     0
+    ],
+    "echelle": 1.3
+   }
+  }
+ ]
+}
