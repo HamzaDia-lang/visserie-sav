@@ -1,0 +1,2171 @@
+{
+ "notice": "AA-2423708-2",
+ "titre": "PINNTORP chaise",
+ "sources": {
+  "cotes": "dessins PDoc AA-499791 à 499800, 503901, 503902",
+  "montage": "notice AA-2423708-2, étapes 1 à 9"
+ },
+ "params": {
+  "noir": 0
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 4 petites vis des équerres, sous l'assise",
+   "notice": "étape 9 (p. 12)"
+  },
+  {
+   "titre": "Soulever l'assise",
+   "notice": "étapes 8 et 7 (p. 11 et 10)"
+  },
+  {
+   "titre": "Côté droit : dévisser les 3 grandes vis avec la clé",
+   "notice": "étape 6 (p. 9)"
+  },
+  {
+   "titre": "Côté gauche : dévisser les 3 grandes vis avec la clé",
+   "notice": "étape 5 (p. 8)"
+  },
+  {
+   "titre": "Écarter le côté gauche",
+   "notice": "étape 5 (p. 8)"
+  },
+  {
+   "titre": "Sortir le dossier",
+   "notice": "étape 4 (p. 7)"
+  },
+  {
+   "titre": "Retirer les 6 tourillons du dossier",
+   "notice": "étape 4 (p. 7)"
+  },
+  {
+   "titre": "Retirer la traverse avant",
+   "notice": "étape 3 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 4 tourillons de la traverse avant",
+   "notice": "étape 3 (p. 6)"
+  },
+  {
+   "titre": "Séparer la traverse arrière et le côté droit",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 4 tourillons de la traverse arrière",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 4 équerres des traverses",
+   "notice": "étape 1 (p. 4)"
+  }
+ ],
+ "vue": {
+  "demonte": [
+   0.6,
+   0.42,
+   0.68
+  ]
+ },
+ "pieces": [
+  {
+   "cle": "cadred",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "forme": "profil",
+   "pos": [
+    14.95,
+    0,
+    0
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      -17.17,
+      0.0
+     ],
+     [
+      -12.85,
+      36.56
+     ],
+     [
+      -12.85,
+      44.16
+     ],
+     [
+      -21.89,
+      89.53
+     ],
+     [
+      -24.65,
+      89.0
+     ],
+     [
+      -16.79,
+      47.06
+     ],
+     [
+      -16.55,
+      41.7
+     ],
+     [
+      -16.79,
+      36.32
+     ],
+     [
+      -19.97,
+      0.0
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 11
+   },
+   "dans": [
+    "avd",
+    "trcd",
+    "trpd",
+    "assise"
+   ]
+  },
+  {
+   "id": "pd-cote-d",
+   "suit": "cadred",
+   "partie": true,
+   "demontage": {
+    "etape": 10
+   },
+   "cle": "avd",
+   "nom": "Côté droit : pied avant",
+   "dims": [
+    3,
+    43.6,
+    3
+   ],
+   "pos": [
+    18.5,
+    21.8,
+    22.45
+   ],
+   "fil": "y",
+   "dans": [
+    "cadred",
+    "trcd",
+    "trpd",
+    "assise",
+    "trav-av"
+   ]
+  },
+  {
+   "id": "pd-cote-d",
+   "suit": "cadred",
+   "partie": true,
+   "demontage": {
+    "etape": 10
+   },
+   "cle": "trcd",
+   "nom": "Côté droit : traverse sous l'assise",
+   "fil": "z",
+   "dans": [
+    "cadred",
+    "avd",
+    "assise",
+    "trav-av",
+    "trav-ar"
+   ],
+   "dims": [
+    2,
+    5,
+    34.007
+   ],
+   "pos": [
+    16.725,
+    40.5,
+    4.05
+   ],
+   "rot": [
+    -2.033,
+    5.992,
+    0
+   ]
+  },
+  {
+   "id": "pd-cote-d",
+   "suit": "cadred",
+   "partie": true,
+   "demontage": {
+    "etape": 10
+   },
+   "cle": "trpd",
+   "nom": "Côté droit : traverse du bas",
+   "fil": "z",
+   "dans": [
+    "cadred",
+    "avd"
+   ],
+   "dims": [
+    2,
+    3,
+    36.752
+   ],
+   "pos": [
+    16.725,
+    13.0,
+    2.66
+   ],
+   "rot": [
+    0.157,
+    5.543,
+    0
+   ]
+  },
+  {
+   "cle": "cadreg",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "forme": "profil",
+   "pos": [
+    -14.95,
+    0,
+    0
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      -17.17,
+      0.0
+     ],
+     [
+      -12.85,
+      36.56
+     ],
+     [
+      -12.85,
+      44.16
+     ],
+     [
+      -21.89,
+      89.53
+     ],
+     [
+      -24.65,
+      89.0
+     ],
+     [
+      -16.79,
+      47.06
+     ],
+     [
+      -16.55,
+      41.7
+     ],
+     [
+      -16.79,
+      36.32
+     ],
+     [
+      -19.97,
+      0.0
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -11,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "avg",
+    "trcg",
+    "trpg",
+    "assise"
+   ]
+  },
+  {
+   "id": "pd-cote-g",
+   "suit": "cadreg",
+   "partie": true,
+   "demontage": {
+    "etape": 5
+   },
+   "cle": "avg",
+   "nom": "Côté gauche : pied avant",
+   "dims": [
+    3,
+    43.6,
+    3
+   ],
+   "pos": [
+    -18.5,
+    21.8,
+    22.45
+   ],
+   "fil": "y",
+   "dans": [
+    "cadreg",
+    "trcg",
+    "trpg",
+    "assise",
+    "trav-av"
+   ]
+  },
+  {
+   "id": "pd-cote-g",
+   "suit": "cadreg",
+   "partie": true,
+   "demontage": {
+    "etape": 5
+   },
+   "cle": "trcg",
+   "nom": "Côté gauche : traverse sous l'assise",
+   "fil": "z",
+   "dans": [
+    "cadreg",
+    "avg",
+    "assise",
+    "trav-av",
+    "trav-ar"
+   ],
+   "dims": [
+    2,
+    5,
+    34.007
+   ],
+   "pos": [
+    -16.725,
+    40.5,
+    4.05
+   ],
+   "rot": [
+    -2.033,
+    -5.992,
+    0
+   ]
+  },
+  {
+   "id": "pd-cote-g",
+   "suit": "cadreg",
+   "partie": true,
+   "demontage": {
+    "etape": 5
+   },
+   "cle": "trpg",
+   "nom": "Côté gauche : traverse du bas",
+   "fil": "z",
+   "dans": [
+    "cadreg",
+    "avg"
+   ],
+   "dims": [
+    2,
+    3,
+    36.752
+   ],
+   "pos": [
+    -16.725,
+    13.0,
+    2.66
+   ],
+   "rot": [
+    0.157,
+    -5.543,
+    0
+   ]
+  },
+  {
+   "cle": "trav-av",
+   "id": "pd-traverse-av",
+   "nom": "Traverse avant",
+   "dims": [
+    34,
+    5,
+    2
+   ],
+   "pos": [
+    0,
+    41.1,
+    22.45
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     3,
+     -10,
+     8
+    ]
+   },
+   "dans": [
+    "avd",
+    "avg"
+   ]
+  },
+  {
+   "cle": "trav-ar",
+   "id": "pd-traverse-ar",
+   "nom": "Traverse arrière",
+   "dims": [
+    26.9,
+    5,
+    2
+   ],
+   "pos": [
+    0,
+    39.8,
+    -14.35
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     3,
+     -13,
+     -5
+    ]
+   },
+   "dans": [
+    "cadred",
+    "cadreg"
+   ]
+  },
+  {
+   "cle": "assise",
+   "id": "pd-assise",
+   "nom": "Assise",
+   "forme": "profil",
+   "pos": [
+    0,
+    43.657,
+    4.15
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.3,
+    "points": [
+     [
+      13.4,
+      -20.5
+     ],
+     [
+      13.4,
+      -17.0
+     ],
+     [
+      17.0,
+      -17.0
+     ],
+     [
+      20.95,
+      19.5
+     ],
+     [
+      20.75,
+      20.0
+     ],
+     [
+      20.4,
+      20.35
+     ],
+     [
+      19.95,
+      20.5
+     ],
+     [
+      -19.95,
+      20.5
+     ],
+     [
+      -20.4,
+      20.35
+     ],
+     [
+      -20.75,
+      20.0
+     ],
+     [
+      -20.95,
+      19.5
+     ],
+     [
+      -17.0,
+      -17.0
+     ],
+     [
+      -13.4,
+      -17.0
+     ],
+     [
+      -13.4,
+      -20.5
+     ]
+    ]
+   },
+   "rot": [
+    -2.021,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     -30,
+     4,
+     8
+    ]
+   },
+   "dans": [
+    "cadred",
+    "cadreg",
+    "avd",
+    "avg",
+    "trcd",
+    "trcg",
+    "trav-av",
+    "trav-ar",
+    "dossier",
+    "dossier-bas"
+   ]
+  },
+  {
+   "cle": "dossier",
+   "id": "pd-dossier",
+   "nom": "Dossier",
+   "forme": "profil",
+   "pos": [
+    0,
+    85.489,
+    -22.518
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 5,
+    "points": [
+     [
+      -13.45,
+      0.9
+     ],
+     [
+      -12.105,
+      0.714
+     ],
+     [
+      -10.76,
+      0.547
+     ],
+     [
+      -9.415,
+      0.4
+     ],
+     [
+      -8.07,
+      0.273
+     ],
+     [
+      -6.725,
+      0.165
+     ],
+     [
+      -5.38,
+      0.077
+     ],
+     [
+      -4.035,
+      0.008
+     ],
+     [
+      -2.69,
+      -0.041
+     ],
+     [
+      -1.345,
+      -0.07
+     ],
+     [
+      0.0,
+      -0.08
+     ],
+     [
+      1.345,
+      -0.07
+     ],
+     [
+      2.69,
+      -0.041
+     ],
+     [
+      4.035,
+      0.008
+     ],
+     [
+      5.38,
+      0.077
+     ],
+     [
+      6.725,
+      0.165
+     ],
+     [
+      8.07,
+      0.273
+     ],
+     [
+      9.415,
+      0.4
+     ],
+     [
+      10.76,
+      0.547
+     ],
+     [
+      12.105,
+      0.714
+     ],
+     [
+      13.45,
+      0.9
+     ],
+     [
+      13.45,
+      -0.9
+     ],
+     [
+      12.105,
+      -1.086
+     ],
+     [
+      10.76,
+      -1.253
+     ],
+     [
+      9.415,
+      -1.4
+     ],
+     [
+      8.07,
+      -1.527
+     ],
+     [
+      6.725,
+      -1.635
+     ],
+     [
+      5.38,
+      -1.723
+     ],
+     [
+      4.035,
+      -1.792
+     ],
+     [
+      2.69,
+      -1.841
+     ],
+     [
+      1.345,
+      -1.87
+     ],
+     [
+      0.0,
+      -1.88
+     ],
+     [
+      -1.345,
+      -1.87
+     ],
+     [
+      -2.69,
+      -1.841
+     ],
+     [
+      -4.035,
+      -1.792
+     ],
+     [
+      -5.38,
+      -1.723
+     ],
+     [
+      -6.725,
+      -1.635
+     ],
+     [
+      -8.07,
+      -1.527
+     ],
+     [
+      -9.415,
+      -1.4
+     ],
+     [
+      -10.76,
+      -1.253
+     ],
+     [
+      -12.105,
+      -1.086
+     ],
+     [
+      -13.45,
+      -0.9
+     ]
+    ]
+   },
+   "rot": [
+    -11.269,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     3,
+     9,
+     -9
+    ]
+   },
+   "dans": [
+    "cadred",
+    "cadreg",
+    "latte0",
+    "latte1",
+    "latte2",
+    "assise"
+   ]
+  },
+  {
+   "cle": "dossier-bas",
+   "id": "pd-dossier",
+   "nom": "Dossier : traverse du bas",
+   "dims": [
+    26.9,
+    3,
+    2
+   ],
+   "pos": [
+    0,
+    56.558,
+    -16.753
+   ],
+   "fil": "x",
+   "rot": [
+    -11.269,
+    0,
+    0
+   ],
+   "suit": "dossier",
+   "partie": true,
+   "demontage": {
+    "etape": 6
+   },
+   "dans": [
+    "cadred",
+    "cadreg",
+    "latte0",
+    "latte1",
+    "latte2",
+    "assise"
+   ]
+  },
+  {
+   "cle": "latte0",
+   "id": "pd-dossier",
+   "nom": "Dossier : barreau",
+   "dims": [
+    2.5,
+    28.517,
+    1
+   ],
+   "pos": [
+    -5.55,
+    70.437,
+    -20.018
+   ],
+   "fil": "y",
+   "rot": [
+    -13.238,
+    0,
+    0
+   ],
+   "suit": "dossier",
+   "partie": true,
+   "demontage": {
+    "etape": 6
+   },
+   "dans": [
+    "dossier",
+    "dossier-bas"
+   ]
+  },
+  {
+   "cle": "latte1",
+   "id": "pd-dossier",
+   "nom": "Dossier : barreau",
+   "dims": [
+    2.5,
+    28.517,
+    1
+   ],
+   "pos": [
+    0,
+    70.437,
+    -20.018
+   ],
+   "fil": "y",
+   "rot": [
+    -13.238,
+    0,
+    0
+   ],
+   "suit": "dossier",
+   "partie": true,
+   "demontage": {
+    "etape": 6
+   },
+   "dans": [
+    "dossier",
+    "dossier-bas"
+   ]
+  },
+  {
+   "cle": "latte2",
+   "id": "pd-dossier",
+   "nom": "Dossier : barreau",
+   "dims": [
+    2.5,
+    28.517,
+    1
+   ],
+   "pos": [
+    5.55,
+    70.437,
+    -20.018
+   ],
+   "fil": "y",
+   "rot": [
+    -13.238,
+    0,
+    0
+   ],
+   "suit": "dossier",
+   "partie": true,
+   "demontage": {
+    "etape": 6
+   },
+   "dans": [
+    "dossier",
+    "dossier-bas"
+   ]
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "!noir",
+   "pos": [
+    12.65,
+    39.8,
+    -14.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadred",
+   "demontage": {
+    "etape": 3,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "noir",
+   "pos": [
+    12.65,
+    39.8,
+    -14.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadred",
+   "couleur": "#232323",
+   "demontage": {
+    "etape": 3,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "!noir",
+   "pos": [
+    16.2,
+    41.1,
+    22.45
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadred",
+   "etiquette": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "noir",
+   "pos": [
+    16.2,
+    41.1,
+    22.45
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadred",
+   "couleur": "#232323",
+   "etiquette": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "!noir",
+   "pos": [
+    12.65,
+    85.489,
+    -22.518
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadred",
+   "demontage": {
+    "etape": 3,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "noir",
+   "pos": [
+    12.65,
+    85.489,
+    -22.518
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadred",
+   "couleur": "#232323",
+   "demontage": {
+    "etape": 3,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "!noir",
+   "pos": [
+    -12.65,
+    39.8,
+    -14.35
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadreg",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "noir",
+   "pos": [
+    -12.65,
+    39.8,
+    -14.35
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadreg",
+   "couleur": "#232323",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "!noir",
+   "pos": [
+    -16.2,
+    41.1,
+    22.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadreg",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "noir",
+   "pos": [
+    -16.2,
+    41.1,
+    22.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadreg",
+   "couleur": "#232323",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "!noir",
+   "pos": [
+    -12.65,
+    85.489,
+    -22.518
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadreg",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "104321",
+   "nom": "Vis d'assemblage",
+   "type": "vis",
+   "si": "noir",
+   "pos": [
+    -12.65,
+    85.489,
+    -22.518
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 7,
+   "d": 0.7,
+   "tete": "fraisee",
+   "suit": "cadreg",
+   "couleur": "#232323",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -16.25,
+    42.7,
+    22.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-av",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -16.25,
+    39.5,
+    22.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-av",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -12.7,
+    41.4,
+    -14.35
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -12.7,
+    38.2,
+    -14.35
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -13.4,
+    87.058,
+    -22.83
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "dossier",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -13.4,
+    83.92,
+    -22.205
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "dossier",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    -13.4,
+    56.558,
+    -16.753
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "dossier",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    16.25,
+    42.7,
+    22.45
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-av",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    16.25,
+    39.5,
+    22.45
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-av",
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    12.7,
+    41.4,
+    -14.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    12.7,
+    38.2,
+    -14.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    13.4,
+    87.058,
+    -22.83
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "dossier",
+   "etiquette": true,
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    13.4,
+    83.92,
+    -22.205
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "dossier",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "pos": [
+    13.4,
+    56.558,
+    -16.753
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 3,
+   "suit": "dossier",
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.2,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "122620",
+   "nom": "Équerre d'assise",
+   "type": "assemblage",
+   "pos": [
+    11.2,
+    42.55,
+    21.45
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E9E4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2,
+      0.16
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.08
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      0.2,
+      2
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.22,
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ],
+     "matiere": "noir",
+     "couleur": "#6d7075"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      -0.92,
+      0.05,
+      -1.0
+     ],
+     "rot": [
+      -45,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      0.92,
+      0.05,
+      -1.0
+     ],
+     "rot": [
+      -45,
+      0,
+      0
+     ]
+    }
+   ],
+   "suit": "trav-av",
+   "etiquette": true,
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Vis d'équerre",
+   "type": "vis",
+   "pos": [
+    11.2,
+    44.0,
+    20.45
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "suit": "trav-av",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "122620",
+   "nom": "Équerre d'assise",
+   "type": "assemblage",
+   "pos": [
+    -11.2,
+    42.55,
+    21.45
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E9E4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2,
+      0.16
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.08
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      0.2,
+      2
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.22,
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ],
+     "matiere": "noir",
+     "couleur": "#6d7075"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      -0.92,
+      0.05,
+      -1.0
+     ],
+     "rot": [
+      -45,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      0.92,
+      0.05,
+      -1.0
+     ],
+     "rot": [
+      -45,
+      0,
+      0
+     ]
+    }
+   ],
+   "suit": "trav-av",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Vis d'équerre",
+   "type": "vis",
+   "pos": [
+    -11.2,
+    44.0,
+    20.45
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "suit": "trav-av",
+   "etiquette": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "122620",
+   "nom": "Équerre d'assise",
+   "type": "assemblage",
+   "pos": [
+    8.0,
+    41.25,
+    -13.35
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E9E4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2,
+      0.16
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.08
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      0.2,
+      2
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.22,
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ],
+     "matiere": "noir",
+     "couleur": "#6d7075"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      -0.92,
+      0.05,
+      1.0
+     ],
+     "rot": [
+      45,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      0.92,
+      0.05,
+      1.0
+     ],
+     "rot": [
+      45,
+      0,
+      0
+     ]
+    }
+   ],
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Vis d'équerre",
+   "type": "vis",
+   "pos": [
+    8.0,
+    42.7,
+    -12.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "122620",
+   "nom": "Équerre d'assise",
+   "type": "assemblage",
+   "pos": [
+    -8.0,
+    41.25,
+    -13.35
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E9E4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      2,
+      0.16
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.08
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2,
+      0.2,
+      2
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.22,
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ],
+     "matiere": "noir",
+     "couleur": "#6d7075"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      -0.92,
+      0.05,
+      1.0
+     ],
+     "rot": [
+      45,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.16,
+      0.18,
+      2.5
+     ],
+     "pos": [
+      0.92,
+      0.05,
+      1.0
+     ],
+     "rot": [
+      45,
+      0,
+      0
+     ]
+    }
+   ],
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Vis d'équerre",
+   "type": "vis",
+   "pos": [
+    -8.0,
+    42.7,
+    -12.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "suit": "trav-ar",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "10083377",
+   "nom": "Clé hexagonale",
+   "type": "assemblage",
+   "pos": [
+    26,
+    0.3,
+    22
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.45,
+     "droit": true,
+     "points": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1.5,
+       0,
+       0
+      ],
+      [
+       1.9,
+       0,
+       0.2
+      ],
+      [
+       2.6,
+       0,
+       3.4
+      ],
+      [
+       3.0,
+       0,
+       3.6
+      ],
+      [
+       4.5,
+       0,
+       3.6
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "echelle": 1.8
+   }
+  }
+ ]
+}
