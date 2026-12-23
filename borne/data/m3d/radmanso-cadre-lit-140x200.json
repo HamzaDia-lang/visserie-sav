@@ -1,0 +1,7257 @@
+{
+ "notice": "AA-2564895-4",
+ "titre": "RÅDMANSÖ cadre de lit 140x200",
+ "sources": {
+  "cotes": "dessins PDoc AA-2538464, 2538844, 2677098, 2677306, 2676930, 2538845, 2538842",
+  "montage": "notice AA-2564895-4, étapes 1 à 27, lue à l'envers"
+ },
+ "params": {
+  "L": 140,
+  "H": 200
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les supports de lattes, leurs vis et les bandes de feutre",
+   "notice": "étapes 27 à 25"
+  },
+  {
+   "titre": "Retirer les 2 vis de réglage des barres",
+   "notice": "étape 24"
+  },
+  {
+   "titre": "Retirer les 2 vis des barres sur les rails",
+   "notice": "étape 23"
+  },
+  {
+   "titre": "Retirer les 2 barres de renfort",
+   "notice": "étapes 22 et 21"
+  },
+  {
+   "titre": "Retirer le manchon de la poutre",
+   "notice": "étapes 22 et 19"
+  },
+  {
+   "titre": "Soulever la poutre centrale",
+   "notice": "étape 20"
+  },
+  {
+   "titre": "Dévisser les 2 supports de la poutre (hauteur réglable)",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Dévisser les 16 vis des rails (rangée réglable)",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer les 2 rails porte-lattes",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Dévisser les 6 vis du dossier avec la clé",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer le dossier",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Dévisser les 2 vis du tube du milieu",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Retirer le tube du milieu",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Retirer les 4 équerres d'angle",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Dévisser les pieds avant",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Retirer les 2 pieds avant, leurs caches et pieds réglables",
+   "notice": "étapes 11 et 10"
+  },
+  {
+   "titre": "Desserrer les 8 excentriques avec la clé et les sortir",
+   "notice": "étapes 13, 8, 7 et 6"
+  },
+  {
+   "titre": "Écarter les côtés et les traverses",
+   "notice": "étapes 13, 8 et 7"
+  },
+  {
+   "titre": "Retirer les 12 tourillons",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Dévisser les 8 goujons d'excentrique",
+   "notice": "étapes 9 et 4"
+  },
+  {
+   "titre": "Retirer les 4 écrous manchons de la traverse de tête",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Dévisser les pieds de tête",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 2 pieds de tête",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les pieds réglables de la tête et leurs caches",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-cote-g",
+   "nom": "Côté gauche du cadre",
+   "dims": [
+    2.2,
+    19.0,
+    201.0
+   ],
+   "pos": [
+    -71.7,
+    30.1,
+    0.0
+   ],
+   "cle": "cg",
+   "fil": "z",
+   "dans": [
+    "tete",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 18,
+    "depl": [
+     -35,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "nom": "Côté droit du cadre",
+   "dims": [
+    2.2,
+    19.0,
+    201.0
+   ],
+   "pos": [
+    71.7,
+    30.1,
+    0.0
+   ],
+   "cle": "cd",
+   "fil": "z",
+   "dans": [
+    "tete",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 18,
+    "depl": [
+     35,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-traverse-tete",
+   "nom": "Traverse de tête",
+   "dims": [
+    147.6,
+    19.0,
+    2.2
+   ],
+   "pos": [
+    0.0,
+    30.1,
+    -101.6
+   ],
+   "cle": "tete",
+   "fil": "x",
+   "dans": [
+    "cg",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 18,
+    "depl": [
+     0,
+     0,
+     -30
+    ]
+   }
+  },
+  {
+   "id": "pd-traverse-pied",
+   "nom": "Traverse de pied",
+   "dims": [
+    147.6,
+    19.0,
+    2.2
+   ],
+   "pos": [
+    0.0,
+    30.1,
+    101.6
+   ],
+   "cle": "pied",
+   "fil": "x",
+   "dans": [
+    "cg",
+    "cd"
+   ],
+   "demontage": {
+    "etape": 18,
+    "depl": [
+     0,
+     0,
+     34
+    ]
+   }
+  },
+  {
+   "id": "pd-dossier",
+   "nom": "Dossier de la tête de lit (position haute ou basse : réglable)",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 147.6,
+    "points": [
+     [
+      4.219,
+      -20.856
+     ],
+     [
+      -6.35,
+      20.309
+     ],
+     [
+      -4.219,
+      20.856
+     ],
+     [
+      6.35,
+      -20.309
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    76.856,
+    -108.419
+   ],
+   "cle": "dos",
+   "fil": "x",
+   "dans": [
+    "ph0",
+    "ph1",
+    "pm"
+   ],
+   "demontage": {
+    "etape": 11,
+    "depl": [
+     0,
+     22,
+     14
+    ]
+   }
+  },
+  {
+   "id": "10127628",
+   "nom": "Pied de tête gauche",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    40.0,
+    -104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 41.5,
+     "pos": [
+      0,
+      -17.75,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 12.735,
+     "pos": [
+      0,
+      9.326,
+      -0.728
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      -6.565,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 28.5,
+     "pos": [
+      0,
+      29.454,
+      -5.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      -14.4,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.2,
+      3.8
+     ],
+     "pos": [
+      0,
+      -19.6,
+      1.7
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      4.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      -17.5,
+      3.7
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 23,
+    "depl": [
+     -6,
+     0,
+     -42
+    ],
+    "echelle": 1
+   },
+   "cle": "ph0",
+   "dans": [
+    "tete",
+    "dos"
+   ]
+  },
+  {
+   "id": "10127628",
+   "nom": "Pied de tête droit",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    40.0,
+    -104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 41.5,
+     "pos": [
+      0,
+      -17.75,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 12.735,
+     "pos": [
+      0,
+      9.326,
+      -0.728
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      -6.565,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 28.5,
+     "pos": [
+      0,
+      29.454,
+      -5.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      -14.4,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.2,
+      3.8
+     ],
+     "pos": [
+      0,
+      -19.6,
+      1.7
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      4.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      -17.5,
+      3.7
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 23,
+    "depl": [
+     6,
+     0,
+     -42
+    ],
+    "echelle": 1
+   },
+   "cle": "ph1",
+   "dans": [
+    "tete",
+    "dos"
+   ]
+  },
+  {
+   "id": "10127607",
+   "nom": "Tube du milieu de la tête de lit",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    40.0,
+    -104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 20.2,
+     "pos": [
+      0,
+      -7.1,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 12.735,
+     "pos": [
+      0,
+      9.326,
+      -0.728
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      -6.565,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 28.5,
+     "pos": [
+      0,
+      29.454,
+      -5.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      -14.4,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "depl": [
+     0,
+     0,
+     -48
+    ],
+    "echelle": 1
+   },
+   "cle": "pm",
+   "dans": [
+    "tete",
+    "dos"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du dossier, pied gauche",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -62.8,
+    67.521,
+    -107.984
+   ],
+   "dir": [
+    0,
+    -0.2486898871648548,
+    -0.9685831611286311
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "ph0",
+    "dos"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du dossier, pied gauche",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -62.8,
+    79.918,
+    -111.167
+   ],
+   "dir": [
+    0,
+    -0.2486898871648548,
+    -0.9685831611286311
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "ph0",
+    "dos"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du dossier, pied droit",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    62.8,
+    67.521,
+    -107.984
+   ],
+   "dir": [
+    0,
+    -0.2486898871648548,
+    -0.9685831611286311
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "ph1",
+    "dos"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du dossier, pied droit",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    62.8,
+    79.918,
+    -111.167
+   ],
+   "dir": [
+    0,
+    -0.2486898871648548,
+    -0.9685831611286311
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "ph1",
+    "dos"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du dossier, tube du milieu",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    0.0,
+    67.521,
+    -107.984
+   ],
+   "dir": [
+    0,
+    -0.2486898871648548,
+    -0.9685831611286311
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "pm",
+    "dos"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du dossier, tube du milieu",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    0.0,
+    79.918,
+    -111.167
+   ],
+   "dir": [
+    0,
+    -0.2486898871648548,
+    -0.9685831611286311
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "pm",
+    "dos"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du pied de tête gauche",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -62.8,
+    27.0,
+    -103.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 14,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph0",
+   "dans": [
+    "ph0",
+    "tete"
+   ]
+  },
+  {
+   "id": "100673",
+   "nom": "Écrou manchon du pied de tête gauche",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    27.0,
+    -100.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "ph0"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du pied de tête gauche",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -62.8,
+    36.6,
+    -103.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 14,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph0",
+   "dans": [
+    "ph0",
+    "tete"
+   ]
+  },
+  {
+   "id": "100673",
+   "nom": "Écrou manchon du pied de tête gauche",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    36.6,
+    -100.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "ph0"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du pied de tête droit",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    62.8,
+    27.0,
+    -103.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 14,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph1",
+   "dans": [
+    "ph1",
+    "tete"
+   ]
+  },
+  {
+   "id": "100673",
+   "nom": "Écrou manchon du pied de tête droit",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    27.0,
+    -100.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "ph1"
+   ]
+  },
+  {
+   "id": "106626",
+   "nom": "Vis du pied de tête droit",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    62.8,
+    36.6,
+    -103.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 14,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph1",
+   "dans": [
+    "ph1",
+    "tete"
+   ]
+  },
+  {
+   "id": "100673",
+   "nom": "Écrou manchon du pied de tête droit",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    36.6,
+    -100.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "ph1"
+   ]
+  },
+  {
+   "id": "105109",
+   "nom": "Vis du tube du milieu",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    0.0,
+    24.2,
+    -102.5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "tete",
+    "pm"
+   ]
+  },
+  {
+   "id": "105109",
+   "nom": "Vis du tube du milieu",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    0.0,
+    37.0,
+    -102.5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "tete",
+    "pm"
+   ]
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    -71.7,
+    24.6,
+    -100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de pied",
+   "type": "assemblage",
+   "pos": [
+    -71.7,
+    24.6,
+    100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      -3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "pied",
+   "dans": [
+    "pied",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "10082667",
+   "nom": "Écrou manchon du goujon, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    -71.7,
+    24.6,
+    -102.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "tete",
+   "dans": [
+    "tete"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté gauche",
+   "type": "assemblage",
+   "pos": [
+    -70.6,
+    24.6,
+    -95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      -0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cg",
+   "dans": [
+    "cg"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté gauche",
+   "type": "assemblage",
+   "pos": [
+    -70.6,
+    24.6,
+    95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      -0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cg",
+   "dans": [
+    "cg"
+   ]
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    -71.7,
+    34.6,
+    -100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de pied",
+   "type": "assemblage",
+   "pos": [
+    -71.7,
+    34.6,
+    100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      -3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "pied",
+   "dans": [
+    "pied",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "10082667",
+   "nom": "Écrou manchon du goujon, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    -71.7,
+    34.6,
+    -102.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "tete",
+   "dans": [
+    "tete"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté gauche",
+   "type": "assemblage",
+   "pos": [
+    -70.6,
+    34.6,
+    -95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      -0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cg",
+   "dans": [
+    "cg"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté gauche",
+   "type": "assemblage",
+   "pos": [
+    -70.6,
+    34.6,
+    95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      -0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cg",
+   "dans": [
+    "cg"
+   ]
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté gauche",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -71.7,
+    22.1,
+    -100.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "tete"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté gauche",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -71.7,
+    22.1,
+    100.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté gauche",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -71.7,
+    29.6,
+    -100.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "tete"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté gauche",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -71.7,
+    29.6,
+    100.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté gauche",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -71.7,
+    37.1,
+    -100.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "tete"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté gauche",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -71.7,
+    37.1,
+    100.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    71.7,
+    24.6,
+    -100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de pied",
+   "type": "assemblage",
+   "pos": [
+    71.7,
+    24.6,
+    100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      -3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "pied",
+   "dans": [
+    "pied",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "10082667",
+   "nom": "Écrou manchon du goujon, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    71.7,
+    24.6,
+    -102.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "tete",
+   "dans": [
+    "tete"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté droit",
+   "type": "assemblage",
+   "pos": [
+    70.6,
+    24.6,
+    -95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      -0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cd",
+   "dans": [
+    "cd"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté droit",
+   "type": "assemblage",
+   "pos": [
+    70.6,
+    24.6,
+    95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      -0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cd",
+   "dans": [
+    "cd"
+   ]
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    71.7,
+    34.6,
+    -100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon d’excentrique, traverse de pied",
+   "type": "assemblage",
+   "pos": [
+    71.7,
+    34.6,
+    100.6
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 4.6,
+     "pos": [
+      0,
+      0,
+      -3.3
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.3,
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -6.0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "pied",
+   "dans": [
+    "pied",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "10082667",
+   "nom": "Écrou manchon du goujon, traverse de tête",
+   "type": "assemblage",
+   "pos": [
+    71.7,
+    34.6,
+    -102.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "tete",
+   "dans": [
+    "tete"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté droit",
+   "type": "assemblage",
+   "pos": [
+    70.6,
+    34.6,
+    -95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      -0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cd",
+   "dans": [
+    "cd"
+   ]
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique, côté droit",
+   "type": "assemblage",
+   "pos": [
+    70.6,
+    34.6,
+    95.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.7,
+     "pos": [
+      0.85,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.1,
+     "pos": [
+      -0.02,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "cd",
+   "dans": [
+    "cd"
+   ]
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté droit",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    71.7,
+    22.1,
+    -100.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "tete"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté droit",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    71.7,
+    22.1,
+    100.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté droit",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    71.7,
+    29.6,
+    -100.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "tete"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté droit",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    71.7,
+    29.6,
+    100.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté droit",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    71.7,
+    37.1,
+    -100.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "tete"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon, côté droit",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    71.7,
+    37.1,
+    100.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "pied"
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10127608",
+   "nom": "Pied avant gauche",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    0.0,
+    100.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 23.5,
+     "pos": [
+      0,
+      13.25,
+      4.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.2,
+      9.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      25.0,
+      -0.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.2,
+      4.0
+     ],
+     "pos": [
+      0,
+      20.4,
+      2.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      4.5,
+      0.2
+     ],
+     "pos": [
+      0,
+      22.6,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "depl": [
+     0,
+     0,
+     30
+    ],
+    "echelle": 1
+   },
+   "cle": "pp0",
+   "dans": [
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -64.4,
+    21.9,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp0",
+   "dans": [
+    "pp0",
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -64.4,
+    28.3,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp0",
+   "dans": [
+    "pp0",
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -61.2,
+    21.9,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp0",
+   "dans": [
+    "pp0",
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -61.2,
+    28.3,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp0",
+   "dans": [
+    "pp0",
+    "pied"
+   ]
+  },
+  {
+   "id": "10127608",
+   "nom": "Pied avant droit",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    0.0,
+    100.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 23.5,
+     "pos": [
+      0,
+      13.25,
+      4.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.2,
+      9.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      25.0,
+      -0.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.2,
+      4.0
+     ],
+     "pos": [
+      0,
+      20.4,
+      2.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      4.5,
+      0.2
+     ],
+     "pos": [
+      0,
+      22.6,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "depl": [
+     0,
+     0,
+     30
+    ],
+    "echelle": 1
+   },
+   "cle": "pp1",
+   "dans": [
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    61.2,
+    21.9,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp1",
+   "dans": [
+    "pp1",
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    61.2,
+    28.3,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp1",
+   "dans": [
+    "pp1",
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    64.4,
+    21.9,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp1",
+   "dans": [
+    "pp1",
+    "pied"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du pied avant droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    64.4,
+    28.3,
+    100.55
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp1",
+   "dans": [
+    "pp1",
+    "pied"
+   ]
+  },
+  {
+   "id": "10124144",
+   "nom": "Cache du pied réglable",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    1.3,
+    -104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.6,
+       -0.5
+      ],
+      [
+       1.7,
+       -0.5
+      ],
+      [
+       1.8,
+       0.5
+      ],
+      [
+       1.45,
+       0.5
+      ],
+      [
+       1.4,
+       -0.2
+      ],
+      [
+       0.6,
+       -0.2
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 2,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph0",
+   "dans": [
+    "ph0"
+   ]
+  },
+  {
+   "id": "10036540",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    0.5,
+    -104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 3.0,
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 3,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph0",
+   "dans": [
+    "ph0"
+   ]
+  },
+  {
+   "id": "10124144",
+   "nom": "Cache du pied réglable",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    1.3,
+    -104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.6,
+       -0.5
+      ],
+      [
+       1.7,
+       -0.5
+      ],
+      [
+       1.8,
+       0.5
+      ],
+      [
+       1.45,
+       0.5
+      ],
+      [
+       1.4,
+       -0.2
+      ],
+      [
+       0.6,
+       -0.2
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 2,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph1",
+   "dans": [
+    "ph1"
+   ]
+  },
+  {
+   "id": "10036540",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    0.5,
+    -104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 3.0,
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 3,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "ph1",
+   "dans": [
+    "ph1"
+   ]
+  },
+  {
+   "id": "10124144",
+   "nom": "Cache du pied réglable",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    1.3,
+    104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.6,
+       -0.5
+      ],
+      [
+       1.7,
+       -0.5
+      ],
+      [
+       1.8,
+       0.5
+      ],
+      [
+       1.45,
+       0.5
+      ],
+      [
+       1.4,
+       -0.2
+      ],
+      [
+       0.6,
+       -0.2
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp0",
+   "dans": [
+    "pp0"
+   ]
+  },
+  {
+   "id": "10036540",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "pos": [
+    -62.8,
+    0.5,
+    104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 3.0,
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 3,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp0",
+   "dans": [
+    "pp0"
+   ]
+  },
+  {
+   "id": "10124144",
+   "nom": "Cache du pied réglable",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    1.3,
+    104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.6,
+       -0.5
+      ],
+      [
+       1.7,
+       -0.5
+      ],
+      [
+       1.8,
+       0.5
+      ],
+      [
+       1.45,
+       0.5
+      ],
+      [
+       1.4,
+       -0.2
+      ],
+      [
+       0.6,
+       -0.2
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 2,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp1",
+   "dans": [
+    "pp1"
+   ]
+  },
+  {
+   "id": "10036540",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "pos": [
+    62.8,
+    0.5,
+    104.1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 3.0,
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 3,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pp1",
+   "dans": [
+    "pp1"
+   ]
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d’angle",
+   "type": "assemblage",
+   "cle": "eq0",
+   "pos": [
+    -60.6,
+    23.55,
+    -90.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "tete",
+    "pied"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.9,
+      29.88
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, côté",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.15,
+    23.55,
+    -80.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq0",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, traverse",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -50.6,
+    23.55,
+    -101.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq0",
+    "tete",
+    "pied"
+   ]
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d’angle",
+   "type": "assemblage",
+   "cle": "eq1",
+   "pos": [
+    -60.6,
+    23.55,
+    90.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "tete",
+    "pied"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.9,
+      29.88
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, côté",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.15,
+    23.55,
+    80.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq1",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, traverse",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -50.6,
+    23.55,
+    101.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq1",
+    "tete",
+    "pied"
+   ]
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d’angle",
+   "type": "assemblage",
+   "cle": "eq2",
+   "pos": [
+    60.6,
+    23.55,
+    -90.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "tete",
+    "pied"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.9,
+      29.88
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, côté",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.15,
+    23.55,
+    -80.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq2",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, traverse",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    50.6,
+    23.55,
+    -101.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq2",
+    "tete",
+    "pied"
+   ]
+  },
+  {
+   "id": "103160",
+   "nom": "Équerre d’angle",
+   "type": "assemblage",
+   "cle": "eq3",
+   "pos": [
+    60.6,
+    23.55,
+    90.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "tete",
+    "pied"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.9,
+      29.88
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, côté",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.15,
+    23.55,
+    80.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq3",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis d’équerre, traverse",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    50.6,
+    23.55,
+    101.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "eq3",
+    "tete",
+    "pied"
+   ]
+  },
+  {
+   "id": "10058751",
+   "nom": "Rail porte-lattes gauche",
+   "type": "assemblage",
+   "pos": [
+    -70.6,
+    27.8,
+    0.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      3.4,
+      200
+     ],
+     "pos": [
+      0.1,
+      1.7,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.4,
+      0.2,
+      200
+     ],
+     "pos": [
+      1.7,
+      0.1,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     16,
+     8,
+     0
+    ],
+    "echelle": 1
+   },
+   "cle": "rlg",
+   "suit": "cg",
+   "dans": [
+    "cg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    -89.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    -80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    -54.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    -19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    54.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail gauche",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -71.35,
+    29.7,
+    89.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cg",
+   "dans": [
+    "cg",
+    "rlg"
+   ]
+  },
+  {
+   "id": "10058751",
+   "nom": "Rail porte-lattes droit",
+   "type": "assemblage",
+   "pos": [
+    70.6,
+    27.8,
+    0.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      3.4,
+      200
+     ],
+     "pos": [
+      -0.1,
+      1.7,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.4,
+      0.2,
+      200
+     ],
+     "pos": [
+      -1.7,
+      0.1,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     -16,
+     8,
+     0
+    ],
+    "echelle": 1
+   },
+   "cle": "rld",
+   "suit": "cd",
+   "dans": [
+    "cd"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    -89.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    -80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    -54.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    -19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    54.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du rail droit",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    71.35,
+    29.7,
+    89.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "cd",
+   "dans": [
+    "cd",
+    "rld"
+   ]
+  },
+  {
+   "id": "139301",
+   "nom": "Support de la poutre, tête",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    28.55,
+    -100.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      11.0,
+      5.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      -0.3,
+      0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.6,
+      3.0
+     ],
+     "pos": [
+      -2.3,
+      -2.6,
+      1.6
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.6,
+      3.0
+     ],
+     "pos": [
+      2.3,
+      -2.6,
+      1.6
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.9,
+      0.3,
+      3.0
+     ],
+     "pos": [
+      0,
+      -4.75,
+      1.6
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0,
+     10,
+     12
+    ],
+    "echelle": 1.4
+   },
+   "cle": "plt",
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "pa"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du support de la poutre",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -3.2,
+    28.55,
+    -101.15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     10,
+     12
+    ],
+    "echelle": 1.8
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "plt"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du support de la poutre",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    3.2,
+    28.55,
+    -101.15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     10,
+     12
+    ],
+    "echelle": 1.8
+   },
+   "suit": "tete",
+   "dans": [
+    "tete",
+    "plt"
+   ]
+  },
+  {
+   "id": "139301",
+   "nom": "Support de la poutre, pied",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    28.55,
+    100.5
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      11.0,
+      5.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      -0.3,
+      -0.1
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.6,
+      3.0
+     ],
+     "pos": [
+      -2.3,
+      -2.6,
+      -1.6
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.6,
+      3.0
+     ],
+     "pos": [
+      2.3,
+      -2.6,
+      -1.6
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.9,
+      0.3,
+      3.0
+     ],
+     "pos": [
+      0,
+      -4.75,
+      -1.6
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0,
+     10,
+     -12
+    ],
+    "echelle": 1.4
+   },
+   "cle": "plp",
+   "suit": "pied",
+   "dans": [
+    "pied",
+    "pa"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du support de la poutre",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    -3.2,
+    28.55,
+    101.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     10,
+     -12
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pied",
+   "dans": [
+    "pied",
+    "plp"
+   ]
+  },
+  {
+   "id": "110789",
+   "nom": "Vis du support de la poutre",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.7,
+   "tete": "euro",
+   "pos": [
+    3.2,
+    28.55,
+    101.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "depl": [
+     0,
+     10,
+     -12
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pied",
+   "dans": [
+    "pied",
+    "plp"
+   ]
+  },
+  {
+   "id": "pd-poutre",
+   "nom": "Poutre centrale (2 parties coulissantes)",
+   "dims": [
+    4.0,
+    4.0,
+    200.4
+   ],
+   "pos": [
+    0.0,
+    26.0,
+    0.0
+   ],
+   "cle": "pa",
+   "matiere": "acier",
+   "fil": "z",
+   "dans": [
+    "plt",
+    "plp"
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     34,
+     0
+    ]
+   }
+  },
+  {
+   "id": "124402",
+   "nom": "Manchon de la poutre",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    26.0,
+    0.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.5,
+      0.2,
+      6.0
+     ],
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.4,
+      6.0
+     ],
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.4,
+      6.0
+     ],
+     "pos": [
+      2.2,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     48,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "cle": "mc",
+   "suit": "pa",
+   "dans": [
+    "pa"
+   ]
+  },
+  {
+   "id": "124401",
+   "nom": "Barre de renfort réglable, gauche",
+   "type": "assemblage",
+   "pos": [
+    -36.3,
+    27.6,
+    0.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      42.284,
+      0.4,
+      2.2
+     ],
+     "pos": [
+      -12.958,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      30.69,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      18.414,
+      -0.3,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     -8,
+     30,
+     0
+    ],
+    "echelle": 1
+   },
+   "cle": "bg",
+   "dans": [
+    "mc",
+    "rlg",
+    "rld"
+   ]
+  },
+  {
+   "id": "117327",
+   "nom": "Vis de la barre, sur le rail gauche",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -68.9,
+    27.8,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "bg",
+    "rlg",
+    "rld"
+   ]
+  },
+  {
+   "id": "117327",
+   "nom": "Vis de la barre, réglage de longueur",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -30.0,
+    27.8,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "suit": "bg",
+   "dans": [
+    "bg"
+   ],
+   "estime": true,
+   "note": "place du trou de réglage non dessinée"
+  },
+  {
+   "id": "124401",
+   "nom": "Barre de renfort réglable, droite",
+   "type": "assemblage",
+   "pos": [
+    36.3,
+    27.6,
+    0.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      42.284,
+      0.4,
+      2.2
+     ],
+     "pos": [
+      12.958,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      30.69,
+      0.3,
+      1.8
+     ],
+     "pos": [
+      -18.414,
+      -0.3,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     8,
+     30,
+     0
+    ],
+    "echelle": 1
+   },
+   "cle": "bd",
+   "dans": [
+    "mc",
+    "rlg",
+    "rld"
+   ]
+  },
+  {
+   "id": "117327",
+   "nom": "Vis de la barre, sur le rail droit",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    68.9,
+    27.8,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "dans": [
+    "bd",
+    "rlg",
+    "rld"
+   ]
+  },
+  {
+   "id": "117327",
+   "nom": "Vis de la barre, réglage de longueur",
+   "type": "vis",
+   "len": 0.6,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    30.0,
+    27.8,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "suit": "bd",
+   "dans": [
+    "bd"
+   ],
+   "estime": true,
+   "note": "place du trou de réglage non dessinée"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    -68.9,
+    28.1,
+    -93.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp-689-930",
+   "suit": "rlg",
+   "dans": [
+    "rlg"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -68.9,
+    28.3,
+    -93.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "rlg",
+   "dans": [
+    "rlg",
+    "sp-689-930"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    -68.9,
+    28.1,
+    93.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp-689930",
+   "suit": "rlg",
+   "dans": [
+    "rlg"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -68.9,
+    28.3,
+    93.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "rlg",
+   "dans": [
+    "rlg",
+    "sp-689930"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    68.9,
+    28.1,
+    -93.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp689-930",
+   "suit": "rld",
+   "dans": [
+    "rld"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    68.9,
+    28.3,
+    -93.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "rld",
+   "dans": [
+    "rld",
+    "sp689-930"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    68.9,
+    28.1,
+    93.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp689930",
+   "suit": "rld",
+   "dans": [
+    "rld"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    68.9,
+    28.3,
+    93.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "rld",
+   "dans": [
+    "rld",
+    "sp689930"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    -1.0,
+    28.0,
+    -90.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp-10-900",
+   "suit": "pa",
+   "dans": [
+    "pa"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -1.0,
+    28.2,
+    -90.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "pa",
+   "dans": [
+    "pa",
+    "sp-10-900"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    -1.0,
+    28.0,
+    90.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp-10900",
+   "suit": "pa",
+   "dans": [
+    "pa"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -1.0,
+    28.2,
+    90.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "pa",
+   "dans": [
+    "pa",
+    "sp-10900"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    1.0,
+    28.0,
+    -90.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp10-900",
+   "suit": "pa",
+   "dans": [
+    "pa"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    1.0,
+    28.2,
+    -90.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "pa",
+   "dans": [
+    "pa",
+    "sp10-900"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "pos": [
+    1.0,
+    28.0,
+    90.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      0,
+      2.85,
+      0.5
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "sp10900",
+   "suit": "pa",
+   "dans": [
+    "pa"
+   ],
+   "estime": true,
+   "note": "place le long du rail ou de la poutre lue sur le dessin de l’étape 25"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis du support de lattes",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    1.0,
+    28.2,
+    90.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "pa",
+   "dans": [
+    "pa",
+    "sp10900"
+   ],
+   "estime": true,
+   "note": "sous le support"
+  },
+  {
+   "id": "10075106",
+   "nom": "Feutre du rail gauche",
+   "dims": [
+    3.0,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    -68.7,
+    28.15,
+    -61.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "rlg",
+   "dans": [
+    "rlg",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long du rail lue sur l’étape 26",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     2,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10075106",
+   "nom": "Feutre du rail droit",
+   "dims": [
+    3.0,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    68.7,
+    28.15,
+    -61.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "rld",
+   "dans": [
+    "rld",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long du rail lue sur l’étape 26",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     -2,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10139631",
+   "nom": "Feutre de la poutre",
+   "dims": [
+    4.2,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    0.0,
+    28.05,
+    -61.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "pa",
+   "dans": [
+    "pa",
+    "mc",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long de la poutre lue sur l’étape 27",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10075106",
+   "nom": "Feutre du rail gauche",
+   "dims": [
+    3.0,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    -68.7,
+    28.15,
+    0.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "rlg",
+   "dans": [
+    "rlg",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long du rail lue sur l’étape 26",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     2,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10075106",
+   "nom": "Feutre du rail droit",
+   "dims": [
+    3.0,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    68.7,
+    28.15,
+    0.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "rld",
+   "dans": [
+    "rld",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long du rail lue sur l’étape 26",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     -2,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10139631",
+   "nom": "Feutre de la poutre",
+   "dims": [
+    4.2,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    0.0,
+    28.05,
+    0.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "pa",
+   "dans": [
+    "pa",
+    "mc",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long de la poutre lue sur l’étape 27",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10075106",
+   "nom": "Feutre du rail gauche",
+   "dims": [
+    3.0,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    -68.7,
+    28.15,
+    61.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "rlg",
+   "dans": [
+    "rlg",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long du rail lue sur l’étape 26",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     2,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10075106",
+   "nom": "Feutre du rail droit",
+   "dims": [
+    3.0,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    68.7,
+    28.15,
+    61.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "rld",
+   "dans": [
+    "rld",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long du rail lue sur l’étape 26",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     -2,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10139631",
+   "nom": "Feutre de la poutre",
+   "dims": [
+    4.2,
+    0.1,
+    59.5
+   ],
+   "pos": [
+    0.0,
+    28.05,
+    61.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6e6e70",
+   "suit": "pa",
+   "dans": [
+    "pa",
+    "mc",
+    "bg",
+    "bd"
+   ],
+   "estime": true,
+   "note": "place le long de la poutre lue sur l’étape 27",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "100049",
+   "nom": "Clé des excentriques",
+   "type": "assemblage",
+   "pos": [
+    -30.0,
+    3.0,
+    60.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 9.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.0,
+     "pos": [
+      1.5,
+      0,
+      4.5
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "outil": true
+  },
+  {
+   "id": "100001",
+   "nom": "Clé fournie 4 mm",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    3.0,
+    60.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 9.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.0,
+     "pos": [
+      1.5,
+      0,
+      4.5
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "outil": true
+  },
+  {
+   "id": "100002",
+   "nom": "Clé fournie 5 mm",
+   "type": "assemblage",
+   "pos": [
+    30.0,
+    3.0,
+    60.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 9.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.0,
+     "pos": [
+      1.5,
+      0,
+      4.5
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 22,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "outil": true
+  }
+ ]
+}
