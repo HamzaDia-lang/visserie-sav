@@ -1,0 +1,2294 @@
+{
+ "notice": "AA-2268271-3",
+ "titre": "IVAR tiroir 80x30x18",
+ "sources": {
+  "cotes": "dessins PDoc 2262734, 2262735, 2262737, 2262738, 2262740, 2262810",
+  "montage": "notice AA-2268271, étapes 1 à 13"
+ },
+ "params": {
+  "L": 80,
+  "H": 18,
+  "P": 30
+ },
+ "etapes": [
+  {
+   "titre": "Tirer le tiroir vers l'avant",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Retirer les 4 vis en haut des supports",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Soulever les 2 supports",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Retirer les 8 goupilles métal des montants",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les 4 gros tourillons des supports",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Dévisser les glissières des supports",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retourner le tiroir et dévisser ses glissières",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer les 4 chevilles du dos",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer le dos du tiroir",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Faire glisser le fond hors des rainures",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Déverrouiller et retirer les 4 excentriques",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les côtés et les 2 tourillons",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 4 goujons de la façade",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-facade",
+   "cle": "facade",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 79.75,
+    "points": [
+     [
+      15,
+      0
+     ],
+     [
+      15,
+      17.3
+     ],
+     [
+      14.4,
+      17.3
+     ],
+     [
+      14.4,
+      16.5
+     ],
+     [
+      13.8,
+      16.5
+     ],
+     [
+      13.8,
+      18.3
+     ],
+     [
+      13.2,
+      18.3
+     ],
+     [
+      13.2,
+      1.7
+     ],
+     [
+      13.8,
+      1.7
+     ],
+     [
+      13.8,
+      1.3
+     ],
+     [
+      13.2,
+      1.3
+     ],
+     [
+      13.2,
+      0
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     32
+    ]
+   }
+  },
+  {
+   "id": "pd-cote-g",
+   "cle": "cote-g",
+   "nom": "Côté de tiroir gauche",
+   "dims": [
+    1.4,
+    10.9,
+    28.2
+   ],
+   "pos": [
+    -38.375,
+    7.1,
+    -0.9
+   ],
+   "fil": "z",
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "fond",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 4,
+    "depl": [
+     -7,
+     0,
+     -10
+    ]
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "cle": "cote-d",
+   "nom": "Côté de tiroir droit",
+   "dims": [
+    1.4,
+    10.9,
+    28.2
+   ],
+   "pos": [
+    38.375,
+    7.1,
+    -0.9
+   ],
+   "fil": "z",
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "fond",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 4,
+    "depl": [
+     7,
+     0,
+     -10
+    ]
+   }
+  },
+  {
+   "id": "pd-dos",
+   "cle": "dos",
+   "nom": "Dos de tiroir",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "suit": "facade",
+   "dans": [
+    "fond"
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 75.35,
+    "points": [
+     [
+      -14.7,
+      0.1
+     ],
+     [
+      -14.7,
+      12.4
+     ],
+     [
+      -13.3,
+      12.4
+     ],
+     [
+      -13.3,
+      1.7
+     ],
+     [
+      -13.9,
+      1.7
+     ],
+     [
+      -13.9,
+      1.3
+     ],
+     [
+      -13.3,
+      1.3
+     ],
+     [
+      -13.3,
+      0.1
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 9,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 8,
+    "depl": [
+     0,
+     13,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-fond",
+   "cle": "fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    77.9,
+    0.3,
+    27.55
+   ],
+   "pos": [
+    0,
+    1.5,
+    0.025
+   ],
+   "fil": "x",
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 24,
+    "depl": [
+     0,
+     -7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-support-g",
+   "cle": "sup-g",
+   "nom": "Support gauche",
+   "forme": "profil",
+   "estime": true,
+   "note": "Position avant-arrière non cotée : mesurée sur la vue de côté 2262740",
+   "fil": "z",
+   "pos": [
+    0,
+    9.15,
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 18.3,
+    "points": [
+     [
+      -41.925,
+      11.75
+     ],
+     [
+      -41.545,
+      11.75
+     ],
+     [
+      -41.545,
+      10.05
+     ],
+     [
+      -40.905,
+      10.05
+     ],
+     [
+      -40.905,
+      11.75
+     ],
+     [
+      -40.325,
+      11.75
+     ],
+     [
+      -40.325,
+      -11.75
+     ],
+     [
+      -40.905,
+      -11.75
+     ],
+     [
+      -40.905,
+      -10.05
+     ],
+     [
+      -41.545,
+      -10.05
+     ],
+     [
+      -41.545,
+      -11.75
+     ],
+     [
+      -41.925,
+      -11.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 12,
+    "depl": [
+     -11,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-support-d",
+   "cle": "sup-d",
+   "nom": "Support droit",
+   "forme": "profil",
+   "estime": true,
+   "note": "Position avant-arrière non cotée : mesurée sur la vue de côté 2262740",
+   "fil": "z",
+   "pos": [
+    0,
+    9.15,
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 18.3,
+    "points": [
+     [
+      41.925,
+      11.75
+     ],
+     [
+      41.545,
+      11.75
+     ],
+     [
+      41.545,
+      10.05
+     ],
+     [
+      40.905,
+      10.05
+     ],
+     [
+      40.905,
+      11.75
+     ],
+     [
+      40.325,
+      11.75
+     ],
+     [
+      40.325,
+      -11.75
+     ],
+     [
+      40.905,
+      -11.75
+     ],
+     [
+      40.905,
+      -10.05
+     ],
+     [
+      41.545,
+      -10.05
+     ],
+     [
+      41.545,
+      -11.75
+     ],
+     [
+      41.925,
+      -11.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 12,
+    "depl": [
+     11,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon dans la façade",
+   "type": "goujon",
+   "pos": [
+    -38.375,
+    3.9,
+    13.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.62,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique, face extérieure du côté",
+   "type": "excentrique",
+   "pos": [
+    -39.075,
+    3.9,
+    9.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "suit": "cote-g",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon dans la façade",
+   "type": "goujon",
+   "pos": [
+    -38.375,
+    10.3,
+    13.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.62,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique, face extérieure du côté",
+   "type": "excentrique",
+   "pos": [
+    -39.075,
+    10.3,
+    9.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "suit": "cote-g",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon façade / côté",
+   "type": "tourillon",
+   "pos": [
+    -38.375,
+    7.1,
+    12.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 0.6,
+   "len": 3,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville côté / dos",
+   "type": "assemblage",
+   "pos": [
+    -39.075,
+    3.9,
+    -14.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "dos",
+    "cote-g"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.12,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 3.95,
+     "pos": [
+      0,
+      -1.97,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.54,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.88,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.2199999999999998,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.56,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.9000000000000004,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.24,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.58,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville côté / dos",
+   "type": "assemblage",
+   "pos": [
+    -39.075,
+    10.3,
+    -14.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "dos",
+    "cote-g"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.12,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 3.95,
+     "pos": [
+      0,
+      -1.97,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.54,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.88,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.2199999999999998,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.56,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.9000000000000004,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.24,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.58,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "115917",
+   "nom": "Glissière du tiroir",
+   "type": "assemblage",
+   "pos": [
+    -39.075,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "facade",
+   "dans": [
+    "fond",
+    "cote-g",
+    "dos"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      1.9,
+      25
+     ],
+     "pos": [
+      -0.06,
+      2.15,
+      -2.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.12,
+      25
+     ],
+     "pos": [
+      0.36,
+      1.26,
+      -2.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "pos": [
+      -0.45,
+      1.9,
+      -13.9
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D4"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -5,
+     -8,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "108462",
+   "nom": "Vis de glissière du tiroir",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.0,
+   "d": 0.63,
+   "pos": [
+    -38.695,
+    2.1,
+    4.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "facade",
+   "dans": [
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 10,
+    "depl": [
+     0,
+     -3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "108462",
+   "nom": "Vis de glissière du tiroir",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.0,
+   "d": 0.63,
+   "pos": [
+    -38.695,
+    2.1,
+    -6.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "facade",
+   "dans": [
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 10,
+    "depl": [
+     0,
+     -3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon dans la façade",
+   "type": "goujon",
+   "pos": [
+    38.375,
+    3.9,
+    13.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.62,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique, face extérieure du côté",
+   "type": "excentrique",
+   "pos": [
+    39.075,
+    3.9,
+    9.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "suit": "cote-d",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon dans la façade",
+   "type": "goujon",
+   "pos": [
+    38.375,
+    10.3,
+    13.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.62,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique, face extérieure du côté",
+   "type": "excentrique",
+   "pos": [
+    39.075,
+    10.3,
+    9.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "suit": "cote-d",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon façade / côté",
+   "type": "tourillon",
+   "pos": [
+    38.375,
+    7.1,
+    12.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 0.6,
+   "len": 3,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville côté / dos",
+   "type": "assemblage",
+   "pos": [
+    39.075,
+    3.9,
+    -14.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "dos",
+    "cote-d"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.12,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 3.95,
+     "pos": [
+      0,
+      -1.97,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.54,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.88,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.2199999999999998,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.56,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.9000000000000004,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.24,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.58,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville côté / dos",
+   "type": "assemblage",
+   "pos": [
+    39.075,
+    10.3,
+    -14.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "dos",
+    "cote-d"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.12,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 3.95,
+     "pos": [
+      0,
+      -1.97,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.54,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -1.88,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.2199999999999998,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.56,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -2.9000000000000004,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.24,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.72,
+     "len": 0.14,
+     "pos": [
+      0,
+      -3.58,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E6DEC6"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "115917",
+   "nom": "Glissière du tiroir",
+   "type": "assemblage",
+   "pos": [
+    39.075,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "facade",
+   "dans": [
+    "fond",
+    "cote-d",
+    "dos"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      1.9,
+      25
+     ],
+     "pos": [
+      0.06,
+      2.15,
+      -2.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.12,
+      25
+     ],
+     "pos": [
+      -0.36,
+      1.26,
+      -2.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "pos": [
+      0.45,
+      1.9,
+      -13.9
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D4"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     5,
+     -8,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "108462",
+   "nom": "Vis de glissière du tiroir",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.0,
+   "d": 0.63,
+   "pos": [
+    38.695,
+    2.1,
+    4.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "facade",
+   "dans": [
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 10,
+    "depl": [
+     0,
+     -3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "108462",
+   "nom": "Vis de glissière du tiroir",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.0,
+   "d": 0.63,
+   "pos": [
+    38.695,
+    2.1,
+    -6.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "facade",
+   "dans": [
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 10,
+    "depl": [
+     0,
+     -3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "115917",
+   "nom": "Glissière du support",
+   "type": "assemblage",
+   "estime": true,
+   "pos": [
+    -40.325,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sup-g",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.6,
+      24.5
+     ],
+     "pos": [
+      0.06,
+      2.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.12,
+      23
+     ],
+     "pos": [
+      0.35,
+      1.45,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "pos": [
+      0.45,
+      2.3,
+      11.2
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D4"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis de glissière sur le support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    -40.78,
+    2.75,
+    -7.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sup-g",
+   "dans": [
+    "sup-g"
+   ],
+   "estime": true,
+   "note": "Face et support prouvés (dessin 2262735, 4 ø5 à 27,5) ; choix du trou dans la paire 21/38 lu sur le dessin p.8",
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis de glissière sur le support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    -40.78,
+    2.75,
+    7.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sup-g",
+   "dans": [
+    "sup-g"
+   ],
+   "estime": true,
+   "note": "Face et support prouvés (dessin 2262735, 4 ø5 à 27,5) ; choix du trou dans la paire 21/38 lu sur le dessin p.8",
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis en bout de support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    -40.9,
+    12.4,
+    -10.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis en bout de support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    -40.9,
+    12.4,
+    10.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "101348",
+   "nom": "Tourillon ø8 du support",
+   "type": "tourillon",
+   "pos": [
+    -40.925,
+    13.75,
+    -10.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 2.0,
+   "suit": "sup-g",
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "101348",
+   "nom": "Tourillon ø8 du support",
+   "type": "tourillon",
+   "pos": [
+    -40.925,
+    13.75,
+    10.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 2.0,
+   "suit": "sup-g",
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    -41.225,
+    3.0,
+    -12.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    -41.225,
+    3.0,
+    12.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    -41.225,
+    13.2,
+    -12.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    -41.225,
+    13.2,
+    12.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "115917",
+   "nom": "Glissière du support",
+   "type": "assemblage",
+   "estime": true,
+   "pos": [
+    40.325,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sup-d",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.6,
+      24.5
+     ],
+     "pos": [
+      -0.06,
+      2.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.12,
+      23
+     ],
+     "pos": [
+      -0.35,
+      1.45,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E9296"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "pos": [
+      -0.45,
+      2.3,
+      11.2
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D4"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     -5,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis de glissière sur le support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    40.78,
+    2.75,
+    -7.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sup-d",
+   "dans": [
+    "sup-d"
+   ],
+   "estime": true,
+   "note": "Face et support prouvés (dessin 2262735, 4 ø5 à 27,5) ; choix du trou dans la paire 21/38 lu sur le dessin p.8",
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis de glissière sur le support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    40.78,
+    2.75,
+    7.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sup-d",
+   "dans": [
+    "sup-d"
+   ],
+   "estime": true,
+   "note": "Face et support prouvés (dessin 2262735, 4 ø5 à 27,5) ; choix du trou dans la paire 21/38 lu sur le dessin p.8",
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis en bout de support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    40.9,
+    12.4,
+    -10.55
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "100347",
+   "nom": "Vis en bout de support",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.15,
+   "d": 0.62,
+   "pos": [
+    40.9,
+    12.4,
+    10.55
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "101348",
+   "nom": "Tourillon ø8 du support",
+   "type": "tourillon",
+   "pos": [
+    40.925,
+    13.75,
+    -10.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 2.0,
+   "suit": "sup-d",
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "101348",
+   "nom": "Tourillon ø8 du support",
+   "type": "tourillon",
+   "pos": [
+    40.925,
+    13.75,
+    10.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 0.8,
+   "len": 2.0,
+   "suit": "sup-d",
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    41.225,
+    3.0,
+    -12.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    41.225,
+    3.0,
+    12.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    41.225,
+    13.2,
+    -12.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "101324",
+   "nom": "Goupille métal du montant",
+   "estime": true,
+   "note": "Hauteur et dépassement non cotés : mesurés sur la vue de côté 2262740",
+   "type": "cylindre",
+   "matiere": "acier",
+   "pos": [
+    41.225,
+    13.2,
+    12.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dans": [
+    "sup-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.5
+   }
+  }
+ ]
+}

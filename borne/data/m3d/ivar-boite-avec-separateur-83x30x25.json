@@ -1,0 +1,969 @@
+{
+ "notice": "AA-2546125-3",
+ "titre": "IVAR boîte avec séparateur 83x30x25",
+ "sources": {
+  "cotes": "dessins PDoc 2537651, 2537723, 2537737, 2537790, 2537792, 2537859, 2537889",
+  "montage": "notice AA-2546125, étapes 1 à 9"
+ },
+ "params": {
+  "L": 83,
+  "H": 25,
+  "P": 30
+ },
+ "etapes": [
+  {
+   "titre": "Soulever le séparateur",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les 2 épingles métal",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Dévisser les 5 vis et retirer la tablette",
+   "notice": "étapes 6 et 7"
+  },
+  {
+   "titre": "Dévisser les 4 vis du dos",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer le dos",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Déverrouiller et retirer les 2 excentriques",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 2 côtés",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 2 tourillons",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 2 goujons de la façade",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-tablette",
+   "cle": "tablette",
+   "nom": "Tablette (fond de la boîte)",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      -40.15,
+      15
+     ],
+     [
+      40.15,
+      15
+     ],
+     [
+      40.15,
+      11.5
+     ],
+     [
+      41.65,
+      11.5
+     ],
+     [
+      41.65,
+      -11.5
+     ],
+     [
+      40.15,
+      -11.5
+     ],
+     [
+      40.15,
+      -15
+     ],
+     [
+      -40.15,
+      -15
+     ],
+     [
+      -40.15,
+      -11.5
+     ],
+     [
+      -41.65,
+      -11.5
+     ],
+     [
+      -41.65,
+      11.5
+     ],
+     [
+      -40.15,
+      11.5
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 10
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "partie": true,
+   "suit": "tablette",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "tablette"
+   ],
+   "nom": "Profil de la tablette",
+   "dims": [
+    1.0,
+    0.95,
+    23
+   ],
+   "pos": [
+    -41.22,
+    0.45,
+    0
+   ],
+   "matiere": "acier"
+  },
+  {
+   "id": "pd-tablette",
+   "partie": true,
+   "suit": "tablette",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "tablette"
+   ],
+   "nom": "Profil de la tablette",
+   "dims": [
+    1.0,
+    0.95,
+    23
+   ],
+   "pos": [
+    41.22,
+    0.45,
+    0
+   ],
+   "matiere": "acier"
+  },
+  {
+   "id": "pd-dos",
+   "cle": "dos",
+   "nom": "Dos",
+   "dims": [
+    80.3,
+    23.2,
+    1.6
+   ],
+   "pos": [
+    0,
+    13.4,
+    -14.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 12
+   }
+  },
+  {
+   "id": "pd-facade",
+   "cle": "facade",
+   "nom": "Façade",
+   "dims": [
+    80.3,
+    8.2,
+    1.6
+   ],
+   "pos": [
+    0,
+    5.9,
+    14.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8
+   }
+  },
+  {
+   "id": "pd-cote-g",
+   "cle": "cote-g",
+   "nom": "Côté gauche",
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    -39.2,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 1.6,
+    "points": [
+     [
+      -13.2,
+      1.8
+     ],
+     [
+      13.2,
+      1.8
+     ],
+     [
+      13.2,
+      9.8
+     ],
+     [
+      -13.2,
+      24.8
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 10
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "cle": "cote-d",
+   "nom": "Côté droit",
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    39.2,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 1.6,
+    "points": [
+     [
+      -13.2,
+      1.8
+     ],
+     [
+      13.2,
+      1.8
+     ],
+     [
+      13.2,
+      9.8
+     ],
+     [
+      -13.2,
+      24.8
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 10
+   }
+  },
+  {
+   "id": "pd-separateur",
+   "cle": "sep",
+   "nom": "Séparateur",
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 1.6,
+    "points": [
+     [
+      -13.15,
+      1.8
+     ],
+     [
+      13.15,
+      1.8
+     ],
+     [
+      13.15,
+      9.8
+     ],
+     [
+      -13.15,
+      24.8
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 10,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "id": "101512",
+   "nom": "Épingle métal du séparateur",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       0,
+       13.2,
+       -14.2
+      ],
+      [
+       0,
+       13.2,
+       -12.8
+      ],
+      [
+       0,
+       13.45,
+       -12.65
+      ],
+      [
+       0,
+       13.85,
+       -12.9
+      ],
+      [
+       0,
+       14.3,
+       -12.7
+      ],
+      [
+       0,
+       18.5,
+       -12.7
+      ],
+      [
+       0,
+       18.95,
+       -12.9
+      ],
+      [
+       0,
+       19.35,
+       -12.65
+      ],
+      [
+       0,
+       19.6,
+       -12.8
+      ],
+      [
+       0,
+       19.6,
+       -14.2
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "dans": [
+    "dos",
+    "sep"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "101512",
+   "nom": "Épingle métal du séparateur",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       0,
+       2.8,
+       14.2
+      ],
+      [
+       0,
+       2.8,
+       12.8
+      ],
+      [
+       0,
+       3.05,
+       12.65
+      ],
+      [
+       0,
+       3.45,
+       12.9
+      ],
+      [
+       0,
+       3.9,
+       12.7
+      ],
+      [
+       0,
+       8.1,
+       12.7
+      ],
+      [
+       0,
+       8.55,
+       12.9
+      ],
+      [
+       0,
+       8.95,
+       12.65
+      ],
+      [
+       0,
+       9.2,
+       12.8
+      ],
+      [
+       0,
+       9.2,
+       14.2
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "dans": [
+    "facade",
+    "sep"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis sous la tablette",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    0,
+    1.5,
+    -14.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "tablette",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 16
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis sous la tablette",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    -13.05,
+    1.5,
+    14.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "tablette",
+    "facade"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 16
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis sous la tablette",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    13.05,
+    1.5,
+    14.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "tablette",
+    "facade"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 16
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis sous la tablette",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    -39.2,
+    1.5,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "tablette",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 16
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis sous la tablette",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    39.2,
+    1.5,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "tablette",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 16
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis du dos",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    -39.2,
+    4.0,
+    -13.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "dos",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 18
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis du dos",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    -39.2,
+    20.0,
+    -13.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "dos",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 18
+   }
+  },
+  {
+   "id": "106720",
+   "nom": "Excentrique, face intérieure du côté",
+   "type": "excentrique",
+   "pos": [
+    -38.4,
+    7.4,
+    9.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "d": 1.2,
+   "h": 1.2,
+   "suit": "cote-g",
+   "demontage": {
+    "etape": 6,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon façade / côté",
+   "type": "tourillon",
+   "pos": [
+    -39.2,
+    4.2,
+    12.7
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 0.8,
+   "len": 3.0,
+   "suit": "cote-g",
+   "dans": [
+    "facade",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon dans la façade",
+   "type": "goujon",
+   "pos": [
+    -39.2,
+    7.4,
+    13.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.62,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis du dos",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    39.2,
+    4.0,
+    -13.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "dos",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 18
+   }
+  },
+  {
+   "id": "100295",
+   "nom": "Vis du dos",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.5,
+   "pos": [
+    39.2,
+    20.0,
+    -13.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "dos",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 18
+   }
+  },
+  {
+   "id": "106720",
+   "nom": "Excentrique, face intérieure du côté",
+   "type": "excentrique",
+   "pos": [
+    38.4,
+    7.4,
+    9.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "d": 1.2,
+   "h": 1.2,
+   "suit": "cote-d",
+   "demontage": {
+    "etape": 6,
+    "sortie": 4
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon façade / côté",
+   "type": "tourillon",
+   "pos": [
+    39.2,
+    4.2,
+    12.7
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 0.8,
+   "len": 3.0,
+   "suit": "cote-d",
+   "dans": [
+    "facade",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon dans la façade",
+   "type": "goujon",
+   "pos": [
+    39.2,
+    7.4,
+    13.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "filet": 1.1,
+   "len": 3.4,
+   "d": 0.62,
+   "suit": "facade",
+   "dans": [
+    "facade",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "100006",
+   "nom": "Clé six pans",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    30,
+    -6,
+    20
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.35,
+     "droit": true,
+     "points": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       2
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1,
+    "echelle": 1
+   }
+  }
+ ]
+}

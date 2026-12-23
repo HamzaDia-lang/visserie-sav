@@ -1,0 +1,3925 @@
+{
+ "notice": "AA-2649814-2",
+ "titre": "GULLABERG élément complémentaire 110x31x12",
+ "sources": {
+  "cotes": "dessins PDoc : ensemble 2616465, dessus 2616464, côtés 2616468, panneau arrière 2616467, traverse 2616462, tiroir 2616470, façade 2616461, côtés de tiroir 2616469, dos 2616460, fond 2616466",
+  "montage": "notice AA-2649814-2, pages 3 à 12"
+ },
+ "params": {},
+ "vue": {
+  "demonte": [
+   0.45,
+   0.6,
+   0.68
+  ]
+ },
+ "etapes": [
+  {
+   "titre": "Ouvrir les tiroirs : dévisser les 4 vis des coulisses",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Sortir les 2 tiroirs",
+   "notice": "étapes 18-19"
+  },
+  {
+   "titre": "Tiroirs : dévisser les 2 boutons",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Tiroirs : retirer les 8 chevilles, puis les 2 dos",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Tiroirs : faire glisser les fonds",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Tiroirs : retirer les 4 excentriques",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Tiroirs : retirer les 4 côtés",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Tiroirs : retirer les 4 tourillons",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Tiroirs : dévisser les 4 goujons des façades",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les 8 patins",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Dévisser les 8 grandes vis, par en dessous",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Séparer le dessus des 2 caissons",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Caissons : retirer les 8 excentriques",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Caissons : séparer côtés, traverse et panneau arrière",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 8 tourillons du dessus des côtés",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 8 tourillons des traverses et panneaux arrière",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 8 goujons des côtés",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 8 vis, retirer les 4 coulisses",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "top",
+   "id": "pd-dessus",
+   "nom": "Dessus",
+   "dims": [
+    110.0,
+    1.8,
+    28.3
+   ],
+   "pos": [
+    0,
+    11.25,
+    0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 0,
+    "depl": [
+     0,
+     16,
+     0
+    ]
+   },
+   "note": "PDoc 2616464"
+  },
+  {
+   "cle": "cg_g",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche de caisson",
+   "dims": [
+    1.6,
+    10.2,
+    28.0
+   ],
+   "pos": [
+    -54.05,
+    5.25,
+    0
+   ],
+   "fil": "z",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     -4,
+     0,
+     0
+    ]
+   },
+   "note": "PDoc 2616468"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    -53.5,
+    5.8,
+    9.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cg_g",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    -53.5,
+    5.8,
+    -6.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cg_g",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "108463",
+   "nom": "Coulisse à billes",
+   "type": "coulisse",
+   "pos": [
+    -52.75,
+    5.8,
+    0.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.5,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "cg_g",
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "len": 21.4,
+   "h": 1.7,
+   "e": 1.0,
+   "matiere": "acier",
+   "dans": [
+    "cg_g"
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    -52.05,
+    1.0,
+    12.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_g",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    -52.05,
+    3.5,
+    -13.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_g",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -54.05,
+    10.05,
+    11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -54.05,
+    10.05,
+    -11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    -54.05,
+    0.15,
+    9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cg_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cg_g"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    -54.05,
+    0.15,
+    -11.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cg_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cg_g"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    -54.05,
+    7.55,
+    8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cg_g",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    -54.05,
+    7.55,
+    -8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     -12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cg_g",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "cle": "cd_g",
+   "id": "pd-cote-d",
+   "nom": "Côté droit de caisson",
+   "dims": [
+    1.6,
+    10.2,
+    28.0
+   ],
+   "pos": [
+    -23.55,
+    5.25,
+    0
+   ],
+   "fil": "z",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     4,
+     0,
+     0
+    ]
+   },
+   "note": "PDoc 2616468"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    -24.1,
+    5.8,
+    9.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cd_g",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    -24.1,
+    5.8,
+    -6.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cd_g",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "108463",
+   "nom": "Coulisse à billes",
+   "type": "coulisse",
+   "pos": [
+    -24.85,
+    5.8,
+    0.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.5,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "cd_g",
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "len": 21.4,
+   "h": 1.7,
+   "e": 1.0,
+   "matiere": "acier",
+   "dans": [
+    "cd_g"
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    -25.55,
+    1.0,
+    12.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_g",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    -25.55,
+    3.5,
+    -13.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_g",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -23.55,
+    10.05,
+    11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -23.55,
+    10.05,
+    -11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    -23.55,
+    0.15,
+    9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cd_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cd_g"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    -23.55,
+    0.15,
+    -11.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cd_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cd_g"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    -23.55,
+    7.55,
+    8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cd_g",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    -23.55,
+    7.55,
+    -8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     -12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cd_g",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "cle": "t_g",
+   "id": "pd-traverse",
+   "nom": "Traverse avant de caisson",
+   "dims": [
+    28.9,
+    1.6,
+    3.8
+   ],
+   "pos": [
+    -38.8,
+    1.0,
+    11.9
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     9,
+     2
+    ]
+   },
+   "note": "PDoc 2616462"
+  },
+  {
+   "cle": "pa_g",
+   "id": "pd-panneau-arriere",
+   "nom": "Panneau arrière de caisson",
+   "dims": [
+    28.9,
+    10.0,
+    1.2
+   ],
+   "pos": [
+    -38.8,
+    5.35,
+    -13.2
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     2,
+     -6
+    ]
+   },
+   "note": "PDoc 2616467"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -52.75,
+    1.0,
+    11.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "t_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -52.75,
+    6.7,
+    -13.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "pa_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    -49.85,
+    0.82,
+    12.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     2
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "t_g",
+   "d": 1.5,
+   "h": 1.2
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    -49.85,
+    3.5,
+    -13.15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "pa_g",
+   "d": 1.5,
+   "h": 1.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -24.85,
+    1.0,
+    11.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "t_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -24.85,
+    6.7,
+    -13.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "pa_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    -27.75,
+    0.82,
+    12.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     2
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "t_g",
+   "d": 1.5,
+   "h": 1.2
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    -27.75,
+    3.5,
+    -13.15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "pa_g",
+   "d": 1.5,
+   "h": 1.0
+  },
+  {
+   "cle": "f_g",
+   "id": "pd-facade-tiroir",
+   "nom": "Façade de tiroir",
+   "dims": [
+    28.3,
+    8.0,
+    1.6
+   ],
+   "pos": [
+    -38.8,
+    6.1,
+    13.05
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 50,
+    "depl": [
+     -2,
+     1,
+     0
+    ]
+   },
+   "note": "PDoc 2616461 et 2616470"
+  },
+  {
+   "cle": "sg_g",
+   "id": "pd-cote-tiroir-g",
+   "nom": "Côté gauche de tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    24.1
+   ],
+   "pos": [
+    -52.15,
+    5.8,
+    0.2
+   ],
+   "fil": "z",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3,
+    "depl": [
+     -5,
+     0,
+     0
+    ]
+   },
+   "suit": "f_g",
+   "dans": [
+    "f_g"
+   ],
+   "note": "PDoc 2616469",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "id": "105021",
+   "nom": "Vis M4 x 9 (tiroir sur coulisse)",
+   "type": "vis",
+   "pos": [
+    -52.0,
+    5.8,
+    6.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     2,
+     7,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "suit": "sg_g",
+   "len": 0.9,
+   "d": 0.4,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    -52.15,
+    7.45,
+    11.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "f_g",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -52.15,
+    4.25,
+    11.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "sg_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "103114",
+   "nom": "Excentrique ø12",
+   "type": "excentrique",
+   "pos": [
+    -52.2,
+    7.45,
+    8.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3,
+    "depl": [
+     -0.5,
+     0,
+     0
+    ],
+    "echelle": 2.4,
+    "tours": 1
+   },
+   "suit": "sg_g",
+   "d": 1.2,
+   "h": 1.0
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    -50.75,
+    4.25,
+    -10.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sg_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sg_g",
+    "b_g"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      -1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    -50.75,
+    7.45,
+    -10.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sg_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sg_g",
+    "b_g"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      -1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "sd_g",
+   "id": "pd-cote-tiroir-d",
+   "nom": "Côté droit de tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    24.1
+   ],
+   "pos": [
+    -25.45,
+    5.8,
+    0.2
+   ],
+   "fil": "z",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3,
+    "depl": [
+     5,
+     0,
+     0
+    ]
+   },
+   "suit": "f_g",
+   "dans": [
+    "f_g"
+   ],
+   "note": "PDoc 2616469",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "id": "105021",
+   "nom": "Vis M4 x 9 (tiroir sur coulisse)",
+   "type": "vis",
+   "pos": [
+    -25.6,
+    5.8,
+    6.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     -2,
+     7,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "suit": "sd_g",
+   "len": 0.9,
+   "d": 0.4,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    -25.45,
+    7.45,
+    11.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "f_g",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    -25.45,
+    4.25,
+    11.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "sd_g",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "103114",
+   "nom": "Excentrique ø12",
+   "type": "excentrique",
+   "pos": [
+    -25.4,
+    7.45,
+    8.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3,
+    "depl": [
+     0.5,
+     0,
+     0
+    ],
+    "echelle": 2.4,
+    "tours": 1
+   },
+   "suit": "sd_g",
+   "d": 1.2,
+   "h": 1.0
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    -26.85,
+    4.25,
+    -10.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sd_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sd_g",
+    "b_g"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    -26.85,
+    7.45,
+    -10.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sd_g",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sd_g",
+    "b_g"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "b_g",
+   "id": "pd-dos-tiroir",
+   "nom": "Dos de tiroir",
+   "dims": [
+    26.1,
+    7.0,
+    1.2
+   ],
+   "pos": [
+    -38.8,
+    5.8,
+    -10.6
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     7,
+     -4
+    ]
+   },
+   "suit": "f_g",
+   "dans": [
+    "sg_g",
+    "sd_g"
+   ],
+   "note": "PDoc 2616460",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "cle": "o_g",
+   "id": "pd-fond-tiroir",
+   "nom": "Fond de tiroir",
+   "dims": [
+    26.4,
+    0.4,
+    22.9
+   ],
+   "pos": [
+    -38.8,
+    3.55,
+    1.4
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "depl": [
+     0,
+     -1.5,
+     -10
+    ]
+   },
+   "suit": "f_g",
+   "dans": [
+    "f_g",
+    "sg_g",
+    "sd_g",
+    "b_g"
+   ],
+   "note": "PDoc 2616466 : 264 x 229 x 4",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "id": "10097180",
+   "nom": "Bouton",
+   "type": "bouton",
+   "pos": [
+    -38.8,
+    6.1,
+    13.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     1
+    ],
+    "echelle": 1.6
+   },
+   "suit": "f_g",
+   "d": 2.5,
+   "h": 2.7,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "106603",
+   "nom": "Vis de bouton M4 x 27",
+   "type": "vis",
+   "pos": [
+    -38.8,
+    6.1,
+    13.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -1
+    ],
+    "echelle": 2.2
+   },
+   "suit": "f_g",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "fraisee"
+  },
+  {
+   "cle": "cg_d",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche de caisson",
+   "dims": [
+    1.6,
+    10.2,
+    28.0
+   ],
+   "pos": [
+    23.55,
+    5.25,
+    0
+   ],
+   "fil": "z",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     -4,
+     0,
+     0
+    ]
+   },
+   "note": "PDoc 2616468"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    24.1,
+    5.8,
+    9.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cg_d",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    24.1,
+    5.8,
+    -6.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cg_d",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "108463",
+   "nom": "Coulisse à billes",
+   "type": "coulisse",
+   "pos": [
+    24.85,
+    5.8,
+    0.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.5,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "cg_d",
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "len": 21.4,
+   "h": 1.7,
+   "e": 1.0,
+   "matiere": "acier",
+   "dans": [
+    "cg_d"
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    25.55,
+    1.0,
+    12.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_d",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    25.55,
+    3.5,
+    -13.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_d",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    23.55,
+    10.05,
+    11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    23.55,
+    10.05,
+    -11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cg_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    23.55,
+    0.15,
+    9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cg_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cg_d"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    23.55,
+    0.15,
+    -11.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cg_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cg_d"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    23.55,
+    7.55,
+    8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cg_d",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    23.55,
+    7.55,
+    -8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     -12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cg_d",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "cle": "cd_d",
+   "id": "pd-cote-d",
+   "nom": "Côté droit de caisson",
+   "dims": [
+    1.6,
+    10.2,
+    28.0
+   ],
+   "pos": [
+    54.05,
+    5.25,
+    0
+   ],
+   "fil": "z",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     4,
+     0,
+     0
+    ]
+   },
+   "note": "PDoc 2616468"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    53.5,
+    5.8,
+    9.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cd_d",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "110853",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    53.5,
+    5.8,
+    -6.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "suit": "cd_d",
+   "len": 0.9,
+   "d": 0.63,
+   "tete": "fraisee"
+  },
+  {
+   "id": "108463",
+   "nom": "Coulisse à billes",
+   "type": "coulisse",
+   "pos": [
+    52.75,
+    5.8,
+    0.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.5,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "cd_d",
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "len": 21.4,
+   "h": 1.7,
+   "e": 1.0,
+   "matiere": "acier",
+   "dans": [
+    "cd_d"
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    52.05,
+    1.0,
+    12.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_d",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    52.05,
+    3.5,
+    -13.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_d",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    54.05,
+    10.05,
+    11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    54.05,
+    10.05,
+    -11.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cd_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    54.05,
+    0.15,
+    9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cd_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cd_d"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107586",
+   "nom": "Patin antibruit",
+   "type": "assemblage",
+   "pos": [
+    54.05,
+    0.15,
+    -11.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "suit": "cd_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cd_d"
+   ],
+   "matiere": "plastique_transparent",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.15,
+     "pos": [
+      0,
+      -0.075,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.22,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    54.05,
+    7.55,
+    8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cd_d",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "154409",
+   "nom": "Grande vis 6,2 x 80",
+   "type": "vis",
+   "pos": [
+    54.05,
+    7.55,
+    -8.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     -12
+    ],
+    "echelle": 1.3
+   },
+   "suit": "cd_d",
+   "len": 8.0,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "cle": "t_d",
+   "id": "pd-traverse",
+   "nom": "Traverse avant de caisson",
+   "dims": [
+    28.9,
+    1.6,
+    3.8
+   ],
+   "pos": [
+    38.8,
+    1.0,
+    11.9
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     9,
+     2
+    ]
+   },
+   "note": "PDoc 2616462"
+  },
+  {
+   "cle": "pa_d",
+   "id": "pd-panneau-arriere",
+   "nom": "Panneau arrière de caisson",
+   "dims": [
+    28.9,
+    10.0,
+    1.2
+   ],
+   "pos": [
+    38.8,
+    5.35,
+    -13.2
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 6,
+    "depl": [
+     0,
+     2,
+     -6
+    ]
+   },
+   "note": "PDoc 2616467"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    24.85,
+    1.0,
+    11.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "t_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    24.85,
+    6.7,
+    -13.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     -1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "pa_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    27.75,
+    0.82,
+    12.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     2
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "t_d",
+   "d": 1.5,
+   "h": 1.2
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    27.75,
+    3.5,
+    -13.15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "pa_d",
+   "d": 1.5,
+   "h": 1.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    52.75,
+    1.0,
+    11.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "t_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    52.75,
+    6.7,
+    -13.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "depl": [
+     1.5,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "pa_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    49.85,
+    0.82,
+    12.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     2
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "t_d",
+   "d": 1.5,
+   "h": 1.2
+  },
+  {
+   "id": "110630",
+   "nom": "Excentrique ø15",
+   "type": "excentrique",
+   "pos": [
+    49.85,
+    3.5,
+    -13.15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.2,
+    "tours": 1
+   },
+   "suit": "pa_d",
+   "d": 1.5,
+   "h": 1.0
+  },
+  {
+   "cle": "f_d",
+   "id": "pd-facade-tiroir",
+   "nom": "Façade de tiroir",
+   "dims": [
+    28.3,
+    8.0,
+    1.6
+   ],
+   "pos": [
+    38.8,
+    6.1,
+    13.05
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 50,
+    "depl": [
+     2,
+     1,
+     0
+    ]
+   },
+   "note": "PDoc 2616461 et 2616470"
+  },
+  {
+   "cle": "sg_d",
+   "id": "pd-cote-tiroir-g",
+   "nom": "Côté gauche de tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    24.1
+   ],
+   "pos": [
+    25.45,
+    5.8,
+    0.2
+   ],
+   "fil": "z",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3,
+    "depl": [
+     -5,
+     0,
+     0
+    ]
+   },
+   "suit": "f_d",
+   "dans": [
+    "f_d"
+   ],
+   "note": "PDoc 2616469",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "id": "105021",
+   "nom": "Vis M4 x 9 (tiroir sur coulisse)",
+   "type": "vis",
+   "pos": [
+    25.6,
+    5.8,
+    6.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     2,
+     7,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "suit": "sg_d",
+   "len": 0.9,
+   "d": 0.4,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    25.45,
+    7.45,
+    11.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "f_d",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    25.45,
+    4.25,
+    11.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "sg_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "103114",
+   "nom": "Excentrique ø12",
+   "type": "excentrique",
+   "pos": [
+    25.4,
+    7.45,
+    8.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3,
+    "depl": [
+     -0.5,
+     0,
+     0
+    ],
+    "echelle": 2.4,
+    "tours": 1
+   },
+   "suit": "sg_d",
+   "d": 1.2,
+   "h": 1.0
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    26.85,
+    4.25,
+    -10.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sg_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sg_d",
+    "b_d"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      -1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    26.85,
+    7.45,
+    -10.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sg_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sg_d",
+    "b_d"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      -1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "sd_d",
+   "id": "pd-cote-tiroir-d",
+   "nom": "Côté droit de tiroir",
+   "dims": [
+    1.2,
+    7.0,
+    24.1
+   ],
+   "pos": [
+    52.15,
+    5.8,
+    0.2
+   ],
+   "fil": "z",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3,
+    "depl": [
+     5,
+     0,
+     0
+    ]
+   },
+   "suit": "f_d",
+   "dans": [
+    "f_d"
+   ],
+   "note": "PDoc 2616469",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "id": "105021",
+   "nom": "Vis M4 x 9 (tiroir sur coulisse)",
+   "type": "vis",
+   "pos": [
+    52.0,
+    5.8,
+    6.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     -2,
+     7,
+     6
+    ],
+    "echelle": 2.6
+   },
+   "suit": "sd_d",
+   "len": 0.9,
+   "d": 0.4,
+   "tete": "fraisee"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon d'excentrique",
+   "type": "vis",
+   "pos": [
+    52.15,
+    7.45,
+    11.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "f_d",
+   "len": 4.6,
+   "d": 0.7,
+   "tete": "fraisee"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon 6 x 30",
+   "type": "tourillon",
+   "pos": [
+    52.15,
+    4.25,
+    11.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -1.5
+    ],
+    "echelle": 2.2
+   },
+   "suit": "sd_d",
+   "d": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "103114",
+   "nom": "Excentrique ø12",
+   "type": "excentrique",
+   "pos": [
+    52.2,
+    7.45,
+    8.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3,
+    "depl": [
+     0.5,
+     0,
+     0
+    ],
+    "echelle": 2.4,
+    "tours": 1
+   },
+   "suit": "sd_d",
+   "d": 1.2,
+   "h": 1.0
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    50.75,
+    4.25,
+    -10.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sd_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sd_d",
+    "b_d"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de dos de tiroir ø6,9 x 40",
+   "type": "assemblage",
+   "pos": [
+    50.75,
+    7.45,
+    -10.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "suit": "sd_d",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "sd_d",
+    "b_d"
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 3.8,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      1.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "b_d",
+   "id": "pd-dos-tiroir",
+   "nom": "Dos de tiroir",
+   "dims": [
+    26.1,
+    7.0,
+    1.2
+   ],
+   "pos": [
+    38.8,
+    5.8,
+    -10.6
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     7,
+     -4
+    ]
+   },
+   "suit": "f_d",
+   "dans": [
+    "sg_d",
+    "sd_d"
+   ],
+   "note": "PDoc 2616460",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "cle": "o_d",
+   "id": "pd-fond-tiroir",
+   "nom": "Fond de tiroir",
+   "dims": [
+    26.4,
+    0.4,
+    22.9
+   ],
+   "pos": [
+    38.8,
+    3.55,
+    1.4
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "depl": [
+     0,
+     -1.5,
+     -10
+    ]
+   },
+   "suit": "f_d",
+   "dans": [
+    "f_d",
+    "sg_d",
+    "sd_d",
+    "b_d"
+   ],
+   "note": "PDoc 2616466 : 264 x 229 x 4",
+   "teinte": false,
+   "couleur": "#E8E0CC"
+  },
+  {
+   "id": "10097180",
+   "nom": "Bouton",
+   "type": "bouton",
+   "pos": [
+    38.8,
+    6.1,
+    13.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     1
+    ],
+    "echelle": 1.6
+   },
+   "suit": "f_d",
+   "d": 2.5,
+   "h": 2.7,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "106603",
+   "nom": "Vis de bouton M4 x 27",
+   "type": "vis",
+   "pos": [
+    38.8,
+    6.1,
+    13.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -1
+    ],
+    "echelle": 2.2
+   },
+   "suit": "f_d",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "fraisee"
+  }
+ ]
+}
