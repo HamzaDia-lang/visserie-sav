@@ -1,0 +1,3744 @@
+{
+ "notice": "AA-2493781-3",
+ "titre": "VIHALS table extensible 84/120x74",
+ "params": {
+  "L": 120
+ },
+ "sources": {
+  "cotes": "dessins PDoc AA-2411626, 2411567, 2411387, 2411531, 2411580, 2411295, 2411291, 2411530, 2411388, 2411529, 2411534",
+  "montage": "notice AA-2493781-3, étapes 1 à 21"
+ },
+ "etapes": [
+  {
+   "titre": "Soulever la rallonge",
+   "notice": "étapes 19 à 21 (p. 21-22)"
+  },
+  {
+   "titre": "Dévisser les 2 butées épaisses de la rallonge (4 vis)",
+   "notice": "étape 18 (p. 20)"
+  },
+  {
+   "titre": "Dévisser les 2 butées à languette de la rallonge (4 vis)",
+   "notice": "étape 17 (p. 20)"
+  },
+  {
+   "titre": "Dévisser les 2 cornières de la traverse du bout coulissant",
+   "notice": "étape 16 (p. 18)"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 pieds du bout coulissant",
+   "notice": "étapes 14-15 (p. 16-17)"
+  },
+  {
+   "titre": "Retirer la traverse du bout coulissant et ses 2 pièces d'angle",
+   "notice": "étapes 12-13 (p. 14-15)"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 cornières",
+   "notice": "étape 11 (p. 13)"
+  },
+  {
+   "titre": "Dévisser le renfort central des 2 coulisses (2 vis)",
+   "notice": "étape 10 (p. 12)"
+  },
+  {
+   "titre": "Faire glisser les 2 coulisses hors des guides",
+   "notice": "étape 9 (p. 11)"
+  },
+  {
+   "titre": "Retirer le renfort central",
+   "notice": "étape 8 (p. 10)"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 autres pieds",
+   "notice": "étapes 6-7 (p. 8-9)"
+  },
+  {
+   "titre": "Retirer les 2 pièces d'angle",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Dévisser la traverse du bout fixe (1 vis)",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Dévisser les 6 vis des longerons",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 2 longerons du plateau",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 4 guides des longerons",
+   "notice": "étape 1 (p. 4)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "top",
+   "id": "pd-plateau",
+   "nom": "Plateau",
+   "dims": [
+    84,
+    1.8,
+    74
+   ],
+   "pos": [
+    -18,
+    74.1,
+    0
+   ],
+   "fil": "x",
+   "note": "840 x 740 x 18 (AA-2411567)",
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 8
+   }
+  },
+  {
+   "cle": "leaf",
+   "id": "pd-rallonge",
+   "nom": "Rallonge",
+   "dims": [
+    36,
+    1.8,
+    74
+   ],
+   "pos": [
+    42,
+    74.1,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 16,
+    "depl": [
+     8,
+     4,
+     0
+    ]
+   },
+   "note": "740 x 360 x 18 (AA-2411387)"
+  },
+  {
+   "cle": "railA",
+   "id": "pd-longeron",
+   "nom": "Longeron",
+   "dims": [
+    78.1,
+    4.5,
+    2.0
+   ],
+   "pos": [
+    -18.2,
+    70.95,
+    -35.35
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 17,
+    "depl": [
+     0,
+     0,
+     -4
+    ]
+   },
+   "note": "781 x 45 x 20 (AA-2411531) ; 3 trous ø8,5 à 65,5/390,5/715,5 en face des douilles du plateau"
+  },
+  {
+   "cle": "railAbr",
+   "id": "pd-longeron",
+   "nom": "Platine d'angle du longeron",
+   "partie": true,
+   "suit": "railA",
+   "dims": [
+    2.6,
+    4.0,
+    2.4
+   ],
+   "pos": [
+    -55.9,
+    70.95,
+    -33.15
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "note": "Attachment bracket 40 x 26 x 24 (AA-2411390), soudée au longeron (AA-2411580)",
+   "demontage": {
+    "etape": 15
+   }
+  },
+  {
+   "cle": "railB",
+   "id": "pd-longeron",
+   "nom": "Longeron",
+   "dims": [
+    78.1,
+    4.5,
+    2.0
+   ],
+   "pos": [
+    -18.2,
+    70.95,
+    35.35
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 17,
+    "depl": [
+     0,
+     0,
+     4
+    ]
+   },
+   "note": "781 x 45 x 20 (AA-2411531) ; 3 trous ø8,5 à 65,5/390,5/715,5 en face des douilles du plateau"
+  },
+  {
+   "cle": "railBbr",
+   "id": "pd-longeron",
+   "nom": "Platine d'angle du longeron",
+   "partie": true,
+   "suit": "railB",
+   "dims": [
+    2.6,
+    4.0,
+    2.4
+   ],
+   "pos": [
+    -55.9,
+    70.95,
+    33.15
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "note": "Attachment bracket 40 x 26 x 24 (AA-2411390), soudée au longeron (AA-2411580)",
+   "demontage": {
+    "etape": 15
+   }
+  },
+  {
+   "cle": "short1",
+   "id": "pd-traverse-fixe",
+   "nom": "Traverse du bout fixe",
+   "dims": [
+    2.0,
+    4.5,
+    63.5
+   ],
+   "pos": [
+    -58.45,
+    70.95,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 9,
+    "depl": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "note": "635 x 45 x 20, trou ø8,5 au milieu (AA-2411295)"
+  },
+  {
+   "cle": "end2",
+   "id": "pd-traverse-coulissante",
+   "nom": "Traverse du bout coulissant",
+   "dims": [
+    2.0,
+    4.5,
+    63.5
+   ],
+   "pos": [
+    58.45,
+    70.95,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 13,
+    "depl": [
+     0,
+     -3,
+     0
+    ]
+   },
+   "note": "635 x 45 x 20, 2 fentes et 2 trous M6 à 139,5 des bouts (AA-2411291)"
+  },
+  {
+   "cle": "leg1-1",
+   "id": "pd-pied-g",
+   "nom": "Pied gauche",
+   "dims": [
+    2.5,
+    72.45,
+    5.0
+   ],
+   "pos": [
+    58.45,
+    36.975,
+    -34.25
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     0.707,
+     0,
+     -0.707
+    ],
+    "sortie": 14
+   },
+   "note": "724,5 x 50 x 25, trou ø12 à 20 du haut sur l'arête intérieure (AA-2411534 / 2411585) ; paire gauche-droite d'après la vue de l'ensemble AA-2411626"
+  },
+  {
+   "cle": "leg-11",
+   "id": "pd-pied-g",
+   "nom": "Pied gauche",
+   "dims": [
+    2.5,
+    72.45,
+    5.0
+   ],
+   "pos": [
+    -58.45,
+    36.975,
+    34.25
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     -0.707,
+     0,
+     0.707
+    ],
+    "sortie": 14
+   },
+   "note": "724,5 x 50 x 25, trou ø12 à 20 du haut sur l'arête intérieure (AA-2411534 / 2411585) ; paire gauche-droite d'après la vue de l'ensemble AA-2411626"
+  },
+  {
+   "cle": "leg-1-1",
+   "id": "pd-pied-d",
+   "nom": "Pied droit",
+   "dims": [
+    2.5,
+    72.45,
+    5.0
+   ],
+   "pos": [
+    -58.45,
+    36.975,
+    -34.25
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     -0.707,
+     0,
+     -0.707
+    ],
+    "sortie": 14
+   },
+   "note": "724,5 x 50 x 25, trou ø12 à 20 du haut sur l'arête intérieure (AA-2411534 / 2411585) ; paire gauche-droite d'après la vue de l'ensemble AA-2411626"
+  },
+  {
+   "cle": "leg11",
+   "id": "pd-pied-d",
+   "nom": "Pied droit",
+   "dims": [
+    2.5,
+    72.45,
+    5.0
+   ],
+   "pos": [
+    58.45,
+    36.975,
+    34.25
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EF",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     0.707,
+     0,
+     0.707
+    ],
+    "sortie": 14
+   },
+   "note": "724,5 x 50 x 25, trou ø12 à 20 du haut sur l'arête intérieure (AA-2411534 / 2411585) ; paire gauche-droite d'après la vue de l'ensemble AA-2411626"
+  },
+  {
+   "cle": "inA",
+   "id": "pd-coulisse",
+   "nom": "Coulisse intérieure",
+   "dims": [
+    74.6,
+    4.0,
+    2.0
+   ],
+   "pos": [
+    19.9,
+    71.0,
+    -32.85
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 9,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 40,
+    "depl": [
+     0,
+     -12,
+     4
+    ]
+   },
+   "note": "746 x 40 x 20, trou M6 à 8,5 du bout côté renfort (AA-2411530)"
+  },
+  {
+   "cle": "inB",
+   "id": "pd-coulisse",
+   "nom": "Coulisse intérieure",
+   "dims": [
+    74.6,
+    4.0,
+    2.0
+   ],
+   "pos": [
+    19.9,
+    71.0,
+    32.85
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 9,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 40,
+    "depl": [
+     0,
+     -12,
+     -4
+    ]
+   },
+   "note": "746 x 40 x 20, trou M6 à 8,5 du bout côté renfort (AA-2411530)"
+  },
+  {
+   "cle": "plate",
+   "id": "pd-renfort",
+   "nom": "Renfort central",
+   "dims": [
+    0.15,
+    4.4,
+    67.9
+   ],
+   "pos": [
+    -17.475,
+    71.0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 17,
+    "depl": [
+     -6,
+     0,
+     0
+    ]
+   },
+   "note": "679 x 44 x 20, tôle 1,5 (AA-2411388)"
+  },
+  {
+   "id": "pd-renfort",
+   "nom": "Aile du renfort",
+   "partie": true,
+   "suit": "plate",
+   "dims": [
+    1.85,
+    0.15,
+    67.9
+   ],
+   "pos": [
+    -16.475,
+    68.875,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 10
+   }
+  },
+  {
+   "id": "pd-renfort",
+   "nom": "Aile du renfort",
+   "partie": true,
+   "suit": "plate",
+   "dims": [
+    1.85,
+    0.15,
+    67.9
+   ],
+   "pos": [
+    -16.475,
+    73.125,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 10
+   }
+  },
+  {
+   "cle": "lA",
+   "id": "pd-corniere",
+   "nom": "Cornière",
+   "dims": [
+    74.5,
+    2.7,
+    0.15
+   ],
+   "pos": [
+    20.0,
+    70.7,
+    -19.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 13,
+    "depl": [
+     0,
+     0,
+     6
+    ]
+   },
+   "note": "750 long, 34 x 30 (AA-2411529) ; section simplifiée"
+  },
+  {
+   "id": "pd-corniere",
+   "nom": "Aile",
+   "partie": true,
+   "suit": "lA",
+   "dims": [
+    74.5,
+    0.15,
+    1.9
+   ],
+   "pos": [
+    20.0,
+    69.4,
+    -17.95
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "id": "pd-corniere",
+   "nom": "Patte côté renfort",
+   "partie": true,
+   "suit": "lA",
+   "dims": [
+    0.15,
+    2.4,
+    1.9
+   ],
+   "pos": [
+    -17.325,
+    70.9,
+    -20.05
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "id": "pd-corniere",
+   "nom": "Patte côté traverse",
+   "partie": true,
+   "suit": "lA",
+   "dims": [
+    0.15,
+    2.0,
+    2.2
+   ],
+   "pos": [
+    57.325,
+    70.5,
+    -17.8
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "lB",
+   "id": "pd-corniere",
+   "nom": "Cornière",
+   "dims": [
+    74.5,
+    2.7,
+    0.15
+   ],
+   "pos": [
+    20.0,
+    70.7,
+    19.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 13,
+    "depl": [
+     0,
+     0,
+     -6
+    ]
+   },
+   "note": "750 long, 34 x 30 (AA-2411529) ; section simplifiée"
+  },
+  {
+   "id": "pd-corniere",
+   "nom": "Aile",
+   "partie": true,
+   "suit": "lB",
+   "dims": [
+    74.5,
+    0.15,
+    1.9
+   ],
+   "pos": [
+    20.0,
+    69.4,
+    17.95
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "id": "pd-corniere",
+   "nom": "Patte côté renfort",
+   "partie": true,
+   "suit": "lB",
+   "dims": [
+    0.15,
+    2.4,
+    1.9
+   ],
+   "pos": [
+    -17.325,
+    70.9,
+    20.05
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "id": "pd-corniere",
+   "nom": "Patte côté traverse",
+   "partie": true,
+   "suit": "lB",
+   "dims": [
+    0.15,
+    2.0,
+    2.2
+   ],
+   "pos": [
+    57.325,
+    70.5,
+    17.8
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#C9CCCF",
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "id": "155677",
+   "nom": "Vis M6 x 58",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    14.3,
+    68.7,
+    -35.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 5.8,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "tours": 8,
+    "depl": [
+     0,
+     -8,
+     -3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Douilles du plateau à 97/422/747 et 16,5 du bord (AA-2411567) = trous ø8,5 du longeron (AA-2411531) ; notice p. 5",
+   "suit": "railA"
+  },
+  {
+   "id": "155677",
+   "nom": "Vis M6 x 58",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -18.2,
+    68.7,
+    -35.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 5.8,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "tours": 8,
+    "depl": [
+     0,
+     -8,
+     -3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Douilles du plateau à 97/422/747 et 16,5 du bord (AA-2411567) = trous ø8,5 du longeron (AA-2411531) ; notice p. 5",
+   "suit": "railA"
+  },
+  {
+   "id": "155677",
+   "nom": "Vis M6 x 58",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -50.7,
+    68.7,
+    -35.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 5.8,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "tours": 8,
+    "depl": [
+     0,
+     -8,
+     -3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Douilles du plateau à 97/422/747 et 16,5 du bord (AA-2411567) = trous ø8,5 du longeron (AA-2411531) ; notice p. 5",
+   "suit": "railA"
+  },
+  {
+   "id": "155677",
+   "nom": "Vis M6 x 58",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    14.3,
+    68.7,
+    35.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 5.8,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "tours": 8,
+    "depl": [
+     0,
+     -8,
+     3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Douilles du plateau à 97/422/747 et 16,5 du bord (AA-2411567) = trous ø8,5 du longeron (AA-2411531) ; notice p. 5",
+   "suit": "railB"
+  },
+  {
+   "id": "155677",
+   "nom": "Vis M6 x 58",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -18.2,
+    68.7,
+    35.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 5.8,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "tours": 8,
+    "depl": [
+     0,
+     -8,
+     3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Douilles du plateau à 97/422/747 et 16,5 du bord (AA-2411567) = trous ø8,5 du longeron (AA-2411531) ; notice p. 5",
+   "suit": "railB"
+  },
+  {
+   "id": "155677",
+   "nom": "Vis M6 x 58",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -50.7,
+    68.7,
+    35.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 5.8,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "tours": 8,
+    "depl": [
+     0,
+     -8,
+     3
+    ],
+    "echelle": 2.4
+   },
+   "note": "Douilles du plateau à 97/422/747 et 16,5 du bord (AA-2411567) = trous ø8,5 du longeron (AA-2411531) ; notice p. 5",
+   "suit": "railB"
+  },
+  {
+   "id": "155677",
+   "nom": "Vis M6 x 58",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -58.45,
+    68.7,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 5.8,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 9,
+    "tours": 8,
+    "depl": [
+     -6,
+     -8,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Douille à 15,5 du bout, au milieu (AA-2411567) ; trou ø8,5 (AA-2411295) ; notice p. 6",
+   "suit": "short1"
+  },
+  {
+   "id": "115461",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -16.55,
+    68.8,
+    -32.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.5850000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "tours": 5,
+    "depl": [
+     -4,
+     -10,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "Aile du renfort (ø7 à 10 du bout, AA-2411388) dans le trou M6 de la coulisse (AA-2411530) ; notice p. 12"
+  },
+  {
+   "id": "115461",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -17.55,
+    71.0,
+    -20.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.5850000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6,
+    "tours": 5,
+    "depl": [
+     -6,
+     -10,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Âme du renfort, trous ø7 à +-203 (AA-2411388), dans le trou M6 de la patte de cornière (AA-2411529) ; notice p. 13",
+   "suit": "plate"
+  },
+  {
+   "id": "115461",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    57.25,
+    70.0,
+    -17.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.5850000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "tours": 5,
+    "depl": [
+     -7,
+     -9,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous M6 de la traverse à 139,5 des bouts (AA-2411291) ; notice p. 18"
+  },
+  {
+   "id": "115461",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -16.55,
+    68.8,
+    32.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.5850000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "tours": 5,
+    "depl": [
+     -4,
+     -10,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "note": "Aile du renfort (ø7 à 10 du bout, AA-2411388) dans le trou M6 de la coulisse (AA-2411530) ; notice p. 12"
+  },
+  {
+   "id": "115461",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -17.55,
+    71.0,
+    20.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.5850000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6,
+    "tours": 5,
+    "depl": [
+     -6,
+     -10,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Âme du renfort, trous ø7 à +-203 (AA-2411388), dans le trou M6 de la patte de cornière (AA-2411529) ; notice p. 13",
+   "suit": "plate"
+  },
+  {
+   "id": "115461",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    57.25,
+    70.0,
+    17.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.3,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.5850000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "tours": 5,
+    "depl": [
+     -7,
+     -9,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous M6 de la traverse à 139,5 des bouts (AA-2411291) ; notice p. 18"
+  },
+  {
+   "id": "155869",
+   "nom": "Guide de coulisse",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    15.25,
+    70.7,
+    -32.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      -1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.05,
+      0
+     ],
+     "d": 0.75,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 1.7
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø8 x 12 du plateau à 87,5 et 287,5, à 41,5 du bord (AA-2411567) ; enclenché dans la découpe du longeron (AA-2411531) ; notice p. 4",
+   "suit": "railA",
+   "couleur": "#F2F2EF"
+  },
+  {
+   "id": "155869",
+   "nom": "Guide de coulisse",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -4.75,
+    70.7,
+    -32.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      -1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.05,
+      0
+     ],
+     "d": 0.75,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 1.7
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø8 x 12 du plateau à 87,5 et 287,5, à 41,5 du bord (AA-2411567) ; enclenché dans la découpe du longeron (AA-2411531) ; notice p. 4",
+   "suit": "railA",
+   "couleur": "#F2F2EF"
+  },
+  {
+   "id": "155869",
+   "nom": "Guide de coulisse",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    15.25,
+    70.7,
+    32.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      -1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.05,
+      0
+     ],
+     "d": 0.75,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 1.7
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø8 x 12 du plateau à 87,5 et 287,5, à 41,5 du bord (AA-2411567) ; enclenché dans la découpe du longeron (AA-2411531) ; notice p. 4",
+   "suit": "railB",
+   "couleur": "#F2F2EF",
+   "etiquette": true
+  },
+  {
+   "id": "155869",
+   "nom": "Guide de coulisse",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -4.75,
+    70.7,
+    32.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "dims": [
+      2.0,
+      0.45,
+      3.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      -1.47
+     ],
+     "dims": [
+      2.0,
+      4.95,
+      0.45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.05,
+      0
+     ],
+     "d": 0.75,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 6,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 1.7
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø8 x 12 du plateau à 87,5 et 287,5, à 41,5 du bord (AA-2411567) ; enclenché dans la découpe du longeron (AA-2411531) ; notice p. 4",
+   "suit": "railB",
+   "couleur": "#F2F2EF"
+  },
+  {
+   "id": "158208",
+   "nom": "Pièce d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -55.9,
+    70.95,
+    -30.5
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.2,
+      2.3,
+      1.0
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.36769199999999996,
+      0,
+      0.36769199999999996
+     ],
+     "d": 1.0,
+     "len": 0.05,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      45.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 5,
+    "depl": [
+     3,
+     -10,
+     2
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Position non cotée (estimée). Relie la découpe 24 x 16 de la traverse à la platine du longeron (ou à la coulisse) ; notice p. 7, 14, 15",
+   "couleur": "#B9BDC1",
+   "estime": true
+  },
+  {
+   "id": "117217",
+   "nom": "Rondelle plate",
+   "type": "rondelle",
+   "d": 2.3,
+   "e": 0.2,
+   "pos": [
+    -55.476,
+    70.95,
+    -30.076
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Contre la pièce d'angle (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle élastique",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    -55.313,
+    70.95,
+    -29.913
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -10,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Entre la rondelle plate et la tête (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "10040001",
+   "nom": "Boulon M10 x 36",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -55.228,
+    70.95,
+    -29.828
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 3.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 12.0,
+    "tours": 8,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "En biais à 45 degrés dans le trou ø12 du haut du pied (20 du haut, AA-2411534) ; notice p. 8, 9, 16, 17",
+   "estime": true
+  },
+  {
+   "id": "158208",
+   "nom": "Pièce d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -55.9,
+    70.95,
+    30.5
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.2,
+      2.3,
+      1.0
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.36769199999999996,
+      0,
+      -0.36769199999999996
+     ],
+     "d": 1.0,
+     "len": 0.05,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      135.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 5,
+    "depl": [
+     3,
+     -10,
+     -2
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Position non cotée (estimée). Relie la découpe 24 x 16 de la traverse à la platine du longeron (ou à la coulisse) ; notice p. 7, 14, 15",
+   "couleur": "#B9BDC1",
+   "estime": true
+  },
+  {
+   "id": "117217",
+   "nom": "Rondelle plate",
+   "type": "rondelle",
+   "d": 2.3,
+   "e": 0.2,
+   "pos": [
+    -55.476,
+    70.95,
+    30.076
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Contre la pièce d'angle (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle élastique",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    -55.313,
+    70.95,
+    29.913
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -10,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Entre la rondelle plate et la tête (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "10040001",
+   "nom": "Boulon M10 x 36",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -55.228,
+    70.95,
+    29.828
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 3.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 12.0,
+    "tours": 8,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "En biais à 45 degrés dans le trou ø12 du haut du pied (20 du haut, AA-2411534) ; notice p. 8, 9, 16, 17",
+   "estime": true
+  },
+  {
+   "id": "158208",
+   "nom": "Pièce d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    55.9,
+    70.95,
+    -30.5
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.2,
+      2.3,
+      1.0
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.36769199999999996,
+      0,
+      0.36769199999999996
+     ],
+     "d": 1.0,
+     "len": 0.05,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      -45.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "depl": [
+     -3,
+     -10,
+     2
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Position non cotée (estimée). Relie la découpe 24 x 16 de la traverse à la platine du longeron (ou à la coulisse) ; notice p. 7, 14, 15",
+   "couleur": "#B9BDC1",
+   "estime": true
+  },
+  {
+   "id": "117217",
+   "nom": "Rondelle plate",
+   "type": "rondelle",
+   "d": 2.3,
+   "e": 0.2,
+   "pos": [
+    55.476,
+    70.95,
+    -30.076
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Contre la pièce d'angle (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle élastique",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    55.313,
+    70.95,
+    -29.913
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -10,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Entre la rondelle plate et la tête (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "10040001",
+   "nom": "Boulon M10 x 36",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    55.228,
+    70.95,
+    -29.828
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 3.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 12.0,
+    "tours": 8,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "En biais à 45 degrés dans le trou ø12 du haut du pied (20 du haut, AA-2411534) ; notice p. 8, 9, 16, 17",
+   "estime": true
+  },
+  {
+   "id": "158208",
+   "nom": "Pièce d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    55.9,
+    70.95,
+    30.5
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      4.2,
+      2.3,
+      1.0
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.36769199999999996,
+      0,
+      -0.36769199999999996
+     ],
+     "d": 1.0,
+     "len": 0.05,
+     "matiere": "sombre",
+     "rot": [
+      90,
+      -135.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "depl": [
+     -3,
+     -10,
+     -2
+    ],
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Position non cotée (estimée). Relie la découpe 24 x 16 de la traverse à la platine du longeron (ou à la coulisse) ; notice p. 7, 14, 15",
+   "couleur": "#B9BDC1",
+   "estime": true
+  },
+  {
+   "id": "117217",
+   "nom": "Rondelle plate",
+   "type": "rondelle",
+   "d": 2.3,
+   "e": 0.2,
+   "pos": [
+    55.476,
+    70.95,
+    30.076
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Contre la pièce d'angle (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "130912",
+   "nom": "Rondelle élastique",
+   "type": "rondelle",
+   "d": 1.81,
+   "e": 0.22,
+   "pos": [
+    55.313,
+    70.95,
+    29.913
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 9.0,
+    "depl": [
+     0,
+     -10,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Entre la rondelle plate et la tête (notice p. 8 et 16)",
+   "estime": true
+  },
+  {
+   "id": "10040001",
+   "nom": "Boulon M10 x 36",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    55.228,
+    70.95,
+    29.828
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "d": 1.0,
+     "len": 3.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 12.0,
+    "tours": 8,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "En biais à 45 degrés dans le trou ø12 du haut du pied (20 du haut, AA-2411534) ; notice p. 8, 9, 16, 17",
+   "estime": true
+  },
+  {
+   "id": "155866",
+   "nom": "Butée à languette",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    56.15,
+    73.2,
+    -18.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "dims": [
+      2.3,
+      0.8,
+      3.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.4,
+      6.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.65,
+      -0.55,
+      0
+     ],
+     "dims": [
+      1.4,
+      0.4,
+      2.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø5 à 157 et 207 des bouts, à 38,5 du chant (AA-2411387) ; la languette entre dans la fente de la traverse (AA-2411291) ; notice p. 20 et 22",
+   "suit": "leaf",
+   "couleur": "#F2F2EF"
+  },
+  {
+   "id": "155868",
+   "nom": "Butée épaisse",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    25.25,
+    73.2,
+    -30.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "dims": [
+      3.3,
+      1.5,
+      3.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.4,
+      6.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø5 à 39 et 89 des bouts, à 12,5 du chant (AA-2411387) ; côté plateau fixe ; notice p. 20",
+   "suit": "leaf",
+   "couleur": "#F2F2EF"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    56.15,
+    72.8,
+    -20.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    56.15,
+    72.8,
+    -15.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    25.25,
+    72.8,
+    -33.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     -3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    25.25,
+    72.8,
+    -28.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     -3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "155866",
+   "nom": "Butée à languette",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    56.15,
+    73.2,
+    18.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "dims": [
+      2.3,
+      0.8,
+      3.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.4,
+      6.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.65,
+      -0.55,
+      0
+     ],
+     "dims": [
+      1.4,
+      0.4,
+      2.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø5 à 157 et 207 des bouts, à 38,5 du chant (AA-2411387) ; la languette entre dans la fente de la traverse (AA-2411291) ; notice p. 20 et 22",
+   "suit": "leaf",
+   "couleur": "#F2F2EF"
+  },
+  {
+   "id": "155868",
+   "nom": "Butée épaisse",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    25.25,
+    73.2,
+    30.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.75,
+      0
+     ],
+     "dims": [
+      3.3,
+      1.5,
+      3.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "dims": [
+      1.6,
+      0.4,
+      6.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     0,
+     -4,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Trous ø5 à 39 et 89 des bouts, à 12,5 du chant (AA-2411387) ; côté plateau fixe ; notice p. 20",
+   "suit": "leaf",
+   "couleur": "#F2F2EF"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    56.15,
+    72.8,
+    15.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    56.15,
+    72.8,
+    20.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    25.25,
+    72.8,
+    28.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     -3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "109180",
+   "nom": "Vis ø6,2 x 16",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    25.25,
+    72.8,
+    33.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 1.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.49500000000000005,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "tours": 6,
+    "depl": [
+     -3,
+     -6,
+     0
+    ],
+    "echelle": 2.4
+   },
+   "note": "Dans un trou ø5 x 14 de la rallonge (AA-2411387) ; notice p. 20",
+   "suit": "leaf"
+  },
+  {
+   "id": "100001",
+   "nom": "Clé 4 mm coudée",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    70,
+    55,
+    30
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "d": 0.45,
+     "len": 4.8
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.0,
+      0,
+      0
+     ],
+     "d": 0.45,
+     "len": 2.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.0,
+      4.8,
+      0
+     ],
+     "d": 0.45,
+     "len": 2.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 0,
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "KEY HEXAGON 4MM SSH L48 ; outil posé à côté",
+   "outil": true
+  },
+  {
+   "id": "157680",
+   "nom": "Clé polygonale 16 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    72,
+    45,
+    36
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      9,
+      0
+     ],
+     "dims": [
+      1.8,
+      16,
+      0.3
+     ]
+    },
+    {
+     "forme": "tore",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 2.4,
+     "e": 0.5,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "KEY HEX 16 ; outil posé à côté",
+   "outil": true
+  }
+ ]
+}

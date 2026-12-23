@@ -1,0 +1,3104 @@
+{
+ "notice": "AA-2572048-1",
+ "titre": "VIHALS cadre de lit 90x200",
+ "sources": {
+  "cotes": "dessins PDoc AA-2487166 (ensemble), AA-2487163 (tête), AA-2504038 et AA-2487165 (pied), AA-2487164 (côté)",
+  "montage": "notice AA-2572048-1, étapes 1 à 12"
+ },
+ "params": {
+  "W": 95.9
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 supports de lattes noirs (vis par dessous)",
+   "notice": "étape 12 (p. 11)"
+  },
+  {
+   "titre": "Retirer les 4 petites vis du milieu des barres croisées",
+   "notice": "étape 11 (p. 11)"
+  },
+  {
+   "titre": "Retirer 3 petites vis et les 2 barres croisées",
+   "notice": "étape 10 (p. 10)"
+  },
+  {
+   "titre": "Dévisser les 2 rails des côtés (16 vis)",
+   "notice": "étape 9 (p. 9)"
+  },
+  {
+   "titre": "Dévisser les 4 grandes vis de la tête de lit (clé 4 mm)",
+   "notice": "étape 8 (p. 8)"
+  },
+  {
+   "titre": "Retirer les 4 écrous cylindriques des côtés",
+   "notice": "étape 7 (p. 7)"
+  },
+  {
+   "titre": "Retirer la tête de lit",
+   "notice": "étape 6 (p. 7)"
+  },
+  {
+   "titre": "Desserrer les excentriques (clé 6 mm), retirer le pied de lit",
+   "notice": "étape 5 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 4 excentriques des côtés",
+   "notice": "étape 4 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 8 tourillons du bout des côtés",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Dévisser les 4 goujons du pied de lit",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Retirer les 4 patins sous la tête et le pied de lit",
+   "notice": "étape 1 (p. 4)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "head",
+   "id": "pd-tete",
+   "nom": "Tête de lit",
+   "dims": [
+    95.9,
+    65.0,
+    2.2
+   ],
+   "pos": [
+    0,
+    33.3,
+    -101.6
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 24
+   },
+   "note": "959 x 650 x 22 (AA-2487163), dessous à 8 mm du sol"
+  },
+  {
+   "cle": "foot",
+   "id": "pd-pied",
+   "nom": "Pied de lit",
+   "dims": [
+    95.9,
+    39.35,
+    2.2
+   ],
+   "pos": [
+    0,
+    20.475,
+    101.6
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 24
+   },
+   "note": "959 x 393,5 x 22 (AA-2504038)"
+  },
+  {
+   "cle": "sideL",
+   "id": "pd-cote",
+   "nom": "Côté gauche",
+   "dims": [
+    2.2,
+    14.0,
+    201.0
+   ],
+   "pos": [
+    -46.7,
+    33.0,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 18
+   },
+   "note": "2010 x 140 x 22 (AA-2487164)"
+  },
+  {
+   "cle": "sideR",
+   "id": "pd-cote",
+   "nom": "Côté droit",
+   "dims": [
+    2.2,
+    14.0,
+    201.0
+   ],
+   "pos": [
+    46.7,
+    33.0,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 18
+   },
+   "note": "2010 x 140 x 22 (AA-2487164)"
+  },
+  {
+   "id": "10121774",
+   "nom": "Patin sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -43.75,
+    0,
+    -101.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     -5,
+     -3
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "FOOT INS 42x21x8 ; trous ø8 x 11,5 à 29,5 et 54,5 du bord, à 11 de la face (AA-2487163 / AA-2504038) ; notice p. 4 étape 1",
+   "suit": "head",
+   "couleur": "#E8E8E4"
+  },
+  {
+   "id": "10121774",
+   "nom": "Patin sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    43.75,
+    0,
+    -101.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "depl": [
+     4,
+     -5,
+     -3
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "FOOT INS 42x21x8 ; trous ø8 x 11,5 à 29,5 et 54,5 du bord, à 11 de la face (AA-2487163 / AA-2504038) ; notice p. 4 étape 1",
+   "suit": "head",
+   "couleur": "#E8E8E4"
+  },
+  {
+   "id": "10121774",
+   "nom": "Patin sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -43.75,
+    0,
+    101.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     -5,
+     3
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "FOOT INS 42x21x8 ; trous ø8 x 11,5 à 29,5 et 54,5 du bord, à 11 de la face (AA-2487163 / AA-2504038) ; notice p. 4 étape 1",
+   "suit": "foot",
+   "couleur": "#E8E8E4"
+  },
+  {
+   "id": "10121774",
+   "nom": "Patin sous la tête / le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    43.75,
+    0,
+    101.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "dims": [
+      4.2,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.25,
+      1.375,
+      0
+     ],
+     "d": 0.8,
+     "len": 1.15
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 2.0,
+    "depl": [
+     4,
+     -5,
+     3
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "FOOT INS 42x21x8 ; trous ø8 x 11,5 à 29,5 et 54,5 du bord, à 11 de la face (AA-2487163 / AA-2504038) ; notice p. 4 étape 1",
+   "suit": "foot",
+   "couleur": "#E8E8E4",
+   "etiquette": true
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.6,
+   "d": 0.85,
+   "pos": [
+    -46.7,
+    29.25,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4.0,
+    "tours": 4,
+    "depl": [
+     -6,
+     -4.5,
+     -5
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous B du dessin AA-2504038 (284,5 et 359,5 ; à 12,5 du bord) ; DOWEL ASM M8x11 x46"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.6,
+   "d": 0.85,
+   "pos": [
+    -46.7,
+    36.75,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4.0,
+    "tours": 4,
+    "depl": [
+     -6,
+     4.5,
+     -5
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous B du dessin AA-2504038 (284,5 et 359,5 ; à 12,5 du bord) ; DOWEL ASM M8x11 x46"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.6,
+   "d": 0.85,
+   "pos": [
+    46.7,
+    29.25,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4.0,
+    "tours": 4,
+    "depl": [
+     6,
+     -4.5,
+     -5
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous B du dessin AA-2504038 (284,5 et 359,5 ; à 12,5 du bord) ; DOWEL ASM M8x11 x46"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 4.6,
+   "d": 0.85,
+   "pos": [
+    46.7,
+    36.75,
+    100.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "foot",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4.0,
+    "tours": 4,
+    "depl": [
+     6,
+     4.5,
+     -5
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous B du dessin AA-2504038 (284,5 et 359,5 ; à 12,5 du bord) ; DOWEL ASM M8x11 x46"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -46.7,
+    31.75,
+    -99.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     -4,
+     -3.5,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -46.7,
+    34.25,
+    -99.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     -4,
+     3.5,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -46.7,
+    31.75,
+    99.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     -4,
+     -3.5,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -46.7,
+    34.25,
+    99.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     -4,
+     3.5,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    46.7,
+    31.75,
+    -99.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     4,
+     -3.5,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    46.7,
+    34.25,
+    -99.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     4,
+     3.5,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    46.7,
+    31.75,
+    99.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     4,
+     -3.5,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    46.7,
+    34.25,
+    99.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 10,
+    "sortie": 3.5,
+    "depl": [
+     4,
+     3.5,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 26,5 à 57,5 et 82,5 (AA-2487164) et ø10 x 14,5 à 309,5 et 334,5 (AA-2487163 / AA-2504038)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    -45.6,
+    29.25,
+    95.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     7,
+     -6.0,
+     3
+    ],
+    "echelle": 2.2
+   },
+   "note": "2 x ø35 x 18,5 à 55 du bout (AA-2487164), face intérieure (notice p. 5 étape 4)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    -45.6,
+    36.75,
+    95.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     7,
+     6.0,
+     3
+    ],
+    "echelle": 2.2
+   },
+   "note": "2 x ø35 x 18,5 à 55 du bout (AA-2487164), face intérieure (notice p. 5 étape 4)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    45.6,
+    29.25,
+    95.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -7,
+     -6.0,
+     3
+    ],
+    "echelle": 2.2
+   },
+   "note": "2 x ø35 x 18,5 à 55 du bout (AA-2487164), face intérieure (notice p. 5 étape 4)"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    45.6,
+    36.75,
+    95.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.0,
+    "tours": 1,
+    "depl": [
+     -7,
+     6.0,
+     3
+    ],
+    "echelle": 2.2
+   },
+   "note": "2 x ø35 x 18,5 à 55 du bout (AA-2487164), face intérieure (notice p. 5 étape 4)"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -46.42,
+    29.25,
+    -97.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     7,
+     -5.0,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 19,5 à 35 du bout tête (AA-2487164), face intérieure (notice p. 7 étape 7)",
+   "suit": "sideL"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -46.42,
+    36.75,
+    -97.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     7,
+     5.0,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 19,5 à 35 du bout tête (AA-2487164), face intérieure (notice p. 7 étape 7)",
+   "suit": "sideL"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    46.42,
+    29.25,
+    -97.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     -7,
+     -5.0,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 19,5 à 35 du bout tête (AA-2487164), face intérieure (notice p. 7 étape 7)",
+   "suit": "sideR"
+  },
+  {
+   "id": "104895",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    46.42,
+    36.75,
+    -97.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.6
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "dims": [
+      0.9,
+      0.12,
+      0.2
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.4,
+    "depl": [
+     -7,
+     5.0,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "2 x ø10 x 19,5 à 35 du bout tête (AA-2487164), face intérieure (notice p. 7 étape 7)",
+   "suit": "sideR"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -46.7,
+    29.25,
+    -102.69999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8.0,
+    "tours": 8,
+    "depl": [
+     -5,
+     -5.0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "Trous B ø7 à 284,5 et 359,5 (AA-2487163) ; tête à l'extérieur (notice p. 8 étape 8)"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -46.7,
+    36.75,
+    -102.69999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8.0,
+    "tours": 8,
+    "depl": [
+     -5,
+     5.0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "Trous B ø7 à 284,5 et 359,5 (AA-2487163) ; tête à l'extérieur (notice p. 8 étape 8)"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    46.7,
+    29.25,
+    -102.69999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8.0,
+    "tours": 8,
+    "depl": [
+     5,
+     -5.0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "Trous B ø7 à 284,5 et 359,5 (AA-2487163) ; tête à l'extérieur (notice p. 8 étape 8)"
+  },
+  {
+   "id": "105236",
+   "nom": "Vis M6 x 70",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    46.7,
+    36.75,
+    -102.69999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "d": 0.6,
+     "len": 7.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8.0,
+    "tours": 8,
+    "depl": [
+     5,
+     5.0,
+     -4
+    ],
+    "echelle": 2.4
+   },
+   "note": "Trous B ø7 à 284,5 et 359,5 (AA-2487163) ; tête à l'extérieur (notice p. 8 étape 8)"
+  },
+  {
+   "id": "114290",
+   "nom": "Rail porte-lattes",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -45.6,
+    35.3,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.1,
+      1.5,
+      0
+     ],
+     "dims": [
+      0.2,
+      3.4,
+      200.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.7,
+      -0.1,
+      0
+     ],
+     "dims": [
+      3.4,
+      0.2,
+      200.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.22,
+      3.15,
+      0
+     ],
+     "dims": [
+      0.45,
+      0.35,
+      200.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.0,
+    "depl": [
+     9,
+     13,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "PROF LSH L=2000 34x34 ; aile verticale contre la face intérieure, aile horizontale en bas vers l'intérieur (notice p. 9) ; vissé rangée haute de trous ø5 (105)",
+   "suit": "sideL",
+   "couleur": "#C3C7CB"
+  },
+  {
+   "id": "114290",
+   "nom": "Rail porte-lattes",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    45.6,
+    35.3,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.1,
+      1.5,
+      0
+     ],
+     "dims": [
+      0.2,
+      3.4,
+      200.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.7,
+      -0.1,
+      0
+     ],
+     "dims": [
+      3.4,
+      0.2,
+      200.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.22,
+      3.15,
+      0
+     ],
+     "dims": [
+      0.45,
+      0.35,
+      200.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3.0,
+    "depl": [
+     -9,
+     13,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "PROF LSH L=2000 34x34 ; aile verticale contre la face intérieure, aile horizontale en bas vers l'intérieur (notice p. 9) ; vissé rangée haute de trous ø5 (105)",
+   "suit": "sideR",
+   "couleur": "#C3C7CB",
+   "etiquette": true
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    -89.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    -80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    -54.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    -19.200000000000003
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    19.200000000000003
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    54.400000000000006
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -46.35,
+    36.5,
+    89.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    -89.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    -80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    -54.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    -19.200000000000003
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    19.200000000000003
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    54.400000000000006
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     22,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "110789",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    46.35,
+    36.5,
+    89.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -7,
+     27,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "note": "Trous ø5 x 19 à 105, positions 109-205-461-813-1197-1549-1805-1901 (AA-2487164)"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    0.0,
+    34.85,
+    -15.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      61.86,
+      0.3,
+      1.6
+     ],
+     "pos": [
+      15.096,
+      0,
+      -5.1
+     ],
+     "rot": [
+      0,
+      18.666914274220215,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E939A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      52.49,
+      0.3,
+      1.0
+     ],
+     "pos": [
+      -19.536,
+      -0.16,
+      6.6
+     ],
+     "rot": [
+      0,
+      18.666914274220215,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#7C8188"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -12,
+     -14
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "BRACE CROSS L=855-1260 ; tracé en V lu à l'échelle sur la vue de dessus du dessin AA-2487166 (bouts à +-300 et 0 du milieu), sens d'après notice p. 10 ; non coté",
+   "estime": true
+  },
+  {
+   "id": "130507",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -4.884,
+    34.6,
+    -13.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     -3.0,
+     16,
+     -3
+    ],
+    "echelle": 3.2
+   },
+   "estime": true,
+   "note": "Vis M4 dans les fentes de la barre (notice p. 11, 2x2) ; place le long de la barre lue à l'oeil"
+  },
+  {
+   "id": "130507",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -2.219999999999999,
+    34.6,
+    -14.25
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     3.0,
+     16,
+     -3
+    ],
+    "echelle": 3.2
+   },
+   "estime": true,
+   "note": "Vis M4 dans les fentes de la barre (notice p. 11, 2x2) ; place le long de la barre lue à l'oeil"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    0.0,
+    35.0,
+    15.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      61.86,
+      0.3,
+      1.6
+     ],
+     "pos": [
+      15.096,
+      0,
+      5.1
+     ],
+     "rot": [
+      0,
+      -18.666914274220215,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8E939A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      52.49,
+      0.3,
+      1.0
+     ],
+     "pos": [
+      -19.536,
+      -0.02,
+      -6.6
+     ],
+     "rot": [
+      0,
+      -18.666914274220215,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#7C8188"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -12,
+     14
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "BRACE CROSS L=855-1260 ; tracé en V lu à l'échelle sur la vue de dessus du dessin AA-2487166 (bouts à +-300 et 0 du milieu), sens d'après notice p. 10 ; non coté",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "130507",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -4.884,
+    34.6,
+    13.35
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     -3.0,
+     16,
+     3
+    ],
+    "echelle": 3.2
+   },
+   "estime": true,
+   "note": "Vis M4 dans les fentes de la barre (notice p. 11, 2x2) ; place le long de la barre lue à l'oeil"
+  },
+  {
+   "id": "130507",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -2.219999999999999,
+    34.6,
+    14.25
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     3.0,
+     16,
+     3
+    ],
+    "echelle": 3.2
+   },
+   "estime": true,
+   "note": "Vis M4 dans les fentes de la barre (notice p. 11, 2x2) ; place le long de la barre lue à l'oeil"
+  },
+  {
+   "id": "130507",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -44.4,
+    34.8,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     0,
+     15,
+     0
+    ],
+    "echelle": 3.2
+   },
+   "estime": true,
+   "note": "Vis M4 dans le trou de l'aile du rail (notice p. 10, 3x) ; trou lu à l'échelle sur la vue de dessus AA-2487166"
+  },
+  {
+   "id": "130507",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    44.4,
+    34.8,
+    -30.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     0,
+     15,
+     0
+    ],
+    "echelle": 3.2
+   },
+   "estime": true,
+   "note": "Vis M4 dans le trou de l'aile du rail (notice p. 10, 3x) ; trou lu à l'échelle sur la vue de dessus AA-2487166"
+  },
+  {
+   "id": "130507",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    44.4,
+    34.8,
+    30.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "tours": 4,
+    "depl": [
+     0,
+     15,
+     0
+    ],
+    "echelle": 3.2
+   },
+   "estime": true,
+   "note": "Vis M4 dans le trou de l'aile du rail (notice p. 10, 3x) ; trou lu à l'échelle sur la vue de dessus AA-2487166"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -44.4,
+    35.3,
+    -91.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "dims": [
+      1.3,
+      2.0,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.2,
+      -0.65
+     ],
+     "dims": [
+      1.5,
+      0.45,
+      2.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "depl": [
+     3,
+     13,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "HOLD SLAT M6 ; languette vers le bout du lit (notice p. 11, encadrés i) ; place le long du rail lue sur la vue de dessus AA-2487166 (+-915)",
+   "suit": "sideL",
+   "estime": true,
+   "couleur": "#26272A"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -44.4,
+    35.099999999999994,
+    -91.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "tours": 5,
+    "depl": [
+     3,
+     -8,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "Vis M6 x 12 par dessous l'aile du rail (notice p. 11 étape 12) ; place comme le support",
+   "estime": true,
+   "suit": "sideL"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -44.4,
+    35.3,
+    91.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "dims": [
+      1.3,
+      2.0,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.2,
+      0.65
+     ],
+     "dims": [
+      1.5,
+      0.45,
+      2.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "depl": [
+     3,
+     13,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "HOLD SLAT M6 ; languette vers le bout du lit (notice p. 11, encadrés i) ; place le long du rail lue sur la vue de dessus AA-2487166 (+-915)",
+   "suit": "sideL",
+   "estime": true,
+   "couleur": "#26272A"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -44.4,
+    35.099999999999994,
+    91.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "tours": 5,
+    "depl": [
+     3,
+     -8,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "note": "Vis M6 x 12 par dessous l'aile du rail (notice p. 11 étape 12) ; place comme le support",
+   "estime": true,
+   "suit": "sideL"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    44.4,
+    35.3,
+    -91.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "dims": [
+      1.3,
+      2.0,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.2,
+      -0.65
+     ],
+     "dims": [
+      1.5,
+      0.45,
+      2.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "depl": [
+     -3,
+     13,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "HOLD SLAT M6 ; languette vers le bout du lit (notice p. 11, encadrés i) ; place le long du rail lue sur la vue de dessus AA-2487166 (+-915)",
+   "suit": "sideR",
+   "estime": true,
+   "couleur": "#26272A"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    44.4,
+    35.099999999999994,
+    -91.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "tours": 5,
+    "depl": [
+     -3,
+     -8,
+     -3
+    ],
+    "echelle": 2.6
+   },
+   "note": "Vis M6 x 12 par dessous l'aile du rail (notice p. 11 étape 12) ; place comme le support",
+   "estime": true,
+   "suit": "sideR"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    44.4,
+    35.3,
+    91.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "dims": [
+      1.3,
+      2.0,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.2,
+      0.65
+     ],
+     "dims": [
+      1.5,
+      0.45,
+      2.6
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "depl": [
+     -3,
+     13,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "HOLD SLAT M6 ; languette vers le bout du lit (notice p. 11, encadrés i) ; place le long du rail lue sur la vue de dessus AA-2487166 (+-915)",
+   "suit": "sideR",
+   "estime": true,
+   "couleur": "#26272A",
+   "etiquette": true
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    44.4,
+    35.099999999999994,
+    91.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.0,
+    "tours": 5,
+    "depl": [
+     -3,
+     -8,
+     3
+    ],
+    "echelle": 2.6
+   },
+   "note": "Vis M6 x 12 par dessous l'aile du rail (notice p. 11 étape 12) ; place comme le support",
+   "estime": true,
+   "suit": "sideR"
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    58,
+    20.0,
+    -108
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 6.6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.5,
+      6.6,
+      0
+     ],
+     "d": 0.4,
+     "len": 3.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "KEY HEXAGON 4MM L66 ; outil posé à côté (notice p. 8)",
+   "outil": true
+  },
+  {
+   "id": "100049",
+   "nom": "Clé hexagonale 6 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    58,
+    20.0,
+    100
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.3,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.6
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.75,
+      8.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 3.5,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "KEY HEXAGON 6MM L86 ; outil posé à côté (notice p. 6)",
+   "outil": true
+  }
+ ]
+}
