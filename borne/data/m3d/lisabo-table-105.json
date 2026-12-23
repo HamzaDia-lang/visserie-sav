@@ -1,0 +1,2106 @@
+{
+ "notice": "AA-2087379-1",
+ "titre": "LISABO table ronde 105",
+ "sources": {
+  "cotes": "dessins PDoc AA-2091604, AA-2091605, AA-1887715, AA-1208420",
+  "montage": "notice AA-2087379-1, étapes 1 à 3"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 4 patins sous les pieds",
+   "notice": "étape 3 (p. 4)"
+  },
+  {
+   "titre": "Desserrer avec le piton puis retirer les 4 verrous",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Glisser chaque pied vers le centre et le retirer",
+   "notice": "étape 1 (p. 3)"
+  }
+ ],
+ "vue": {
+  "demonte": [
+   0.5,
+   0.2,
+   0.84
+  ]
+ },
+ "pieces": [
+  {
+   "cle": "top",
+   "id": "pd-plateau",
+   "nom": "Plateau",
+   "forme": "cylindre",
+   "r": 52.5,
+   "r2": 49.2,
+   "h": 3.8,
+   "axe": "y",
+   "pos": [
+    0,
+    72.1,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 3
+   },
+   "note": "ø 1050 x 38 (AA-2091605) ; dessus à 740 (AA-2091604)"
+  },
+  {
+   "cle": "topA",
+   "id": "pd-plateau",
+   "nom": "Chant",
+   "partie": true,
+   "suit": "top",
+   "dans": [
+    "top"
+   ],
+   "forme": "cylindre",
+   "r": 52.5,
+   "h": 1.0,
+   "axe": "y",
+   "pos": [
+    0,
+    73.5,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "cle": "topB",
+   "id": "pd-plateau",
+   "nom": "Chanfrein",
+   "partie": true,
+   "suit": "top",
+   "dans": [
+    "top",
+    "topA"
+   ],
+   "forme": "cylindre",
+   "r": 52.5,
+   "r2": 49.2,
+   "h": 2.8,
+   "axe": "y",
+   "pos": [
+    0,
+    71.6,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "cle": "legav",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "y",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "top"
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 3.8,
+    "points": [
+     [
+      43.186,
+      70.2
+     ],
+     [
+      38.6,
+      70.2
+     ],
+     [
+      50.195,
+      0.2
+     ],
+     [
+      51.781,
+      0.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0.0,
+     -17,
+     3.5
+    ]
+   },
+   "note": "732 de haut, 65 en haut, 35 en bas, 38 d'épaisseur, face extérieure à 7 deg (AA-1887715)"
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Arrondi",
+   "partie": true,
+   "suit": "legav",
+   "dans": [
+    "top",
+    "legav"
+   ],
+   "forme": "cylindre",
+   "r": 1.9,
+   "h": 70.026,
+   "axe": "y",
+   "pos": [
+    0.0,
+    35.2,
+    47.483
+   ],
+   "rot": [
+    -7,
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Tenon",
+   "partie": true,
+   "suit": "legav",
+   "dans": [
+    "top",
+    "topA",
+    "topB",
+    "legav"
+   ],
+   "forme": "profil",
+   "pos": [
+    0,
+    71.72,
+    0
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 3.05,
+    "points": [
+     [
+      1.75,
+      38.6
+     ],
+     [
+      1.75,
+      39.8
+     ],
+     [
+      0.97,
+      43.73
+     ],
+     {
+      "q": [
+       0.9,
+       44.95,
+       0.0,
+       44.7
+      ]
+     },
+     {
+      "q": [
+       -0.9,
+       44.95,
+       -0.97,
+       43.73
+      ]
+     },
+     [
+      -1.75,
+      39.8
+     ],
+     [
+      -1.75,
+      38.6
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "153552",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    0.2,
+    51.795
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "legav",
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E0CC",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.0,
+      0.22
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.0,
+      0.8
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.6
+   },
+   "note": "trou ø8 x 14 (AA-1887715 détail A) ; notice p. 4 étape 3",
+   "etiquette": true
+  },
+  {
+   "id": "159426",
+   "nom": "Verrou de pied",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    71.8,
+    37.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#C9CDD2",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.3,
+      2.9,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -1.15,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.10999999999999988,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.41000000000000014,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.9300000000000002,
+      0.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#8b8f95"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.6,
+     "pos": [
+      0,
+      1.0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      1.35,
+      1.0,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018393,
+      1.0,
+      1.0545941546018391
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      8.266365894244634e-17,
+      1.0,
+      1.4500000000000002
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018392,
+      1.0,
+      1.0545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -1.35,
+      1.0,
+      0.10000000000000017
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018394,
+      1.0,
+      -0.8545941546018392
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -2.4799097682733903e-16,
+      1.0,
+      -1.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018389,
+      1.0,
+      -0.8545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      1.6,
+      1.25,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      -1.6,
+      1.25,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     0,
+     -11,
+     -8
+    ],
+    "echelle": 2.0
+   },
+   "note": "partie large de la mortaise (57 + ø14,8, AA-1208420 f. 2 ; 89 x 35, AA-2091605 détail B) ; notice p. 4 étape 2",
+   "etiquette": true
+  },
+  {
+   "cle": "legdr",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "y",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "top"
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 3.8,
+    "points": [
+     [
+      43.186,
+      70.2
+     ],
+     [
+      38.6,
+      70.2
+     ],
+     [
+      50.195,
+      0.2
+     ],
+     [
+      51.781,
+      0.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     3.5,
+     -17,
+     0.0
+    ]
+   },
+   "note": "732 de haut, 65 en haut, 35 en bas, 38 d'épaisseur, face extérieure à 7 deg (AA-1887715)"
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Arrondi",
+   "partie": true,
+   "suit": "legdr",
+   "dans": [
+    "top",
+    "legdr"
+   ],
+   "forme": "cylindre",
+   "r": 1.9,
+   "h": 70.026,
+   "axe": "y",
+   "pos": [
+    47.483,
+    35.2,
+    0.0
+   ],
+   "rot": [
+    0,
+    0,
+    7
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Tenon",
+   "partie": true,
+   "suit": "legdr",
+   "dans": [
+    "top",
+    "topA",
+    "topB",
+    "legdr"
+   ],
+   "forme": "profil",
+   "pos": [
+    0,
+    71.72,
+    0
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 3.05,
+    "points": [
+     [
+      38.6,
+      1.75
+     ],
+     [
+      39.8,
+      1.75
+     ],
+     [
+      43.73,
+      0.97
+     ],
+     {
+      "q": [
+       44.95,
+       0.9,
+       44.7,
+       0.0
+      ]
+     },
+     {
+      "q": [
+       44.95,
+       -0.9,
+       43.73,
+       -0.97
+      ]
+     },
+     [
+      39.8,
+      -1.75
+     ],
+     [
+      38.6,
+      -1.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "153552",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    51.795,
+    0.2,
+    0.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "legdr",
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E0CC",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.0,
+      0.22
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.0,
+      0.8
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.6
+   },
+   "note": "trou ø8 x 14 (AA-1887715 détail A) ; notice p. 4 étape 3"
+  },
+  {
+   "id": "159426",
+   "nom": "Verrou de pied",
+   "type": "assemblage",
+   "pos": [
+    37.2,
+    71.8,
+    0.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#C9CDD2",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.3,
+      2.9,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -1.15,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.10999999999999988,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.41000000000000014,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.9300000000000002,
+      0.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#8b8f95"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.6,
+     "pos": [
+      0,
+      1.0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      1.35,
+      1.0,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018393,
+      1.0,
+      1.0545941546018391
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      8.266365894244634e-17,
+      1.0,
+      1.4500000000000002
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018392,
+      1.0,
+      1.0545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -1.35,
+      1.0,
+      0.10000000000000017
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018394,
+      1.0,
+      -0.8545941546018392
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -2.4799097682733903e-16,
+      1.0,
+      -1.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018389,
+      1.0,
+      -0.8545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      1.6,
+      1.25,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      -1.6,
+      1.25,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     -8,
+     -11,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "partie large de la mortaise (57 + ø14,8, AA-1208420 f. 2 ; 89 x 35, AA-2091605 détail B) ; notice p. 4 étape 2"
+  },
+  {
+   "cle": "legar",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "y",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "top"
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 3.8,
+    "points": [
+     [
+      -43.186,
+      70.2
+     ],
+     [
+      -38.6,
+      70.2
+     ],
+     [
+      -50.195,
+      0.2
+     ],
+     [
+      -51.781,
+      0.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0.0,
+     -17,
+     -3.5
+    ]
+   },
+   "note": "732 de haut, 65 en haut, 35 en bas, 38 d'épaisseur, face extérieure à 7 deg (AA-1887715)"
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Arrondi",
+   "partie": true,
+   "suit": "legar",
+   "dans": [
+    "top",
+    "legar"
+   ],
+   "forme": "cylindre",
+   "r": 1.9,
+   "h": 70.026,
+   "axe": "y",
+   "pos": [
+    0.0,
+    35.2,
+    -47.483
+   ],
+   "rot": [
+    7,
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Tenon",
+   "partie": true,
+   "suit": "legar",
+   "dans": [
+    "top",
+    "topA",
+    "topB",
+    "legar"
+   ],
+   "forme": "profil",
+   "pos": [
+    0,
+    71.72,
+    0
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 3.05,
+    "points": [
+     [
+      -1.75,
+      -38.6
+     ],
+     [
+      -1.75,
+      -39.8
+     ],
+     [
+      -0.97,
+      -43.73
+     ],
+     {
+      "q": [
+       -0.9,
+       -44.95,
+       0.0,
+       -44.7
+      ]
+     },
+     {
+      "q": [
+       0.9,
+       -44.95,
+       0.97,
+       -43.73
+      ]
+     },
+     [
+      1.75,
+      -39.8
+     ],
+     [
+      1.75,
+      -38.6
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "153552",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    0.2,
+    -51.795
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "legar",
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E0CC",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.0,
+      0.22
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.0,
+      0.8
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.6
+   },
+   "note": "trou ø8 x 14 (AA-1887715 détail A) ; notice p. 4 étape 3"
+  },
+  {
+   "id": "159426",
+   "nom": "Verrou de pied",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    71.8,
+    -37.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#C9CDD2",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.3,
+      2.9,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -1.15,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.10999999999999988,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.41000000000000014,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.9300000000000002,
+      0.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#8b8f95"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.6,
+     "pos": [
+      0,
+      1.0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      1.35,
+      1.0,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018393,
+      1.0,
+      1.0545941546018391
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      8.266365894244634e-17,
+      1.0,
+      1.4500000000000002
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018392,
+      1.0,
+      1.0545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -1.35,
+      1.0,
+      0.10000000000000017
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018394,
+      1.0,
+      -0.8545941546018392
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -2.4799097682733903e-16,
+      1.0,
+      -1.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018389,
+      1.0,
+      -0.8545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      1.6,
+      1.25,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      -1.6,
+      1.25,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     0,
+     -11,
+     8
+    ],
+    "echelle": 2.0
+   },
+   "note": "partie large de la mortaise (57 + ø14,8, AA-1208420 f. 2 ; 89 x 35, AA-2091605 détail B) ; notice p. 4 étape 2"
+  },
+  {
+   "cle": "legga",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "y",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "top"
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 3.8,
+    "points": [
+     [
+      -43.186,
+      70.2
+     ],
+     [
+      -38.6,
+      70.2
+     ],
+     [
+      -50.195,
+      0.2
+     ],
+     [
+      -51.781,
+      0.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     -3.5,
+     -17,
+     0.0
+    ]
+   },
+   "note": "732 de haut, 65 en haut, 35 en bas, 38 d'épaisseur, face extérieure à 7 deg (AA-1887715)"
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Arrondi",
+   "partie": true,
+   "suit": "legga",
+   "dans": [
+    "top",
+    "legga"
+   ],
+   "forme": "cylindre",
+   "r": 1.9,
+   "h": 70.026,
+   "axe": "y",
+   "pos": [
+    -47.483,
+    35.2,
+    0.0
+   ],
+   "rot": [
+    0,
+    0,
+    -7
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-pied",
+   "nom": "Tenon",
+   "partie": true,
+   "suit": "legga",
+   "dans": [
+    "top",
+    "topA",
+    "topB",
+    "legga"
+   ],
+   "forme": "profil",
+   "pos": [
+    0,
+    71.72,
+    0
+   ],
+   "fil": "y",
+   "profil": {
+    "plan": "xz",
+    "ep": 3.05,
+    "points": [
+     [
+      -38.6,
+      -1.75
+     ],
+     [
+      -39.8,
+      -1.75
+     ],
+     [
+      -43.73,
+      -0.97
+     ],
+     {
+      "q": [
+       -44.95,
+       -0.9,
+       -44.7,
+       0.0
+      ]
+     },
+     {
+      "q": [
+       -44.95,
+       0.9,
+       -43.73,
+       0.97
+      ]
+     },
+     [
+      -39.8,
+      1.75
+     ],
+     [
+      -38.6,
+      1.75
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "153552",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    -51.795,
+    0.2,
+    0.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "legga",
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E0CC",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.0,
+      0.22
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.0,
+      0.8
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2.6
+   },
+   "note": "trou ø8 x 14 (AA-1887715 détail A) ; notice p. 4 étape 3"
+  },
+  {
+   "id": "159426",
+   "nom": "Verrou de pied",
+   "type": "assemblage",
+   "pos": [
+    -37.2,
+    71.8,
+    0.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#C9CDD2",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.3,
+      2.9,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -1.15,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      -0.10999999999999988,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.41000000000000014,
+      0.95
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      0.28,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.9300000000000002,
+      0.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.35,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#8b8f95"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.6,
+     "pos": [
+      0,
+      1.0,
+      0.1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      1.35,
+      1.0,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018393,
+      1.0,
+      1.0545941546018391
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      8.266365894244634e-17,
+      1.0,
+      1.4500000000000002
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018392,
+      1.0,
+      1.0545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -1.35,
+      1.0,
+      0.10000000000000017
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -0.9545941546018394,
+      1.0,
+      -0.8545941546018392
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      -2.4799097682733903e-16,
+      1.0,
+      -1.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      0.6,
+      0.35
+     ],
+     "pos": [
+      0.9545941546018389,
+      1.0,
+      -0.8545941546018394
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      1.6,
+      1.25,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.5,
+      2.6
+     ],
+     "pos": [
+      -1.6,
+      1.25,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     8,
+     -11,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "partie large de la mortaise (57 + ø14,8, AA-1208420 f. 2 ; 89 x 35, AA-2091605 détail B) ; notice p. 4 étape 2"
+  },
+  {
+   "id": "105657",
+   "nom": "Piton",
+   "type": "assemblage",
+   "pos": [
+    24,
+    45,
+    36
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "matiere": "acier",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 4.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.7,
+     "e": 0.4,
+     "pos": [
+      0,
+      3.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 2.4
+   },
+   "note": "HOLD PIN ø4 L57 ; sert à tourner la molette du verrou (notice p. 4 étape 2) ; outil posé à côté"
+  }
+ ]
+}
