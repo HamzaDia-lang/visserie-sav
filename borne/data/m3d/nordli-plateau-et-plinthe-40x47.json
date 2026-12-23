@@ -1,0 +1,1323 @@
+{
+ "notice": "AA-2013710-4",
+ "titre": "NORDLI plateau et plinthe 40x47",
+ "sources": {
+  "cotes": "AA-1981215-5 (plinthe 400), AA-1981209-6 p.1 (dessus 400)",
+  "montage": "notice AA-2013710-4, étapes 1 à 16 (p.10 à 18)"
+ },
+ "params": {
+  "L": 40,
+  "H": 30.9,
+  "P": 47
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser la sangle sous le dessus",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer la sangle",
+   "notice": "étapes 15 et 16"
+  },
+  {
+   "titre": "Soulever le dessus (excentriques du meuble desserrés)",
+   "notice": "étapes 10 et 11"
+  },
+  {
+   "titre": "Dévisser les goujons du dessus",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les tourillons du dessus",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Dévisser les goujons de la plinthe",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les cales de la plinthe",
+   "notice": "étapes 3 et 4"
+  },
+  {
+   "titre": "Retirer les tourillons de la plinthe",
+   "notice": "étapes 3 et 4"
+  },
+  {
+   "titre": "Décoller les patins des pieds",
+   "notice": "étapes 1 et 2"
+  },
+  {
+   "titre": "Dévisser les pieds réglables (clé plate fournie)",
+   "notice": "étapes 2 et 12"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-plinthe",
+   "cle": "plinthe",
+   "nom": "Plinthe",
+   "pos": [
+    0,
+    3.5,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0
+   },
+   "dims": [
+    40,
+    5,
+    47
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.3,
+     "pts": [
+      [
+       -19,
+       2.5,
+       -16.9
+      ],
+      [
+       -19,
+       2.5,
+       -13.7
+      ],
+      [
+       -19,
+       2.5,
+       11.9
+      ],
+      [
+       -19,
+       2.5,
+       15.1
+      ],
+      [
+       19,
+       2.5,
+       -16.9
+      ],
+      [
+       19,
+       2.5,
+       -13.7
+      ],
+      [
+       19,
+       2.5,
+       11.9
+      ],
+      [
+       19,
+       2.5,
+       15.1
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.575,
+     "pts": [
+      [
+       -18,
+       -2.5,
+       22.3
+      ],
+      [
+       -18,
+       -2.5,
+       -21.5
+      ],
+      [
+       18,
+       -2.5,
+       22.3
+      ],
+      [
+       18,
+       -2.5,
+       -21.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-dessus",
+   "cle": "dessus",
+   "nom": "Dessus",
+   "pos": [
+    0,
+    30.0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   },
+   "dims": [
+    40,
+    1.8,
+    47
+   ],
+   "fil": "x",
+   "estime": true,
+   "note": "Hauteur du dessus : choisie pour la présentation (le meuble posé entre plinthe et dessus n'est pas un article de cette fiche).",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.3,
+     "pts": [
+      [
+       -19,
+       -0.9,
+       -16.9
+      ],
+      [
+       -19,
+       -0.9,
+       -13.7
+      ],
+      [
+       -19,
+       -0.9,
+       11.9
+      ],
+      [
+       -19,
+       -0.9,
+       15.1
+      ],
+      [
+       19,
+       -0.9,
+       -16.9
+      ],
+      [
+       19,
+       -0.9,
+       -13.7
+      ],
+      [
+       19,
+       -0.9,
+       11.9
+      ],
+      [
+       19,
+       -0.9,
+       15.1
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.15,
+     "pts": [
+      [
+       0,
+       -0.9,
+       -14.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "158944",
+   "cle": "ca0",
+   "nom": "Cale de la plinthe",
+   "pos": [
+    -19,
+    6.2,
+    -1.1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "depl": [
+     -5,
+     6,
+     0
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "plinthe"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.4,
+      44.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "tp00",
+   "nom": "Tourillon de la plinthe",
+   "pos": [
+    -19,
+    6.3,
+    -13.7
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca0"
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "tp01",
+   "nom": "Tourillon de la plinthe",
+   "pos": [
+    -19,
+    6.3,
+    11.9
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca0"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gp00",
+   "nom": "Goujon d'excentrique de la plinthe",
+   "pos": [
+    -19,
+    6.0,
+    -16.9
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca0"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gp01",
+   "nom": "Goujon d'excentrique de la plinthe",
+   "pos": [
+    -19,
+    6.0,
+    15.1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca0"
+   ]
+  },
+  {
+   "id": "158944",
+   "cle": "ca1",
+   "nom": "Cale de la plinthe",
+   "pos": [
+    19,
+    6.2,
+    -1.1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "depl": [
+     7,
+     6,
+     0
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "plinthe"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.4,
+      44.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "tp10",
+   "nom": "Tourillon de la plinthe",
+   "pos": [
+    19,
+    6.3,
+    -13.7
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca1"
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "tp11",
+   "nom": "Tourillon de la plinthe",
+   "pos": [
+    19,
+    6.3,
+    11.9
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca1"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gp10",
+   "nom": "Goujon d'excentrique de la plinthe",
+   "pos": [
+    19,
+    6.0,
+    -16.9
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca1"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gp11",
+   "nom": "Goujon d'excentrique de la plinthe",
+   "pos": [
+    19,
+    6.0,
+    15.1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 9
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "plinthe",
+   "dans": [
+    "plinthe",
+    "ca1"
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "td00",
+   "nom": "Tourillon du dessus",
+   "pos": [
+    -19,
+    29.1,
+    -13.7
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "td01",
+   "nom": "Tourillon du dessus",
+   "pos": [
+    -19,
+    29.1,
+    11.9
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gd00",
+   "nom": "Goujon d'excentrique du dessus",
+   "pos": [
+    -19,
+    29.1,
+    -16.9
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gd01",
+   "nom": "Goujon d'excentrique du dessus",
+   "pos": [
+    -19,
+    29.1,
+    15.1
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "td10",
+   "nom": "Tourillon du dessus",
+   "pos": [
+    19,
+    29.1,
+    -13.7
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "101345",
+   "cle": "td11",
+   "nom": "Tourillon du dessus",
+   "pos": [
+    19,
+    29.1,
+    11.9
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 5
+   },
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gd10",
+   "nom": "Goujon d'excentrique du dessus",
+   "pos": [
+    19,
+    29.1,
+    -16.9
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "114613",
+   "cle": "gd11",
+   "nom": "Goujon d'excentrique du dessus",
+   "pos": [
+    19,
+    29.1,
+    15.1
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8
+   },
+   "type": "goujon",
+   "filet": 1.4,
+   "len": 3.0,
+   "d": 0.7,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ]
+  },
+  {
+   "id": "107967",
+   "cle": "sg0",
+   "nom": "Sangle murale",
+   "pos": [
+    0,
+    29.0,
+    -14.0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     -5,
+     -9
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.2,
+      14.0
+     ],
+     "pos": [
+      0,
+      0,
+      -5.8
+     ],
+     "matiere": "tissu",
+     "couleur": "#B8B8B8"
+    }
+   ]
+  },
+  {
+   "id": "100823",
+   "cle": "ro0",
+   "nom": "Rondelle de la sangle",
+   "pos": [
+    0,
+    28.83,
+    -14.0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "type": "rondelle",
+   "d": 1.4,
+   "e": 0.14,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus",
+    "sg0"
+   ]
+  },
+  {
+   "id": "109049",
+   "cle": "vs0",
+   "nom": "Vis de la sangle",
+   "pos": [
+    0,
+    29.56,
+    -14.0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 7
+   },
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "fraisee",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus",
+    "sg0",
+    "ro0"
+   ]
+  },
+  {
+   "id": "157732",
+   "cle": "pi00",
+   "nom": "Pied réglable",
+   "pos": [
+    -18,
+    1.0,
+    22.3
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "plinthe"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ]
+  },
+  {
+   "id": "192238",
+   "cle": "pa00",
+   "nom": "Patin du pied",
+   "pos": [
+    -18,
+    0.15,
+    22.3
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pi00",
+   "dans": [
+    "pi00"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    }
+   ]
+  },
+  {
+   "id": "157732",
+   "cle": "pi01",
+   "nom": "Pied réglable",
+   "pos": [
+    -18,
+    1.0,
+    -21.5
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "plinthe"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ]
+  },
+  {
+   "id": "192238",
+   "cle": "pa01",
+   "nom": "Patin du pied",
+   "pos": [
+    -18,
+    0.15,
+    -21.5
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pi01",
+   "dans": [
+    "pi01"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    }
+   ]
+  },
+  {
+   "id": "157732",
+   "cle": "pi10",
+   "nom": "Pied réglable",
+   "pos": [
+    18,
+    1.0,
+    22.3
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "plinthe"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ]
+  },
+  {
+   "id": "192238",
+   "cle": "pa10",
+   "nom": "Patin du pied",
+   "pos": [
+    18,
+    0.15,
+    22.3
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pi10",
+   "dans": [
+    "pi10"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    }
+   ]
+  },
+  {
+   "id": "157732",
+   "cle": "pi11",
+   "nom": "Pied réglable",
+   "pos": [
+    18,
+    1.0,
+    -21.5
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "plinthe"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ]
+  },
+  {
+   "id": "192238",
+   "cle": "pa11",
+   "nom": "Patin du pied",
+   "pos": [
+    18,
+    0.15,
+    -21.5
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "depl": [
+     0,
+     -9,
+     0
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pi11",
+   "dans": [
+    "pi11"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    }
+   ]
+  },
+  {
+   "id": "131398",
+   "cle": "cle",
+   "nom": "Clé plate",
+   "pos": [
+    0,
+    0.15,
+    29.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     3
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "outil": true,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      9.0,
+      0.25,
+      1.3
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.25,
+      0.7
+     ],
+     "pos": [
+      5.6,
+      0,
+      0.75
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.25,
+      0.7
+     ],
+     "pos": [
+      5.6,
+      0,
+      -0.75
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.25,
+     "pos": [
+      -4.5,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ]
+  }
+ ]
+}

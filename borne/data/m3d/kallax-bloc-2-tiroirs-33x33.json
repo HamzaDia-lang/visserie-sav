@@ -1,0 +1,3117 @@
+{
+ "notice": "AA-2098543-2",
+ "titre": "KALLAX bloc 2 tiroirs 33x33",
+ "sources": {
+  "cotes": "dessins PDoc 2371544, 2371547, 2358657, 2358656, 2249329, 2075031, 2358654, 2358655",
+  "montage": "notice AA-2098543-2, étapes 1 à 16"
+ },
+ "params": {},
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Sortir les 2 tiroirs",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Décoller les 2 butoirs de chaque tiroir",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Dévisser les coulisses des tiroirs (8 vis)",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Retirer les 2 chevilles arrière de chaque tiroir",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Retirer l'arrière de chaque tiroir",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Sortir le fond de chaque tiroir",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Desserrer les 2 excentriques de chaque tiroir",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les côtés et les tourillons des tiroirs",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Dévisser les 2 goujons de chaque façade",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Dévisser les 2 vis de la paroi droite",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Dévisser les 2 vis de la paroi gauche",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Sortir l'insert de la case",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Gabarit de repérage de la case",
+   "notice": "étapes 3 et 4"
+  },
+  {
+   "titre": "Séparer les 2 parois et le fond de l'insert",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les coulisses des parois (8 vis)",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "dos",
+   "id": "pd-dos",
+   "fil": "y",
+   "nom": "Fond arrière de l'insert",
+   "dims": [
+    32.7,
+    33.5,
+    0.3
+   ],
+   "pos": [
+    0,
+    16.75,
+    -18.13
+   ],
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "dans": [
+    "pg",
+    "pd",
+    "pgb",
+    "pdb"
+   ],
+   "note": "2358656 : 327 x 335 x 3 ; rainure 3,4 à 8 mm du chant arrière (2358657)",
+   "demontage": {
+    "etape": 12,
+    "sortie": 5,
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "pg",
+   "id": "pd-paroi-g",
+   "fil": "y",
+   "nom": "Paroi gauche de l'insert",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 33.5,
+    "points": [
+     [
+      0.3,
+      18.2
+     ],
+     [
+      -0.3,
+      18.2
+     ],
+     [
+      -0.3,
+      -18.2
+     ],
+     [
+      0.3,
+      -18.2
+     ],
+     [
+      0.3,
+      -17.4
+     ],
+     [
+      0.05,
+      -17.4
+     ],
+     [
+      0.05,
+      -17.06
+     ],
+     [
+      0.3,
+      -17.06
+     ]
+    ]
+   },
+   "pos": [
+    -16.4,
+    16.75,
+    -0.9
+   ],
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "dos",
+   "dans": [
+    "dos",
+    "pgb"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.18,
+     "pts": [
+      [
+       0.3,
+       -12.4,
+       14.4
+      ],
+      [
+       0.3,
+       -9.2,
+       14.4
+      ],
+      [
+       0.3,
+       4.2,
+       14.4
+      ],
+      [
+       0.3,
+       10.6,
+       14.4
+      ],
+      [
+       0.3,
+       -12.4,
+       -8.0
+      ],
+      [
+       0.3,
+       4.2,
+       -8.0
+      ]
+     ]
+    }
+   ],
+   "note": "2358657 : 364 x 335 x 6 (droite en miroir) ; 6 trous ø3,5",
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "dir": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "pgb",
+   "id": "pd-paroi-g",
+   "partie": true,
+   "fil": "y",
+   "nom": "Paroi gauche : face extérieure brune",
+   "dims": [
+    0.05,
+    33.5,
+    36.4
+   ],
+   "pos": [
+    -16.705,
+    16.75,
+    -0.9
+   ],
+   "teinte": false,
+   "couleur": "#A18C79",
+   "suit": "pg",
+   "dans": [
+    "pg"
+   ],
+   "demontage": {
+    "etape": 14
+   }
+  },
+  {
+   "cle": "pd",
+   "id": "pd-paroi-d",
+   "fil": "y",
+   "nom": "Paroi droite de l'insert",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 33.5,
+    "points": [
+     [
+      -0.3,
+      18.2
+     ],
+     [
+      0.3,
+      18.2
+     ],
+     [
+      0.3,
+      -18.2
+     ],
+     [
+      -0.3,
+      -18.2
+     ],
+     [
+      -0.3,
+      -17.4
+     ],
+     [
+      -0.05,
+      -17.4
+     ],
+     [
+      -0.05,
+      -17.06
+     ],
+     [
+      -0.3,
+      -17.06
+     ]
+    ]
+   },
+   "pos": [
+    16.4,
+    16.75,
+    -0.9
+   ],
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "dos",
+   "dans": [
+    "dos",
+    "pdb"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.18,
+     "pts": [
+      [
+       -0.3,
+       -12.4,
+       14.4
+      ],
+      [
+       -0.3,
+       -9.2,
+       14.4
+      ],
+      [
+       -0.3,
+       4.2,
+       14.4
+      ],
+      [
+       -0.3,
+       10.6,
+       14.4
+      ],
+      [
+       -0.3,
+       -12.4,
+       -8.0
+      ],
+      [
+       -0.3,
+       4.2,
+       -8.0
+      ]
+     ]
+    }
+   ],
+   "note": "2358657 : 364 x 335 x 6 (droite en miroir) ; 6 trous ø3,5",
+   "demontage": {
+    "etape": 14,
+    "sortie": 9,
+    "dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "pdb",
+   "id": "pd-paroi-d",
+   "partie": true,
+   "fil": "y",
+   "nom": "Paroi droite : face extérieure brune",
+   "dims": [
+    0.05,
+    33.5,
+    36.4
+   ],
+   "pos": [
+    16.705,
+    16.75,
+    -0.9
+   ],
+   "teinte": false,
+   "couleur": "#A18C79",
+   "suit": "pd",
+   "dans": [
+    "pd"
+   ],
+   "demontage": {
+    "etape": 14
+   }
+  },
+  {
+   "cle": "ri0pg",
+   "id": "123800",
+   "type": "assemblage",
+   "nom": "Coulisse d'insert",
+   "pos": [
+    -15.98,
+    4.35,
+    0.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.6,
+      33
+     ],
+     "pos": [
+      -0.06,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.12,
+      30
+     ],
+     "pos": [
+      0.34,
+      -1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.12,
+      30
+     ],
+     "pos": [
+      0.2,
+      1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.55,
+     "pos": [
+      0.4,
+      -1.0,
+      15.4
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "pg",
+   "note": "notice p. 4 : L = 123800 (gauche), R = 123799 (droite) ; trous de la paroi 2358657",
+   "demontage": {
+    "etape": 15,
+    "sortie": 2.5,
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    -16.33,
+    4.35,
+    13.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pg",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     -1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    -16.33,
+    4.35,
+    -8.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pg",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "cle": "ri1pg",
+   "id": "123800",
+   "type": "assemblage",
+   "nom": "Coulisse d'insert",
+   "pos": [
+    -15.98,
+    20.95,
+    0.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.6,
+      33
+     ],
+     "pos": [
+      -0.06,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.12,
+      30
+     ],
+     "pos": [
+      0.34,
+      -1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.12,
+      30
+     ],
+     "pos": [
+      0.2,
+      1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.55,
+     "pos": [
+      0.4,
+      -1.0,
+      15.4
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "pg",
+   "note": "notice p. 4 : L = 123800 (gauche), R = 123799 (droite) ; trous de la paroi 2358657",
+   "demontage": {
+    "etape": 15,
+    "sortie": 2.5,
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    -16.33,
+    20.95,
+    13.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pg",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     -1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    -16.33,
+    20.95,
+    -8.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "pg",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "cle": "ri0pd",
+   "id": "123799",
+   "type": "assemblage",
+   "nom": "Coulisse d'insert",
+   "pos": [
+    15.98,
+    4.35,
+    0.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.6,
+      33
+     ],
+     "pos": [
+      0.06,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.12,
+      30
+     ],
+     "pos": [
+      -0.34,
+      -1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.12,
+      30
+     ],
+     "pos": [
+      -0.2,
+      1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.55,
+     "pos": [
+      -0.4,
+      -1.0,
+      15.4
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "pd",
+   "note": "notice p. 4 : L = 123800 (gauche), R = 123799 (droite) ; trous de la paroi 2358657",
+   "demontage": {
+    "etape": 15,
+    "sortie": 2.5,
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    16.33,
+    4.35,
+    13.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pd",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     -1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    16.33,
+    4.35,
+    -8.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pd",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "cle": "ri1pd",
+   "id": "123799",
+   "type": "assemblage",
+   "nom": "Coulisse d'insert",
+   "pos": [
+    15.98,
+    20.95,
+    0.3
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.12,
+      2.6,
+      33
+     ],
+     "pos": [
+      0.06,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.12,
+      30
+     ],
+     "pos": [
+      -0.34,
+      -1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.12,
+      30
+     ],
+     "pos": [
+      -0.2,
+      1.24,
+      -1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.55,
+     "pos": [
+      -0.4,
+      -1.0,
+      15.4
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "pd",
+   "note": "notice p. 4 : L = 123800 (gauche), R = 123799 (droite) ; trous de la paroi 2358657",
+   "demontage": {
+    "etape": 15,
+    "sortie": 2.5,
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    16.33,
+    20.95,
+    13.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pd",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     -1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "119533",
+   "nom": "Vis de coulisse d'insert",
+   "type": "vis",
+   "len": 0.7,
+   "d": 0.53,
+   "tete": "euro",
+   "pos": [
+    16.33,
+    20.95,
+    -8.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pd",
+   "demontage": {
+    "etape": 15,
+    "sortie": 5.5,
+    "depl": [
+     0,
+     1.5,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.85,
+    7.55,
+    13.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "notice p. 7 ; trous 2358657 à 38 mm du chant avant, à 75,5 et 273,5 mm du bas",
+   "demontage": {
+    "etape": 11,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.85,
+    27.35,
+    13.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "note": "notice p. 7 ; trous 2358657 à 38 mm du chant avant, à 75,5 et 273,5 mm du bas",
+   "demontage": {
+    "etape": 11,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.85,
+    7.55,
+    13.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "note": "notice p. 7 ; trous 2358657 à 38 mm du chant avant, à 75,5 et 273,5 mm du bas",
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "124386",
+   "nom": "Vis de fixation de l'insert",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.85,
+    27.35,
+    13.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "note": "notice p. 7 ; trous 2358657 à 38 mm du chant avant, à 75,5 et 273,5 mm du bas",
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "131351",
+   "nom": "Gabarit de repérage",
+   "type": "assemblage",
+   "pos": [
+    -12,
+    0.1,
+    20.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_noir",
+   "outil": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.2,
+      2.05
+     ],
+     "pos": [
+      0,
+      2.05,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      2.05,
+      0.2
+     ],
+     "pos": [
+      0,
+      1.03,
+      -1.03
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.6,
+      0.2
+     ],
+     "pos": [
+      0,
+      2.4,
+      1.03
+     ]
+    }
+   ],
+   "note": "notice p. 3, 5 et 6 ; MOUNTING DIST. 20.5/20.5 (Spartacus, 2371544)",
+   "demontage": {
+    "etape": 13,
+    "sortie": 8,
+    "depl": [
+     -10,
+     2,
+     8
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "f0",
+   "id": "pd-facade",
+   "fil": "x",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.6,
+    "points": [
+     [
+      -16.55,
+      -8.15
+     ],
+     [
+      16.55,
+      -8.15
+     ],
+     [
+      16.55,
+      5.55
+     ],
+     [
+      7.363,
+      5.55
+     ],
+     {
+      "q": [
+       3.7,
+       5.55,
+       0,
+       6.85
+      ]
+     },
+     {
+      "q": [
+       -3.7,
+       8.15,
+       -7.363,
+       8.15
+      ]
+     },
+     [
+      -16.55,
+      8.15
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    8.4,
+    18.3
+   ],
+   "teinte": false,
+   "couleur": "#A3B6BC",
+   "estime": true,
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -14.4,
+       -1.95,
+       -0.8
+      ],
+      [
+       14.4,
+       -1.95,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.3,
+     "pts": [
+      [
+       -14.4,
+       -3.55,
+       -0.8
+      ],
+      [
+       14.4,
+       -3.55,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "2249329 : 331 x 163/137 x 16 ; hauteur dans l'insert non cotée",
+   "demontage": {
+    "etape": 1,
+    "sortie": 48,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "depl": [
+     -23,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "s0_-1",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "dims": [
+    1.2,
+    7,
+    33
+   ],
+   "pos": [
+    -14.4,
+    6.45,
+    1.0
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "b0",
+    "fo0"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.6,
+       0,
+       13.1
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.6,
+       -2.74,
+       9.9
+      ],
+      [
+       -0.6,
+       -2.74,
+       -12.5
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.35,
+     "pts": [
+      [
+       -0.6,
+       0,
+       -14.85
+      ]
+     ]
+    }
+   ],
+   "note": "2075031 : 330 x 70 x 12",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "dir": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "s0_1",
+   "id": "pd-cote-d",
+   "nom": "Côté droit de tiroir",
+   "dims": [
+    1.2,
+    7,
+    33
+   ],
+   "pos": [
+    14.4,
+    6.45,
+    1.0
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "b0",
+    "fo0"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.6,
+       0,
+       13.1
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.6,
+       -2.74,
+       9.9
+      ],
+      [
+       0.6,
+       -2.74,
+       -12.5
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.35,
+     "pts": [
+      [
+       0.6,
+       0,
+       -14.85
+      ]
+     ]
+    }
+   ],
+   "note": "2075031 : 330 x 70 x 12",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "b0",
+   "id": "pd-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    27.6,
+    8.4,
+    1.2
+   ],
+   "pos": [
+    0,
+    5.75,
+    -13.85
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "s0_-1",
+    "s0_1",
+    "fo0"
+   ],
+   "note": "2358654 : 276 x 84 x 12 ; trous ø6 à 49 du bas ; rainure à 10 du bas",
+   "demontage": {
+    "etape": 5,
+    "sortie": 4,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "cle": "fo0",
+   "id": "pd-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    29.3,
+    0.3,
+    31.8
+   ],
+   "pos": [
+    0,
+    2.8,
+    2.2
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f0",
+   "dans": [
+    "b0",
+    "f0"
+   ],
+   "note": "2358655 : 293 x 318 x 3 ; rainure de façade à 23 mm du bas, prof. 6 (2249329)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     -7,
+     -6
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -14.4,
+    6.45,
+    17.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -14.4,
+    4.85,
+    17.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118224",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    -15.0,
+    6.45,
+    14.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "tours": 1,
+    "depl": [
+     0,
+     4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    -15.0,
+    6.45,
+    -13.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 4,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "cle": "rt0_-1",
+   "id": "123802",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    -15.0,
+    2.65,
+    1.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33
+     ],
+     "pos": [
+      -0.05,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      0.1,
+      33
+     ],
+     "pos": [
+      0.18,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.5,
+     "pos": [
+      -0.35,
+      0.3,
+      -15.6
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f0",
+   "note": "notice p. 11 (tiroir à l'envers) ; 123802 = DL (gauche), 123801 = DR (droite)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -14.65,
+    3.71,
+    10.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -14.65,
+    3.71,
+    -11.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "estime": true,
+   "pos": [
+    -15.75,
+    15.35,
+    17.41
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "note": "notice p. 11 : au dos de la façade, en haut à chaque bout ; non coté",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     -2.5,
+     2,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    14.4,
+    6.45,
+    17.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    14.4,
+    4.85,
+    17.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118224",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    15.0,
+    6.45,
+    14.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "tours": 1,
+    "depl": [
+     0,
+     4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    15.0,
+    6.45,
+    -13.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 4,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "cle": "rt0_1",
+   "id": "123801",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    15.0,
+    2.65,
+    1.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33
+     ],
+     "pos": [
+      0.05,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      0.1,
+      33
+     ],
+     "pos": [
+      -0.18,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.5,
+     "pos": [
+      0.35,
+      0.3,
+      -15.6
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f0",
+   "note": "notice p. 11 (tiroir à l'envers) ; 123802 = DL (gauche), 123801 = DR (droite)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    14.65,
+    3.71,
+    10.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    14.65,
+    3.71,
+    -11.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f0",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "estime": true,
+   "pos": [
+    15.75,
+    12.75,
+    17.41
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f0",
+   "note": "notice p. 11 : au dos de la façade, en haut à chaque bout ; non coté",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     2.5,
+     2,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "f1",
+   "id": "pd-facade",
+   "fil": "x",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.6,
+    "points": [
+     [
+      -16.55,
+      -8.15
+     ],
+     [
+      16.55,
+      -8.15
+     ],
+     [
+      16.55,
+      5.55
+     ],
+     [
+      7.363,
+      5.55
+     ],
+     {
+      "q": [
+       3.7,
+       5.55,
+       0,
+       6.85
+      ]
+     },
+     {
+      "q": [
+       -3.7,
+       8.15,
+       -7.363,
+       8.15
+      ]
+     },
+     [
+      -16.55,
+      8.15
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    25.0,
+    18.3
+   ],
+   "teinte": false,
+   "couleur": "#A3B6BC",
+   "estime": true,
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -14.4,
+       -1.95,
+       -0.8
+      ],
+      [
+       14.4,
+       -1.95,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.3,
+     "pts": [
+      [
+       -14.4,
+       -3.55,
+       -0.8
+      ],
+      [
+       14.4,
+       -3.55,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "2249329 : 331 x 163/137 x 16 ; hauteur dans l'insert non cotée",
+   "demontage": {
+    "etape": 1,
+    "sortie": 48,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "depl": [
+     23,
+     5,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "s1_-1",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "dims": [
+    1.2,
+    7,
+    33
+   ],
+   "pos": [
+    -14.4,
+    23.05,
+    1.0
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "b1",
+    "fo1"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.6,
+       0,
+       13.1
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.6,
+       -2.74,
+       9.9
+      ],
+      [
+       -0.6,
+       -2.74,
+       -12.5
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.35,
+     "pts": [
+      [
+       -0.6,
+       0,
+       -14.85
+      ]
+     ]
+    }
+   ],
+   "note": "2075031 : 330 x 70 x 12",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "dir": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "s1_1",
+   "id": "pd-cote-d",
+   "nom": "Côté droit de tiroir",
+   "dims": [
+    1.2,
+    7,
+    33
+   ],
+   "pos": [
+    14.4,
+    23.05,
+    1.0
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "b1",
+    "fo1"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.6,
+       0,
+       13.1
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.6,
+       -2.74,
+       9.9
+      ],
+      [
+       0.6,
+       -2.74,
+       -12.5
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.35,
+     "pts": [
+      [
+       0.6,
+       0,
+       -14.85
+      ]
+     ]
+    }
+   ],
+   "note": "2075031 : 330 x 70 x 12",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "b1",
+   "id": "pd-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    27.6,
+    8.4,
+    1.2
+   ],
+   "pos": [
+    0,
+    22.35,
+    -13.85
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "s1_-1",
+    "s1_1",
+    "fo1"
+   ],
+   "note": "2358654 : 276 x 84 x 12 ; trous ø6 à 49 du bas ; rainure à 10 du bas",
+   "demontage": {
+    "etape": 5,
+    "sortie": 4,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "cle": "fo1",
+   "id": "pd-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    29.3,
+    0.3,
+    31.8
+   ],
+   "pos": [
+    0,
+    19.4,
+    2.2
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "suit": "f1",
+   "dans": [
+    "b1",
+    "f1"
+   ],
+   "note": "2358655 : 293 x 318 x 3 ; rainure de façade à 23 mm du bas, prof. 6 (2249329)",
+   "demontage": {
+    "etape": 6,
+    "sortie": 3,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "depl": [
+     0,
+     -7,
+     -6
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -14.4,
+    23.05,
+    17.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -14.4,
+    21.45,
+    17.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118224",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    -15.0,
+    23.05,
+    14.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "tours": 1,
+    "depl": [
+     0,
+     4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    -15.0,
+    23.05,
+    -13.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 4,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "cle": "rt1_-1",
+   "id": "123802",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    -15.0,
+    19.25,
+    1.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33
+     ],
+     "pos": [
+      -0.05,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      0.1,
+      33
+     ],
+     "pos": [
+      0.18,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.5,
+     "pos": [
+      -0.35,
+      0.3,
+      -15.6
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f1",
+   "note": "notice p. 11 (tiroir à l'envers) ; 123802 = DL (gauche), 123801 = DR (droite)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -14.65,
+    20.31,
+    10.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -14.65,
+    20.31,
+    -11.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "estime": true,
+   "pos": [
+    -15.75,
+    31.95,
+    17.41
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "note": "notice p. 11 : au dos de la façade, en haut à chaque bout ; non coté",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     -2.5,
+     2,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    14.4,
+    23.05,
+    17.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 9,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    14.4,
+    21.45,
+    17.2
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "depl": [
+     0,
+     -2.5,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118224",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "pos": [
+    15.0,
+    23.05,
+    14.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "tours": 1,
+    "depl": [
+     0,
+     4,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    15.0,
+    23.05,
+    -13.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 4,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "cle": "rt1_1",
+   "id": "123801",
+   "type": "assemblage",
+   "nom": "Coulisse de tiroir",
+   "pos": [
+    15.0,
+    19.25,
+    1.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B4B9BE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.2,
+      33
+     ],
+     "pos": [
+      0.05,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      0.1,
+      33
+     ],
+     "pos": [
+      -0.18,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.5,
+     "pos": [
+      0.35,
+      0.3,
+      -15.6
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "suit": "f1",
+   "note": "notice p. 11 (tiroir à l'envers) ; 123802 = DL (gauche), 123801 = DR (droite)",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "t0": 0.5,
+    "t1": 1
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    14.65,
+    20.31,
+    10.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "100365",
+   "nom": "Vis de coulisse de tiroir",
+   "type": "vis",
+   "len": 0.9,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    14.65,
+    20.31,
+    -11.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "f1",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8,
+    "t0": 0,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir adhésif",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 0.18,
+   "matiere": "plastique_transparent",
+   "estime": true,
+   "pos": [
+    15.75,
+    29.35,
+    17.41
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f1",
+   "note": "notice p. 11 : au dos de la façade, en haut à chaque bout ; non coté",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     2.5,
+     2,
+     0
+    ],
+    "echelle": 2
+   }
+  }
+ ]
+}

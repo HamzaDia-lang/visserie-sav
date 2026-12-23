@@ -1,0 +1,1731 @@
+{
+ "notice": "AA-2333478",
+ "titre": "KALLAX Bloc avec porte verrouillable 33x33",
+ "sources": {
+  "cotes": "dessins PDoc 2335147, 2335149, 2335150, 2335146, 2335145",
+  "montage": "notice AA-2333478-3, étapes 1 à 12 (porte à gauche)"
+ },
+ "params": {
+  "L": 33.4,
+  "H": 33.5,
+  "P": 38
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 2 butoirs adhésifs de la porte",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Retirer la serrure : 2 vis, le barillet et la rosace",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Décrocher la porte avec ses 2 charnières",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer la gâche de la serrure (2 vis)",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les 2 vis du côté droit",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer la platine de charnière du haut (2 vis)",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer la platine de charnière du bas (2 vis)",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Sortir le bloc du meuble et séparer les côtés du fond",
+   "notice": "étapes 5 et 1"
+  },
+  {
+   "titre": "Gabarit fourni : il sert à tracer les repères avant la pose",
+   "notice": "étapes 4 et 3"
+  },
+  {
+   "titre": "Dévisser les 2 charnières de la porte",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-cote-g",
+   "cle": "cg",
+   "nom": "Côté gauche",
+   "pos": [
+    -16.4,
+    16.75,
+    -0.8
+   ],
+   "dims": [
+    0.6,
+    33.5,
+    36.4
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.19,
+     "pts": [
+      [
+       0.3,
+       -12.8,
+       15.200000000000001
+      ],
+      [
+       0.3,
+       -9.6,
+       15.200000000000001
+      ],
+      [
+       0.3,
+       9.600000000000001,
+       15.200000000000001
+      ],
+      [
+       0.3,
+       12.8,
+       15.200000000000001
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "pd-cote-g",
+   "cle": "cg-brut",
+   "partie": true,
+   "nom": "Côté gauche (face extérieure brute)",
+   "pos": [
+    -16.715,
+    16.75,
+    -0.8
+   ],
+   "dims": [
+    0.03,
+    33.5,
+    34.4
+   ],
+   "matiere": "bois_brut",
+   "couleur": "#C4A57E",
+   "teinte": false,
+   "suit": "cg",
+   "dans": [
+    "cg"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "cle": "cd",
+   "nom": "Côté droit",
+   "pos": [
+    16.4,
+    16.75,
+    -0.8
+   ],
+   "dims": [
+    0.6,
+    33.5,
+    36.4
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.19,
+     "pts": [
+      [
+       -0.3,
+       -9.6,
+       16.8
+      ],
+      [
+       -0.3,
+       9.600000000000001,
+       16.8
+      ],
+      [
+       -0.3,
+       -1.0,
+       16.7
+      ],
+      [
+       -0.3,
+       1.0,
+       16.7
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "pd-cote-d",
+   "cle": "cd-brut",
+   "partie": true,
+   "nom": "Côté droit (face extérieure brute)",
+   "pos": [
+    16.715,
+    16.75,
+    -0.8
+   ],
+   "dims": [
+    0.03,
+    33.5,
+    34.4
+   ],
+   "matiere": "bois_brut",
+   "couleur": "#C4A57E",
+   "teinte": false,
+   "suit": "cd",
+   "dans": [
+    "cd"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0
+   }
+  },
+  {
+   "id": "pd-fond",
+   "cle": "fond",
+   "nom": "Panneau du fond",
+   "pos": [
+    0,
+    16.75,
+    -18.03
+   ],
+   "dims": [
+    32.7,
+    33.5,
+    0.3
+   ],
+   "fil": "x",
+   "dans": [
+    "cg",
+    "cd"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 9
+   }
+  },
+  {
+   "id": "pd-porte",
+   "cle": "porte",
+   "nom": "Porte",
+   "pos": [
+    0,
+    16.75,
+    18.2
+   ],
+   "dims": [
+    33,
+    33,
+    1.6
+   ],
+   "fil": "y",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     -11,
+     0,
+     13
+    ]
+   },
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.95,
+     "pts": [
+      [
+       13.5,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.3,
+     "pts": [
+      [
+       -14.75,
+       -11.2,
+       -0.8
+      ],
+      [
+       -14.75,
+       11.2,
+       -0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "109337",
+   "cle": "ch-bas",
+   "nom": "Charnière (bras)",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -14.75,
+    5.55,
+    17.4
+   ],
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 1.2,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      4.8,
+      0.12
+     ],
+     "pos": [
+      0.55,
+      0,
+      -0.06
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.6,
+      0.9
+     ],
+     "pos": [
+      -0.2,
+      0,
+      -0.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.45,
+      1.2,
+      4.2
+     ],
+     "pos": [
+      -0.6,
+      0,
+      -2.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.25,
+     "pos": [
+      -0.3,
+      0,
+      -2.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.25,
+     "pos": [
+      -0.3,
+      0,
+      -3.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.1
+   }
+  },
+  {
+   "id": "100344",
+   "cle": "v100-bas--1.9",
+   "nom": "Vis Euro de la charnière",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    3.65,
+    17.93
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     5,
+     -1.14,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "100344",
+   "cle": "v100-bas-1.9",
+   "nom": "Vis Euro de la charnière",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    7.449999999999999,
+    17.93
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     5,
+     1.14,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "109221",
+   "cle": "pl-bas",
+   "nom": "Platine de charnière",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -16.1,
+    5.55,
+    14.4
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.6,
+      1.7
+     ],
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      3.2
+     ],
+     "pos": [
+      0.35,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.2,
+      1.0
+     ],
+     "pos": [
+      0.15,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.2,
+     "pos": [
+      0.55,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     8
+    ],
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "124386",
+   "cle": "v124-bas--1.6",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.65,
+    3.9499999999999997,
+    14.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     -0.8,
+     8
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "124386",
+   "cle": "v124-bas-1.6",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.65,
+    7.15,
+    14.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     0.8,
+     8
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "109337",
+   "cle": "ch-haut",
+   "nom": "Charnière (bras)",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -14.75,
+    27.95,
+    17.4
+   ],
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 1.2,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      4.8,
+      0.12
+     ],
+     "pos": [
+      0.55,
+      0,
+      -0.06
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.6,
+      0.9
+     ],
+     "pos": [
+      -0.2,
+      0,
+      -0.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.45,
+      1.2,
+      4.2
+     ],
+     "pos": [
+      -0.6,
+      0,
+      -2.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.25,
+     "pos": [
+      -0.3,
+      0,
+      -2.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.25,
+     "pos": [
+      -0.3,
+      0,
+      -3.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6,
+    "depl": [
+     5,
+     0,
+     0
+    ],
+    "echelle": 1.1
+   }
+  },
+  {
+   "id": "100344",
+   "cle": "v100-haut--1.9",
+   "nom": "Vis Euro de la charnière",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    26.05,
+    17.93
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     5,
+     -1.14,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "100344",
+   "cle": "v100-haut-1.9",
+   "nom": "Vis Euro de la charnière",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -14.2,
+    29.849999999999998,
+    17.93
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 10,
+    "depl": [
+     5,
+     1.14,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "109221",
+   "cle": "pl-haut",
+   "nom": "Platine de charnière",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -16.1,
+    27.95,
+    14.4
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.6,
+      1.7
+     ],
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      1.3,
+      3.2
+     ],
+     "pos": [
+      0.35,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.2,
+      1.0
+     ],
+     "pos": [
+      0.15,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.2,
+     "pos": [
+      0.55,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     8
+    ],
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "124386",
+   "cle": "v124-haut--1.6",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.65,
+    26.349999999999998,
+    14.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 9,
+    "depl": [
+     0,
+     -0.8,
+     8
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "124386",
+   "cle": "v124-haut-1.6",
+   "nom": "Vis de platine",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -16.65,
+    29.55,
+    14.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg"
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 9,
+    "depl": [
+     0,
+     0.8,
+     8
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "124386",
+   "cle": "v124-d-7.15",
+   "nom": "Vis du côté droit",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.85,
+    7.15,
+    16.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "cd"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     5
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "124386",
+   "cle": "v124-d-26.35",
+   "nom": "Vis du côté droit",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    16.85,
+    26.35,
+    16.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "cd"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     5
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "395055",
+   "cle": "gache",
+   "partie": true,
+   "nom": "Gâche de la serrure",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    16.1,
+    16.75,
+    15.9
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      3.0,
+      1.6
+     ],
+     "pos": [
+      -0.075,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      3.0,
+      0.15
+     ],
+     "pos": [
+      -0.35,
+      0,
+      0.85
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     8,
+     8
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "108458",
+   "cle": "v458-15.75",
+   "nom": "Vis de la gâche",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.42,
+   "tete": "euro",
+   "pos": [
+    16.75,
+    15.75,
+    15.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "cd"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "depl": [
+     0,
+     8,
+     8
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "108458",
+   "cle": "v458-17.75",
+   "nom": "Vis de la gâche",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.42,
+   "tete": "euro",
+   "pos": [
+    16.75,
+    17.75,
+    15.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "cd"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "depl": [
+     0,
+     8,
+     8
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "395055",
+   "cle": "serrure",
+   "nom": "Serrure à clé",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    13.5,
+    16.75,
+    17.4
+   ],
+   "dans": [
+    "porte"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      4.4,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 1.7,
+     "pos": [
+      0,
+      0,
+      0.85
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.9,
+     "pos": [
+      0,
+      0,
+      -0.65
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.6,
+      0.9,
+      0.2
+     ],
+     "pos": [
+      1.1,
+      0,
+      -0.95
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "depl": [
+     -6,
+     -9,
+     4
+    ],
+    "echelle": 1.3
+   }
+  },
+  {
+   "id": "108444",
+   "cle": "v444-15.15",
+   "nom": "Vis de la serrure",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.3,
+   "tete": "fraisee",
+   "pos": [
+    13.5,
+    15.15,
+    17.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "porte"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "depl": [
+     -6,
+     -10.28,
+     4
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "108444",
+   "cle": "v444-18.35",
+   "nom": "Vis de la serrure",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.3,
+   "tete": "fraisee",
+   "pos": [
+    13.5,
+    18.35,
+    17.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dans": [
+    "porte"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "depl": [
+     -6,
+     -7.719999999999999,
+     4
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "395055",
+   "cle": "rosace",
+   "partie": true,
+   "nom": "Rosace de la serrure",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    13.5,
+    16.75,
+    19
+   ],
+   "dans": [
+    "porte",
+    "serrure"
+   ],
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 2.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0.12
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     5,
+     -4,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "395055",
+   "cle": "cles",
+   "partie": true,
+   "nom": "Les 2 clés",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    13.5,
+    16.75,
+    19.15
+   ],
+   "dans": [
+    "porte",
+    "serrure",
+    "rosace"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.0,
+      1.4
+     ],
+     "pos": [
+      0,
+      0,
+      0.7
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "tore",
+     "d": 1.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.2,
+      1.0
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.4,
+      0.9
+     ],
+     "pos": [
+      0,
+      -2.6,
+      1.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.8,
+      0.45
+     ],
+     "pos": [
+      0,
+      -4.1,
+      1.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#AEB4BC"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 12,
+    "depl": [
+     9,
+     -2,
+     0
+    ],
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "107091",
+   "cle": "but-1.0",
+   "nom": "Butoir adhésif",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    16.0,
+    1.0,
+    17.4
+   ],
+   "estime": true,
+   "dans": [
+    "porte",
+    "cd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     8,
+     -2,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "107091",
+   "cle": "but-32.5",
+   "nom": "Butoir adhésif",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    16.0,
+    32.5,
+    17.4
+   ],
+   "estime": true,
+   "dans": [
+    "porte",
+    "cd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     8,
+     2,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "131351",
+   "cle": "gabarit",
+   "nom": "Gabarit de traçage",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    22,
+    0,
+    20
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.2,
+      2.05
+     ],
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222222"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.7,
+      0.2
+     ],
+     "pos": [
+      0,
+      2.6,
+      -1.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222222"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      2.05,
+      0.2
+     ],
+     "pos": [
+      0,
+      1.3,
+      1.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222222"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.2,
+      0.8
+     ],
+     "pos": [
+      0,
+      0.3,
+      1.35
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222222"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     4
+    ],
+    "echelle": 2,
+    "ligne": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,2299 @@
+{
+"notice": "AA-2089526-4",
+"titre": "NORDLI commode modulable 40x45",
+"sources": {
+"cotes": "dessins PDoc AA-1981212, AA-1981224, AA-1981225, AA-1981223, AA-2059655, AA-2059686, AA-2059734, AA-2059799",
+"montage": "notice AA-2089526-4, étapes 1 à 20"
+},
+"etapes": [
+{
+"titre": "Tirer le tiroir et le déclipser des glissières",
+"notice": "étapes 19 et 20"
+},
+{
+"titre": "Retirer les 4 petits butoirs de la façade",
+"notice": "étape 18"
+},
+{
+"titre": "Retirer les 2 clips sous le tiroir",
+"notice": "étape 17"
+},
+{
+"titre": "Déverrouiller les 6 excentriques arrière du tiroir",
+"notice": "étape 16"
+},
+{
+"titre": "Retirer les 6 chevilles du dos du tiroir",
+"notice": "étape 15"
+},
+{
+"titre": "Retirer le dos du tiroir",
+"notice": "étape 14"
+},
+{
+"titre": "Faire glisser le fond du tiroir",
+"notice": "étape 13"
+},
+{
+"titre": "Déverrouiller les 6 excentriques avant du tiroir",
+"notice": "étape 12"
+},
+{
+"titre": "Retirer les 2 côtés du tiroir",
+"notice": "étape 11"
+},
+{
+"titre": "Retirer les 4 grands tourillons des côtés du tiroir",
+"notice": "étape 10"
+},
+{
+"titre": "Dévisser les 6 goujons de la façade",
+"notice": "étape 9"
+},
+{
+"titre": "Déverrouiller les 2 excentriques du dos, côté droit",
+"notice": "étape 8"
+},
+{
+"titre": "Retirer le côté droit",
+"notice": "étape 7"
+},
+{
+"titre": "Déverrouiller les 2 excentriques du dos, côté gauche",
+"notice": "étape 6"
+},
+{
+"titre": "Retirer le panneau arrière et ses 4 tourillons",
+"notice": "étape 5"
+},
+{
+"titre": "Dévisser les 4 goujons des côtés",
+"notice": "étape 4"
+},
+{
+"titre": "Dévisser la glissière droite",
+"notice": "étape 3"
+},
+{
+"titre": "Dévisser la glissière gauche",
+"notice": "étape 2"
+},
+{
+"titre": "Retirer les 4 excentriques en bas des côtés",
+"notice": "étape 1"
+}
+],
+"pieces": [
+{
+"id": "pd-cote-g",
+"cle": "coteg",
+"nom": "Côté gauche",
+"dims": [
+1.8,
+45.4,
+45
+],
+"pos": [
+-19.0,
+22.7,
+-0.95
+],
+"fil": "y",
+"demontage": {
+"etape": 19
+}
+},
+{
+"id": "pd-cote-d",
+"cle": "coted",
+"nom": "Côté droit",
+"dims": [
+1.8,
+45.4,
+45
+],
+"pos": [
+19.0,
+22.7,
+-0.95
+],
+"fil": "y",
+"demontage": {
+"etape": 13,
+"sortie": 11
+},
+"dir": [
+1,
+0,
+0
+]
+},
+{
+"id": "pd-dos",
+"cle": "dos",
+"nom": "Panneau arrière",
+"fil": "y",
+"dims": [
+36.2,
+45.4,
+2.2
+],
+"pos": [
+0,
+22.7,
+-22.2
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 15,
+"sortie": 14
+},
+"trous": [
+{
+"normale": "+z",
+"r": 0.5,
+"pts": [
+[
+-0.0,
+20.7,
+1.1
+]
+]
+}
+]
+},
+{
+"id": "pd-facade",
+"cle": "fac",
+"nom": "Façade du tiroir",
+"fil": "y",
+"forme": "profil",
+"pos": [
+0,
+22.5,
+22.65
+],
+"dir": [
+0,
+0,
+1
+],
+"profil": {
+"plan": "xy",
+"ep": 1.6,
+"points": [
+[
+-19.75,
+-22.5
+],
+[
+19.75,
+-22.5
+],
+[
+19.75,
+22.5
+],
+[
+5.9,
+22.5
+],
+[
+5.4,
+20.6
+],
+[
+4.9,
+20.0
+],
+[
+-4.9,
+20.0
+],
+[
+-5.4,
+20.6
+],
+[
+-5.9,
+22.5
+],
+[
+-19.75,
+22.5
+]
+]
+},
+"demontage": {
+"etape": 1,
+"sortie": 62
+}
+},
+{
+"id": "pd-cote-tiroir-g",
+"cle": "ctg",
+"suit": "fac",
+"nom": "Côté gauche du tiroir",
+"dims": [
+1.2,
+40.2,
+37.7
+],
+"pos": [
+-16.7,
+21.7,
+3.0
+],
+"fil": "z",
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 9,
+"sortie": 7,
+"depl": [
+-9,
+0,
+-4
+]
+},
+"dans": [
+"fac"
+]
+},
+{
+"id": "pd-cote-tiroir-d",
+"cle": "ctd",
+"suit": "fac",
+"nom": "Côté droit du tiroir",
+"dims": [
+1.2,
+40.2,
+37.7
+],
+"pos": [
+16.7,
+21.7,
+3.0
+],
+"fil": "z",
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 9,
+"sortie": 7,
+"depl": [
+9,
+0,
+-4
+]
+},
+"dans": [
+"fac"
+]
+},
+{
+"id": "pd-dos-tiroir",
+"cle": "dt",
+"suit": "fac",
+"nom": "Dos du tiroir",
+"fil": "y",
+"forme": "profil",
+"pos": [
+0,
+21.6,
+-16.45
+],
+"dir": [
+0,
+0,
+-1
+],
+"profil": {
+"plan": "xy",
+"ep": 1.2,
+"points": [
+[
+-14.4,
+-20.2
+],
+[
+14.4,
+-20.2
+],
+[
+14.4,
+-19.25
+],
+[
+17.5,
+-19.25
+],
+[
+17.5,
+20.2
+],
+[
+-17.5,
+20.2
+],
+[
+-17.5,
+-19.25
+],
+[
+-14.4,
+-19.25
+]
+]
+},
+"demontage": {
+"etape": 6,
+"sortie": 9,
+"depl": [
+0,
+16,
+0
+]
+}
+},
+{
+"id": "pd-fond-tiroir",
+"cle": "ft",
+"suit": "fac",
+"nom": "Fond du tiroir",
+"fil": "z",
+"dims": [
+32.8,
+0.6,
+38.8
+],
+"pos": [
+0,
+2.6,
+2.95
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 7,
+"sortie": 8,
+"depl": [
+0,
+-17,
+-6
+]
+},
+"dans": [
+"ctg",
+"ctd",
+"fac",
+"dt"
+]
+},
+{
+"id": "104663",
+"nom": "Butoir de façade",
+"type": "assemblage",
+"suit": "fac",
+"pos": [
+-18.6,
+2.0,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"estime": true,
+"note": "position non cotée : lue sur l'image de l'étape 18 (4 coins de la façade)",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 2,
+"echelle": 2.5,
+"sortie": 4
+}
+},
+{
+"id": "104663",
+"nom": "Butoir de façade",
+"type": "assemblage",
+"suit": "fac",
+"pos": [
+-18.6,
+43.0,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"estime": true,
+"note": "position non cotée : lue sur l'image de l'étape 18 (4 coins de la façade)",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 2,
+"echelle": 2.5,
+"sortie": 4
+}
+},
+{
+"id": "147191",
+"nom": "Clip de tiroir",
+"type": "assemblage",
+"suit": "ctg",
+"pos": [
+-16.7,
+1.6,
+10.15
+],
+"dir": [
+0,
+-1,
+0
+],
+"haut": [
+0,
+0,
+1
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.6,
+5.4
+],
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.8,
+"pos": [
+0,
+-0.4,
+-1.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 0.8,
+"pos": [
+0,
+-0.4,
+1.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.5,
+2.6
+],
+"pos": [
+0,
+0.8,
+0.3
+],
+"matiere": "plastique_gris",
+"couleur": "#8E959C"
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique arrière du tiroir",
+"type": "excentrique",
+"suit": "ctg",
+"pos": [
+-16.1,
+6.4,
+-12.45
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 4,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "145718",
+"nom": "Cheville du dos du tiroir",
+"type": "assemblage",
+"suit": "dt",
+"pos": [
+-16.7,
+6.4,
+-17.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.76,
+"len": 3.2,
+"pos": [
+0,
+-1.6,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.5,
+"len": 0.6,
+"pos": [
+0,
+-3.5,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.4,
+"pos": [
+0,
+-4.0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 2,
+"sortie": 8
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique avant du tiroir",
+"type": "excentrique",
+"suit": "ctg",
+"pos": [
+-16.1,
+6.4,
+18.45
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 8,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "118331",
+"nom": "Goujon de façade",
+"type": "goujon",
+"suit": "fac",
+"pos": [
+-16.7,
+6.4,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 11,
+"echelle": 2,
+"sortie": 5
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique arrière du tiroir",
+"type": "excentrique",
+"suit": "ctg",
+"pos": [
+-16.1,
+19.2,
+-12.45
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 4,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "145718",
+"nom": "Cheville du dos du tiroir",
+"type": "assemblage",
+"suit": "dt",
+"pos": [
+-16.7,
+19.2,
+-17.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.76,
+"len": 3.2,
+"pos": [
+0,
+-1.6,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.5,
+"len": 0.6,
+"pos": [
+0,
+-3.5,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.4,
+"pos": [
+0,
+-4.0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 2,
+"sortie": 8
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique avant du tiroir",
+"type": "excentrique",
+"suit": "ctg",
+"pos": [
+-16.1,
+19.2,
+18.45
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 8,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "118331",
+"nom": "Goujon de façade",
+"type": "goujon",
+"suit": "fac",
+"pos": [
+-16.7,
+19.2,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 11,
+"echelle": 2,
+"sortie": 5
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique arrière du tiroir",
+"type": "excentrique",
+"suit": "ctg",
+"pos": [
+-16.1,
+35.2,
+-12.45
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 4,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "145718",
+"nom": "Cheville du dos du tiroir",
+"type": "assemblage",
+"suit": "dt",
+"pos": [
+-16.7,
+35.2,
+-17.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.76,
+"len": 3.2,
+"pos": [
+0,
+-1.6,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.5,
+"len": 0.6,
+"pos": [
+0,
+-3.5,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.4,
+"pos": [
+0,
+-4.0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 2,
+"sortie": 8
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique avant du tiroir",
+"type": "excentrique",
+"suit": "ctg",
+"pos": [
+-16.1,
+35.2,
+18.45
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 8,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "118331",
+"nom": "Goujon de façade",
+"type": "goujon",
+"suit": "fac",
+"pos": [
+-16.7,
+35.2,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 11,
+"echelle": 2,
+"sortie": 5
+}
+},
+{
+"id": "101372",
+"nom": "Tourillon de façade",
+"type": "tourillon",
+"suit": "ctg",
+"pos": [
+-16.7,
+12.8,
+21.05
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.6,
+"len": 4,
+"demontage": {
+"etape": 10,
+"echelle": 1.8,
+"sortie": 5.5
+}
+},
+{
+"id": "101372",
+"nom": "Tourillon de façade",
+"type": "tourillon",
+"suit": "ctg",
+"pos": [
+-16.7,
+28.8,
+21.05
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.6,
+"len": 4,
+"demontage": {
+"etape": 10,
+"echelle": 1.8,
+"sortie": 5.5
+}
+},
+{
+"id": "104663",
+"nom": "Butoir de façade",
+"type": "assemblage",
+"suit": "fac",
+"pos": [
+18.6,
+2.0,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"estime": true,
+"note": "position non cotée : lue sur l'image de l'étape 18 (4 coins de la façade)",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 2,
+"echelle": 2.5,
+"sortie": 4
+}
+},
+{
+"id": "104663",
+"nom": "Butoir de façade",
+"type": "assemblage",
+"suit": "fac",
+"pos": [
+18.6,
+43.0,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"estime": true,
+"note": "position non cotée : lue sur l'image de l'étape 18 (4 coins de la façade)",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 2,
+"echelle": 2.5,
+"sortie": 4
+}
+},
+{
+"id": "147191",
+"nom": "Clip de tiroir",
+"type": "assemblage",
+"suit": "ctd",
+"pos": [
+16.7,
+1.6,
+10.15
+],
+"dir": [
+0,
+-1,
+0
+],
+"haut": [
+0,
+0,
+1
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.6,
+5.4
+],
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.8,
+"pos": [
+0,
+-0.4,
+-1.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 0.8,
+"pos": [
+0,
+-0.4,
+1.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.5,
+2.6
+],
+"pos": [
+0,
+0.8,
+0.3
+],
+"matiere": "plastique_gris",
+"couleur": "#8E959C"
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique arrière du tiroir",
+"type": "excentrique",
+"suit": "ctd",
+"pos": [
+16.1,
+6.4,
+-12.45
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 4,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "145718",
+"nom": "Cheville du dos du tiroir",
+"type": "assemblage",
+"suit": "dt",
+"pos": [
+16.7,
+6.4,
+-17.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.76,
+"len": 3.2,
+"pos": [
+0,
+-1.6,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.5,
+"len": 0.6,
+"pos": [
+0,
+-3.5,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.4,
+"pos": [
+0,
+-4.0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 2,
+"sortie": 8
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique avant du tiroir",
+"type": "excentrique",
+"suit": "ctd",
+"pos": [
+16.1,
+6.4,
+18.45
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 8,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "118331",
+"nom": "Goujon de façade",
+"type": "goujon",
+"suit": "fac",
+"pos": [
+16.7,
+6.4,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 11,
+"echelle": 2,
+"sortie": 5
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique arrière du tiroir",
+"type": "excentrique",
+"suit": "ctd",
+"pos": [
+16.1,
+19.2,
+-12.45
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 4,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "145718",
+"nom": "Cheville du dos du tiroir",
+"type": "assemblage",
+"suit": "dt",
+"pos": [
+16.7,
+19.2,
+-17.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.76,
+"len": 3.2,
+"pos": [
+0,
+-1.6,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.5,
+"len": 0.6,
+"pos": [
+0,
+-3.5,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.4,
+"pos": [
+0,
+-4.0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 2,
+"sortie": 8
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique avant du tiroir",
+"type": "excentrique",
+"suit": "ctd",
+"pos": [
+16.1,
+19.2,
+18.45
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 8,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "118331",
+"nom": "Goujon de façade",
+"type": "goujon",
+"suit": "fac",
+"pos": [
+16.7,
+19.2,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 11,
+"echelle": 2,
+"sortie": 5
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique arrière du tiroir",
+"type": "excentrique",
+"suit": "ctd",
+"pos": [
+16.1,
+35.2,
+-12.45
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 4,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "145718",
+"nom": "Cheville du dos du tiroir",
+"type": "assemblage",
+"suit": "dt",
+"pos": [
+16.7,
+35.2,
+-17.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.76,
+"len": 3.2,
+"pos": [
+0,
+-1.6,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.5,
+"len": 0.6,
+"pos": [
+0,
+-3.5,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.4,
+"pos": [
+0,
+-4.0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F0F0EC"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 2,
+"sortie": 8
+}
+},
+{
+"id": "119030",
+"nom": "Excentrique avant du tiroir",
+"type": "excentrique",
+"suit": "ctd",
+"pos": [
+16.1,
+35.2,
+18.45
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.05,
+"matiere": "plastique_blanc",
+"demontage": {
+"etape": 8,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 2.5
+}
+},
+{
+"id": "118331",
+"nom": "Goujon de façade",
+"type": "goujon",
+"suit": "fac",
+"pos": [
+16.7,
+35.2,
+21.85
+],
+"dir": [
+0,
+0,
+-1
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 11,
+"echelle": 2,
+"sortie": 5
+}
+},
+{
+"id": "101372",
+"nom": "Tourillon de façade",
+"type": "tourillon",
+"suit": "ctd",
+"pos": [
+16.7,
+12.8,
+21.05
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.6,
+"len": 4,
+"demontage": {
+"etape": 10,
+"echelle": 1.8,
+"sortie": 5.5
+}
+},
+{
+"id": "101372",
+"nom": "Tourillon de façade",
+"type": "tourillon",
+"suit": "ctd",
+"pos": [
+16.7,
+28.8,
+21.05
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.6,
+"len": 4,
+"demontage": {
+"etape": 10,
+"echelle": 1.8,
+"sortie": 5.5
+}
+},
+{
+"id": "125325",
+"cle": "railg",
+"nom": "Glissière gauche",
+"type": "assemblage",
+"suit": "coteg",
+"pos": [
+-18.1,
+2.1,
+2.0
+],
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.2,
+2.6,
+39
+],
+"pos": [
+0.1,
+-0.1,
+0
+],
+"matiere": "acier"
+},
+{
+"forme": "boite",
+"dims": [
+1.7,
+0.25,
+39
+],
+"pos": [
+1.0,
+-1.35,
+0
+],
+"matiere": "acier"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+0.9,
+39
+],
+"pos": [
+1.75,
+-0.9,
+0
+],
+"matiere": "acier"
+}
+],
+"demontage": {
+"etape": 18,
+"echelle": 1,
+"sortie": 6
+}
+},
+{
+"id": "100349",
+"nom": "Vis de glissière",
+"type": "vis",
+"suit": "railg",
+"pos": [
+-17.65,
+2.1,
+17.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 1.3,
+"d": 0.62,
+"tete": "euro",
+"demontage": {
+"etape": 18,
+"echelle": 2.3,
+"sortie": 4
+}
+},
+{
+"id": "100349",
+"nom": "Vis de glissière",
+"type": "vis",
+"suit": "railg",
+"pos": [
+-17.65,
+2.1,
+-5.15
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 1.3,
+"d": 0.62,
+"tete": "euro",
+"demontage": {
+"etape": 18,
+"echelle": 2.3,
+"sortie": 4
+}
+},
+{
+"id": "118331",
+"nom": "Goujon du panneau arrière",
+"type": "goujon",
+"suit": "coteg",
+"pos": [
+-18.1,
+6.7,
+-22.55
+],
+"dir": [
+1,
+0,
+0
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 16,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du panneau arrière",
+"type": "excentrique",
+"suit": "dos",
+"pos": [
+-14.7,
+6.7,
+-23.3
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 14,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4
+}
+},
+{
+"id": "118331",
+"nom": "Goujon du panneau arrière",
+"type": "goujon",
+"suit": "coteg",
+"pos": [
+-18.1,
+35.5,
+-22.55
+],
+"dir": [
+1,
+0,
+0
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 16,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du panneau arrière",
+"type": "excentrique",
+"suit": "dos",
+"pos": [
+-14.7,
+35.5,
+-23.3
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 14,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4
+}
+},
+{
+"id": "101345",
+"nom": "Tourillon du panneau arrière",
+"type": "tourillon",
+"suit": "dos",
+"pos": [
+-17.6,
+13.1,
+-22.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.6,
+"len": 3,
+"demontage": {
+"etape": 15,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "101345",
+"nom": "Tourillon du panneau arrière",
+"type": "tourillon",
+"suit": "dos",
+"pos": [
+-17.6,
+29.1,
+-22.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.6,
+"len": 3,
+"demontage": {
+"etape": 15,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du bas",
+"type": "excentrique",
+"suit": "coteg",
+"pos": [
+-18.1,
+3.4,
+15.05
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 19,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4.5
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du bas",
+"type": "excentrique",
+"suit": "coteg",
+"pos": [
+-18.1,
+3.4,
+-16.95
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 19,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4.5
+}
+},
+{
+"id": "125326",
+"cle": "raild",
+"nom": "Glissière droite",
+"type": "assemblage",
+"suit": "coted",
+"pos": [
+18.1,
+2.1,
+2.0
+],
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.2,
+2.6,
+39
+],
+"pos": [
+-0.1,
+-0.1,
+0
+],
+"matiere": "acier"
+},
+{
+"forme": "boite",
+"dims": [
+1.7,
+0.25,
+39
+],
+"pos": [
+-1.0,
+-1.35,
+0
+],
+"matiere": "acier"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+0.9,
+39
+],
+"pos": [
+-1.75,
+-0.9,
+0
+],
+"matiere": "acier"
+}
+],
+"demontage": {
+"etape": 17,
+"echelle": 1,
+"sortie": 6
+}
+},
+{
+"id": "100349",
+"nom": "Vis de glissière",
+"type": "vis",
+"suit": "raild",
+"pos": [
+17.65,
+2.1,
+17.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 1.3,
+"d": 0.62,
+"tete": "euro",
+"demontage": {
+"etape": 17,
+"echelle": 2.3,
+"sortie": 4
+}
+},
+{
+"id": "100349",
+"nom": "Vis de glissière",
+"type": "vis",
+"suit": "raild",
+"pos": [
+17.65,
+2.1,
+-5.15
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 1.3,
+"d": 0.62,
+"tete": "euro",
+"demontage": {
+"etape": 17,
+"echelle": 2.3,
+"sortie": 4
+}
+},
+{
+"id": "118331",
+"nom": "Goujon du panneau arrière",
+"type": "goujon",
+"suit": "coted",
+"pos": [
+18.1,
+6.7,
+-22.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 16,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du panneau arrière",
+"type": "excentrique",
+"suit": "dos",
+"pos": [
+14.7,
+6.7,
+-23.3
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 12,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4
+}
+},
+{
+"id": "118331",
+"nom": "Goujon du panneau arrière",
+"type": "goujon",
+"suit": "coted",
+"pos": [
+18.1,
+35.5,
+-22.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"filet": 1.1,
+"len": 3.4,
+"d": 0.7,
+"demontage": {
+"etape": 16,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du panneau arrière",
+"type": "excentrique",
+"suit": "dos",
+"pos": [
+14.7,
+35.5,
+-23.3
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 12,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4
+}
+},
+{
+"id": "101345",
+"nom": "Tourillon du panneau arrière",
+"type": "tourillon",
+"suit": "dos",
+"pos": [
+17.6,
+13.1,
+-22.55
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.6,
+"len": 3,
+"demontage": {
+"etape": 15,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "101345",
+"nom": "Tourillon du panneau arrière",
+"type": "tourillon",
+"suit": "dos",
+"pos": [
+17.6,
+29.1,
+-22.55
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.6,
+"len": 3,
+"demontage": {
+"etape": 15,
+"echelle": 2,
+"sortie": 4
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du bas",
+"type": "excentrique",
+"suit": "coted",
+"pos": [
+18.1,
+3.4,
+15.05
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 19,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4.5
+}
+},
+{
+"id": "102509",
+"nom": "Excentrique du bas",
+"type": "excentrique",
+"suit": "coted",
+"pos": [
+18.1,
+3.4,
+-16.95
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 1.5,
+"h": 1.25,
+"demontage": {
+"etape": 19,
+"tours": 1,
+"echelle": 2.2,
+"sortie": 4.5
+}
+}
+]
+}
