@@ -1,0 +1,8160 @@
+{
+"notice": "AA-2629201-2",
+"titre": "HAVSTA cadre de lit 90x200",
+"sources": {
+"cotes": "dessins PDoc AA-2584376, 2584377, 2584378, 2584379, 2584380, 2584381, 2584382, 2584383, 2584386, 2584389, 2584391, 2584392, 2628592, 2628861",
+"montage": "notice AA-2629201-2, étapes 1 à 16 (étape 17 : sommier vendu à part)"
+},
+"params": {},
+"calc": {},
+"etapes": [
+{
+"titre": "Retirer les 2 pointes en haut de la tête de lit",
+"notice": "étape 16 (p. 15)"
+},
+{
+"titre": "Retirer les 6 bandes de feutre des rails",
+"notice": "étape 15 (p. 14)"
+},
+{
+"titre": "Retirer les 4 supports de lattes",
+"notice": "étape 14 (p. 14)"
+},
+{
+"titre": "Dévisser les 6 petites vis et retirer les 2 barres croisées",
+"notice": "étape 13 (p. 13)"
+},
+{
+"titre": "Dévisser les 12 vis des rails (clé 4 mm)",
+"notice": "étape 12 (p. 12)"
+},
+{
+"titre": "Dévisser les 4 équerres (clé 4 mm) et retirer les rails",
+"notice": "étape 11 (p. 11)"
+},
+{
+"titre": "Desserrer les excentriques et retirer le pied de lit",
+"notice": "étape 10 (p. 10)"
+},
+{
+"titre": "Desserrer les excentriques et retirer le côté gauche",
+"notice": "étape 9 (p. 9)"
+},
+{
+"titre": "Desserrer les excentriques et retirer le côté droit",
+"notice": "étape 8 (p. 8)"
+},
+{
+"titre": "Retirer les 8 excentriques des côtés",
+"notice": "étape 7 (p. 7)"
+},
+{
+"titre": "Retirer les 8 tourillons des côtés",
+"notice": "étape 6 (p. 6)"
+},
+{
+"titre": "Dévisser les 8 goujons des pieds",
+"notice": "étape 5 (p. 6)"
+},
+{
+"titre": "Retirer les 4 embouts sous les pieds",
+"notice": "étape 4 (p. 5)"
+},
+{
+"titre": "Retirer les 4 excentriques et les 2 pieds de la tête de lit",
+"notice": "étape 3 (p. 5)"
+},
+{
+"titre": "Dévisser les 4 goujons des pieds de la tête de lit",
+"notice": "étape 2 (p. 4)"
+},
+{
+"titre": "Retirer les 4 tourillons du bas de la tête de lit",
+"notice": "étape 1 (p. 4)"
+}
+],
+"pieces": [
+{
+"cle": "hb_low",
+"id": "pd-tete-bas",
+"nom": "Tête de lit, traverse basse",
+"dims": [
+88.5,
+16.0,
+2.5
+],
+"pos": [
+0,
+28.5,
+-101.75
+],
+"fil": "x",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0,
+"depl": [
+0,
+0,
+-8
+]
+},
+"note": "885 x 160 x 25 (dessin 2584391) ; dessous à 200 du bas des pieds"
+},
+{
+"cle": "hb_top",
+"id": "pd-tete-haut",
+"nom": "Tête de lit, traverse haute",
+"dims": [
+88.5,
+4.4,
+4.4
+],
+"pos": [
+0,
+112.1,
+-101.75
+],
+"fil": "x",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "44 x 44 (dessin 2584379) ; dessus 2 mm sous le haut des pieds (2+734+160+200 = 1096+44 = 1140)"
+},
+{
+"cle": "ten-1",
+"id": "pd-tete-haut",
+"partie": true,
+"nom": "Tête de lit, tenon",
+"dims": [
+4.6,
+4.4,
+1.4
+],
+"pos": [
+-46.55,
+112.1,
+-101.75
+],
+"fil": "x",
+"suit": "hb_low",
+"dans": [
+"lh-1"
+],
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "Tenon 46 x 14 (dessin 2584379)"
+},
+{
+"cle": "ten1",
+"id": "pd-tete-haut",
+"partie": true,
+"nom": "Tête de lit, tenon",
+"dims": [
+4.6,
+4.4,
+1.4
+],
+"pos": [
+46.55,
+112.1,
+-101.75
+],
+"fil": "x",
+"suit": "hb_low",
+"dans": [
+"lh1"
+],
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "Tenon 46 x 14 (dessin 2584379)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+-38.4,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+-28.799999999999997,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+-19.2,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+-9.600000000000001,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+0.0,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+9.600000000000001,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+19.199999999999996,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+28.800000000000004,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"id": "pd-tete-barreau",
+"nom": "Tête de lit, barreau",
+"dims": [
+6.0,
+73.4,
+1.4
+],
+"pos": [
+38.4,
+73.2,
+-101.75
+],
+"fil": "y",
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"dir": [
+0,
+0,
+-1
+],
+"sortie": 0
+},
+"note": "734 x 60 x 14 (2584383) ; 9 barreaux (2584377), axes d'après les trous ø6 (2584391 : 42,5/74,5 puis pas 96)"
+},
+{
+"cle": "lh-1",
+"id": "pd-pied-tete-g",
+"nom": "Pied de tête de lit gauche",
+"dims": [
+4.4,
+114.0,
+4.4
+],
+"pos": [
+-46.45,
+57.5,
+-101.75
+],
+"fil": "y",
+"dans": [
+"hb_low",
+"hb_top"
+],
+"demontage": {
+"etape": 14,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": 8,
+"depl": [
+-10,
+0,
+0
+]
+},
+"note": "44 x 44 x 1140 (2584378), embout de 5 dessous"
+},
+{
+"cle": "lh1",
+"id": "pd-pied-tete-d",
+"nom": "Pied de tête de lit droit",
+"dims": [
+4.4,
+114.0,
+4.4
+],
+"pos": [
+46.45,
+57.5,
+-101.75
+],
+"fil": "y",
+"dans": [
+"hb_low",
+"hb_top"
+],
+"demontage": {
+"etape": 14,
+"dir": [
+1,
+0,
+0
+],
+"sortie": 8,
+"depl": [
+10,
+0,
+0
+]
+},
+"note": "44 x 44 x 1140 (2584378), embout de 5 dessous"
+},
+{
+"cle": "fb_low",
+"id": "pd-bout-bas",
+"nom": "Pied de lit, traverse basse",
+"dims": [
+88.5,
+16.0,
+2.5
+],
+"pos": [
+0,
+28.5,
+101.75
+],
+"fil": "x",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16,
+"depl": [
+0,
+0,
+14
+]
+},
+"note": "885 x 160 x 25 (2584376)"
+},
+{
+"cle": "fb_top",
+"id": "pd-bout-haut",
+"nom": "Pied de lit, traverse haute",
+"dims": [
+88.5,
+4.4,
+4.4
+],
+"pos": [
+0,
+78.1,
+101.75
+],
+"fil": "x",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "44 x 44 (2584389) ; dessus 2 mm sous le haut des pieds (394 + 160 + 200 + 44 + 2 = 800)"
+},
+{
+"cle": "tenf-1",
+"id": "pd-bout-haut",
+"partie": true,
+"nom": "Pied de lit, tenon",
+"dims": [
+4.6,
+4.4,
+1.4
+],
+"pos": [
+-46.55,
+78.1,
+101.75
+],
+"fil": "x",
+"suit": "fb_low",
+"dans": [
+"lf-1"
+],
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "Tenon dans la mortaise du pied (2584382)"
+},
+{
+"cle": "tenf1",
+"id": "pd-bout-haut",
+"partie": true,
+"nom": "Pied de lit, tenon",
+"dims": [
+4.6,
+4.4,
+1.4
+],
+"pos": [
+46.55,
+78.1,
+101.75
+],
+"fil": "x",
+"suit": "fb_low",
+"dans": [
+"lf1"
+],
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "Tenon dans la mortaise du pied (2584382)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+-38.4,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+-28.799999999999997,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+-19.2,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+-9.600000000000001,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+0.0,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+9.600000000000001,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+19.199999999999996,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+28.800000000000004,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"id": "pd-bout-barreau",
+"nom": "Pied de lit, barreau",
+"dims": [
+6.0,
+39.4,
+1.4
+],
+"pos": [
+38.4,
+56.2,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "394 x 60 x 14 (2584381) ; 9 barreaux (2584392)"
+},
+{
+"cle": "lf-1",
+"id": "pd-pied-bout-g",
+"nom": "Pied du pied de lit gauche",
+"dims": [
+4.4,
+80.0,
+4.4
+],
+"pos": [
+-46.45,
+40.5,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"dans": [
+"fb_low",
+"fb_top"
+],
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "44 x 44 x 800 (2584382)"
+},
+{
+"cle": "lf1",
+"id": "pd-pied-bout-d",
+"nom": "Pied du pied de lit droit",
+"dims": [
+4.4,
+80.0,
+4.4
+],
+"pos": [
+46.45,
+40.5,
+101.75
+],
+"fil": "y",
+"suit": "fb_low",
+"dans": [
+"fb_low",
+"fb_top"
+],
+"demontage": {
+"etape": 7,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 16
+},
+"note": "44 x 44 x 800 (2584382)"
+},
+{
+"cle": "bed-1",
+"id": "pd-cote-g",
+"nom": "Côté de lit gauche",
+"dims": [
+2.5,
+16.0,
+199.1
+],
+"pos": [
+-46.45,
+28.5,
+0
+],
+"fil": "z",
+"demontage": {
+"etape": 8,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 8,
+"depl": [
+-24,
+0,
+0
+]
+},
+"note": "1991 x 160 x 25 (2584386)"
+},
+{
+"cle": "bed1",
+"id": "pd-cote-d",
+"nom": "Côté de lit droit",
+"dims": [
+2.5,
+16.0,
+199.1
+],
+"pos": [
+46.45,
+28.5,
+0
+],
+"fil": "z",
+"demontage": {
+"etape": 9,
+"dir": [
+0,
+0,
+1
+],
+"sortie": 8,
+"depl": [
+24,
+0,
+0
+]
+},
+"note": "1991 x 160 x 25 (2584386)"
+},
+{
+"cle": "rail-1",
+"id": "pd-rail-g",
+"nom": "Rail porte-lattes gauche",
+"dims": [
+3.1,
+2.9,
+197.0
+],
+"pos": [
+-43.65,
+23.9,
+0
+],
+"fil": "z",
+"matiere": "bois_brut",
+"couleur": "#B9B4AA",
+"demontage": {
+"etape": 6,
+"dir": [
+1,
+0,
+0
+],
+"sortie": 10
+},
+"note": "Rail SÖRLANDET 1970 (2628861) ; position basse de la notice : trous du côté à 34 du bas (2584386), dessus du rail 112 sous le haut (2628861) ; section 31 x 29 lue à l'échelle"
+},
+{
+"cle": "rail1",
+"id": "pd-rail-d",
+"nom": "Rail porte-lattes droit",
+"dims": [
+3.1,
+2.9,
+197.0
+],
+"pos": [
+43.65,
+23.9,
+0
+],
+"fil": "z",
+"matiere": "bois_brut",
+"couleur": "#B9B4AA",
+"demontage": {
+"etape": 6,
+"dir": [
+-1,
+0,
+0
+],
+"sortie": 10
+},
+"note": "Rail SÖRLANDET 1970 (2628861) ; position basse de la notice : trous du côté à 34 du bas (2584386), dessus du rail 112 sous le haut (2628861) ; section 31 x 29 lue à l'échelle"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+-43.45,
+34.3,
+-101.75
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"sortie": 4.5,
+"depl": [
+-1,
+0,
+14
+],
+"echelle": 3
+},
+"note": "Bout de la traverse : ø10 x 28 à 22/86 (bout gauche) ou 32/96 (bout droit) sous le dessus (2584391) ; pied : ø10 x 14 à 802 / 812 du haut (2584378)"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+-43.45,
+27.9,
+-101.75
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"sortie": 4.5,
+"depl": [
+-1,
+0,
+14
+],
+"echelle": 3
+},
+"note": "Bout de la traverse : ø10 x 28 à 22/86 (bout gauche) ou 32/96 (bout droit) sous le dessus (2584391) ; pied : ø10 x 14 à 802 / 812 du haut (2584378)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+-44.25,
+31.1,
+-101.75
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "lh-1",
+"demontage": {
+"etape": 15,
+"sortie": 6,
+"depl": [
+0,
+0,
+10
+],
+"echelle": 2.4
+},
+"note": "Trou d'insert ø10x18 fraisé ø15 sur la face du pied tournée vers la traverse (2584378), en face du ø9x55 à 54/118 ou 64/128 sous le dessus (2584391)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+-38.75,
+31.1,
+-100.5
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "hb_low",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 14,
+"sortie": 4,
+"tours": 1,
+"depl": [
+3,
+0,
+9
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, face intérieure de la traverse (2584391 ; notice p. 8-9, face tournée vers le lit)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+-44.25,
+24.7,
+-101.75
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "lh-1",
+"demontage": {
+"etape": 15,
+"sortie": 6,
+"depl": [
+0,
+0,
+10
+],
+"echelle": 2.4
+},
+"note": "Trou d'insert ø10x18 fraisé ø15 sur la face du pied tournée vers la traverse (2584378), en face du ø9x55 à 54/118 ou 64/128 sous le dessus (2584391)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+-38.75,
+24.7,
+-100.5
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "hb_low",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 14,
+"sortie": 4,
+"tours": 1,
+"depl": [
+3,
+0,
+9
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, face intérieure de la traverse (2584391 ; notice p. 8-9, face tournée vers le lit)"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+43.45,
+33.3,
+-101.75
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"sortie": 4.5,
+"depl": [
+1,
+0,
+14
+],
+"echelle": 3
+},
+"note": "Bout de la traverse : ø10 x 28 à 22/86 (bout gauche) ou 32/96 (bout droit) sous le dessus (2584391) ; pied : ø10 x 14 à 802 / 812 du haut (2584378)"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+43.45,
+26.9,
+-101.75
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "hb_low",
+"demontage": {
+"etape": 16,
+"sortie": 4.5,
+"depl": [
+1,
+0,
+14
+],
+"echelle": 3
+},
+"note": "Bout de la traverse : ø10 x 28 à 22/86 (bout gauche) ou 32/96 (bout droit) sous le dessus (2584391) ; pied : ø10 x 14 à 802 / 812 du haut (2584378)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+44.25,
+30.1,
+-101.75
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "lh1",
+"demontage": {
+"etape": 15,
+"sortie": 6,
+"depl": [
+0,
+0,
+10
+],
+"echelle": 2.4
+},
+"note": "Trou d'insert ø10x18 fraisé ø15 sur la face du pied tournée vers la traverse (2584378), en face du ø9x55 à 54/118 ou 64/128 sous le dessus (2584391)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+38.75,
+30.1,
+-100.5
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "hb_low",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 14,
+"sortie": 4,
+"tours": 1,
+"depl": [
+-3,
+0,
+9
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, face intérieure de la traverse (2584391 ; notice p. 8-9, face tournée vers le lit)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+44.25,
+23.7,
+-101.75
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "lh1",
+"demontage": {
+"etape": 15,
+"sortie": 6,
+"depl": [
+0,
+0,
+10
+],
+"echelle": 2.4
+},
+"note": "Trou d'insert ø10x18 fraisé ø15 sur la face du pied tournée vers la traverse (2584378), en face du ø9x55 à 54/118 ou 64/128 sous le dessus (2584391)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+38.75,
+23.7,
+-100.5
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "hb_low",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 14,
+"sortie": 4,
+"tours": 1,
+"depl": [
+-3,
+0,
+9
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, face intérieure de la traverse (2584391 ; notice p. 8-9, face tournée vers le lit)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+-46.45,
+33.3,
+-99.55
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "lh-1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+-6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+-46.45,
+26.9,
+-99.55
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "lh-1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+-6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+-46.45,
+30.1,
+-98.75
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "bed-1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+-46.45,
+23.7,
+-98.75
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "bed-1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+-45.2,
+33.3,
+-94.05
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "bed-1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+-45.2,
+26.9,
+-94.05
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "bed-1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+-46.45,
+33.3,
+99.55
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "lf-1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+-6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+-46.45,
+26.9,
+99.55
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "lf-1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+-6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+-46.45,
+30.1,
+98.75
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "bed-1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+-46.45,
+23.7,
+98.75
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "bed-1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+-45.2,
+33.3,
+94.05
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "bed-1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+-45.2,
+26.9,
+94.05
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "bed-1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+46.45,
+33.3,
+-99.55
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "lh1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+46.45,
+26.9,
+-99.55
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "lh1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+46.45,
+30.1,
+-98.75
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "bed1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+46.45,
+23.7,
+-98.75
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "bed1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+45.2,
+33.3,
+-94.05
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "bed1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+-4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+45.2,
+26.9,
+-94.05
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "bed1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+-4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+46.45,
+33.3,
+99.55
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "lf1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "114671",
+"nom": "Goujon à excentrique",
+"type": "goujon",
+"filet": 1.1,
+"len": 4.6,
+"d": 0.85,
+"pos": [
+46.45,
+26.9,
+99.55
+],
+"dir": [
+0,
+0,
+-1
+],
+"suit": "lf1",
+"demontage": {
+"etape": 12,
+"sortie": 6,
+"depl": [
+6,
+8,
+0
+],
+"echelle": 2.4
+},
+"note": "Insert ø10x18 fraisé ø15 à 328 / 264 du bas du pied, face tournée vers le côté (2584378, 2584382) ; côté : ø9x55 à 128 / 64 du bas (2584386)"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+46.45,
+30.1,
+98.75
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "bed1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "101359",
+"nom": "Tourillon en bois",
+"type": "tourillon",
+"d": 1.0,
+"len": 4.0,
+"pos": [
+46.45,
+23.7,
+98.75
+],
+"dir": [
+0,
+0,
+1
+],
+"suit": "bed1",
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"depl": [
+0,
+12,
+0
+],
+"echelle": 3
+},
+"note": "Bout du côté : ø10 x 28 à 96 / 32 du bas (2584386) ; pied : ø10 x 14 à 296 / 232 du bas"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+45.2,
+33.3,
+94.05
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "bed1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+-4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "114670",
+"nom": "Excentrique",
+"type": "excentrique",
+"d": 3.5,
+"h": 1.9,
+"pos": [
+45.2,
+26.9,
+94.05
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "bed1",
+"matiere": "plastique_gris",
+"demontage": {
+"etape": 10,
+"sortie": 5,
+"tours": 1,
+"depl": [
+-4,
+10,
+0
+],
+"echelle": 2
+},
+"note": "ø35 x 20 à 55 du bout, à 64 / 128 du bas, face intérieure du côté (2584386, même face que les trous du rail ; notice p. 7)"
+},
+{
+"id": "10055814",
+"nom": "Embout de pied",
+"type": "assemblage",
+"pos": [
+-46.45,
+0.25,
+-101.75
+],
+"dir": [
+0,
+-1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.5,
+"len": 0.5,
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.5,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-0.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.4,
+0
+]
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"depl": [
+-5,
+0,
+0
+],
+"echelle": 2.6
+},
+"suit": "lh-1",
+"note": "Trou ø8 x 16 au centre sous chaque pied (2584378, 2584382) ; disque ø35 x 5, pion ø8,4 x 15"
+},
+{
+"id": "10055814",
+"nom": "Embout de pied",
+"type": "assemblage",
+"pos": [
+-46.45,
+0.25,
+101.75
+],
+"dir": [
+0,
+-1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.5,
+"len": 0.5,
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.5,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-0.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.4,
+0
+]
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"depl": [
+-5,
+0,
+0
+],
+"echelle": 2.6
+},
+"suit": "lf-1",
+"note": "Trou ø8 x 16 au centre sous chaque pied (2584378, 2584382) ; disque ø35 x 5, pion ø8,4 x 15"
+},
+{
+"id": "10055814",
+"nom": "Embout de pied",
+"type": "assemblage",
+"pos": [
+46.45,
+0.25,
+-101.75
+],
+"dir": [
+0,
+-1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.5,
+"len": 0.5,
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.5,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-0.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.4,
+0
+]
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"depl": [
+5,
+0,
+0
+],
+"echelle": 2.6
+},
+"suit": "lh1",
+"note": "Trou ø8 x 16 au centre sous chaque pied (2584378, 2584382) ; disque ø35 x 5, pion ø8,4 x 15"
+},
+{
+"id": "10055814",
+"nom": "Embout de pied",
+"type": "assemblage",
+"pos": [
+46.45,
+0.25,
+101.75
+],
+"dir": [
+0,
+-1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.5,
+"len": 0.5,
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.5,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-0.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.84,
+"len": 0.18,
+"pos": [
+0,
+-1.4,
+0
+]
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"depl": [
+5,
+0,
+0
+],
+"echelle": 2.6
+},
+"suit": "lf1",
+"note": "Trou ø8 x 16 au centre sous chaque pied (2584378, 2584382) ; disque ø35 x 5, pion ø8,4 x 15"
+},
+{
+"id": "10049370",
+"nom": "Pointe en bois",
+"type": "assemblage",
+"pos": [
+-46.45,
+112.1,
+-101.95
+],
+"dir": [
+0,
+0,
+-1
+],
+"matiere": "bois_brut",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.2,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cone",
+"d": 0.1,
+"d2": 0.8,
+"len": 0.8,
+"pos": [
+0,
+-1.6,
+0
+]
+}
+],
+"demontage": {
+"etape": 1,
+"sortie": 6,
+"depl": [
+-5,
+6,
+0
+],
+"echelle": 3
+},
+"note": "Trou ø8 x 41 fraisé ø9 à 24 du haut du pied, face arrière (2584378 ; notice p. 15), à travers le tenon (ø8, 2584379)"
+},
+{
+"id": "10049370",
+"nom": "Pointe en bois",
+"type": "assemblage",
+"pos": [
+46.45,
+112.1,
+-101.95
+],
+"dir": [
+0,
+0,
+-1
+],
+"matiere": "bois_brut",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.2,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cone",
+"d": 0.1,
+"d2": 0.8,
+"len": 0.8,
+"pos": [
+0,
+-1.6,
+0
+]
+}
+],
+"demontage": {
+"etape": 1,
+"sortie": 6,
+"depl": [
+5,
+6,
+0
+],
+"echelle": 3
+},
+"note": "Trou ø8 x 41 fraisé ø9 à 24 du haut du pied, face arrière (2584378 ; notice p. 15), à travers le tenon (ø8, 2584379)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.6,
+23.9,
+-89.6
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.6,
+23.9,
+-80.0
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.6,
+23.9,
+-54.4
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.6,
+23.9,
+54.4
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.6,
+23.9,
+80.0
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.6,
+23.9,
+89.6
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.6,
+23.9,
+-89.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+-3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.6,
+23.9,
+-80.0
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+-3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.6,
+23.9,
+-19.2
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+-3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.6,
+23.9,
+19.2
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+-3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.6,
+23.9,
+80.0
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+-3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.6,
+23.9,
+89.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"depl": [
+-3,
+12,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "10139416",
+"nom": "Équerre",
+"type": "assemblage",
+"pos": [
+-42.05,
+23.9,
+-19.2
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.1,
+2.0,
+1.6
+],
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.1,
+1.6
+],
+"pos": [
+0.6,
+-0.95,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.75,
+"len": 0.14,
+"pos": [
+0,
+0.05,
+0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.14,
+"pos": [
+0.7,
+-0.95,
+0
+],
+"matiere": "noir"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"depl": [
+8,
+6,
+0
+],
+"echelle": 3
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Contre le rail, position 4 du côté gauche (notice p. 11 et 13 ; dessin 2584380 détail A)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.5,
+23.9,
+-19.2
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 6,
+"depl": [
+10,
+17,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "10139416",
+"nom": "Équerre",
+"type": "assemblage",
+"pos": [
+-42.05,
+23.9,
+19.2
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.1,
+2.0,
+1.6
+],
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.1,
+1.6
+],
+"pos": [
+0.6,
+-0.95,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.75,
+"len": 0.14,
+"pos": [
+0,
+0.05,
+0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.14,
+"pos": [
+0.7,
+-0.95,
+0
+],
+"matiere": "noir"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"depl": [
+8,
+6,
+0
+],
+"echelle": 3
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Contre le rail, position 5 du côté gauche (notice p. 11 et 13 ; dessin 2584380 détail A)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+-44.5,
+23.9,
+19.2
+],
+"dir": [
+1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 6,
+"depl": [
+10,
+17,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "10139416",
+"nom": "Équerre",
+"type": "assemblage",
+"pos": [
+42.05,
+23.9,
+-54.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.1,
+2.0,
+1.6
+],
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.1,
+1.6
+],
+"pos": [
+-0.6,
+-0.95,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.75,
+"len": 0.14,
+"pos": [
+0,
+0.05,
+0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.14,
+"pos": [
+-0.7,
+-0.95,
+0
+],
+"matiere": "noir"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"depl": [
+-8,
+6,
+0
+],
+"echelle": 3
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Contre le rail, position 3 du côté droit (notice p. 11 et 13 ; dessin 2584380 détail A)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.5,
+23.9,
+-54.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 6,
+"depl": [
+-10,
+17,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "10139416",
+"nom": "Équerre",
+"type": "assemblage",
+"pos": [
+42.05,
+23.9,
+54.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.1,
+2.0,
+1.6
+],
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.1,
+1.6
+],
+"pos": [
+-0.6,
+-0.95,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.75,
+"len": 0.14,
+"pos": [
+0,
+0.05,
+0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.14,
+"pos": [
+-0.7,
+-0.95,
+0
+],
+"matiere": "noir"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"depl": [
+-8,
+6,
+0
+],
+"echelle": 3
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Contre le rail, position 6 du côté droit (notice p. 11 et 13 ; dessin 2584380 détail A)"
+},
+{
+"id": "152542",
+"nom": "Vis à tête plate",
+"type": "assemblage",
+"pos": [
+44.5,
+23.9,
+54.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.22,
+"pos": [
+0,
+2.6,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 0.1,
+"pos": [
+0,
+2.73,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 1.0,
+"pos": [
+0,
+2.0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 4.2,
+"pos": [
+0,
+-0.4,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-2.2,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.86,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-1.1800000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.8400000000000001,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.5,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+-0.16000000000000014,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.18000000000000016,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.52,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+0.8599999999999999,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "tore",
+"d": 0.68,
+"e": 0.1,
+"pos": [
+0,
+1.2000000000000002,
+0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 6,
+"depl": [
+-10,
+17,
+0
+],
+"echelle": 2.4
+},
+"note": "Trous du côté (16 x ø5 x 21) à 99,5 / 195,5 / 451,5 / 803,5 de chaque bout, rangée à 34 du bas (2584386) ; 8 vis par rail (2628861)"
+},
+{
+"id": "117228",
+"nom": "Barre de renfort croisée",
+"type": "assemblage",
+"pos": [
+0.0,
+22.8,
+-36.8
+],
+"dir": [
+0,
+-1,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+74.5,
+0.15,
+1.6
+],
+"pos": [
+7.44,
+0,
+-3.17
+],
+"rot": [
+0,
+23.06,
+0
+],
+"matiere": "acier"
+},
+{
+"forme": "boite",
+"dims": [
+17.88,
+0.12,
+1.0
+],
+"pos": [
+-33.49,
+0,
+14.26
+],
+"rot": [
+0,
+23.06,
+0
+],
+"matiere": "zinc"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+-16.54,
+0.09,
+7.04
+],
+"rot": [
+0,
+23.06,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+-4.13,
+0.09,
+1.76
+],
+"rot": [
+0,
+23.06,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+8.27,
+0.09,
+-3.52
+],
+"rot": [
+0,
+23.06,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+20.67,
+0.09,
+-8.8
+],
+"rot": [
+0,
+23.06,
+0
+],
+"matiere": "noir"
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 13,
+"depl": [
+0,
+0,
+-2
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "D'une équerre à l'autre : position 4 côté gauche, 3 côté droit (notice p. 13 ; vue de dessus 2584380 p. 2) ; longueur 899 mm, dans la plage 855-1260"
+},
+{
+"id": "117327",
+"nom": "Petite vis M4",
+"type": "assemblage",
+"pos": [
+-41.35,
+22.85,
+-19.2
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.22,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.35,
+"len": 0.1,
+"pos": [
+0,
+0.53,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.6,
+"pos": [
+0,
+0.0,
+0
+]
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 6,
+"depl": [
+0,
+6,
+0
+],
+"echelle": 3.5
+},
+"note": "Vissée par le dessus, à travers l'équerre (ou la fente de la barre) dans la barre (notice p. 13)"
+},
+{
+"id": "117327",
+"nom": "Petite vis M4",
+"type": "assemblage",
+"pos": [
+41.35,
+22.85,
+-54.4
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.22,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.35,
+"len": 0.1,
+"pos": [
+0,
+0.53,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.6,
+"pos": [
+0,
+0.0,
+0
+]
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 6,
+"depl": [
+0,
+6,
+0
+],
+"echelle": 3.5
+},
+"note": "Vissée par le dessus, à travers l'équerre (ou la fente de la barre) dans la barre (notice p. 13)"
+},
+{
+"id": "117327",
+"nom": "Petite vis M4",
+"type": "assemblage",
+"pos": [
+-3.31,
+22.85,
+-35.39
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.22,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.35,
+"len": 0.1,
+"pos": [
+0,
+0.53,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.6,
+"pos": [
+0,
+0.0,
+0
+]
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 6,
+"depl": [
+0,
+6,
+0
+],
+"echelle": 3.5
+},
+"note": "Vissée par le dessus, à travers l'équerre (ou la fente de la barre) dans la barre (notice p. 13)"
+},
+{
+"id": "117228",
+"nom": "Barre de renfort croisée",
+"type": "assemblage",
+"pos": [
+0.0,
+22.8,
+36.8
+],
+"dir": [
+0,
+-1,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+74.5,
+0.15,
+1.6
+],
+"pos": [
+7.44,
+0,
+3.17
+],
+"rot": [
+0,
+-23.06,
+0
+],
+"matiere": "acier"
+},
+{
+"forme": "boite",
+"dims": [
+17.88,
+0.12,
+1.0
+],
+"pos": [
+-33.49,
+0,
+-14.26
+],
+"rot": [
+0,
+-23.06,
+0
+],
+"matiere": "zinc"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+-16.54,
+0.09,
+-7.04
+],
+"rot": [
+0,
+-23.06,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+-4.13,
+0.09,
+-1.76
+],
+"rot": [
+0,
+-23.06,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+8.27,
+0.09,
+3.52
+],
+"rot": [
+0,
+-23.06,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+5.0,
+0.05,
+0.45
+],
+"pos": [
+20.67,
+0.09,
+8.8
+],
+"rot": [
+0,
+-23.06,
+0
+],
+"matiere": "noir"
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 13,
+"depl": [
+0,
+0,
+2
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "D'une équerre à l'autre : position 5 côté gauche, 6 côté droit (notice p. 13 ; vue de dessus 2584380 p. 2) ; longueur 899 mm, dans la plage 855-1260"
+},
+{
+"id": "117327",
+"nom": "Petite vis M4",
+"type": "assemblage",
+"pos": [
+-41.35,
+22.85,
+19.2
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.22,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.35,
+"len": 0.1,
+"pos": [
+0,
+0.53,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.6,
+"pos": [
+0,
+0.0,
+0
+]
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 6,
+"depl": [
+0,
+6,
+0
+],
+"echelle": 3.5
+},
+"note": "Vissée par le dessus, à travers l'équerre (ou la fente de la barre) dans la barre (notice p. 13)"
+},
+{
+"id": "117327",
+"nom": "Petite vis M4",
+"type": "assemblage",
+"pos": [
+41.35,
+22.85,
+54.4
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.22,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.35,
+"len": 0.1,
+"pos": [
+0,
+0.53,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.6,
+"pos": [
+0,
+0.0,
+0
+]
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 6,
+"depl": [
+0,
+6,
+0
+],
+"echelle": 3.5
+},
+"note": "Vissée par le dessus, à travers l'équerre (ou la fente de la barre) dans la barre (notice p. 13)"
+},
+{
+"id": "117327",
+"nom": "Petite vis M4",
+"type": "assemblage",
+"pos": [
+-3.31,
+22.85,
+35.39
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "zinc",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 0.22,
+"pos": [
+0,
+0.4,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.35,
+"len": 0.1,
+"pos": [
+0,
+0.53,
+0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.6,
+"pos": [
+0,
+0.0,
+0
+]
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 6,
+"depl": [
+0,
+6,
+0
+],
+"echelle": 3.5
+},
+"note": "Vissée par le dessus, à travers l'équerre (ou la fente de la barre) dans la barre (notice p. 13)"
+},
+{
+"id": "10096503",
+"nom": "Support de lattes",
+"type": "assemblage",
+"pos": [
+-43.65,
+25.35,
+-91.5
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.55,
+1.95,
+0.35
+],
+"pos": [
+0,
+0.975,
+-0.6
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.3,
+1.9
+],
+"pos": [
+0,
+1.95,
+0.15
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+1.55
+],
+"pos": [
+0,
+0.12,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+0.3
+],
+"pos": [
+0,
+1.75,
+1.1
+]
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.6,
+"pos": [
+0,
+-0.8,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-1.2,
+0
+]
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+4,
+14,
+0
+],
+"echelle": 3
+},
+"haut": [
+0,
+0,
+-1
+],
+"note": "Dans le trou du dessus du rail, près de chaque bout (notice p. 14, 2 par rail) ; distance au bout lue sur la notice"
+},
+{
+"id": "10096503",
+"nom": "Support de lattes",
+"type": "assemblage",
+"pos": [
+-43.65,
+25.35,
+91.5
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.55,
+1.95,
+0.35
+],
+"pos": [
+0,
+0.975,
+-0.6
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.3,
+1.9
+],
+"pos": [
+0,
+1.95,
+0.15
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+1.55
+],
+"pos": [
+0,
+0.12,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+0.3
+],
+"pos": [
+0,
+1.75,
+1.1
+]
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.6,
+"pos": [
+0,
+-0.8,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-1.2,
+0
+]
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+4,
+14,
+0
+],
+"echelle": 3
+},
+"haut": [
+0,
+0,
+1
+],
+"note": "Dans le trou du dessus du rail, près de chaque bout (notice p. 14, 2 par rail) ; distance au bout lue sur la notice"
+},
+{
+"id": "10096503",
+"nom": "Support de lattes",
+"type": "assemblage",
+"pos": [
+43.65,
+25.35,
+-91.5
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.55,
+1.95,
+0.35
+],
+"pos": [
+0,
+0.975,
+-0.6
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.3,
+1.9
+],
+"pos": [
+0,
+1.95,
+0.15
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+1.55
+],
+"pos": [
+0,
+0.12,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+0.3
+],
+"pos": [
+0,
+1.75,
+1.1
+]
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.6,
+"pos": [
+0,
+-0.8,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-1.2,
+0
+]
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+-4,
+14,
+0
+],
+"echelle": 3
+},
+"haut": [
+0,
+0,
+-1
+],
+"note": "Dans le trou du dessus du rail, près de chaque bout (notice p. 14, 2 par rail) ; distance au bout lue sur la notice"
+},
+{
+"id": "10096503",
+"nom": "Support de lattes",
+"type": "assemblage",
+"pos": [
+43.65,
+25.35,
+91.5
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "plastique_gris",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.55,
+1.95,
+0.35
+],
+"pos": [
+0,
+0.975,
+-0.6
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.3,
+1.9
+],
+"pos": [
+0,
+1.95,
+0.15
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+1.55
+],
+"pos": [
+0,
+0.12,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+1.55,
+0.25,
+0.3
+],
+"pos": [
+0,
+1.75,
+1.1
+]
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.6,
+"pos": [
+0,
+-0.8,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.15,
+"pos": [
+0,
+-1.2,
+0
+]
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+-4,
+14,
+0
+],
+"echelle": 3
+},
+"haut": [
+0,
+0,
+1
+],
+"note": "Dans le trou du dessus du rail, près de chaque bout (notice p. 14, 2 par rail) ; distance au bout lue sur la notice"
+},
+{
+"id": "10075106",
+"nom": "Bande de feutre",
+"type": "assemblage",
+"pos": [
+-43.65,
+25.41,
+-59.7
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "tissu",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.3,
+59.0
+],
+"pos": [
+0,
+0,
+0
+],
+"couleur": "#6F737B"
+}
+],
+"demontage": {
+"etape": 2,
+"sortie": 20,
+"depl": [
+-6,
+0,
+-6
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Sur le dessus de chaque rail, 3 bandes bout à bout entre les 2 supports (notice p. 14 ; 2628861 : 3 feutres 595 x 30 x 1 par côté)"
+},
+{
+"id": "10075106",
+"nom": "Bande de feutre",
+"type": "assemblage",
+"pos": [
+-43.65,
+25.41,
+0.0
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "tissu",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.3,
+59.0
+],
+"pos": [
+0,
+0,
+0
+],
+"couleur": "#6F737B"
+}
+],
+"demontage": {
+"etape": 2,
+"sortie": 23,
+"depl": [
+-6,
+0,
+0
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Sur le dessus de chaque rail, 3 bandes bout à bout entre les 2 supports (notice p. 14 ; 2628861 : 3 feutres 595 x 30 x 1 par côté)"
+},
+{
+"id": "10075106",
+"nom": "Bande de feutre",
+"type": "assemblage",
+"pos": [
+-43.65,
+25.41,
+59.7
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "tissu",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.3,
+59.0
+],
+"pos": [
+0,
+0,
+0
+],
+"couleur": "#6F737B"
+}
+],
+"demontage": {
+"etape": 2,
+"sortie": 26,
+"depl": [
+-6,
+0,
+6
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Sur le dessus de chaque rail, 3 bandes bout à bout entre les 2 supports (notice p. 14 ; 2628861 : 3 feutres 595 x 30 x 1 par côté)"
+},
+{
+"id": "10075106",
+"nom": "Bande de feutre",
+"type": "assemblage",
+"pos": [
+43.65,
+25.41,
+-59.7
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "tissu",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.3,
+59.0
+],
+"pos": [
+0,
+0,
+0
+],
+"couleur": "#6F737B"
+}
+],
+"demontage": {
+"etape": 2,
+"sortie": 20,
+"depl": [
+6,
+0,
+-6
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Sur le dessus de chaque rail, 3 bandes bout à bout entre les 2 supports (notice p. 14 ; 2628861 : 3 feutres 595 x 30 x 1 par côté)"
+},
+{
+"id": "10075106",
+"nom": "Bande de feutre",
+"type": "assemblage",
+"pos": [
+43.65,
+25.41,
+0.0
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "tissu",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.3,
+59.0
+],
+"pos": [
+0,
+0,
+0
+],
+"couleur": "#6F737B"
+}
+],
+"demontage": {
+"etape": 2,
+"sortie": 23,
+"depl": [
+6,
+0,
+0
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Sur le dessus de chaque rail, 3 bandes bout à bout entre les 2 supports (notice p. 14 ; 2628861 : 3 feutres 595 x 30 x 1 par côté)"
+},
+{
+"id": "10075106",
+"nom": "Bande de feutre",
+"type": "assemblage",
+"pos": [
+43.65,
+25.41,
+59.7
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "tissu",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.3,
+59.0
+],
+"pos": [
+0,
+0,
+0
+],
+"couleur": "#6F737B"
+}
+],
+"demontage": {
+"etape": 2,
+"sortie": 26,
+"depl": [
+6,
+0,
+6
+],
+"echelle": 1
+},
+"oriente": [
+0,
+1,
+0
+],
+"note": "Sur le dessus de chaque rail, 3 bandes bout à bout entre les 2 supports (notice p. 14 ; 2628861 : 3 feutres 595 x 30 x 1 par côté)"
+},
+{
+"id": "100001",
+"nom": "Clé à 6 pans 4 mm",
+"type": "assemblage",
+"pos": [
+20,
+26,
+70
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 4.8,
+"pos": [
+0,
+0,
+0
+],
+"rot": [
+0,
+0,
+90
+]
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 2.0,
+"pos": [
+2.4,
+0,
+1.0
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 0,
+"echelle": 1
+},
+"outil": true
+},
+{
+"id": "100049",
+"nom": "Clé à 6 pans 6 mm",
+"type": "assemblage",
+"pos": [
+58,
+30,
+108
+],
+"dir": [
+0,
+1,
+0
+],
+"matiere": "acier",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 8.6,
+"pos": [
+0,
+0,
+0
+],
+"rot": [
+0,
+0,
+90
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 3.0,
+"pos": [
+4.3,
+0,
+1.5
+],
+"rot": [
+90,
+0,
+0
+]
+}
+],
+"demontage": {
+"etape": 7,
+"sortie": 0,
+"echelle": 1
+},
+"outil": true
+}
+]
+}
