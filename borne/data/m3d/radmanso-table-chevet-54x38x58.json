@@ -1,0 +1,4193 @@
+{
+ "notice": "AA-2527971-3",
+ "titre": "RÅDMANSÖ table de chevet",
+ "sources": {
+  "cotes": "dessins PDoc AA-2503180, 2503182, 2503183, 2503184, 2503179, 2621708, 2517951, 2517978, 2517963, 2517959, 2517985, 2517901",
+  "montage": "notice AA-2527971-3, étapes 1 à 25, lue à l'envers"
+ },
+ "params": {
+  "L": 54,
+  "H": 58,
+  "P": 38
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Sortir le tiroir",
+   "notice": "étape 25"
+  },
+  {
+   "titre": "Retirer le bouton du tiroir et sa vis",
+   "notice": "étape 24"
+  },
+  {
+   "titre": "Tiroir : dévisser les 2 coulisses",
+   "notice": "étape 23"
+  },
+  {
+   "titre": "Tiroir : desserrer les excentriques et sortir les chevilles",
+   "notice": "étape 22"
+  },
+  {
+   "titre": "Tiroir : retirer l’arrière",
+   "notice": "étape 21"
+  },
+  {
+   "titre": "Tiroir : faire glisser le fond",
+   "notice": "étape 20"
+  },
+  {
+   "titre": "Tiroir : détacher les côtés de la façade",
+   "notice": "étape 19"
+  },
+  {
+   "titre": "Soulever la petite étagère du haut",
+   "notice": "étapes 18 et 17"
+  },
+  {
+   "titre": "Retirer les 4 taquets de l’étagère",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer le passe-câble en 2 parties",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Dévisser les 4 vis du piètement avec la clé",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Retirer le piètement",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Retirer les 4 pieds réglables et leurs caches",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Démonter le piètement : 4 vis avec la clé",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Retirer les 4 excentriques à poignée",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les 2 excentriques du panneau arrière",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les 4 excentriques du dessous",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer le côté gauche",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer la tablette du milieu",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer le panneau du dessous",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer le panneau arrière",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 8 tourillons",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 10 goujons",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les coulisses des côtés",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    1.6,
+    23.15,
+    36
+   ],
+   "pos": [
+    26.2,
+    46.425,
+    0.0
+   ],
+   "cle": "coted",
+   "fil": "y",
+   "demontage": {
+    "etape": 18
+   }
+  },
+  {
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    1.6,
+    23.15,
+    36
+   ],
+   "pos": [
+    -26.2,
+    46.425,
+    0.0
+   ],
+   "cle": "coteg",
+   "fil": "y",
+   "demontage": {
+    "etape": 18,
+    "depl": [
+     -22,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-arriere",
+   "nom": "Panneau arrière",
+   "dims": [
+    50.8,
+    23.1,
+    1.6
+   ],
+   "pos": [
+    0.0,
+    46.4,
+    -17.05
+   ],
+   "cle": "arr",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 21,
+    "depl": [
+     -7,
+     0,
+     -14
+    ]
+   }
+  },
+  {
+   "id": "pd-dessous",
+   "nom": "Panneau du dessous",
+   "dims": [
+    50.8,
+    1.6,
+    32.2
+   ],
+   "pos": [
+    0.0,
+    35.7,
+    1.75
+   ],
+   "cle": "bas",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 20,
+    "depl": [
+     -7,
+     -7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Tablette du milieu (trou passe-câble)",
+   "dims": [
+    50.8,
+    1.6,
+    34.05
+   ],
+   "pos": [
+    0.0,
+    48.8,
+    0.825
+   ],
+   "cle": "mil",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 19,
+    "depl": [
+     -7,
+     9,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-etagere",
+   "nom": "Petite étagère du haut",
+   "dims": [
+    50.75,
+    1.6,
+    17.0
+   ],
+   "pos": [
+    0.0,
+    56.1,
+    -7.7
+   ],
+   "cle": "haut",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     0,
+     16,
+     0
+    ]
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche 1",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -25.4,
+    45.85,
+    -17.05
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche 2",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -25.4,
+    48.8,
+    -10.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche 3",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -25.4,
+    48.8,
+    9.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche 4",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -25.4,
+    35.7,
+    -9.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche 5",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -25.4,
+    35.7,
+    11.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit 1",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    25.4,
+    45.85,
+    -17.05
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit 2",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    25.4,
+    48.8,
+    -10.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit 3",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    25.4,
+    48.8,
+    9.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit 4",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    25.4,
+    35.7,
+    -9.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit 5",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    25.4,
+    35.7,
+    11.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "bas",
+    "mil",
+    "arr"
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon bas du dessous, côté gauche",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -25.1,
+    35.7,
+    1.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "bas",
+   "dans": [
+    "bas",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon de la tablette du milieu, côté gauche",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -25.1,
+    48.8,
+    -0.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon bas de l’arrière, côté gauche",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -25.1,
+    38.35,
+    -17.05
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "arr",
+   "dans": [
+    "arr",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon haut de l’arrière, côté gauche",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -25.1,
+    53.35,
+    -17.05
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "arr",
+   "dans": [
+    "arr",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon bas du dessous, côté droit",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    25.1,
+    35.7,
+    1.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "bas",
+   "dans": [
+    "bas",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon de la tablette du milieu, côté droit",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    25.1,
+    48.8,
+    -0.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon bas de l’arrière, côté droit",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    25.1,
+    38.35,
+    -17.05
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "arr",
+   "dans": [
+    "arr",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon haut de l’arrière, côté droit",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    25.1,
+    53.35,
+    -17.05
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "arr",
+   "dans": [
+    "arr",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "102509",
+   "nom": "Excentrique du dessous",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.3,
+   "pos": [
+    -22,
+    34.9,
+    -9.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "102509",
+   "nom": "Excentrique du dessous",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.3,
+   "pos": [
+    -22,
+    34.9,
+    11.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "102509",
+   "nom": "Excentrique du panneau arrière",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.3,
+   "pos": [
+    -22,
+    45.85,
+    -16.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "arr",
+   "dans": [
+    "arr"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "10086024",
+   "nom": "Excentrique à poignée",
+   "type": "assemblage",
+   "pos": [
+    -22,
+    48.0,
+    -10.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.6,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "10086024",
+   "nom": "Excentrique à poignée",
+   "type": "assemblage",
+   "pos": [
+    -22,
+    48.0,
+    9.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.6,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "102509",
+   "nom": "Excentrique du dessous",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.3,
+   "pos": [
+    22,
+    34.9,
+    -9.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "102509",
+   "nom": "Excentrique du dessous",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.3,
+   "pos": [
+    22,
+    34.9,
+    11.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "bas",
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "102509",
+   "nom": "Excentrique du panneau arrière",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.3,
+   "pos": [
+    22,
+    45.85,
+    -16.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "arr",
+   "dans": [
+    "arr"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "10086024",
+   "nom": "Excentrique à poignée",
+   "type": "assemblage",
+   "pos": [
+    22,
+    48.0,
+    -10.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.6,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "10086024",
+   "nom": "Excentrique à poignée",
+   "type": "assemblage",
+   "pos": [
+    22,
+    48.0,
+    9.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.6,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "10075382",
+   "nom": "Taquet de l’étagère du haut",
+   "type": "assemblage",
+   "pos": [
+    -25.4,
+    56.0,
+    -14.2
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "haut"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.87,
+     "pos": [
+      -0.43,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.3,
+      1.05
+     ],
+     "pos": [
+      0.55,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.18,
+      1.5
+     ],
+     "pos": [
+      0.75,
+      -0.78,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10075382",
+   "nom": "Taquet de l’étagère du haut",
+   "type": "assemblage",
+   "pos": [
+    -25.4,
+    56.0,
+    -1.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "haut"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.87,
+     "pos": [
+      -0.43,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.3,
+      1.05
+     ],
+     "pos": [
+      0.55,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.18,
+      1.5
+     ],
+     "pos": [
+      0.75,
+      -0.78,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10075382",
+   "nom": "Taquet de l’étagère du haut",
+   "type": "assemblage",
+   "pos": [
+    25.4,
+    56.0,
+    -14.2
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "haut"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.87,
+     "pos": [
+      0.43,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.3,
+      1.05
+     ],
+     "pos": [
+      -0.55,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.18,
+      1.5
+     ],
+     "pos": [
+      -0.75,
+      -0.78,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10075382",
+   "nom": "Taquet de l’étagère du haut",
+   "type": "assemblage",
+   "pos": [
+    25.4,
+    56.0,
+    -1.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "haut"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 0.87,
+     "pos": [
+      0.43,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.3,
+      1.05
+     ],
+     "pos": [
+      -0.55,
+      -0.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.18,
+      1.5
+     ],
+     "pos": [
+      -0.75,
+      -0.78,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10122104",
+   "nom": "Passe-câble, partie du dessus",
+   "type": "assemblage",
+   "pos": [
+    0,
+    49.6,
+    -13.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil",
+    "g2"
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       1.45,
+       -1.2
+      ],
+      [
+       1.55,
+       -1.2
+      ],
+      [
+       1.55,
+       0
+      ],
+      [
+       1.85,
+       0
+      ],
+      [
+       1.85,
+       0.18
+      ],
+      [
+       1.25,
+       0.18
+      ],
+      [
+       1.25,
+       -1.2
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2,
+    "depl": [
+     0,
+     7,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10122105",
+   "nom": "Passe-câble, bague du dessous",
+   "type": "assemblage",
+   "cle": "g2",
+   "pos": [
+    0,
+    48.0,
+    -13.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "mil",
+   "dans": [
+    "mil"
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       1.25,
+       -1.0
+      ],
+      [
+       1.45,
+       -1.0
+      ],
+      [
+       1.45,
+       0
+      ],
+      [
+       1.25,
+       0
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       1.25,
+       0
+      ],
+      [
+       1.85,
+       0
+      ],
+      [
+       1.85,
+       0.18
+      ],
+      [
+       1.25,
+       0.18
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 2,
+    "depl": [
+     0,
+     -2,
+     9
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10115917",
+   "nom": "Coulisse du meuble, côté gauche",
+   "cle": "csg",
+   "type": "assemblage",
+   "pos": [
+    -25.4,
+    39.95,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      2.2,
+      34.0
+     ],
+     "pos": [
+      0.08,
+      0,
+      0.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.15,
+      34.0
+     ],
+     "pos": [
+      0.6,
+      -1.1,
+      0.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.5,
+     "pos": [
+      0.6,
+      -0.2,
+      16.3
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3a3a3f",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 24,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du meuble",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -25.7,
+    39.95,
+    -14.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 1,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "csg"
+   ]
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du meuble",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -25.7,
+    39.95,
+    -5.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 1,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "csg"
+   ]
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du meuble",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -25.7,
+    39.95,
+    14.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 1,
+    "depl": [
+     11,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "csg"
+   ]
+  },
+  {
+   "id": "10115917",
+   "nom": "Coulisse du meuble, côté droit",
+   "cle": "csd",
+   "type": "assemblage",
+   "pos": [
+    25.4,
+    39.95,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      2.2,
+      34.0
+     ],
+     "pos": [
+      -0.08,
+      0,
+      0.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.15,
+      34.0
+     ],
+     "pos": [
+      -0.6,
+      -1.1,
+      0.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.5,
+     "pos": [
+      -0.6,
+      -0.2,
+      16.3
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3a3a3f",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 24,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du meuble",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    25.7,
+    39.95,
+    -14.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 1,
+    "depl": [
+     -11,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "csd"
+   ]
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du meuble",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    25.7,
+    39.95,
+    -5.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 1,
+    "depl": [
+     -11,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "csd"
+   ]
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du meuble",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    25.7,
+    39.95,
+    14.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 1,
+    "depl": [
+     -11,
+     0,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "csd"
+   ]
+  },
+  {
+   "id": "10114653",
+   "nom": "Traverse arrière du piètement",
+   "dims": [
+    41.3,
+    2.3,
+    2.0
+   ],
+   "pos": [
+    0.0,
+    33.75,
+    -5.4
+   ],
+   "cle": "tr1",
+   "matiere": "plastique_noir",
+   "couleur": "#1d1d20",
+   "fil": "x",
+   "demontage": {
+    "etape": 12,
+    "depl": [
+     0,
+     -15,
+     0
+    ]
+   }
+  },
+  {
+   "id": "10114653",
+   "nom": "Traverse avant du piètement",
+   "dims": [
+    41.3,
+    2.3,
+    2.0
+   ],
+   "pos": [
+    0.0,
+    33.75,
+    9.6
+   ],
+   "cle": "tr2",
+   "matiere": "plastique_noir",
+   "couleur": "#1d1d20",
+   "fil": "x",
+   "suit": "tr1",
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     0,
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "10114655",
+   "nom": "Pieds côté gauche (2 pieds et leur barre)",
+   "cle": "pig",
+   "type": "assemblage",
+   "pos": [
+    -21.25,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "tr1",
+   "estime": true,
+   "note": "position lue sur les vues cotées à l’échelle de AA-2503180 (aucune cote écrite)",
+   "dans": [
+    "bas",
+    "tr1",
+    "tr2",
+    "coteg",
+    "coted"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.3,
+      32.0
+     ],
+     "pos": [
+      0,
+      33.75,
+      2.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 34.7,
+     "pos": [
+      0,
+      18.25,
+      -14.8
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 34.7,
+     "pos": [
+      0,
+      18.25,
+      18.8
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     -7,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10121165",
+   "nom": "Cache du pied arrière gauche",
+   "cle": "ca0g",
+   "type": "assemblage",
+   "pos": [
+    -21.25,
+    0.9,
+    -14.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pig",
+   "dans": [
+    "pig"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.4,
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "103095",
+   "nom": "Pied réglable arrière gauche",
+   "type": "assemblage",
+   "pos": [
+    -21.25,
+    0.5,
+    -14.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pig",
+   "dans": [
+    "pig",
+    "ca0g"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.3,
+     "pos": [
+      0,
+      1.15,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10121165",
+   "nom": "Cache du pied avant gauche",
+   "cle": "ca1g",
+   "type": "assemblage",
+   "pos": [
+    -21.25,
+    0.9,
+    18.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pig",
+   "dans": [
+    "pig"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.4,
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "103095",
+   "nom": "Pied réglable avant gauche",
+   "type": "assemblage",
+   "pos": [
+    -21.25,
+    0.5,
+    18.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pig",
+   "dans": [
+    "pig",
+    "ca1g"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.3,
+     "pos": [
+      0,
+      1.15,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10003283",
+   "nom": "Vis de la barre dans la traverse",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -20.6,
+    34.1,
+    -5.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pig",
+   "dans": [
+    "pig",
+    "tr1"
+   ]
+  },
+  {
+   "id": "10003283",
+   "nom": "Vis de la barre dans la traverse",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -20.6,
+    34.1,
+    9.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pig",
+   "dans": [
+    "pig",
+    "tr2"
+   ]
+  },
+  {
+   "id": "10114655",
+   "nom": "Pieds côté droit (2 pieds et leur barre)",
+   "cle": "pid",
+   "type": "assemblage",
+   "pos": [
+    21.25,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "tr1",
+   "estime": true,
+   "note": "position lue sur les vues cotées à l’échelle de AA-2503180 (aucune cote écrite)",
+   "dans": [
+    "bas",
+    "tr1",
+    "tr2",
+    "coteg",
+    "coted"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      2.3,
+      32.0
+     ],
+     "pos": [
+      0,
+      33.75,
+      2.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 34.7,
+     "pos": [
+      0,
+      18.25,
+      -14.8
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 34.7,
+     "pos": [
+      0,
+      18.25,
+      18.8
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     7,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10121165",
+   "nom": "Cache du pied arrière droit",
+   "cle": "ca0d",
+   "type": "assemblage",
+   "pos": [
+    21.25,
+    0.9,
+    -14.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pid",
+   "dans": [
+    "pid"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.4,
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "103095",
+   "nom": "Pied réglable arrière droit",
+   "type": "assemblage",
+   "pos": [
+    21.25,
+    0.5,
+    -14.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pid",
+   "dans": [
+    "pid",
+    "ca0d"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.3,
+     "pos": [
+      0,
+      1.15,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10121165",
+   "nom": "Cache du pied avant droit",
+   "cle": "ca1d",
+   "type": "assemblage",
+   "pos": [
+    21.25,
+    0.9,
+    18.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pid",
+   "dans": [
+    "pid"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.4,
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "103095",
+   "nom": "Pied réglable avant droit",
+   "type": "assemblage",
+   "pos": [
+    21.25,
+    0.5,
+    18.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pid",
+   "dans": [
+    "pid",
+    "ca1d"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.3,
+     "pos": [
+      0,
+      1.15,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 3,
+    "depl": [
+     0,
+     -6,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10003283",
+   "nom": "Vis de la barre dans la traverse",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    20.6,
+    34.1,
+    -5.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pid",
+   "dans": [
+    "pid",
+    "tr1"
+   ]
+  },
+  {
+   "id": "10003283",
+   "nom": "Vis de la barre dans la traverse",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    20.6,
+    34.1,
+    9.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "pid",
+   "dans": [
+    "pid",
+    "tr2"
+   ]
+  },
+  {
+   "id": "124539",
+   "nom": "Vis du piètement sous le meuble",
+   "type": "vis",
+   "len": 3.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -13.75,
+    34.35,
+    -5.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "tr1",
+    "tr2",
+    "bas"
+   ]
+  },
+  {
+   "id": "124539",
+   "nom": "Vis du piètement sous le meuble",
+   "type": "vis",
+   "len": 3.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -13.75,
+    34.35,
+    9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "tr1",
+    "tr2",
+    "bas"
+   ]
+  },
+  {
+   "id": "124539",
+   "nom": "Vis du piètement sous le meuble",
+   "type": "vis",
+   "len": 3.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    13.75,
+    34.35,
+    -5.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "tr1",
+    "tr2",
+    "bas"
+   ]
+  },
+  {
+   "id": "124539",
+   "nom": "Vis du piètement sous le meuble",
+   "type": "vis",
+   "len": 3.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    13.75,
+    34.35,
+    9.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "dans": [
+    "tr1",
+    "tr2",
+    "bas"
+   ]
+  },
+  {
+   "id": "100001",
+   "nom": "Clé fournie",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    33,
+    30,
+    8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 5.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.8,
+     "pos": [
+      0.7,
+      2.5,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.8,
+     "pos": [
+      -0.7,
+      -2.5,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "pd-facade",
+   "nom": "Façade du tiroir",
+   "dims": [
+    50.2,
+    10.5,
+    1.6
+   ],
+   "pos": [
+    0.0,
+    42.166,
+    16.9
+   ],
+   "cle": "fac",
+   "fil": "x",
+   "estime": true,
+   "note": "profondeur tiroir fermé non cotée",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     44
+    ]
+   }
+  },
+  {
+   "id": "pd-tcote-g",
+   "nom": "Côté gauche du tiroir",
+   "dims": [
+    1.2,
+    7.5,
+    30.35
+   ],
+   "pos": [
+    -23.5,
+    42.066,
+    0.925
+   ],
+   "teinte": false,
+   "couleur": "#3d5270",
+   "cle": "tcg",
+   "suit": "fac",
+   "fil": "z",
+   "dans": [
+    "tar",
+    "tfo"
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -9,
+     0,
+     -4
+    ]
+   }
+  },
+  {
+   "id": "pd-tcote-d",
+   "nom": "Côté droit du tiroir",
+   "dims": [
+    1.2,
+    7.5,
+    30.35
+   ],
+   "pos": [
+    23.5,
+    42.066,
+    0.925
+   ],
+   "teinte": false,
+   "couleur": "#3d5270",
+   "cle": "tcd",
+   "suit": "fac",
+   "fil": "z",
+   "dans": [
+    "tar",
+    "tfo"
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     9,
+     0,
+     -4
+    ]
+   }
+  },
+  {
+   "id": "pd-tarriere",
+   "nom": "Arrière du tiroir",
+   "dims": [
+    46.4,
+    9.05,
+    1.2
+   ],
+   "pos": [
+    0.0,
+    41.291,
+    -12.75
+   ],
+   "teinte": false,
+   "couleur": "#3d5270",
+   "cle": "tar",
+   "suit": "fac",
+   "fil": "x",
+   "dans": [
+    "tcg",
+    "tcd",
+    "tfo"
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     9,
+     -6
+    ]
+   }
+  },
+  {
+   "id": "pd-tfond",
+   "nom": "Fond du tiroir",
+   "dims": [
+    48.05,
+    0.4,
+    29.6
+   ],
+   "pos": [
+    0.0,
+    38.066,
+    2.2
+   ],
+   "teinte": false,
+   "couleur": "#3d5270",
+   "cle": "tfo",
+   "suit": "fac",
+   "fil": "x",
+   "dans": [
+    "fac",
+    "tar",
+    "tcg",
+    "tcd"
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     -8,
+     -10
+    ]
+   }
+  },
+  {
+   "id": "10109447",
+   "nom": "Bouton du tiroir",
+   "type": "assemblage",
+   "pos": [
+    0,
+    42.166,
+    17.7
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "fac",
+   "dans": [
+    "fac"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 1.7,
+     "pos": [
+      0,
+      1.65,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "119976",
+   "nom": "Vis du bouton",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    0.0,
+    42.166,
+    17.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "fac",
+   "dans": [
+    "fac"
+   ]
+  },
+  {
+   "id": "10115917",
+   "nom": "Coulisse du tiroir, côté gauche",
+   "cle": "ctg",
+   "type": "assemblage",
+   "pos": [
+    -24.1,
+    39.116,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "tcg",
+   "dans": [
+    "tcg",
+    "tfo",
+    "csg",
+    "csd",
+    "coteg",
+    "coted"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.9,
+      29.8
+     ],
+     "pos": [
+      -0.08,
+      -0.05,
+      1.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.15,
+      29.8
+     ],
+     "pos": [
+      0.45,
+      -1.0,
+      1.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 0.5,
+     "pos": [
+      -0.45,
+      -0.3,
+      -13.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3a3a3f",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     -5,
+     -5,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du tiroir",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -23.8,
+    39.116,
+    10.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1,
+    "depl": [
+     -9,
+     -5,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tcg",
+   "dans": [
+    "tcg",
+    "ctg",
+    "tfo"
+   ]
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du tiroir",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    -23.8,
+    39.116,
+    -9.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1,
+    "depl": [
+     -9,
+     -5,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tcg",
+   "dans": [
+    "tcg",
+    "ctg",
+    "tfo"
+   ]
+  },
+  {
+   "id": "117434",
+   "nom": "Excentrique de l’arrière du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "matiere": "plastique_noir",
+   "couleur": "#1d1d20",
+   "pos": [
+    -19.5,
+    40.816,
+    -13.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "tar",
+   "dans": [
+    "tar"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "159553",
+   "nom": "Cheville de tiroir",
+   "type": "assemblage",
+   "pos": [
+    -24.1,
+    40.816,
+    -12.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "tcg",
+   "dans": [
+    "tcg",
+    "tar",
+    "ctg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.075,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.76,
+     "len": 3.6,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -3.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.5,
+    "depl": [
+     -4,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "117434",
+   "nom": "Excentrique de l’arrière du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "matiere": "plastique_noir",
+   "couleur": "#1d1d20",
+   "pos": [
+    -19.5,
+    43.316,
+    -13.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "tar",
+   "dans": [
+    "tar"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "159553",
+   "nom": "Cheville de tiroir",
+   "type": "assemblage",
+   "pos": [
+    -24.1,
+    43.316,
+    -12.75
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "tcg",
+   "dans": [
+    "tcg",
+    "tar",
+    "ctg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.075,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.76,
+     "len": 3.6,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -3.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.5,
+    "depl": [
+     -4,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10115917",
+   "nom": "Coulisse du tiroir, côté droit",
+   "cle": "ctd",
+   "type": "assemblage",
+   "pos": [
+    24.1,
+    39.116,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "tcd",
+   "dans": [
+    "tcd",
+    "tfo",
+    "csg",
+    "csd",
+    "coteg",
+    "coted"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.9,
+      29.8
+     ],
+     "pos": [
+      0.08,
+      -0.05,
+      1.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.15,
+      29.8
+     ],
+     "pos": [
+      -0.45,
+      -1.0,
+      1.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1d1d20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 0.5,
+     "pos": [
+      0.45,
+      -0.3,
+      -13.1
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3a3a3f",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     5,
+     -5,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du tiroir",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    23.8,
+    39.116,
+    10.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1,
+    "depl": [
+     9,
+     -5,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tcd",
+   "dans": [
+    "tcd",
+    "ctd",
+    "tfo"
+   ]
+  },
+  {
+   "id": "10047245",
+   "nom": "Vis de coulisse du tiroir",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.5,
+   "tete": "euro",
+   "pos": [
+    23.8,
+    39.116,
+    -9.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1,
+    "depl": [
+     9,
+     -5,
+     0
+    ],
+    "echelle": 2
+   },
+   "suit": "tcd",
+   "dans": [
+    "tcd",
+    "ctd",
+    "tfo"
+   ]
+  },
+  {
+   "id": "117434",
+   "nom": "Excentrique de l’arrière du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "matiere": "plastique_noir",
+   "couleur": "#1d1d20",
+   "pos": [
+    19.5,
+    40.816,
+    -13.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "tar",
+   "dans": [
+    "tar"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "159553",
+   "nom": "Cheville de tiroir",
+   "type": "assemblage",
+   "pos": [
+    24.1,
+    40.816,
+    -12.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "tcd",
+   "dans": [
+    "tcd",
+    "tar",
+    "ctd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.075,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.76,
+     "len": 3.6,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -3.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.5,
+    "depl": [
+     4,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "117434",
+   "nom": "Excentrique de l’arrière du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "matiere": "plastique_noir",
+   "couleur": "#1d1d20",
+   "pos": [
+    19.5,
+    43.316,
+    -13.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "tar",
+   "dans": [
+    "tar"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2,
+    "tours": 1
+   }
+  },
+  {
+   "id": "159553",
+   "nom": "Cheville de tiroir",
+   "type": "assemblage",
+   "pos": [
+    24.1,
+    43.316,
+    -12.75
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "tcd",
+   "dans": [
+    "tcd",
+    "tar",
+    "ctd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.075,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.76,
+     "len": 3.6,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -3.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8a8d90"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.5,
+    "depl": [
+     4,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  }
+ ]
+}

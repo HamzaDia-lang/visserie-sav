@@ -1,0 +1,2316 @@
+{
+ "notice": "AA-2710791-2",
+ "titre": "RÅDMANSÖ portemanteau avec tablette",
+ "sources": {
+  "cotes": "dessins PDoc AA-2682125, 2682127, 2682128, 2682129, 2682130, 2682131",
+  "montage": "notice AA-2710791-2, étapes 1 à 16, lue à l'envers"
+ },
+ "params": {
+  "L": 90,
+  "H": 20,
+  "P": 20
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 2 vis des équerres, sous le meuble",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Soulever le meuble hors du rail mural",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Retirer les 3 rondelles des vis murales (vis murales non fournies)",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Dévisser les 2 équerres du rail",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Dévisser les 2 boutons des côtés et leurs vis doubles",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Retirer les 4 boutons du panneau arrière",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser les 2 vis de la tablette avec la clé",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Desserrer les 4 excentriques du côté droit",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer le côté droit",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Desserrer les 4 excentriques du côté gauche",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer le panneau arrière du haut",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer le panneau arrière du bas",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer la tablette (excentriques dessus ou dessous, au choix à l’étape 3)",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 8 tourillons",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 8 goujons",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    1.8,
+    20.0,
+    20.0
+   ],
+   "pos": [
+    -44.1,
+    10.0,
+    0.0
+   ],
+   "cle": "coteg",
+   "fil": "y",
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     -9,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    1.8,
+    20.0,
+    20.0
+   ],
+   "pos": [
+    44.1,
+    10.0,
+    0.0
+   ],
+   "cle": "coted",
+   "fil": "y",
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     20,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Tablette",
+   "dims": [
+    86.4,
+    1.8,
+    18.0
+   ],
+   "pos": [
+    0.0,
+    14.1,
+    0.85
+   ],
+   "cle": "tab",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 13,
+    "depl": [
+     0,
+     0,
+     9
+    ]
+   }
+  },
+  {
+   "id": "pd-dos-haut",
+   "nom": "Panneau arrière du haut",
+   "dims": [
+    86.4,
+    8.5,
+    1.8
+   ],
+   "pos": [
+    0.0,
+    15.65,
+    -9.05
+   ],
+   "cle": "dh",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted",
+    "rail"
+   ],
+   "demontage": {
+    "etape": 11,
+    "depl": [
+     0,
+     11,
+     -3
+    ]
+   }
+  },
+  {
+   "id": "pd-dos-bas",
+   "nom": "Panneau arrière du bas (porte les boutons)",
+   "dims": [
+    86.4,
+    13.15,
+    1.8
+   ],
+   "pos": [
+    0.0,
+    6.625,
+    -6.85
+   ],
+   "cle": "db",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 12,
+    "depl": [
+     0,
+     -12,
+     3
+    ]
+   }
+  },
+  {
+   "id": "pd-rail",
+   "nom": "Rail mural",
+   "dims": [
+    86.35,
+    9.36,
+    2.2
+   ],
+   "pos": [
+    0.0,
+    7.93,
+    -8.9
+   ],
+   "cle": "rail",
+   "fil": "x",
+   "dans": [
+    "coteg",
+    "coted",
+    "dh"
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     -8,
+     -26
+    ]
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche (arrière du haut)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -43.2,
+    18.7,
+    -9.05
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "dh"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche (arrière du bas, haut)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -43.2,
+    11.15,
+    -6.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "db"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche (arrière du bas, bas)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -43.2,
+    1.55,
+    -6.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "db"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté gauche (tablette)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    -43.2,
+    14.1,
+    6.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "tab"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté gauche (arrière du haut)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -42.9,
+    13.7,
+    -9.05
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "dh",
+   "dans": [
+    "dh",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté gauche (arrière du bas)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -42.9,
+    4.75,
+    -6.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "db",
+   "dans": [
+    "db",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté gauche (tablette, arrière)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -42.9,
+    14.1,
+    -5.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "tab",
+   "dans": [
+    "tab",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté gauche (tablette, milieu)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -42.9,
+    14.1,
+    1.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "tab",
+   "dans": [
+    "tab",
+    "coteg"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit (arrière du haut)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    43.2,
+    18.7,
+    -9.05
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "dh"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit (arrière du bas, haut)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    43.2,
+    11.15,
+    -6.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "db"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit (arrière du bas, bas)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    43.2,
+    1.55,
+    -6.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "db"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon côté droit (tablette)",
+   "type": "goujon",
+   "len": 3.4,
+   "filet": 1.1,
+   "d": 0.7,
+   "pos": [
+    43.2,
+    14.1,
+    6.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "tab"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté droit (arrière du haut)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    42.9,
+    13.7,
+    -9.05
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "dh",
+   "dans": [
+    "dh",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté droit (arrière du bas)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    42.9,
+    4.75,
+    -6.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "db",
+   "dans": [
+    "db",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté droit (tablette, arrière)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    42.9,
+    14.1,
+    -5.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "tab",
+   "dans": [
+    "tab",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon côté droit (tablette, milieu)",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    42.9,
+    14.1,
+    1.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "tab",
+   "dans": [
+    "tab",
+    "coted"
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique du panneau arrière du bas, côté gauche",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -39.8,
+    1.55,
+    -7.75
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "db",
+   "dans": [
+    "db"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique du panneau arrière du bas, côté gauche",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -39.8,
+    11.15,
+    -7.75
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "db",
+   "dans": [
+    "db"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique du panneau arrière du haut, côté gauche",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -39.8,
+    18.7,
+    -9.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "dh",
+   "dans": [
+    "dh"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique de la tablette, côté gauche",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -39.8,
+    15.0,
+    6.65
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "tab",
+   "dans": [
+    "tab"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique du panneau arrière du bas, côté droit",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    39.8,
+    1.55,
+    -7.75
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "db",
+   "dans": [
+    "db"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique du panneau arrière du bas, côté droit",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    39.8,
+    11.15,
+    -7.75
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "db",
+   "dans": [
+    "db"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique du panneau arrière du haut, côté droit",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    39.8,
+    18.7,
+    -9.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "dh",
+   "dans": [
+    "dh"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "122332",
+   "nom": "Excentrique de la tablette, côté droit",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    39.8,
+    15.0,
+    6.65
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "tab",
+   "dans": [
+    "tab"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.8,
+    "tours": 1
+   }
+  },
+  {
+   "id": "100219",
+   "nom": "Vis de la tablette",
+   "type": "vis",
+   "len": 5.0,
+   "d": 0.7,
+   "pos": [
+    -33.2,
+    14.1,
+    -7.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "dh",
+   "dans": [
+    "dh",
+    "tab",
+    "rail"
+   ]
+  },
+  {
+   "id": "100219",
+   "nom": "Vis de la tablette",
+   "type": "vis",
+   "len": 5.0,
+   "d": 0.7,
+   "pos": [
+    33.2,
+    14.1,
+    -7.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "suit": "dh",
+   "dans": [
+    "dh",
+    "tab",
+    "rail"
+   ]
+  },
+  {
+   "id": "10156402",
+   "nom": "Bouton 1 du panneau arrière",
+   "type": "assemblage",
+   "pos": [
+    -28.8,
+    6.625,
+    -5.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.1,
+     "pos": [
+      0.0,
+      0.0,
+      0.55
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 0.8,
+     "pos": [
+      0.0,
+      0.0,
+      1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db"
+   ]
+  },
+  {
+   "id": "119976",
+   "nom": "Vis du bouton 1",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.4,
+   "pos": [
+    -28.8,
+    6.625,
+    -6.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db",
+    "rail"
+   ]
+  },
+  {
+   "id": "10156402",
+   "nom": "Bouton 2 du panneau arrière",
+   "type": "assemblage",
+   "pos": [
+    -9.6,
+    6.625,
+    -5.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.1,
+     "pos": [
+      0.0,
+      0.0,
+      0.55
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 0.8,
+     "pos": [
+      0.0,
+      0.0,
+      1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db"
+   ]
+  },
+  {
+   "id": "119976",
+   "nom": "Vis du bouton 2",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.4,
+   "pos": [
+    -9.6,
+    6.625,
+    -6.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db",
+    "rail"
+   ]
+  },
+  {
+   "id": "10156402",
+   "nom": "Bouton 3 du panneau arrière",
+   "type": "assemblage",
+   "pos": [
+    9.6,
+    6.625,
+    -5.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.1,
+     "pos": [
+      0.0,
+      0.0,
+      0.55
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 0.8,
+     "pos": [
+      0.0,
+      0.0,
+      1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db"
+   ]
+  },
+  {
+   "id": "119976",
+   "nom": "Vis du bouton 3",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.4,
+   "pos": [
+    9.6,
+    6.625,
+    -6.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db",
+    "rail"
+   ]
+  },
+  {
+   "id": "10156402",
+   "nom": "Bouton 4 du panneau arrière",
+   "type": "assemblage",
+   "pos": [
+    28.8,
+    6.625,
+    -5.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.1,
+     "pos": [
+      0.0,
+      0.0,
+      0.55
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 0.8,
+     "pos": [
+      0.0,
+      0.0,
+      1.5
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db"
+   ]
+  },
+  {
+   "id": "119976",
+   "nom": "Vis du bouton 4",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.4,
+   "pos": [
+    28.8,
+    6.625,
+    -6.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "db",
+   "dans": [
+    "db",
+    "rail"
+   ]
+  },
+  {
+   "id": "10156402",
+   "nom": "Bouton du côté gauche",
+   "type": "assemblage",
+   "pos": [
+    -43.2,
+    6.6,
+    2.02
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.1,
+     "pos": [
+      0.55,
+      0.0,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 0.8,
+     "pos": [
+      1.5,
+      0.0,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     6,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "suit": "coteg",
+   "dans": [
+    "coteg"
+   ]
+  },
+  {
+   "id": "10213250",
+   "nom": "Vis double du bouton, côté gauche",
+   "type": "assemblage",
+   "pos": [
+    -43.2,
+    6.6,
+    2.02
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "coteg",
+   "dans": [
+    "coteg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.3,
+     "pos": [
+      -0.65,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.15,
+     "pos": [
+      0.07,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 1.0,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     3,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10156402",
+   "nom": "Bouton du côté droit",
+   "type": "assemblage",
+   "pos": [
+    43.2,
+    6.6,
+    2.02
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 1.1,
+     "pos": [
+      -0.55,
+      0.0,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.9,
+     "len": 0.8,
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b99a5a",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     -6,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "suit": "coted",
+   "dans": [
+    "coted"
+   ]
+  },
+  {
+   "id": "10213250",
+   "nom": "Vis double du bouton, côté droit",
+   "type": "assemblage",
+   "pos": [
+    43.2,
+    6.6,
+    2.02
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "coted",
+   "dans": [
+    "coted"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.3,
+     "pos": [
+      0.65,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.15,
+     "pos": [
+      -0.07,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 1.0,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     -3,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10212863",
+   "nom": "Équerre du rail, côté gauche",
+   "cle": "eqg",
+   "type": "assemblage",
+   "pos": [
+    -43.2,
+    3.25,
+    -8.9
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "rail",
+   "dans": [
+    "rail",
+    "coteg",
+    "db"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      2.95,
+      1.5
+     ],
+     "pos": [
+      0.075,
+      -1.475,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.15,
+      1.5
+     ],
+     "pos": [
+      0.8,
+      -0.075,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     -4,
+     -5,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "150769",
+   "nom": "Vis de l’équerre dans le rail",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "pos": [
+    -42.375,
+    3.75,
+    -8.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "rail",
+   "dans": [
+    "rail",
+    "eqg"
+   ]
+  },
+  {
+   "id": "150769",
+   "nom": "Vis de l’équerre dans le côté",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "pos": [
+    -43.7,
+    1.05,
+    -8.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "coteg",
+   "dans": [
+    "coteg",
+    "eqg"
+   ]
+  },
+  {
+   "id": "10212863",
+   "nom": "Équerre du rail, côté droit",
+   "cle": "eqd",
+   "type": "assemblage",
+   "pos": [
+    43.2,
+    3.25,
+    -8.9
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "rail",
+   "dans": [
+    "rail",
+    "coted",
+    "db"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      2.95,
+      1.5
+     ],
+     "pos": [
+      -0.075,
+      -1.475,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.6,
+      0.15,
+      1.5
+     ],
+     "pos": [
+      -0.8,
+      -0.075,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     4,
+     -5,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "150769",
+   "nom": "Vis de l’équerre dans le rail",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "pos": [
+    42.375,
+    3.75,
+    -8.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.8
+   },
+   "suit": "rail",
+   "dans": [
+    "rail",
+    "eqd"
+   ]
+  },
+  {
+   "id": "150769",
+   "nom": "Vis de l’équerre dans le côté",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "pos": [
+    43.7,
+    1.05,
+    -8.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "suit": "coted",
+   "dans": [
+    "coted",
+    "eqd"
+   ]
+  },
+  {
+   "id": "100823",
+   "nom": "Rondelle de vis murale",
+   "type": "assemblage",
+   "pos": [
+    -38.4,
+    8.0,
+    -8.24
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "rail",
+   "dans": [
+    "rail",
+    "db"
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.3,
+       0
+      ],
+      [
+       0.8,
+       0
+      ],
+      [
+       0.8,
+       0.1
+      ],
+      [
+       0.3,
+       0.1
+      ]
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100823",
+   "nom": "Rondelle de vis murale",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    8.0,
+    -8.24
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "rail",
+   "dans": [
+    "rail",
+    "db"
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.3,
+       0
+      ],
+      [
+       0.8,
+       0
+      ],
+      [
+       0.8,
+       0.1
+      ],
+      [
+       0.3,
+       0.1
+      ]
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100823",
+   "nom": "Rondelle de vis murale",
+   "type": "assemblage",
+   "pos": [
+    38.4,
+    8.0,
+    -8.24
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "rail",
+   "dans": [
+    "rail",
+    "db"
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.3,
+       0
+      ],
+      [
+       0.8,
+       0
+      ],
+      [
+       0.8,
+       0.1
+      ],
+      [
+       0.3,
+       0.1
+      ]
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100001",
+   "nom": "Clé fournie",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    52,
+    5,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 5.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.8,
+     "pos": [
+      0.7,
+      2.5,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.8,
+     "pos": [
+      -0.7,
+      -2.5,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.6
+   }
+  }
+ ]
+}
