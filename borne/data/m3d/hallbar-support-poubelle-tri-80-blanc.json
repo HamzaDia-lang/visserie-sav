@@ -1,0 +1,5300 @@
+{
+ "notice": "AA-2161775-4",
+ "titre": "HÅLLBAR support pour poubelle de tri 80",
+ "sources": {
+  "cotes": "dessins PDoc AA-2161177, 2161178, 2161179, 2161180, 2161182, 2161184, 2161191",
+  "montage": "notice AA-2161775-4, étapes 1 à 7"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Séparer le cadre des 2 pieds et des 2 raccords, restés sur le tiroir",
+   "notice": "étapes 6 et 7"
+  },
+  {
+   "titre": "Dévisser les raccords avant. Façade à cadre : 131119 et 100325",
+   "notice": "étapes 4 et 5 : façade bois (109049) ou façade à cadre (131119, 100325 ou 109049)"
+  },
+  {
+   "titre": "Dévisser les 4 petites vis des traverses",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Soulever les 2 traverses",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Déboîter les 4 tubes des 4 pièces d'angle",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle piece d'angle",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.43,
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      3.51,
+      0.0
+     ],
+     [
+      3.51,
+      1.43
+     ],
+     {
+      "q": [
+       1.43,
+       1.43,
+       1.43,
+       3.51
+      ]
+     },
+     [
+      0.0,
+      3.51
+     ]
+    ]
+   },
+   "pos": [
+    -37.36,
+    10.385,
+    -21.595
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     -10,
+     8,
+     -10
+    ]
+   },
+   "cle": "coin0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.515,
+     "pts": [
+      [
+       0.71,
+       -0.715,
+       0.71
+      ],
+      [
+       2.61,
+       -0.715,
+       0.71
+      ],
+      [
+       0.71,
+       -0.715,
+       2.61
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube avant/arriere",
+   "forme": "boite",
+   "dims": [
+    1.85,
+    1.25,
+    1.24
+   ],
+   "pos": [
+    -32.925,
+    10.385,
+    -20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin0a"
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube lateral",
+   "forme": "boite",
+   "dims": [
+    1.24,
+    1.25,
+    1.85
+   ],
+   "pos": [
+    -36.65,
+    10.385,
+    -17.16
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin0b"
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle piece d'angle",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.43,
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      3.51,
+      0.0
+     ],
+     [
+      3.51,
+      -1.43
+     ],
+     {
+      "q": [
+       1.43,
+       -1.43,
+       1.43,
+       -3.51
+      ]
+     },
+     [
+      0.0,
+      -3.51
+     ]
+    ]
+   },
+   "pos": [
+    -37.36,
+    10.385,
+    21.595
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     -10,
+     8,
+     10
+    ]
+   },
+   "cle": "coin1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.515,
+     "pts": [
+      [
+       0.71,
+       -0.715,
+       -0.71
+      ],
+      [
+       2.61,
+       -0.715,
+       -0.71
+      ],
+      [
+       0.71,
+       -0.715,
+       -2.61
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube avant/arriere",
+   "forme": "boite",
+   "dims": [
+    1.85,
+    1.25,
+    1.24
+   ],
+   "pos": [
+    -32.925,
+    10.385,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin1a"
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube lateral",
+   "forme": "boite",
+   "dims": [
+    1.24,
+    1.25,
+    1.85
+   ],
+   "pos": [
+    -36.65,
+    10.385,
+    17.16
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin1b"
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle piece d'angle",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.43,
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -3.51,
+      0.0
+     ],
+     [
+      -3.51,
+      1.43
+     ],
+     {
+      "q": [
+       -1.43,
+       1.43,
+       -1.43,
+       3.51
+      ]
+     },
+     [
+      0.0,
+      3.51
+     ]
+    ]
+   },
+   "pos": [
+    37.36,
+    10.385,
+    -21.595
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     10,
+     8,
+     -10
+    ]
+   },
+   "cle": "coin2",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.515,
+     "pts": [
+      [
+       -0.71,
+       -0.715,
+       0.71
+      ],
+      [
+       -2.61,
+       -0.715,
+       0.71
+      ],
+      [
+       -0.71,
+       -0.715,
+       2.61
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube avant/arriere",
+   "forme": "boite",
+   "dims": [
+    1.85,
+    1.25,
+    1.24
+   ],
+   "pos": [
+    32.925,
+    10.385,
+    -20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin2",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin2a"
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube lateral",
+   "forme": "boite",
+   "dims": [
+    1.24,
+    1.25,
+    1.85
+   ],
+   "pos": [
+    36.65,
+    10.385,
+    -17.16
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin2",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin2b"
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle piece d'angle",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.43,
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -3.51,
+      0.0
+     ],
+     [
+      -3.51,
+      -1.43
+     ],
+     {
+      "q": [
+       -1.43,
+       -1.43,
+       -1.43,
+       -3.51
+      ]
+     },
+     [
+      0.0,
+      -3.51
+     ]
+    ]
+   },
+   "pos": [
+    37.36,
+    10.385,
+    21.595
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     10,
+     8,
+     10
+    ]
+   },
+   "cle": "coin3",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.515,
+     "pts": [
+      [
+       -0.71,
+       -0.715,
+       -0.71
+      ],
+      [
+       -2.61,
+       -0.715,
+       -0.71
+      ],
+      [
+       -0.71,
+       -0.715,
+       -2.61
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube avant/arriere",
+   "forme": "boite",
+   "dims": [
+    1.85,
+    1.25,
+    1.24
+   ],
+   "pos": [
+    32.925,
+    10.385,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin3",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin3a"
+  },
+  {
+   "id": "pd-angle",
+   "nom": "pd-angle languette tube lateral",
+   "forme": "boite",
+   "dims": [
+    1.24,
+    1.25,
+    1.85
+   ],
+   "pos": [
+    36.65,
+    10.385,
+    17.16
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "partie": true,
+   "suit": "coin3",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "cle": "coin3b"
+  },
+  {
+   "id": "pd-rail-cote",
+   "nom": "pd-rail-cote tube lateral",
+   "forme": "boite",
+   "dims": [
+    1.43,
+    1.43,
+    36.17
+   ],
+   "pos": [
+    -36.645,
+    10.385,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     -10,
+     8,
+     0
+    ]
+   },
+   "cle": "lat0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.19,
+     "pts": [
+      [
+       0.0,
+       -0.715,
+       -16.475
+      ],
+      [
+       0.0,
+       -0.715,
+       16.475
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.19,
+     "pts": [
+      [
+       0.715,
+       0.0,
+       -16.475
+      ],
+      [
+       0.715,
+       0.0,
+       16.475
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-rail-cote",
+   "nom": "pd-rail-cote tube lateral",
+   "forme": "boite",
+   "dims": [
+    1.43,
+    1.43,
+    36.17
+   ],
+   "pos": [
+    36.645,
+    10.385,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     10,
+     8,
+     0
+    ]
+   },
+   "cle": "lat1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.19,
+     "pts": [
+      [
+       0.0,
+       -0.715,
+       -16.475
+      ],
+      [
+       0.0,
+       -0.715,
+       16.475
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.19,
+     "pts": [
+      [
+       -0.715,
+       0.0,
+       -16.475
+      ],
+      [
+       -0.715,
+       0.0,
+       16.475
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-rail-av-ar",
+   "nom": "pd-rail-av-ar tube avant/arriere",
+   "forme": "boite",
+   "dims": [
+    67.7,
+    1.43,
+    1.43
+   ],
+   "pos": [
+    0.0,
+    10.385,
+    -20.8
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     0,
+     8,
+     -10
+    ]
+   },
+   "cle": "av0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.13,
+     "pts": [
+      [
+       -10.75,
+       0.0,
+       -0.715
+      ],
+      [
+       10.75,
+       0.0,
+       -0.715
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.19,
+     "pts": [
+      [
+       -32.24,
+       -0.715,
+       0.0
+      ],
+      [
+       32.24,
+       -0.715,
+       0.0
+      ]
+     ]
+    },
+    {
+     "normale": "+z",
+     "r": 0.19,
+     "pts": [
+      [
+       -32.24,
+       0.0,
+       0.715
+      ],
+      [
+       32.24,
+       0.0,
+       0.715
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-rail-av-ar",
+   "nom": "pd-rail-av-ar tube avant/arriere",
+   "forme": "boite",
+   "dims": [
+    67.7,
+    1.43,
+    1.43
+   ],
+   "pos": [
+    0.0,
+    10.385,
+    20.8
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     0,
+     8,
+     10
+    ]
+   },
+   "cle": "av1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.13,
+     "pts": [
+      [
+       -10.75,
+       0.0,
+       0.715
+      ],
+      [
+       10.75,
+       0.0,
+       0.715
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.19,
+     "pts": [
+      [
+       -32.24,
+       -0.715,
+       0.0
+      ],
+      [
+       32.24,
+       -0.715,
+       0.0
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.19,
+     "pts": [
+      [
+       -32.24,
+       0.0,
+       -0.715
+      ],
+      [
+       32.24,
+       0.0,
+       -0.715
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse dessus de traverse",
+   "forme": "boite",
+   "dims": [
+    3.53,
+    0.07,
+    43.17
+   ],
+   "pos": [
+    -10.75,
+    11.135,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 0,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "cle": "trav0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse aile",
+   "forme": "boite",
+   "dims": [
+    0.07,
+    1.33,
+    40.17
+   ],
+   "pos": [
+    -12.48,
+    10.435,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav0",
+   "cle": "trav0a0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse bout replie",
+   "forme": "boite",
+   "dims": [
+    3.19,
+    1.38,
+    0.07
+   ],
+   "pos": [
+    -10.75,
+    10.41,
+    -21.55
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav0",
+   "cle": "trav0b0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.19,
+     "pts": [
+      [
+       0.0,
+       -0.04,
+       -0.035
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107399",
+   "nom": "107399 vis de traverse 00",
+   "type": "vis",
+   "len": 0.95,
+   "d": 0.35,
+   "pos": [
+    -10.75,
+    10.37,
+    -21.11
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse aile",
+   "forme": "boite",
+   "dims": [
+    0.07,
+    1.33,
+    40.17
+   ],
+   "pos": [
+    -9.02,
+    10.435,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav0",
+   "cle": "trav0a1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse bout replie",
+   "forme": "boite",
+   "dims": [
+    3.19,
+    1.38,
+    0.07
+   ],
+   "pos": [
+    -10.75,
+    10.41,
+    21.55
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav0",
+   "cle": "trav0b1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.19,
+     "pts": [
+      [
+       0.0,
+       -0.04,
+       0.035
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107399",
+   "nom": "107399 vis de traverse 01",
+   "type": "vis",
+   "len": 0.95,
+   "d": 0.35,
+   "pos": [
+    -10.75,
+    10.37,
+    21.11
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse dessus de traverse",
+   "forme": "boite",
+   "dims": [
+    3.53,
+    0.07,
+    43.17
+   ],
+   "pos": [
+    10.75,
+    11.135,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 0,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "cle": "trav1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse aile",
+   "forme": "boite",
+   "dims": [
+    0.07,
+    1.33,
+    40.17
+   ],
+   "pos": [
+    9.02,
+    10.435,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav1",
+   "cle": "trav1a0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse bout replie",
+   "forme": "boite",
+   "dims": [
+    3.19,
+    1.38,
+    0.07
+   ],
+   "pos": [
+    10.75,
+    10.41,
+    -21.55
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav1",
+   "cle": "trav1b0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.19,
+     "pts": [
+      [
+       0.0,
+       -0.04,
+       -0.035
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107399",
+   "nom": "107399 vis de traverse 10",
+   "type": "vis",
+   "len": 0.95,
+   "d": 0.35,
+   "pos": [
+    10.75,
+    10.37,
+    -21.11
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse aile",
+   "forme": "boite",
+   "dims": [
+    0.07,
+    1.33,
+    40.17
+   ],
+   "pos": [
+    12.48,
+    10.435,
+    0.0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav1",
+   "cle": "trav1a1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-traverse",
+   "nom": "pd-traverse bout replie",
+   "forme": "boite",
+   "dims": [
+    3.19,
+    1.38,
+    0.07
+   ],
+   "pos": [
+    10.75,
+    10.41,
+    21.55
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "trav1",
+   "cle": "trav1b1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.19,
+     "pts": [
+      [
+       0.0,
+       -0.04,
+       0.035
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "107399",
+   "nom": "107399 vis de traverse 11",
+   "type": "vis",
+   "len": 0.95,
+   "d": 0.35,
+   "pos": [
+    10.75,
+    10.37,
+    21.11
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere montant et semelle",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.16,
+    "points": [
+     [
+      -1.17,
+      0.0
+     ],
+     [
+      1.9,
+      0.0
+     ],
+     [
+      1.9,
+      -4.6
+     ],
+     {
+      "q": [
+       1.9,
+       -7.18,
+       4.1,
+       -7.18
+      ]
+     },
+     [
+      4.1,
+      -7.54
+     ],
+     [
+      -1.9,
+      -7.54
+     ],
+     [
+      -1.9,
+      -7.18
+     ],
+     [
+      -1.17,
+      -7.18
+     ]
+    ]
+   },
+   "pos": [
+    -36.65,
+    9.67,
+    -20.375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     -4,
+     0,
+     -9
+    ]
+   },
+   "cle": "pied0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    1.03,
+    1.2,
+    0.2
+   ],
+   "pos": [
+    -36.65,
+    10.27,
+    -20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0a0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    0.2,
+    1.2,
+    1.03
+   ],
+   "pos": [
+    -36.65,
+    10.27,
+    -20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0b0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    1.03,
+    1.2,
+    0.2
+   ],
+   "pos": [
+    -36.65,
+    10.27,
+    -18.985
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0a1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    0.2,
+    1.2,
+    1.03
+   ],
+   "pos": [
+    -36.65,
+    10.27,
+    -18.985
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0b1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    -36.65,
+    3.57,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0c0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    -36.65,
+    5.22,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0c1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    -36.65,
+    6.87,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0c2",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    -36.65,
+    8.52,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0c3",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere dessus de pince",
+   "forme": "boite",
+   "dims": [
+    1.75,
+    0.3,
+    2.1
+   ],
+   "pos": [
+    -36.65,
+    1.98,
+    -17.325
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0web",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere joue de pince",
+   "forme": "boite",
+   "dims": [
+    0.15,
+    1.83,
+    2.1
+   ],
+   "pos": [
+    -37.45,
+    0.915,
+    -17.325
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0j-1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere joue de pince",
+   "forme": "boite",
+   "dims": [
+    0.15,
+    1.83,
+    2.1
+   ],
+   "pos": [
+    -35.85,
+    0.915,
+    -17.325
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied0",
+   "cle": "pied0j1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied0",
+    "pied0web",
+    "pied0j-1",
+    "pied0j1",
+    "pied0a0",
+    "pied0a1",
+    "pied0b0",
+    "pied0b1",
+    "pied0c0",
+    "pied0c1",
+    "pied0c2",
+    "pied0c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere montant et semelle",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.16,
+    "points": [
+     [
+      -1.17,
+      0.0
+     ],
+     [
+      1.9,
+      0.0
+     ],
+     [
+      1.9,
+      -4.6
+     ],
+     {
+      "q": [
+       1.9,
+       -7.18,
+       4.1,
+       -7.18
+      ]
+     },
+     [
+      4.1,
+      -7.54
+     ],
+     [
+      -1.9,
+      -7.54
+     ],
+     [
+      -1.9,
+      -7.18
+     ],
+     [
+      -1.17,
+      -7.18
+     ]
+    ]
+   },
+   "pos": [
+    36.65,
+    9.67,
+    -20.375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     4,
+     0,
+     -9
+    ]
+   },
+   "cle": "pied1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    1.03,
+    1.2,
+    0.2
+   ],
+   "pos": [
+    36.65,
+    10.27,
+    -20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1a0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    0.2,
+    1.2,
+    1.03
+   ],
+   "pos": [
+    36.65,
+    10.27,
+    -20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1b0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    1.03,
+    1.2,
+    0.2
+   ],
+   "pos": [
+    36.65,
+    10.27,
+    -18.985
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1a1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere ergot",
+   "forme": "boite",
+   "dims": [
+    0.2,
+    1.2,
+    1.03
+   ],
+   "pos": [
+    36.65,
+    10.27,
+    -18.985
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1b1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    36.65,
+    3.57,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1c0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    36.65,
+    5.22,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1c1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    36.65,
+    6.87,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1c2",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere creux",
+   "forme": "boite",
+   "dims": [
+    0.8,
+    1.4,
+    0.045
+   ],
+   "pos": [
+    36.65,
+    8.52,
+    -21.5375
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#8e8d86",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1c3",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere dessus de pince",
+   "forme": "boite",
+   "dims": [
+    1.75,
+    0.3,
+    2.1
+   ],
+   "pos": [
+    36.65,
+    1.98,
+    -17.325
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1web",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere joue de pince",
+   "forme": "boite",
+   "dims": [
+    0.15,
+    1.83,
+    2.1
+   ],
+   "pos": [
+    35.85,
+    0.915,
+    -17.325
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1j-1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-pied-arriere",
+   "nom": "pd-pied-arriere joue de pince",
+   "forme": "boite",
+   "dims": [
+    0.15,
+    1.83,
+    2.1
+   ],
+   "pos": [
+    37.45,
+    0.915,
+    -17.325
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "pied1",
+   "cle": "pied1j1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "pied1",
+    "pied1web",
+    "pied1j-1",
+    "pied1j1",
+    "pied1a0",
+    "pied1a1",
+    "pied1b0",
+    "pied1b1",
+    "pied1c0",
+    "pied1c1",
+    "pied1c2",
+    "pied1c3"
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant bras contre la facade",
+   "forme": "boite",
+   "dims": [
+    1.3,
+    5.83,
+    0.25
+   ],
+   "pos": [
+    -36.65,
+    6.755,
+    22.21
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2,
+    "depl": [
+     -3,
+     0,
+     8
+    ]
+   },
+   "cle": "rac0",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.315,
+     "pts": [
+      [
+       0.0,
+       0.845,
+       -0.125
+      ],
+      [
+       0.0,
+       -2.155,
+       -0.125
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant retour sous le cadre",
+   "forme": "boite",
+   "dims": [
+    1.3,
+    0.23,
+    2.65
+   ],
+   "pos": [
+    -36.65,
+    9.555,
+    20.76
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac0",
+   "cle": "rac0retour",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac0",
+    "rac0retour",
+    "rac0ergot",
+    "rac0j-1",
+    "rac0j1"
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant pion",
+   "forme": "boite",
+   "dims": [
+    1.03,
+    1.15,
+    1.03
+   ],
+   "pos": [
+    -36.65,
+    10.245,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.5,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac0",
+   "cle": "rac0ergot",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac0",
+    "rac0retour",
+    "rac0ergot",
+    "rac0j-1",
+    "rac0j1"
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant joue courbe",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.15,
+    "points": [
+     [
+      1.2,
+      2.685
+     ],
+     [
+      -1.35,
+      2.685
+     ],
+     [
+      -1.35,
+      2.515
+     ],
+     {
+      "q": [
+       1.1,
+       2.515,
+       1.1,
+       -0.185
+      ]
+     },
+     [
+      0.95,
+      -2.785
+     ],
+     [
+      1.2,
+      -2.785
+     ]
+    ]
+   },
+   "pos": [
+    -37.225,
+    6.755,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac0",
+   "cle": "rac0j-1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac0",
+    "rac0retour",
+    "rac0ergot",
+    "rac0j-1",
+    "rac0j1"
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant joue courbe",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.15,
+    "points": [
+     [
+      1.2,
+      2.685
+     ],
+     [
+      -1.35,
+      2.685
+     ],
+     [
+      -1.35,
+      2.515
+     ],
+     {
+      "q": [
+       1.1,
+       2.515,
+       1.1,
+       -0.185
+      ]
+     },
+     [
+      0.95,
+      -2.785
+     ],
+     [
+      1.2,
+      -2.785
+     ]
+    ]
+   },
+   "pos": [
+    -36.075,
+    6.755,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac0",
+   "cle": "rac0j1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac0",
+    "rac0retour",
+    "rac0ergot",
+    "rac0j-1",
+    "rac0j1"
+   ]
+  },
+  {
+   "id": "109049",
+   "nom": "109049 vis de raccord avant 00",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "pos": [
+    -36.65,
+    7.6,
+    22.885
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "rac0",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "109049 vis de raccord avant 01",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "pos": [
+    -36.65,
+    4.6,
+    22.885
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "rac0",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant bras contre la facade",
+   "forme": "boite",
+   "dims": [
+    1.3,
+    5.83,
+    0.25
+   ],
+   "pos": [
+    36.65,
+    6.755,
+    22.21
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2,
+    "depl": [
+     3,
+     0,
+     8
+    ]
+   },
+   "cle": "rac1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.315,
+     "pts": [
+      [
+       0.0,
+       0.845,
+       -0.125
+      ],
+      [
+       0.0,
+       -2.155,
+       -0.125
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant retour sous le cadre",
+   "forme": "boite",
+   "dims": [
+    1.3,
+    0.23,
+    2.65
+   ],
+   "pos": [
+    36.65,
+    9.555,
+    20.76
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.04,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac1",
+   "cle": "rac1retour",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac1",
+    "rac1retour",
+    "rac1ergot",
+    "rac1j-1",
+    "rac1j1"
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant pion",
+   "forme": "boite",
+   "dims": [
+    1.03,
+    1.15,
+    1.03
+   ],
+   "pos": [
+    36.65,
+    10.245,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "arrondi": 0.5,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac1",
+   "cle": "rac1ergot",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac1",
+    "rac1retour",
+    "rac1ergot",
+    "rac1j-1",
+    "rac1j1"
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant joue courbe",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.15,
+    "points": [
+     [
+      1.2,
+      2.685
+     ],
+     [
+      -1.35,
+      2.685
+     ],
+     [
+      -1.35,
+      2.515
+     ],
+     {
+      "q": [
+       1.1,
+       2.515,
+       1.1,
+       -0.185
+      ]
+     },
+     [
+      0.95,
+      -2.785
+     ],
+     [
+      1.2,
+      -2.785
+     ]
+    ]
+   },
+   "pos": [
+    36.075,
+    6.755,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac1",
+   "cle": "rac1j-1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac1",
+    "rac1retour",
+    "rac1ergot",
+    "rac1j-1",
+    "rac1j1"
+   ]
+  },
+  {
+   "id": "pd-raccord-avant",
+   "nom": "pd-raccord-avant joue courbe",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.15,
+    "points": [
+     [
+      1.2,
+      2.685
+     ],
+     [
+      -1.35,
+      2.685
+     ],
+     [
+      -1.35,
+      2.515
+     ],
+     {
+      "q": [
+       1.1,
+       2.515,
+       1.1,
+       -0.185
+      ]
+     },
+     [
+      0.95,
+      -2.785
+     ],
+     [
+      1.2,
+      -2.785
+     ]
+    ]
+   },
+   "pos": [
+    37.225,
+    6.755,
+    20.885
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#E9E8E1",
+   "teinte": false,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "rac1",
+   "cle": "rac1j1",
+   "dans": [
+    "coin0",
+    "coin1",
+    "coin2",
+    "coin3",
+    "lat0",
+    "lat1",
+    "lat2",
+    "lat3",
+    "av0",
+    "av1",
+    "av2",
+    "av3",
+    "trav0",
+    "trav1",
+    "trav2",
+    "trav3",
+    "pied0",
+    "pied1",
+    "pied2",
+    "pied3",
+    "rac0",
+    "rac1",
+    "rac2",
+    "rac3",
+    "coin0a",
+    "coin0b",
+    "coin1a",
+    "coin1b",
+    "coin2a",
+    "coin2b",
+    "coin3a",
+    "coin3b",
+    "rac1",
+    "rac1retour",
+    "rac1ergot",
+    "rac1j-1",
+    "rac1j1"
+   ]
+  },
+  {
+   "id": "109049",
+   "nom": "109049 vis de raccord avant 10",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "pos": [
+    36.65,
+    7.6,
+    22.885
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "rac1",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "109049 vis de raccord avant 11",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "pos": [
+    36.65,
+    4.6,
+    22.885
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "rac1",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "131119",
+   "nom": "131119 vis facade a cadre 0",
+   "type": "vis",
+   "len": 0.4,
+   "d": 0.4,
+   "pos": [
+    -5.5,
+    7.5,
+    27
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "100325 vis facade a cadre 0",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "pos": [
+    -9.5,
+    7.5,
+    27
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "131119",
+   "nom": "131119 vis facade a cadre 1",
+   "type": "vis",
+   "len": 0.4,
+   "d": 0.4,
+   "pos": [
+    5.5,
+    7.5,
+    27
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "100325",
+   "nom": "100325 vis facade a cadre 1",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "pos": [
+    9.5,
+    7.5,
+    27
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "AA-2595619",
+   "nom": "AA-2595619 gabarit papier",
+   "type": "assemblage",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6.4,
+      8.4,
+      0.04
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#d2d2d2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      8.4,
+      0.04
+     ],
+     "pos": [
+      -4.3,
+      0,
+      -0.25
+     ],
+     "rot": [
+      0,
+      25,
+      0
+     ],
+     "couleur": "#b9b9b9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.06,
+      0.7,
+      0.02
+     ],
+     "pos": [
+      -3.2,
+      -3.5,
+      0.04
+     ],
+     "couleur": "#231f20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.06,
+      0.7,
+      0.02
+     ],
+     "pos": [
+      -3.2,
+      -2.1,
+      0.04
+     ],
+     "couleur": "#231f20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.06,
+      0.7,
+      0.02
+     ],
+     "pos": [
+      -3.2,
+      -0.7000000000000002,
+      0.04
+     ],
+     "couleur": "#231f20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.06,
+      0.7,
+      0.02
+     ],
+     "pos": [
+      -3.2,
+      0.6999999999999993,
+      0.04
+     ],
+     "couleur": "#231f20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.06,
+      0.7,
+      0.02
+     ],
+     "pos": [
+      -3.2,
+      2.0999999999999996,
+      0.04
+     ],
+     "couleur": "#231f20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.06,
+      0.7,
+      0.02
+     ],
+     "pos": [
+      -3.2,
+      3.5,
+      0.04
+     ],
+     "couleur": "#231f20"
+    },
+    {
+     "forme": "tore",
+     "d": 0.35,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.5,
+      0.05
+     ],
+     "couleur": "#231f20"
+    },
+    {
+     "forme": "tore",
+     "d": 0.35,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.5,
+      0.05
+     ],
+     "couleur": "#231f20"
+    }
+   ],
+   "pos": [
+    0,
+    5.5,
+    27
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 1
+   }
+  }
+ ]
+}
