@@ -1,0 +1,4066 @@
+{
+"notice": "AA-2338040",
+"titre": "ÄLSKVÄRD lit bébé 60x120",
+"sources": {
+"cotes": "dessins PDoc AA-2296486, 2299193, 2286186, 2286187, 2286162, 2286273, 2286325, 2286203, 2296472, 2591588, 690314, 690315",
+"montage": "notice AA-2338040-3, étapes 1 à 14 (lit à barreaux, sommier en position haute)"
+},
+"params": {
+"L": 125.7,
+"H": 92.4,
+"P": 64.3
+},
+"etapes": [
+{
+"titre": "Dévisser les 4 vis et les 4 douilles à mi-hauteur",
+"notice": "étape 13"
+},
+{
+"titre": "Dévisser les 8 boulons des côtés à barreaux",
+"notice": "étape 12"
+},
+{
+"titre": "Retirer les 8 écrous barillets des côtés à barreaux",
+"notice": "étape 12"
+},
+{
+"titre": "Sortir les 2 côtés à barreaux par le haut",
+"notice": "étape 11"
+},
+{
+"titre": "Dévisser les 4 douilles sur le sommier",
+"notice": "étape 10"
+},
+{
+"titre": "Soulever le sommier",
+"notice": "étape 9"
+},
+{
+"titre": "Retirer les 4 crochets des montants",
+"notice": "étape 8"
+},
+{
+"titre": "Retirer les 4 tourillons sur les longerons",
+"notice": "étape 7"
+},
+{
+"titre": "Côté gauche : retirer les 2 boulons et les 2 écrous barillets",
+"notice": "étape 6"
+},
+{
+"titre": "Retirer la tête de lit gauche",
+"notice": "étape 5"
+},
+{
+"titre": "Côté droit : retirer les 2 boulons et les 2 écrous barillets",
+"notice": "étape 4"
+},
+{
+"titre": "Retirer la tête de lit droite",
+"notice": "étape 3"
+},
+{
+"titre": "Retirer les 8 tourillons des bouts des longerons",
+"notice": "étape 2"
+},
+{
+"titre": "Retirer les 4 patins sous les pieds",
+"notice": "étape 1"
+}
+],
+"pieces": [
+{
+"id": "pd-longeron",
+"pos": [
+0,
+20.95,
+31.25
+],
+"teinte": false,
+"couleur": "#DDC398",
+"cle": "long-av",
+"nom": "Longeron av",
+"dims": [
+115.6,
+8.2,
+1.8
+],
+"fil": "x",
+"demontage": {
+"etape": 12
+}
+},
+{
+"id": "pd-longeron",
+"pos": [
+0,
+20.95,
+-31.25
+],
+"teinte": false,
+"couleur": "#DDC398",
+"cle": "long-ar",
+"nom": "Longeron ar",
+"dims": [
+115.6,
+8.2,
+1.8
+],
+"fil": "x",
+"demontage": {
+"etape": 12
+}
+},
+{
+"id": "pd-tete",
+"pos": [
+-60.2,
+0,
+0
+],
+"teinte": false,
+"couleur": "#DDC398",
+"cle": "tete-g",
+"nom": "Tête de lit g",
+"fil": "y",
+"dans": [
+"tete-g-pan",
+"tete-g-tr",
+"som",
+"som-ar",
+"latte0",
+"latte1",
+"latte2",
+"latte3",
+"latte4",
+"latte5",
+"latte6"
+],
+"demontage": {
+"etape": 10,
+"sortie": 0,
+"depl": [
+-26,
+0,
+0
+]
+},
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 4.8,
+"points": [
+[
+32.15,
+0.5
+],
+[
+32.15,
+86.6
+],
+[
+32.039,
+87.732
+],
+[
+31.709,
+88.82
+],
+[
+31.173,
+89.822
+],
+[
+30.451,
+90.701
+],
+[
+29.572,
+91.423
+],
+[
+28.57,
+91.959
+],
+[
+27.482,
+92.289
+],
+[
+26.35,
+92.4
+],
+[
+-26.35,
+92.4
+],
+[
+-27.482,
+92.289
+],
+[
+-28.57,
+91.959
+],
+[
+-29.572,
+91.423
+],
+[
+-30.451,
+90.701
+],
+[
+-31.173,
+89.822
+],
+[
+-31.709,
+88.82
+],
+[
+-32.039,
+87.732
+],
+[
+-32.15,
+86.6
+],
+[
+-32.15,
+0.5
+],
+[
+-30.35,
+0.5
+],
+[
+-30.35,
+86.6
+],
+[
+-30.273,
+87.38
+],
+[
+-30.046,
+88.131
+],
+[
+-29.676,
+88.822
+],
+[
+-29.178,
+89.428
+],
+[
+-28.572,
+89.926
+],
+[
+-27.881,
+90.296
+],
+[
+-27.13,
+90.523
+],
+[
+-26.35,
+90.6
+],
+[
+26.35,
+90.6
+],
+[
+27.13,
+90.523
+],
+[
+27.881,
+90.296
+],
+[
+28.572,
+89.926
+],
+[
+29.178,
+89.428
+],
+[
+29.676,
+88.822
+],
+[
+30.046,
+88.131
+],
+[
+30.273,
+87.38
+],
+[
+30.35,
+86.6
+],
+[
+30.35,
+0.5
+]
+]
+}
+},
+{
+"id": "pd-tete",
+"pos": [
+-60.2,
+0,
+0
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "tete-g-pan",
+"nom": "Panneau de tête g",
+"partie": true,
+"suit": "tete-g",
+"dans": [
+"tete-g",
+"tete-g-tr"
+],
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 0.6,
+"points": [
+[
+30.65,
+21.35
+],
+[
+30.65,
+86.5
+],
+[
+30.564,
+87.378
+],
+[
+30.307,
+88.222
+],
+[
+29.892,
+89.0
+],
+[
+29.332,
+89.682
+],
+[
+28.65,
+90.242
+],
+[
+27.872,
+90.657
+],
+[
+27.028,
+90.914
+],
+[
+26.15,
+91.0
+],
+[
+-26.15,
+91.0
+],
+[
+-27.028,
+90.914
+],
+[
+-27.872,
+90.657
+],
+[
+-28.65,
+90.242
+],
+[
+-29.332,
+89.682
+],
+[
+-29.892,
+89.0
+],
+[
+-30.307,
+88.222
+],
+[
+-30.564,
+87.378
+],
+[
+-30.65,
+86.5
+],
+[
+-30.65,
+21.35
+],
+[
+-30.35,
+20.35
+],
+[
+30.35,
+20.35
+]
+]
+},
+"fil": "y",
+"demontage": {
+"etape": 10
+}
+},
+{
+"id": "pd-tete",
+"pos": [
+-60.15,
+20.95,
+0
+],
+"teinte": false,
+"couleur": "#DDC398",
+"cle": "tete-g-tr",
+"nom": "Traverse de tête g",
+"partie": true,
+"suit": "tete-g",
+"dims": [
+1.8,
+8.2,
+60.7
+],
+"fil": "z",
+"dans": [
+"tete-g-pan",
+"tete-g"
+],
+"demontage": {
+"etape": 10
+}
+},
+{
+"id": "pd-tete",
+"pos": [
+60.2,
+0,
+0
+],
+"teinte": false,
+"couleur": "#DDC398",
+"cle": "tete-d",
+"nom": "Tête de lit d",
+"fil": "y",
+"dans": [
+"tete-d-pan",
+"tete-d-tr",
+"som",
+"som-ar",
+"latte0",
+"latte1",
+"latte2",
+"latte3",
+"latte4",
+"latte5",
+"latte6"
+],
+"demontage": {
+"etape": 12,
+"sortie": 0,
+"depl": [
+26,
+0,
+0
+]
+},
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 4.8,
+"points": [
+[
+32.15,
+0.5
+],
+[
+32.15,
+86.6
+],
+[
+32.039,
+87.732
+],
+[
+31.709,
+88.82
+],
+[
+31.173,
+89.822
+],
+[
+30.451,
+90.701
+],
+[
+29.572,
+91.423
+],
+[
+28.57,
+91.959
+],
+[
+27.482,
+92.289
+],
+[
+26.35,
+92.4
+],
+[
+-26.35,
+92.4
+],
+[
+-27.482,
+92.289
+],
+[
+-28.57,
+91.959
+],
+[
+-29.572,
+91.423
+],
+[
+-30.451,
+90.701
+],
+[
+-31.173,
+89.822
+],
+[
+-31.709,
+88.82
+],
+[
+-32.039,
+87.732
+],
+[
+-32.15,
+86.6
+],
+[
+-32.15,
+0.5
+],
+[
+-30.35,
+0.5
+],
+[
+-30.35,
+86.6
+],
+[
+-30.273,
+87.38
+],
+[
+-30.046,
+88.131
+],
+[
+-29.676,
+88.822
+],
+[
+-29.178,
+89.428
+],
+[
+-28.572,
+89.926
+],
+[
+-27.881,
+90.296
+],
+[
+-27.13,
+90.523
+],
+[
+-26.35,
+90.6
+],
+[
+26.35,
+90.6
+],
+[
+27.13,
+90.523
+],
+[
+27.881,
+90.296
+],
+[
+28.572,
+89.926
+],
+[
+29.178,
+89.428
+],
+[
+29.676,
+88.822
+],
+[
+30.046,
+88.131
+],
+[
+30.273,
+87.38
+],
+[
+30.35,
+86.6
+],
+[
+30.35,
+0.5
+]
+]
+}
+},
+{
+"id": "pd-tete",
+"pos": [
+60.2,
+0,
+0
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "tete-d-pan",
+"nom": "Panneau de tête d",
+"partie": true,
+"suit": "tete-d",
+"dans": [
+"tete-d",
+"tete-d-tr"
+],
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 0.6,
+"points": [
+[
+30.65,
+21.35
+],
+[
+30.65,
+86.5
+],
+[
+30.564,
+87.378
+],
+[
+30.307,
+88.222
+],
+[
+29.892,
+89.0
+],
+[
+29.332,
+89.682
+],
+[
+28.65,
+90.242
+],
+[
+27.872,
+90.657
+],
+[
+27.028,
+90.914
+],
+[
+26.15,
+91.0
+],
+[
+-26.15,
+91.0
+],
+[
+-27.028,
+90.914
+],
+[
+-27.872,
+90.657
+],
+[
+-28.65,
+90.242
+],
+[
+-29.332,
+89.682
+],
+[
+-29.892,
+89.0
+],
+[
+-30.307,
+88.222
+],
+[
+-30.564,
+87.378
+],
+[
+-30.65,
+86.5
+],
+[
+-30.65,
+21.35
+],
+[
+-30.35,
+20.35
+],
+[
+30.35,
+20.35
+]
+]
+},
+"fil": "y",
+"demontage": {
+"etape": 12
+}
+},
+{
+"id": "pd-tete",
+"pos": [
+60.15,
+20.95,
+0
+],
+"teinte": false,
+"couleur": "#DDC398",
+"cle": "tete-d-tr",
+"nom": "Traverse de tête d",
+"partie": true,
+"suit": "tete-d",
+"dims": [
+1.8,
+8.2,
+60.7
+],
+"fil": "z",
+"dans": [
+"tete-d-pan",
+"tete-d"
+],
+"demontage": {
+"etape": 12
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+0,
+27.45,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av",
+"nom": "Côté à barreaux av",
+"dims": [
+115.6,
+4.8,
+1.8
+],
+"fil": "x",
+"dans": [
+"long-av"
+],
+"demontage": {
+"etape": 4,
+"sortie": 0,
+"depl": [
+0,
+58,
+13
+]
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+0,
+83.85,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-h",
+"nom": "Lisse haute av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+115.6,
+4.8,
+1.8
+],
+"fil": "x",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-51.0,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b0",
+"nom": "Barreau 0 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-42.5,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b1",
+"nom": "Barreau 1 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-34.0,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b2",
+"nom": "Barreau 2 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-25.5,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b3",
+"nom": "Barreau 3 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-17.0,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b4",
+"nom": "Barreau 4 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-8.5,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b5",
+"nom": "Barreau 5 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+0.0,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b6",
+"nom": "Barreau 6 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+8.5,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b7",
+"nom": "Barreau 7 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+17.0,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b8",
+"nom": "Barreau 8 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+25.5,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b9",
+"nom": "Barreau 9 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+34.0,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b10",
+"nom": "Barreau 10 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+42.5,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b11",
+"nom": "Barreau 11 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+51.0,
+55.65,
+31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-av-b12",
+"nom": "Barreau 12 av",
+"partie": true,
+"suit": "cote-av",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-av",
+"cote-av-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+0,
+27.45,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar",
+"nom": "Côté à barreaux ar",
+"dims": [
+115.6,
+4.8,
+1.8
+],
+"fil": "x",
+"dans": [
+"long-ar"
+],
+"demontage": {
+"etape": 4,
+"sortie": 0,
+"depl": [
+0,
+58,
+-13
+]
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+0,
+83.85,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-h",
+"nom": "Lisse haute ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+115.6,
+4.8,
+1.8
+],
+"fil": "x",
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-51.0,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b0",
+"nom": "Barreau 0 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-42.5,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b1",
+"nom": "Barreau 1 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-34.0,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b2",
+"nom": "Barreau 2 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-25.5,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b3",
+"nom": "Barreau 3 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-17.0,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b4",
+"nom": "Barreau 4 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-8.5,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b5",
+"nom": "Barreau 5 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+0.0,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b6",
+"nom": "Barreau 6 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+8.5,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b7",
+"nom": "Barreau 7 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+17.0,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b8",
+"nom": "Barreau 8 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+25.5,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b9",
+"nom": "Barreau 9 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+34.0,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b10",
+"nom": "Barreau 10 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+42.5,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b11",
+"nom": "Barreau 11 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+51.0,
+55.65,
+-31.25
+],
+"teinte": false,
+"couleur": "#F1F1EC",
+"cle": "cote-ar-b12",
+"nom": "Barreau 12 ar",
+"partie": true,
+"suit": "cote-ar",
+"dims": [
+2.6,
+54.6,
+0.8
+],
+"fil": "y",
+"dans": [
+"cote-ar",
+"cote-ar-h"
+],
+"arrondi": 0.35,
+"demontage": {
+"etape": 4
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+0,
+49.2,
+29.15
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "som",
+"nom": "Sommier",
+"dims": [
+119.2,
+3.0,
+2.0
+],
+"fil": "x",
+"demontage": {
+"etape": 6,
+"sortie": 0,
+"depl": [
+0,
+30,
+0
+]
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+0,
+49.2,
+-29.15
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "som-ar",
+"nom": "Longueur arrière du sommier",
+"partie": true,
+"suit": "som",
+"dims": [
+119.2,
+3.0,
+2.0
+],
+"fil": "x",
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+-58.1,
+49.5,
+0
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "latte0",
+"nom": "Latte 0",
+"partie": true,
+"suit": "som",
+"dims": [
+3.0,
+2.0,
+56.3
+],
+"fil": "z",
+"dans": [
+"som",
+"som-ar"
+],
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+-38.75,
+49.5,
+0
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "latte1",
+"nom": "Latte 1",
+"partie": true,
+"suit": "som",
+"dims": [
+3.0,
+2.0,
+56.3
+],
+"fil": "z",
+"dans": [
+"som",
+"som-ar"
+],
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+-19.35,
+49.5,
+0
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "latte2",
+"nom": "Latte 2",
+"partie": true,
+"suit": "som",
+"dims": [
+3.0,
+2.0,
+56.3
+],
+"fil": "z",
+"dans": [
+"som",
+"som-ar"
+],
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+0,
+49.5,
+0
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "latte3",
+"nom": "Latte 3",
+"partie": true,
+"suit": "som",
+"dims": [
+3.0,
+2.0,
+56.3
+],
+"fil": "z",
+"dans": [
+"som",
+"som-ar"
+],
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+19.35,
+49.5,
+0
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "latte4",
+"nom": "Latte 4",
+"partie": true,
+"suit": "som",
+"dims": [
+3.0,
+2.0,
+56.3
+],
+"fil": "z",
+"dans": [
+"som",
+"som-ar"
+],
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+38.75,
+49.5,
+0
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "latte5",
+"nom": "Latte 5",
+"partie": true,
+"suit": "som",
+"dims": [
+3.0,
+2.0,
+56.3
+],
+"fil": "z",
+"dans": [
+"som",
+"som-ar"
+],
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "pd-sommier",
+"pos": [
+58.1,
+49.5,
+0
+],
+"teinte": false,
+"couleur": "#E3D0AA",
+"cle": "latte6",
+"nom": "Latte 6",
+"partie": true,
+"suit": "som",
+"dims": [
+3.0,
+2.0,
+56.3
+],
+"fil": "z",
+"dans": [
+"som",
+"som-ar"
+],
+"demontage": {
+"etape": 6
+}
+},
+{
+"id": "153549",
+"nom": "patin av g",
+"type": "assemblage",
+"matiere": "plastique_blanc",
+"couleur": "#E9E4D6",
+"suit": "tete-g",
+"pos": [
+-60.2,
+0.5,
+31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 14,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+4.2,
+0.5,
+1.4
+],
+"pos": [
+0,
+-0.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+-1.6,
+0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+1.6,
+0.5,
+0
+]
+}
+]
+},
+{
+"id": "153549",
+"nom": "patin ar g",
+"type": "assemblage",
+"matiere": "plastique_blanc",
+"couleur": "#E9E4D6",
+"suit": "tete-g",
+"pos": [
+-60.2,
+0.5,
+-31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 14,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+4.2,
+0.5,
+1.4
+],
+"pos": [
+0,
+-0.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+-1.6,
+0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+1.6,
+0.5,
+0
+]
+}
+]
+},
+{
+"id": "153549",
+"nom": "patin av d",
+"type": "assemblage",
+"matiere": "plastique_blanc",
+"couleur": "#E9E4D6",
+"suit": "tete-d",
+"pos": [
+60.2,
+0.5,
+31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 14,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+4.2,
+0.5,
+1.4
+],
+"pos": [
+0,
+-0.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+-1.6,
+0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+1.6,
+0.5,
+0
+]
+}
+]
+},
+{
+"id": "153549",
+"nom": "patin ar d",
+"type": "assemblage",
+"matiere": "plastique_blanc",
+"couleur": "#E9E4D6",
+"suit": "tete-d",
+"pos": [
+60.2,
+0.5,
+-31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 14,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+4.2,
+0.5,
+1.4
+],
+"pos": [
+0,
+-0.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+-1.6,
+0.5,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.0,
+"pos": [
+1.6,
+0.5,
+0
+]
+}
+]
+},
+{
+"id": "101350",
+"nom": "tourillon bout av g 19.2",
+"type": "tourillon",
+"suit": "long-av",
+"pos": [
+-57.5,
+19.2,
+31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon bout av g 24",
+"type": "tourillon",
+"suit": "long-av",
+"pos": [
+-57.5,
+24.0,
+31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon dessus av g",
+"type": "tourillon",
+"suit": "long-av",
+"pos": [
+-1.6,
+25.05,
+31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon bout av d 19.2",
+"type": "tourillon",
+"suit": "long-av",
+"pos": [
+57.5,
+19.2,
+31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon bout av d 24",
+"type": "tourillon",
+"suit": "long-av",
+"pos": [
+57.5,
+24.0,
+31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon dessus av d",
+"type": "tourillon",
+"suit": "long-av",
+"pos": [
+1.6,
+25.05,
+31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon bout ar g 19.2",
+"type": "tourillon",
+"suit": "long-ar",
+"pos": [
+-57.5,
+19.2,
+-31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon bout ar g 24",
+"type": "tourillon",
+"suit": "long-ar",
+"pos": [
+-57.5,
+24.0,
+-31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon dessus ar g",
+"type": "tourillon",
+"suit": "long-ar",
+"pos": [
+-1.6,
+25.05,
+-31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon bout ar d 19.2",
+"type": "tourillon",
+"suit": "long-ar",
+"pos": [
+57.5,
+19.2,
+-31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon bout ar d 24",
+"type": "tourillon",
+"suit": "long-ar",
+"pos": [
+57.5,
+24.0,
+-31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "101350",
+"nom": "tourillon dessus ar d",
+"type": "tourillon",
+"suit": "long-ar",
+"pos": [
+1.6,
+25.05,
+-31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 5,
+"echelle": 2.2
+}
+},
+{
+"id": "120208",
+"nom": "boulon longeron av g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-58.6,
+22.8,
+31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 9,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou longeron av g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "long-av",
+"pos": [
+-55.4,
+22.8,
+31.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 9,
+"sortie": 4,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté bas av g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-58.6,
+28.8,
+31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté bas av g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-av",
+"pos": [
+-55.4,
+29.1,
+31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté haut av g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-58.6,
+82.5,
+31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté haut av g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-av",
+"pos": [
+-55.4,
+82.15,
+31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "108736",
+"nom": "vis M4 av g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-60.85,
+43.2,
+31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 3.5,
+"d": 0.45,
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+}
+},
+{
+"id": "100644",
+"nom": "douille M4 av g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "tete-g",
+"pos": [
+-57.8,
+43.2,
+31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 2.5,
+"pos": [
+0,
+-1.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "148624",
+"nom": "douille sommier av g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "som",
+"pos": [
+-56.4,
+50.7,
+29.15
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 5,
+"sortie": 5,
+"echelle": 2.2
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.45,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.65,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "10050797",
+"nom": "crochet av g",
+"type": "assemblage",
+"matiere": "zinc",
+"pos": [
+-56.4,
+47.5,
+29.15
+],
+"dir": [
+0.866,
+0,
+-0.5
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 7,
+"sortie": 8,
+"echelle": 1.8,
+"tours": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"droit": true,
+"d": 0.48,
+"points": [
+[
+0,
+2.6,
+0
+],
+[
+0,
+0.4,
+0
+],
+[
+-0.346,
+0,
+0.2
+],
+[
+-4.07,
+0,
+2.35
+]
+]
+},
+{
+"forme": "cylindre",
+"d": 0.56,
+"len": 1.8,
+"pos": [
+0,
+1.7,
+0
+]
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon longeron ar g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-58.6,
+22.8,
+-31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 9,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou longeron ar g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "long-ar",
+"pos": [
+-55.4,
+22.8,
+-31.05
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 9,
+"sortie": 4,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté bas ar g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-58.6,
+28.8,
+-31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté bas ar g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-ar",
+"pos": [
+-55.4,
+29.1,
+-31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté haut ar g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-58.6,
+82.5,
+-31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté haut ar g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-ar",
+"pos": [
+-55.4,
+82.15,
+-31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "108736",
+"nom": "vis M4 ar g",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-g",
+"pos": [
+-60.85,
+43.2,
+-31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 3.5,
+"d": 0.45,
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+}
+},
+{
+"id": "100644",
+"nom": "douille M4 ar g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "tete-g",
+"pos": [
+-57.8,
+43.2,
+-31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 2.5,
+"pos": [
+0,
+-1.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "148624",
+"nom": "douille sommier ar g",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "som",
+"pos": [
+-56.4,
+50.7,
+-29.15
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 5,
+"sortie": 5,
+"echelle": 2.2
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.45,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.65,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "10050797",
+"nom": "crochet ar g",
+"type": "assemblage",
+"matiere": "zinc",
+"pos": [
+-56.4,
+47.5,
+-29.15
+],
+"dir": [
+0.866,
+0,
+0.5
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 7,
+"sortie": 8,
+"echelle": 1.8,
+"tours": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"droit": true,
+"d": 0.48,
+"points": [
+[
+0,
+2.6,
+0
+],
+[
+0,
+0.4,
+0
+],
+[
+-0.346,
+0,
+-0.2
+],
+[
+-4.07,
+0,
+-2.35
+]
+]
+},
+{
+"forme": "cylindre",
+"d": 0.56,
+"len": 1.8,
+"pos": [
+0,
+1.7,
+0
+]
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon longeron av d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+58.6,
+22.8,
+31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 11,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou longeron av d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "long-av",
+"pos": [
+55.4,
+22.8,
+31.05
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 11,
+"sortie": 4,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté bas av d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+58.6,
+28.8,
+31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté bas av d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-av",
+"pos": [
+55.4,
+29.1,
+31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté haut av d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+58.6,
+82.5,
+31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté haut av d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-av",
+"pos": [
+55.4,
+82.15,
+31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "108736",
+"nom": "vis M4 av d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+60.85,
+43.2,
+31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 3.5,
+"d": 0.45,
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+}
+},
+{
+"id": "100644",
+"nom": "douille M4 av d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "tete-d",
+"pos": [
+57.8,
+43.2,
+31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 2.5,
+"pos": [
+0,
+-1.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "148624",
+"nom": "douille sommier av d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "som",
+"pos": [
+56.4,
+50.7,
+29.15
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 5,
+"sortie": 5,
+"echelle": 2.2
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.45,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.65,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "10050797",
+"nom": "crochet av d",
+"type": "assemblage",
+"matiere": "zinc",
+"pos": [
+56.4,
+47.5,
+29.15
+],
+"dir": [
+-0.866,
+0,
+-0.5
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 7,
+"sortie": 8,
+"echelle": 1.8,
+"tours": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"droit": true,
+"d": 0.48,
+"points": [
+[
+0,
+2.6,
+0
+],
+[
+0,
+0.4,
+0
+],
+[
+0.346,
+0,
+0.2
+],
+[
+4.07,
+0,
+2.35
+]
+]
+},
+{
+"forme": "cylindre",
+"d": 0.56,
+"len": 1.8,
+"pos": [
+0,
+1.7,
+0
+]
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon longeron ar d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+58.6,
+22.8,
+-31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 11,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou longeron ar d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "long-ar",
+"pos": [
+55.4,
+22.8,
+-31.05
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 11,
+"sortie": 4,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté bas ar d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+58.6,
+28.8,
+-31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté bas ar d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-ar",
+"pos": [
+55.4,
+29.1,
+-31.25
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "120208",
+"nom": "boulon côté haut ar d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+58.6,
+82.5,
+-31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 8.0,
+"d": 0.8,
+"demontage": {
+"etape": 2,
+"sortie": 9,
+"echelle": 1.3
+}
+},
+{
+"id": "100514",
+"nom": "écrou côté haut ar d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "cote-ar",
+"pos": [
+55.4,
+82.15,
+-31.25
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 3,
+"sortie": 4.5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 1.4
+},
+{
+"forme": "boite",
+"dims": [
+0.8,
+0.05,
+0.18
+],
+"pos": [
+0,
+0.71,
+0
+],
+"matiere": "sombre"
+}
+]
+},
+{
+"id": "108736",
+"nom": "vis M4 ar d",
+"type": "vis",
+"tete": "euro",
+"suit": "tete-d",
+"pos": [
+60.85,
+43.2,
+-31.25
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 3.5,
+"d": 0.45,
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+}
+},
+{
+"id": "100644",
+"nom": "douille M4 ar d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "tete-d",
+"pos": [
+57.8,
+43.2,
+-31.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 5,
+"echelle": 2.0
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 2.5,
+"pos": [
+0,
+-1.25,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.4,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "148624",
+"nom": "douille sommier ar d",
+"type": "assemblage",
+"matiere": "zinc",
+"suit": "som",
+"pos": [
+56.4,
+50.7,
+-29.15
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 5,
+"sortie": 5,
+"echelle": 2.2
+},
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.45,
+"len": 0.15,
+"pos": [
+0,
+0.075,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.65,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.45,
+"len": 0.04,
+"pos": [
+0,
+0.16,
+0
+],
+"matiere": "sombre",
+"segments": 6
+}
+]
+},
+{
+"id": "10050797",
+"nom": "crochet ar d",
+"type": "assemblage",
+"matiere": "zinc",
+"pos": [
+56.4,
+47.5,
+-29.15
+],
+"dir": [
+-0.866,
+0,
+0.5
+],
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 7,
+"sortie": 8,
+"echelle": 1.8,
+"tours": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"droit": true,
+"d": 0.48,
+"points": [
+[
+0,
+2.6,
+0
+],
+[
+0,
+0.4,
+0
+],
+[
+0.346,
+0,
+-0.2
+],
+[
+4.07,
+0,
+-2.35
+]
+]
+},
+{
+"forme": "cylindre",
+"d": 0.56,
+"len": 1.8,
+"pos": [
+0,
+1.7,
+0
+]
+}
+]
+},
+{
+"id": "100092",
+"nom": "clé",
+"type": "assemblage",
+"matiere": "zinc",
+"outil": true,
+"pos": [
+-20,
+0.3,
+45
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 2,
+"sortie": 0,
+"echelle": 1.3
+},
+"elements": [
+{
+"forme": "courbe",
+"droit": true,
+"d": 0.45,
+"points": [
+[
+0,
+0,
+0
+],
+[
+6.6,
+0,
+0
+],
+[
+6.6,
+0,
+-2.5
+]
+]
+}
+]
+}
+]
+}
