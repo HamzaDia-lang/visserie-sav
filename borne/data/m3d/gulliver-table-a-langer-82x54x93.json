@@ -1,0 +1,3099 @@
+{
+"notice": "AA-2580868",
+"titre": "GULLIVER table à langer 82x54x93",
+"sources": {
+"cotes": "PDoc AA-570517-9, 2220953-4, 2593301-1, 2593356-1, 570518 à 570526, 1281755, 1281780",
+"montage": "notice AA-2580868-1, étapes 1 à 16"
+},
+"params": {
+"L": 82,
+"H": 94.6,
+"P": 53.4
+},
+"etapes": [
+{
+"titre": "Côté droit : dévisser les 8 grandes vis",
+"notice": "étape 16"
+},
+{
+"titre": "Retirer le côté droit",
+"notice": "étape 15"
+},
+{
+"titre": "Retirer les 6 tourillons entre le côté droit et les tablettes",
+"notice": "étape 15"
+},
+{
+"titre": "Côté gauche : dévisser les 2 vis du haut",
+"notice": "étape 14"
+},
+{
+"titre": "Retirer les 2 traverses du haut",
+"notice": "étape 13"
+},
+{
+"titre": "Retirer les 4 tourillons des traverses du haut",
+"notice": "étape 12"
+},
+{
+"titre": "Côté gauche : dévisser les 6 vis",
+"notice": "étape 11"
+},
+{
+"titre": "Retirer le côté gauche et ses 6 tourillons",
+"notice": "étape 10"
+},
+{
+"titre": "Tablettes du bas et du milieu : retirer la traverse avant",
+"notice": "étape 9"
+},
+{
+"titre": "Faire glisser les 2 panneaux hors des rainures",
+"notice": "étape 8"
+},
+{
+"titre": "Tablettes du bas et du milieu : séparer les traverses",
+"notice": "étape 7"
+},
+{
+"titre": "Retirer les 16 petits tourillons",
+"notice": "étape 6"
+},
+{
+"titre": "Plateau du haut : retirer les 4 gros tourillons",
+"notice": "étape 5"
+},
+{
+"titre": "Plateau du haut : retirer la grande traverse avant",
+"notice": "étape 4"
+},
+{
+"titre": "Faire glisser le panneau du plateau",
+"notice": "étape 3"
+},
+{
+"titre": "Plateau du haut : séparer les traverses",
+"notice": "étape 2"
+},
+{
+"titre": "Retirer les 8 petits tourillons du plateau",
+"notice": "étape 1"
+}
+],
+"pieces": [
+{
+"id": "pd-cote",
+"cle": "cote-g",
+"nom": "Côté g",
+"forme": "profil",
+"pos": [
+-40,
+0,
+0
+],
+"fil": "y",
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"profil": {
+"plan": "zy",
+"ep": 2.0,
+"points": [
+[
+-26.7,
+0
+],
+[
+-20.7,
+0
+],
+[
+-20.7,
+90.9
+],
+[
+20.7,
+90.9
+],
+[
+20.7,
+0
+],
+[
+26.7,
+0
+],
+[
+26.7,
+94.6
+],
+[
+-26.7,
+94.6
+]
+]
+},
+"demontage": {
+"etape": 8,
+"sortie": 0,
+"depl": [
+-15,
+0,
+0
+]
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-40,
+20.3,
+0
+],
+"dims": [
+2.0,
+3.7,
+41.4
+],
+"oriente": [
+0,
+1,
+0
+],
+"partie": true,
+"suit": "cote-g",
+"cle": "ct-g-basse",
+"fil": "z",
+"dans": [
+"cote-g"
+],
+"nom": "traverse basse du côté g",
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-40,
+52.3,
+0
+],
+"dims": [
+2.0,
+3.7,
+41.4
+],
+"oriente": [
+0,
+1,
+0
+],
+"partie": true,
+"suit": "cote-g",
+"cle": "ct-g-milieu",
+"fil": "z",
+"dans": [
+"cote-g"
+],
+"nom": "traverse milieu du côté g",
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+-40,
+86.45,
+0
+],
+"dims": [
+2.0,
+8.0,
+41.4
+],
+"oriente": [
+0,
+1,
+0
+],
+"partie": true,
+"suit": "cote-g",
+"cle": "ct-g-large",
+"fil": "z",
+"dans": [
+"cote-g"
+],
+"nom": "traverse large du côté g",
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g bas 0",
+"forme": "cylindre",
+"pos": [
+-40,
+36.3,
+-14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g haut 0",
+"forme": "cylindre",
+"pos": [
+-40,
+68.3,
+-14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g bas 1",
+"forme": "cylindre",
+"pos": [
+-40,
+36.3,
+-7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g haut 1",
+"forme": "cylindre",
+"pos": [
+-40,
+68.3,
+-7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g bas 2",
+"forme": "cylindre",
+"pos": [
+-40,
+36.3,
+0.0
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g haut 2",
+"forme": "cylindre",
+"pos": [
+-40,
+68.3,
+0.0
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g bas 3",
+"forme": "cylindre",
+"pos": [
+-40,
+36.3,
+7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g haut 3",
+"forme": "cylindre",
+"pos": [
+-40,
+68.3,
+7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g bas 4",
+"forme": "cylindre",
+"pos": [
+-40,
+36.3,
+14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-g",
+"nom": "barreau g haut 4",
+"forme": "cylindre",
+"pos": [
+-40,
+68.3,
+14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-g",
+"ct-g-basse",
+"ct-g-milieu",
+"ct-g-large"
+],
+"demontage": {
+"etape": 8,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"cle": "cote-d",
+"nom": "Côté d",
+"forme": "profil",
+"pos": [
+40,
+0,
+0
+],
+"fil": "y",
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"profil": {
+"plan": "zy",
+"ep": 2.0,
+"points": [
+[
+-26.7,
+0
+],
+[
+-20.7,
+0
+],
+[
+-20.7,
+90.9
+],
+[
+20.7,
+90.9
+],
+[
+20.7,
+0
+],
+[
+26.7,
+0
+],
+[
+26.7,
+94.6
+],
+[
+-26.7,
+94.6
+]
+]
+},
+"demontage": {
+"etape": 2,
+"sortie": 0,
+"depl": [
+15,
+0,
+0
+]
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+40,
+20.3,
+0
+],
+"dims": [
+2.0,
+3.7,
+41.4
+],
+"oriente": [
+0,
+1,
+0
+],
+"partie": true,
+"suit": "cote-d",
+"cle": "ct-d-basse",
+"fil": "z",
+"dans": [
+"cote-d"
+],
+"nom": "traverse basse du côté d",
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+40,
+52.3,
+0
+],
+"dims": [
+2.0,
+3.7,
+41.4
+],
+"oriente": [
+0,
+1,
+0
+],
+"partie": true,
+"suit": "cote-d",
+"cle": "ct-d-milieu",
+"fil": "z",
+"dans": [
+"cote-d"
+],
+"nom": "traverse milieu du côté d",
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"pos": [
+40,
+86.45,
+0
+],
+"dims": [
+2.0,
+8.0,
+41.4
+],
+"oriente": [
+0,
+1,
+0
+],
+"partie": true,
+"suit": "cote-d",
+"cle": "ct-d-large",
+"fil": "z",
+"dans": [
+"cote-d"
+],
+"nom": "traverse large du côté d",
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d bas 0",
+"forme": "cylindre",
+"pos": [
+40,
+36.3,
+-14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d haut 0",
+"forme": "cylindre",
+"pos": [
+40,
+68.3,
+-14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d bas 1",
+"forme": "cylindre",
+"pos": [
+40,
+36.3,
+-7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d haut 1",
+"forme": "cylindre",
+"pos": [
+40,
+68.3,
+-7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d bas 2",
+"forme": "cylindre",
+"pos": [
+40,
+36.3,
+0.0
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d haut 2",
+"forme": "cylindre",
+"pos": [
+40,
+68.3,
+0.0
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d bas 3",
+"forme": "cylindre",
+"pos": [
+40,
+36.3,
+7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d haut 3",
+"forme": "cylindre",
+"pos": [
+40,
+68.3,
+7.1
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d bas 4",
+"forme": "cylindre",
+"pos": [
+40,
+36.3,
+14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-cote",
+"partie": true,
+"suit": "cote-d",
+"nom": "barreau d haut 4",
+"forme": "cylindre",
+"pos": [
+40,
+68.3,
+14.2
+],
+"r": 0.8,
+"h": 31.0,
+"axe": "y",
+"fil": "y",
+"dans": [
+"cote-d",
+"ct-d-basse",
+"ct-d-milieu",
+"ct-d-large"
+],
+"demontage": {
+"etape": 2,
+"sortie": 0
+}
+},
+{
+"id": "pd-traverse-longue",
+"pos": [
+0,
+20.3,
+25.35
+],
+"dims": [
+78.0,
+3.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "long-bas-av",
+"fil": "x",
+"nom": "Traverse bas av",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 9,
+"sortie": 8,
+"depl": [
+0,
+0,
+4
+]
+}
+},
+{
+"id": "pd-traverse-longue",
+"pos": [
+0,
+20.3,
+-25.35
+],
+"dims": [
+78.0,
+3.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "long-bas-ar",
+"fil": "x",
+"nom": "Traverse bas ar",
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 11,
+"sortie": 8,
+"depl": [
+0,
+0,
+-4
+]
+}
+},
+{
+"id": "pd-traverse-courte",
+"pos": [
+-38,
+20.3,
+0
+],
+"dims": [
+2.0,
+3.0,
+48.7
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "court-bas-g",
+"fil": "z",
+"nom": "Traverse courte bas g",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 11,
+"sortie": 4,
+"depl": [
+-5,
+0,
+0
+]
+}
+},
+{
+"id": "pd-traverse-courte",
+"pos": [
+38,
+20.3,
+0
+],
+"dims": [
+2.0,
+3.0,
+48.7
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "court-bas-d",
+"fil": "z",
+"nom": "Traverse courte bas d",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 11,
+"sortie": 4,
+"depl": [
+5,
+0,
+0
+]
+}
+},
+{
+"id": "pd-panneau",
+"pos": [
+0,
+21.05,
+0
+],
+"dims": [
+75.0,
+0.5,
+49.6
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "pan-bas",
+"fil": "x",
+"nom": "Panneau bas",
+"dir": [
+0,
+0,
+1
+],
+"dans": [
+"long-bas-av",
+"long-bas-ar",
+"court-bas-g",
+"court-bas-d"
+],
+"demontage": {
+"etape": 10,
+"sortie": 6,
+"depl": [
+0,
+6,
+0
+]
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas g av 0.7",
+"type": "tourillon",
+"suit": "court-bas-g",
+"pos": [
+-38,
+19.5,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas g av 2.3",
+"type": "tourillon",
+"suit": "court-bas-g",
+"pos": [
+-38,
+21.1,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas g ar 0.7",
+"type": "tourillon",
+"suit": "court-bas-g",
+"pos": [
+-38,
+19.5,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas g ar 2.3",
+"type": "tourillon",
+"suit": "court-bas-g",
+"pos": [
+-38,
+21.1,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas d av 0.7",
+"type": "tourillon",
+"suit": "court-bas-d",
+"pos": [
+38,
+19.5,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas d av 2.3",
+"type": "tourillon",
+"suit": "court-bas-d",
+"pos": [
+38,
+21.1,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas d ar 0.7",
+"type": "tourillon",
+"suit": "court-bas-d",
+"pos": [
+38,
+19.5,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon bas d ar 2.3",
+"type": "tourillon",
+"suit": "court-bas-d",
+"pos": [
+38,
+21.1,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "pd-traverse-longue",
+"pos": [
+0,
+52.3,
+25.35
+],
+"dims": [
+78.0,
+3.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "long-milieu-av",
+"fil": "x",
+"nom": "Traverse milieu av",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 9,
+"sortie": 8,
+"depl": [
+0,
+8,
+4
+]
+}
+},
+{
+"id": "pd-traverse-longue",
+"pos": [
+0,
+52.3,
+-25.35
+],
+"dims": [
+78.0,
+3.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "long-milieu-ar",
+"fil": "x",
+"nom": "Traverse milieu ar",
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 11,
+"sortie": 8,
+"depl": [
+0,
+8,
+-4
+]
+}
+},
+{
+"id": "pd-traverse-courte",
+"pos": [
+-38,
+52.3,
+0
+],
+"dims": [
+2.0,
+3.0,
+48.7
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "court-milieu-g",
+"fil": "z",
+"nom": "Traverse courte milieu g",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 11,
+"sortie": 4,
+"depl": [
+-5,
+8,
+0
+]
+}
+},
+{
+"id": "pd-traverse-courte",
+"pos": [
+38,
+52.3,
+0
+],
+"dims": [
+2.0,
+3.0,
+48.7
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "court-milieu-d",
+"fil": "z",
+"nom": "Traverse courte milieu d",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 11,
+"sortie": 4,
+"depl": [
+5,
+8,
+0
+]
+}
+},
+{
+"id": "pd-panneau",
+"pos": [
+0,
+53.05,
+0
+],
+"dims": [
+75.0,
+0.5,
+49.6
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "pan-milieu",
+"fil": "x",
+"nom": "Panneau milieu",
+"dir": [
+0,
+0,
+1
+],
+"dans": [
+"long-milieu-av",
+"long-milieu-ar",
+"court-milieu-g",
+"court-milieu-d"
+],
+"demontage": {
+"etape": 10,
+"sortie": 6,
+"depl": [
+0,
+14,
+0
+]
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu g av 0.7",
+"type": "tourillon",
+"suit": "court-milieu-g",
+"pos": [
+-38,
+51.5,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu g av 2.3",
+"type": "tourillon",
+"suit": "court-milieu-g",
+"pos": [
+-38,
+53.099999999999994,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu g ar 0.7",
+"type": "tourillon",
+"suit": "court-milieu-g",
+"pos": [
+-38,
+51.5,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu g ar 2.3",
+"type": "tourillon",
+"suit": "court-milieu-g",
+"pos": [
+-38,
+53.099999999999994,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu d av 0.7",
+"type": "tourillon",
+"suit": "court-milieu-d",
+"pos": [
+38,
+51.5,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu d av 2.3",
+"type": "tourillon",
+"suit": "court-milieu-d",
+"pos": [
+38,
+53.099999999999994,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu d ar 0.7",
+"type": "tourillon",
+"suit": "court-milieu-d",
+"pos": [
+38,
+51.5,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon milieu d ar 2.3",
+"type": "tourillon",
+"suit": "court-milieu-d",
+"pos": [
+38,
+53.099999999999994,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 12,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "pd-grande-traverse",
+"pos": [
+0,
+86.8,
+25.35
+],
+"dims": [
+78.0,
+8.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "long-haut-av",
+"fil": "x",
+"nom": "Traverse haut av",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 14,
+"sortie": 8,
+"depl": [
+0,
+18,
+4
+]
+}
+},
+{
+"id": "pd-grande-traverse",
+"pos": [
+0,
+86.8,
+-25.35
+],
+"dims": [
+78.0,
+8.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "long-haut-ar",
+"fil": "x",
+"nom": "Traverse haut ar",
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 16,
+"sortie": 8,
+"depl": [
+0,
+18,
+-4
+]
+}
+},
+{
+"id": "pd-traverse-courte",
+"pos": [
+-38,
+84.3,
+0
+],
+"dims": [
+2.0,
+3.0,
+48.7
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "court-haut-g",
+"fil": "z",
+"nom": "Traverse courte haut g",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 16,
+"sortie": 4,
+"depl": [
+-5,
+18,
+0
+]
+}
+},
+{
+"id": "pd-traverse-courte",
+"pos": [
+38,
+84.3,
+0
+],
+"dims": [
+2.0,
+3.0,
+48.7
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "court-haut-d",
+"fil": "z",
+"nom": "Traverse courte haut d",
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 16,
+"sortie": 4,
+"depl": [
+5,
+18,
+0
+]
+}
+},
+{
+"id": "pd-panneau",
+"pos": [
+0,
+85.05,
+0
+],
+"dims": [
+75.0,
+0.5,
+49.6
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "pan-haut",
+"fil": "x",
+"nom": "Panneau haut",
+"dir": [
+0,
+0,
+1
+],
+"dans": [
+"long-haut-av",
+"long-haut-ar",
+"court-haut-g",
+"court-haut-d"
+],
+"demontage": {
+"etape": 15,
+"sortie": 6,
+"depl": [
+0,
+28,
+0
+]
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut g av 0.7",
+"type": "tourillon",
+"suit": "court-haut-g",
+"pos": [
+-38,
+83.5,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut g av 2.3",
+"type": "tourillon",
+"suit": "court-haut-g",
+"pos": [
+-38,
+85.1,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut g ar 0.7",
+"type": "tourillon",
+"suit": "court-haut-g",
+"pos": [
+-38,
+83.5,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut g ar 2.3",
+"type": "tourillon",
+"suit": "court-haut-g",
+"pos": [
+-38,
+85.1,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut d av 0.7",
+"type": "tourillon",
+"suit": "court-haut-d",
+"pos": [
+38,
+83.5,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut d av 2.3",
+"type": "tourillon",
+"suit": "court-haut-d",
+"pos": [
+38,
+85.1,
+24.15
+],
+"dir": [
+0,
+0,
+1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut d ar 0.7",
+"type": "tourillon",
+"suit": "court-haut-d",
+"pos": [
+38,
+83.5,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "101375",
+"nom": "petit tourillon haut d ar 2.3",
+"type": "tourillon",
+"suit": "court-haut-d",
+"pos": [
+38,
+85.1,
+-24.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"d": 0.5,
+"len": 3.0,
+"demontage": {
+"etape": 17,
+"sortie": 3,
+"echelle": 2.2
+}
+},
+{
+"id": "100215",
+"nom": "vis pied g av 20.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+20.3,
+25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 7,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied g av 52.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+52.3,
+25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 7,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied g av 84.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+84.3,
+25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 7,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis du haut g av",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+92.05,
+25.35
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 4,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied g ar 20.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+20.3,
+-25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 7,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied g ar 52.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+52.3,
+-25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 7,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied g ar 84.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+84.3,
+-25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 7,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis du haut g ar",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-g",
+"pos": [
+-37.63,
+92.05,
+-25.35
+],
+"dir": [
+-1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 4,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied d av 20.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+20.3,
+25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied d av 52.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+52.3,
+25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied d av 84.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+84.3,
+25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis du haut d av",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+92.05,
+25.35
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied d ar 20.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+20.3,
+-25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied d ar 52.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+52.3,
+-25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis pied d ar 84.3",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+84.3,
+-25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "100215",
+"nom": "vis du haut d ar",
+"type": "vis",
+"tete": "fraisee",
+"suit": "cote-d",
+"pos": [
+37.63,
+92.05,
+-25.35
+],
+"dir": [
+1,
+0,
+0
+],
+"len": 6.0,
+"d": 0.7,
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 1.6
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté g bas av",
+"type": "tourillon",
+"suit": "court-bas-g",
+"pos": [
+-39,
+20.3,
+9.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 3,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté g bas ar",
+"type": "tourillon",
+"suit": "court-bas-g",
+"pos": [
+-39,
+20.3,
+-9.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 3,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté g milieu av",
+"type": "tourillon",
+"suit": "court-milieu-g",
+"pos": [
+-39,
+52.3,
+9.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 3,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté g milieu ar",
+"type": "tourillon",
+"suit": "court-milieu-g",
+"pos": [
+-39,
+52.3,
+-9.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 3,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté g haut av",
+"type": "tourillon",
+"suit": "court-haut-g",
+"pos": [
+-39,
+84.3,
+9.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 3,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté g haut ar",
+"type": "tourillon",
+"suit": "court-haut-g",
+"pos": [
+-39,
+84.3,
+-9.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 8,
+"sortie": 3,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté d bas av",
+"type": "tourillon",
+"suit": "court-bas-d",
+"pos": [
+39,
+20.3,
+9.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté d bas ar",
+"type": "tourillon",
+"suit": "court-bas-d",
+"pos": [
+39,
+20.3,
+-9.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté d milieu av",
+"type": "tourillon",
+"suit": "court-milieu-d",
+"pos": [
+39,
+52.3,
+9.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté d milieu ar",
+"type": "tourillon",
+"suit": "court-milieu-d",
+"pos": [
+39,
+52.3,
+-9.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté d haut av",
+"type": "tourillon",
+"suit": "court-haut-d",
+"pos": [
+39,
+84.3,
+9.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon côté d haut ar",
+"type": "tourillon",
+"suit": "court-haut-d",
+"pos": [
+39,
+84.3,
+-9.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "pd-traverse-haute",
+"pos": [
+0,
+92.65,
+25.35
+],
+"dims": [
+78.0,
+3.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "th-av",
+"fil": "x",
+"nom": "Traverse du haut av",
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 5,
+"sortie": 0,
+"depl": [
+0,
+30,
+8
+]
+}
+},
+{
+"id": "101350",
+"nom": "tourillon traverse du haut av g",
+"type": "tourillon",
+"suit": "th-av",
+"pos": [
+-39,
+93.25,
+25.35
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 6,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon traverse du haut av d",
+"type": "tourillon",
+"suit": "th-av",
+"pos": [
+39,
+93.25,
+25.35
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 6,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "pd-traverse-haute",
+"pos": [
+0,
+92.65,
+-25.35
+],
+"dims": [
+78.0,
+3.0,
+2.0
+],
+"oriente": [
+0,
+1,
+0
+],
+"cle": "th-ar",
+"fil": "x",
+"nom": "Traverse du haut ar",
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 5,
+"sortie": 0,
+"depl": [
+0,
+30,
+-8
+]
+}
+},
+{
+"id": "101350",
+"nom": "tourillon traverse du haut ar g",
+"type": "tourillon",
+"suit": "th-ar",
+"pos": [
+-39,
+93.25,
+-25.35
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 6,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon traverse du haut ar d",
+"type": "tourillon",
+"suit": "th-ar",
+"pos": [
+39,
+93.25,
+-25.35
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 6,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon grande traverse av g",
+"type": "tourillon",
+"suit": "long-haut-av",
+"pos": [
+-39.15,
+89.1,
+25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon grande traverse av d",
+"type": "tourillon",
+"suit": "long-haut-av",
+"pos": [
+39.15,
+89.1,
+25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon grande traverse ar g",
+"type": "tourillon",
+"suit": "long-haut-ar",
+"pos": [
+-39.15,
+89.1,
+-25.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "101350",
+"nom": "tourillon grande traverse ar d",
+"type": "tourillon",
+"suit": "long-haut-ar",
+"pos": [
+39.15,
+89.1,
+-25.6
+],
+"dir": [
+1,
+0,
+0
+],
+"d": 0.8,
+"len": 3.0,
+"demontage": {
+"etape": 13,
+"sortie": 4,
+"echelle": 2.0
+}
+},
+{
+"id": "100092",
+"nom": "clé 4 mm",
+"type": "assemblage",
+"matiere": "zinc",
+"outil": true,
+"pos": [
+52,
+0.3,
+33
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 0,
+"echelle": 1.3
+},
+"elements": [
+{
+"forme": "courbe",
+"droit": true,
+"d": 0.45,
+"points": [
+[
+0,
+0,
+-3.3
+],
+[
+0,
+0,
+3.3
+],
+[
+2.2,
+0,
+3.3
+]
+]
+}
+]
+},
+{
+"id": "121030",
+"nom": "poignée de clé",
+"type": "assemblage",
+"matiere": "plastique_gris",
+"outil": true,
+"pos": [
+57,
+0.6,
+33
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 0,
+"echelle": 1.0
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.4,
+1.1,
+10.0
+],
+"pos": [
+0,
+0,
+0
+]
+},
+{
+"forme": "boite",
+"dims": [
+0.9,
+0.1,
+0.8
+],
+"pos": [
+0,
+0.58,
+-3.2
+],
+"matiere": "sombre"
+},
+{
+"forme": "boite",
+"dims": [
+0.9,
+0.1,
+0.8
+],
+"pos": [
+0,
+0.58,
+-1.9000000000000001
+],
+"matiere": "sombre"
+},
+{
+"forme": "boite",
+"dims": [
+0.9,
+0.1,
+0.8
+],
+"pos": [
+0,
+0.58,
+-0.6000000000000001
+],
+"matiere": "sombre"
+},
+{
+"forme": "boite",
+"dims": [
+0.9,
+0.1,
+0.8
+],
+"pos": [
+0,
+0.58,
+0.7000000000000002
+],
+"matiere": "sombre"
+},
+{
+"forme": "boite",
+"dims": [
+0.9,
+0.1,
+0.8
+],
+"pos": [
+0,
+0.58,
+2.0
+],
+"matiere": "sombre"
+},
+{
+"forme": "boite",
+"dims": [
+0.9,
+0.1,
+0.8
+],
+"pos": [
+0,
+0.58,
+3.3
+],
+"matiere": "sombre"
+}
+]
+}
+]
+}

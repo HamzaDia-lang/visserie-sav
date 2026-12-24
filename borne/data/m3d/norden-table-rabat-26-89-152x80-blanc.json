@@ -1,0 +1,12579 @@
+{
+ "notice": "AA-1931387-8",
+ "titre": "NORDEN table à rabats 26/89/152x80",
+ "sources": {
+  "cotes": "dessins PDoc AA-760372, 441194, 2355032, 2355041, 2355049, 391813, 391815, 391817, 391972 à 391975, 760456, 760490, 760493, 1928222, 1928256, 2030695, 2030709, 2030723, 2093057",
+  "montage": "notice AA-1931387, étapes 1 à 16 (p. 4 à 12)"
+ },
+ "params": {},
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Sortir les 6 tiroirs",
+   "notice": "étape 16 (p. 12)"
+  },
+  {
+   "titre": "Tourner les 24 excentriques et les sortir",
+   "notice": "étape 15 (p. 11)"
+  },
+  {
+   "titre": "Retirer les façades et les tourillons des tiroirs",
+   "notice": "étape 14 (p. 11)"
+  },
+  {
+   "titre": "Dévisser les 24 goujons des façades",
+   "notice": "étape 13 (p. 11)"
+  },
+  {
+   "titre": "Retirer les côtés droits et leurs chevilles",
+   "notice": "étape 12 (p. 10)"
+  },
+  {
+   "titre": "Sortir les fonds de tiroir",
+   "notice": "étape 11 (p. 10)"
+  },
+  {
+   "titre": "Retirer les chevilles et séparer arrière et côté",
+   "notice": "étapes 10 à 8 (p. 9)"
+  },
+  {
+   "titre": "Retirer les 2 patins des pieds mobiles",
+   "notice": "étape 7 (p. 8)"
+  },
+  {
+   "titre": "Retirer les 4 patins des pieds fixes",
+   "notice": "étape 6 (p. 8)"
+  },
+  {
+   "titre": "Dévisser les 6 vis des plaques sous le plateau",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Soulever le plateau avec ses rabats",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Dévisser les 4 grandes vis avec la clé",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Sortir les 4 écrous par dessous",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 32 vis des charnières",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Retirer les charnières et séparer les rabats",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Dévisser les 4 vis des plaques dans les traverses",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 2 plaques",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Écarter les 2 piètements",
+   "notice": "étape 1 (p. 4)"
+  },
+  {
+   "titre": "Retirer les tourillons des traverses centrales",
+   "notice": "étape 1 (p. 4)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "piedchg",
+   "id": "pd-pied-charniere",
+   "nom": "Pied fixe à charnière",
+   "dims": [
+    4.5,
+    71.5,
+    4.5
+   ],
+   "pos": [
+    -10.4,
+    36.05,
+    36.75
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 10.0,
+    "echelle": 1
+   },
+   "note": "715 x 45 x 45 (AA-1928222-5).",
+   "fil": "y",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "piedsg",
+   "id": "pd-pied-simple",
+   "nom": "Pied fixe sans charnière",
+   "dims": [
+    4.5,
+    71.5,
+    4.5
+   ],
+   "pos": [
+    -10.4,
+    36.05,
+    -36.75
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "715 x 45 x 45 (AA-1928256-5).",
+   "fil": "y",
+   "suit": "piedchg"
+  },
+  {
+   "cle": "trg0",
+   "id": "pd-traverse-haute",
+   "nom": "Traverse haute",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 69.0,
+    "points": [
+     [
+      -9.95,
+      71.55
+     ],
+     [
+      -8.15,
+      71.55
+     ],
+     [
+      -8.15,
+      68.25
+     ],
+     [
+      -7.35,
+      68.25
+     ],
+     [
+      -7.35,
+      67.05
+     ],
+     [
+      -9.95,
+      67.05
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 26 (rebord compris). Posée par les chevilles en usine (AA-2355041-1).",
+   "fil": "z",
+   "suit": "piedchg"
+  },
+  {
+   "cle": "trg1",
+   "id": "pd-traverse-milieu",
+   "nom": "Traverse intermédiaire",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 69.0,
+    "points": [
+     [
+      -9.95,
+      52.35
+     ],
+     [
+      -8.15,
+      52.35
+     ],
+     [
+      -8.15,
+      49.05
+     ],
+     [
+      -7.35,
+      49.05
+     ],
+     [
+      -7.35,
+      47.85
+     ],
+     [
+      -9.95,
+      47.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 26 (rebord compris). Posée par les chevilles en usine (AA-2355041-1).",
+   "fil": "z",
+   "suit": "piedchg"
+  },
+  {
+   "cle": "trg2",
+   "id": "pd-traverse-milieu",
+   "nom": "Traverse intermédiaire",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 69.0,
+    "points": [
+     [
+      -9.95,
+      33.15
+     ],
+     [
+      -8.15,
+      33.15
+     ],
+     [
+      -8.15,
+      29.85
+     ],
+     [
+      -7.35,
+      29.85
+     ],
+     [
+      -7.35,
+      28.65
+     ],
+     [
+      -9.95,
+      28.65
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 26 (rebord compris). Posée par les chevilles en usine (AA-2355041-1).",
+   "fil": "z",
+   "suit": "piedchg"
+  },
+  {
+   "cle": "trbg",
+   "id": "pd-traverse-basse",
+   "nom": "Traverse basse",
+   "dims": [
+    1.8,
+    4.5,
+    69.0
+   ],
+   "pos": [
+    -9.05,
+    11.7,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 18 (AA-760493-5).",
+   "fil": "z",
+   "suit": "piedchg"
+  },
+  {
+   "cle": "stopg0",
+   "id": "101350",
+   "nom": "Tourillon d'arrêt du tiroir",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.85,
+    69.55,
+    0
+   ],
+   "suit": "piedchg",
+   "demontage": {
+    "etape": 18,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 12 au milieu de la traverse, à 20 du haut (AA-760456-10, AA-760490-7) ; posé en usine."
+  },
+  {
+   "cle": "stopg1",
+   "id": "101350",
+   "nom": "Tourillon d'arrêt du tiroir",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.85,
+    50.35,
+    0
+   ],
+   "suit": "piedchg",
+   "demontage": {
+    "etape": 18,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 12 au milieu de la traverse, à 20 du haut (AA-760456-10, AA-760490-7) ; posé en usine."
+  },
+  {
+   "cle": "stopg2",
+   "id": "101350",
+   "nom": "Tourillon d'arrêt du tiroir",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.85,
+    31.15,
+    0
+   ],
+   "suit": "piedchg",
+   "demontage": {
+    "etape": 18,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 12 au milieu de la traverse, à 20 du haut (AA-760456-10, AA-760490-7) ; posé en usine."
+  },
+  {
+   "cle": "montg",
+   "id": "pd-montant-portillon",
+   "nom": "Montant du portillon (côté charnières)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 60.3,
+    "points": [
+     [
+      -12.543,
+      34.224
+     ],
+     [
+      -16.768,
+      31.645
+     ],
+     [
+      -15.465,
+      29.511
+     ],
+     [
+      -11.24,
+      32.09
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    39.1,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "603 x 50 x 25 (AA-2030709-4).",
+   "fil": "y",
+   "suit": "piedchg"
+  },
+  {
+   "cle": "trpg0",
+   "id": "pd-traverse-portillon",
+   "nom": "Traverse du portillon",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 5.0,
+    "points": [
+     [
+      -16.768,
+      31.645
+     ],
+     [
+      -65.591,
+      1.843
+     ],
+     [
+      -64.288,
+      -0.291
+     ],
+     [
+      -15.465,
+      29.511
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    66.2,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "572 x 50 x 25 (AA-2030695-4), vis à 117,5 et 659,5 du bas du pied mobile (AA-2093057-3).",
+   "fil": "x",
+   "suit": "piedchg",
+   "dans": [
+    "montg",
+    "pmg"
+   ]
+  },
+  {
+   "cle": "trpg1",
+   "id": "pd-traverse-portillon",
+   "nom": "Traverse du portillon",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 5.0,
+    "points": [
+     [
+      -16.768,
+      31.645
+     ],
+     [
+      -65.591,
+      1.843
+     ],
+     [
+      -64.288,
+      -0.291
+     ],
+     [
+      -15.465,
+      29.511
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    12.05,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "572 x 50 x 25 (AA-2030695-4), vis à 117,5 et 659,5 du bas du pied mobile (AA-2093057-3).",
+   "fil": "x",
+   "suit": "piedchg",
+   "dans": [
+    "montg",
+    "pmg"
+   ]
+  },
+  {
+   "cle": "pmg",
+   "id": "pd-pied-portillon",
+   "nom": "Pied mobile du portillon",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 71.5,
+    "points": [
+     [
+      -65.591,
+      1.843
+     ],
+     [
+      -69.859,
+      -0.762
+     ],
+     [
+      -68.556,
+      -2.896
+     ],
+     [
+      -64.288,
+      -0.291
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    36.05,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "715 x 50 x 25 (AA-2093057-3).",
+   "fil": "y",
+   "suit": "piedchg"
+  },
+  {
+   "cle": "patg",
+   "id": "156508",
+   "nom": "Patin du pied mobile",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -67.073,
+    0.15,
+    -0.526
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.3,
+      3.7
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      238.6,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F1F1EE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.3,
+     "pos": [
+      0.683,
+      0.8,
+      0.417
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F1F1EE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.3,
+     "pos": [
+      -0.683,
+      0.8,
+      -0.417
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F1F1EE"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8.0,
+    "echelle": 1.8
+   },
+   "note": "Sous le pied mobile (notice p. 8, étape 7).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchg"
+  },
+  {
+   "cle": "chpg0",
+   "id": "109111",
+   "nom": "Charnière du portillon",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -11.6,
+    62.75,
+    34.44
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 5.0,
+     "pos": [
+      -0.95,
+      0,
+      -0.08
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      -0.456,
+      0,
+      -1.032
+     ],
+     "rot": [
+      0,
+      238.6,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "echelle": 1
+   },
+   "note": "Entre le pied fixe et le montant du portillon (AA-441194-10) ; posée en usine.",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchg",
+   "dans": [
+    "piedchg",
+    "montg"
+   ]
+  },
+  {
+   "cle": "chpg1",
+   "id": "109111",
+   "nom": "Charnière du portillon",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -11.6,
+    15.55,
+    34.44
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 5.0,
+     "pos": [
+      -0.95,
+      0,
+      -0.08
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      -0.456,
+      0,
+      -1.032
+     ],
+     "rot": [
+      0,
+      238.6,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "echelle": 1
+   },
+   "note": "Entre le pied fixe et le montant du portillon (AA-441194-10) ; posée en usine.",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchg",
+   "dans": [
+    "piedchg",
+    "montg"
+   ]
+  },
+  {
+   "cle": "pfg0",
+   "id": "107271",
+   "nom": "Patin de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -10.4,
+    0.15,
+    -36.75
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.0,
+      0.95
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 16 au centre du pied (AA-1928222-5 ; notice p. 8, étape 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchg"
+  },
+  {
+   "cle": "pfg1",
+   "id": "107271",
+   "nom": "Patin de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -10.4,
+    0.15,
+    36.75
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.0,
+      0.95
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 16 au centre du pied (AA-1928222-5 ; notice p. 8, étape 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchg"
+  },
+  {
+   "cle": "piedchd",
+   "id": "pd-pied-charniere",
+   "nom": "Pied fixe à charnière",
+   "dims": [
+    4.5,
+    71.5,
+    4.5
+   ],
+   "pos": [
+    10.4,
+    36.05,
+    -36.75
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 10.0,
+    "echelle": 1
+   },
+   "note": "715 x 45 x 45 (AA-1928222-5).",
+   "fil": "y",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "piedsd",
+   "id": "pd-pied-simple",
+   "nom": "Pied fixe sans charnière",
+   "dims": [
+    4.5,
+    71.5,
+    4.5
+   ],
+   "pos": [
+    10.4,
+    36.05,
+    36.75
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "715 x 45 x 45 (AA-1928256-5).",
+   "fil": "y",
+   "suit": "piedchd"
+  },
+  {
+   "cle": "trd0",
+   "id": "pd-traverse-haute",
+   "nom": "Traverse haute",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 69.0,
+    "points": [
+     [
+      9.95,
+      71.55
+     ],
+     [
+      8.15,
+      71.55
+     ],
+     [
+      8.15,
+      68.25
+     ],
+     [
+      7.35,
+      68.25
+     ],
+     [
+      7.35,
+      67.05
+     ],
+     [
+      9.95,
+      67.05
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 26 (rebord compris). Posée par les chevilles en usine (AA-2355041-1).",
+   "fil": "z",
+   "suit": "piedchd"
+  },
+  {
+   "cle": "trd1",
+   "id": "pd-traverse-milieu",
+   "nom": "Traverse intermédiaire",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 69.0,
+    "points": [
+     [
+      9.95,
+      52.35
+     ],
+     [
+      8.15,
+      52.35
+     ],
+     [
+      8.15,
+      49.05
+     ],
+     [
+      7.35,
+      49.05
+     ],
+     [
+      7.35,
+      47.85
+     ],
+     [
+      9.95,
+      47.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 26 (rebord compris). Posée par les chevilles en usine (AA-2355041-1).",
+   "fil": "z",
+   "suit": "piedchd"
+  },
+  {
+   "cle": "trd2",
+   "id": "pd-traverse-milieu",
+   "nom": "Traverse intermédiaire",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 69.0,
+    "points": [
+     [
+      9.95,
+      33.15
+     ],
+     [
+      8.15,
+      33.15
+     ],
+     [
+      8.15,
+      29.85
+     ],
+     [
+      7.35,
+      29.85
+     ],
+     [
+      7.35,
+      28.65
+     ],
+     [
+      9.95,
+      28.65
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 26 (rebord compris). Posée par les chevilles en usine (AA-2355041-1).",
+   "fil": "z",
+   "suit": "piedchd"
+  },
+  {
+   "cle": "trbd",
+   "id": "pd-traverse-basse",
+   "nom": "Traverse basse",
+   "dims": [
+    1.8,
+    4.5,
+    69.0
+   ],
+   "pos": [
+    9.05,
+    11.7,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "690 x 45 x 18 (AA-760493-5).",
+   "fil": "z",
+   "suit": "piedchd"
+  },
+  {
+   "cle": "stopd0",
+   "id": "101350",
+   "nom": "Tourillon d'arrêt du tiroir",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    7.85,
+    69.55,
+    0
+   ],
+   "suit": "piedchd",
+   "demontage": {
+    "etape": 18,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 12 au milieu de la traverse, à 20 du haut (AA-760456-10, AA-760490-7) ; posé en usine."
+  },
+  {
+   "cle": "stopd1",
+   "id": "101350",
+   "nom": "Tourillon d'arrêt du tiroir",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    7.85,
+    50.35,
+    0
+   ],
+   "suit": "piedchd",
+   "demontage": {
+    "etape": 18,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 12 au milieu de la traverse, à 20 du haut (AA-760456-10, AA-760490-7) ; posé en usine."
+  },
+  {
+   "cle": "stopd2",
+   "id": "101350",
+   "nom": "Tourillon d'arrêt du tiroir",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    7.85,
+    31.15,
+    0
+   ],
+   "suit": "piedchd",
+   "demontage": {
+    "etape": 18,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 12 au milieu de la traverse, à 20 du haut (AA-760456-10, AA-760490-7) ; posé en usine."
+  },
+  {
+   "cle": "montd",
+   "id": "pd-montant-portillon",
+   "nom": "Montant du portillon (côté charnières)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 60.3,
+    "points": [
+     [
+      12.543,
+      -34.224
+     ],
+     [
+      16.768,
+      -31.645
+     ],
+     [
+      15.465,
+      -29.511
+     ],
+     [
+      11.24,
+      -32.09
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    39.1,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "603 x 50 x 25 (AA-2030709-4).",
+   "fil": "y",
+   "suit": "piedchd"
+  },
+  {
+   "cle": "trpd0",
+   "id": "pd-traverse-portillon",
+   "nom": "Traverse du portillon",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 5.0,
+    "points": [
+     [
+      16.768,
+      -31.645
+     ],
+     [
+      65.591,
+      -1.843
+     ],
+     [
+      64.288,
+      0.291
+     ],
+     [
+      15.465,
+      -29.511
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    66.2,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "572 x 50 x 25 (AA-2030695-4), vis à 117,5 et 659,5 du bas du pied mobile (AA-2093057-3).",
+   "fil": "x",
+   "suit": "piedchd",
+   "dans": [
+    "montd",
+    "pmd"
+   ]
+  },
+  {
+   "cle": "trpd1",
+   "id": "pd-traverse-portillon",
+   "nom": "Traverse du portillon",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 5.0,
+    "points": [
+     [
+      16.768,
+      -31.645
+     ],
+     [
+      65.591,
+      -1.843
+     ],
+     [
+      64.288,
+      0.291
+     ],
+     [
+      15.465,
+      -29.511
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    12.05,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "572 x 50 x 25 (AA-2030695-4), vis à 117,5 et 659,5 du bas du pied mobile (AA-2093057-3).",
+   "fil": "x",
+   "suit": "piedchd",
+   "dans": [
+    "montd",
+    "pmd"
+   ]
+  },
+  {
+   "cle": "pmd",
+   "id": "pd-pied-portillon",
+   "nom": "Pied mobile du portillon",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 71.5,
+    "points": [
+     [
+      65.591,
+      -1.843
+     ],
+     [
+      69.859,
+      0.762
+     ],
+     [
+      68.556,
+      2.896
+     ],
+     [
+      64.288,
+      0.291
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    36.05,
+    0
+   ],
+   "demontage": {
+    "etape": 18
+   },
+   "note": "715 x 50 x 25 (AA-2093057-3).",
+   "fil": "y",
+   "suit": "piedchd"
+  },
+  {
+   "cle": "patd",
+   "id": "156508",
+   "nom": "Patin du pied mobile",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    67.073,
+    0.15,
+    0.526
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.3,
+      3.7
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      58.6,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F1F1EE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.3,
+     "pos": [
+      -0.683,
+      0.8,
+      -0.417
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F1F1EE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.3,
+     "pos": [
+      0.683,
+      0.8,
+      0.417
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#F1F1EE"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8.0,
+    "echelle": 1.8
+   },
+   "note": "Sous le pied mobile (notice p. 8, étape 7).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchd"
+  },
+  {
+   "cle": "chpd0",
+   "id": "109111",
+   "nom": "Charnière du portillon",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    11.6,
+    62.75,
+    -34.44
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 5.0,
+     "pos": [
+      0.95,
+      0,
+      0.08
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      0.456,
+      0,
+      1.032
+     ],
+     "rot": [
+      0,
+      58.6,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "echelle": 1
+   },
+   "note": "Entre le pied fixe et le montant du portillon (AA-441194-10) ; posée en usine.",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchd",
+   "dans": [
+    "piedchd",
+    "montd"
+   ]
+  },
+  {
+   "cle": "chpd1",
+   "id": "109111",
+   "nom": "Charnière du portillon",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    11.6,
+    15.55,
+    -34.44
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 5.0,
+     "pos": [
+      0.95,
+      0,
+      0.08
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      5.0,
+      0.12
+     ],
+     "pos": [
+      0.456,
+      0,
+      1.032
+     ],
+     "rot": [
+      0,
+      58.6,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "echelle": 1
+   },
+   "note": "Entre le pied fixe et le montant du portillon (AA-441194-10) ; posée en usine.",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchd",
+   "dans": [
+    "piedchd",
+    "montd"
+   ]
+  },
+  {
+   "cle": "pfd0",
+   "id": "107271",
+   "nom": "Patin de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    10.4,
+    0.15,
+    -36.75
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.0,
+      0.95
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 16 au centre du pied (AA-1928222-5 ; notice p. 8, étape 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchd"
+  },
+  {
+   "cle": "pfd1",
+   "id": "107271",
+   "nom": "Patin de pied",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    10.4,
+    0.15,
+    36.75
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      1.0,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.0,
+      0.95
+     ],
+     "pos": [
+      0,
+      0.75,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9D6CC"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø8 x 16 au centre du pied (AA-1928222-5 ; notice p. 8, étape 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "piedchd"
+  },
+  {
+   "cle": "tcar",
+   "id": "pd-traverse-centrale",
+   "nom": "Traverse centrale",
+   "dims": [
+    16.3,
+    5.0,
+    2.5
+   ],
+   "pos": [
+    0,
+    11.2,
+    -37.5
+   ],
+   "demontage": {
+    "etape": 19
+   },
+   "note": "163 x 50 x 25 (AA-2030723-6).",
+   "fil": "x"
+  },
+  {
+   "cle": "tc8ar-10",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -8.15,
+    9.6,
+    -37.5
+   ],
+   "suit": "tcar",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "tc8ar-11",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -8.15,
+    12.8,
+    -37.5
+   ],
+   "suit": "tcar",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "gvar-1",
+   "id": "105330",
+   "nom": "Grande vis de piètement",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.6,
+   "tete": "euro",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.85,
+    11.2,
+    -37.5
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 12.0,
+    "echelle": 1.4
+   },
+   "note": "Par le trou ø7 (lamage ø15) de la face extérieure du pied (AA-1928222-5, AA-1928256-5 ; notice p. 6).",
+   "suit": "piedchg",
+   "fente": "hex"
+  },
+  {
+   "cle": "ecrar-1",
+   "id": "121121",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -3.95,
+    10.7,
+    -37.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.05,
+      0.14
+     ],
+     "pos": [
+      0,
+      -2.01,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#2A2C2F"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 7.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø10,5 x 45 par dessous, 79 entre les 2 (AA-2030723-6 ; notice p. 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcar"
+  },
+  {
+   "cle": "tc8ar10",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    8.15,
+    9.6,
+    -37.5
+   ],
+   "suit": "tcar",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "tc8ar11",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    8.15,
+    12.8,
+    -37.5
+   ],
+   "suit": "tcar",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "gvar1",
+   "id": "105330",
+   "nom": "Grande vis de piètement",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.6,
+   "tete": "euro",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.85,
+    11.2,
+    -37.5
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 12.0,
+    "echelle": 1.4
+   },
+   "note": "Par le trou ø7 (lamage ø15) de la face extérieure du pied (AA-1928222-5, AA-1928256-5 ; notice p. 6).",
+   "suit": "piedchd",
+   "fente": "hex"
+  },
+  {
+   "cle": "ecrar1",
+   "id": "121121",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    3.95,
+    10.7,
+    -37.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.05,
+      0.14
+     ],
+     "pos": [
+      0,
+      -2.01,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#2A2C2F"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 7.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø10,5 x 45 par dessous, 79 entre les 2 (AA-2030723-6 ; notice p. 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcar"
+  },
+  {
+   "cle": "tcav",
+   "id": "pd-traverse-centrale",
+   "nom": "Traverse centrale",
+   "dims": [
+    16.3,
+    5.0,
+    2.5
+   ],
+   "pos": [
+    0,
+    11.2,
+    37.5
+   ],
+   "demontage": {
+    "etape": 19
+   },
+   "note": "163 x 50 x 25 (AA-2030723-6).",
+   "fil": "x"
+  },
+  {
+   "cle": "tc8av-10",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -8.15,
+    9.6,
+    37.5
+   ],
+   "suit": "tcav",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "tc8av-11",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -8.15,
+    12.8,
+    37.5
+   ],
+   "suit": "tcav",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "gvav-1",
+   "id": "105330",
+   "nom": "Grande vis de piètement",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.6,
+   "tete": "euro",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.85,
+    11.2,
+    37.5
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 12.0,
+    "echelle": 1.4
+   },
+   "note": "Par le trou ø7 (lamage ø15) de la face extérieure du pied (AA-1928222-5, AA-1928256-5 ; notice p. 6).",
+   "suit": "piedchg",
+   "fente": "hex"
+  },
+  {
+   "cle": "ecrav-1",
+   "id": "121121",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -3.95,
+    10.7,
+    37.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.05,
+      0.14
+     ],
+     "pos": [
+      0,
+      -2.01,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#2A2C2F"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 7.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø10,5 x 45 par dessous, 79 entre les 2 (AA-2030723-6 ; notice p. 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcav"
+  },
+  {
+   "cle": "tc8av10",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    8.15,
+    9.6,
+    37.5
+   ],
+   "suit": "tcav",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "tc8av11",
+   "id": "101352",
+   "nom": "Tourillon de traverse centrale",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 4.0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    8.15,
+    12.8,
+    37.5
+   ],
+   "suit": "tcav",
+   "demontage": {
+    "etape": 19,
+    "sortie": 6.0,
+    "echelle": 1.8
+   },
+   "note": "Trous ø8 aux bouts de la traverse, à 16 du milieu (AA-2030723-6 ; notice p. 4)."
+  },
+  {
+   "cle": "gvav1",
+   "id": "105330",
+   "nom": "Grande vis de piètement",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.6,
+   "tete": "euro",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.85,
+    11.2,
+    37.5
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 12.0,
+    "echelle": 1.4
+   },
+   "note": "Par le trou ø7 (lamage ø15) de la face extérieure du pied (AA-1928222-5, AA-1928256-5 ; notice p. 6).",
+   "suit": "piedchd",
+   "fente": "hex"
+  },
+  {
+   "cle": "ecrav1",
+   "id": "121121",
+   "nom": "Écrou barillet",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    3.95,
+    10.7,
+    37.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 4.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#C2C6CA"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.05,
+      0.14
+     ],
+     "pos": [
+      0,
+      -2.01,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#2A2C2F"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 7.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø10,5 x 45 par dessous, 79 entre les 2 (AA-2030723-6 ; notice p. 6).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcav"
+  },
+  {
+   "cle": "plaquear",
+   "id": "120139",
+   "nom": "Plaque de liaison",
+   "type": "assemblage",
+   "matiere": "acier",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0,
+    71.675,
+    -29.0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      19.5,
+      0.25,
+      1.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      -9.05,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      -6.4,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      6.4,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      9.05,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "Sur les 2 traverses hautes (notice p. 5, étape 2).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "vpr-1-1",
+   "id": "100372",
+   "nom": "Vis de plaque (dans la traverse)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -9.05,
+    70.95,
+    -29.0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 7.0,
+    "echelle": 2.0
+   },
+   "note": "Trou ø5,5 x 18 de la traverse haute, à 55 du bout (AA-760456-10 ; notice p. 5).",
+   "suit": "plaquear"
+  },
+  {
+   "cle": "vpr-11",
+   "id": "100372",
+   "nom": "Vis de plaque (dans la traverse)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    9.05,
+    70.95,
+    -29.0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 7.0,
+    "echelle": 2.0
+   },
+   "note": "Trou ø5,5 x 18 de la traverse haute, à 55 du bout (AA-760456-10 ; notice p. 5).",
+   "suit": "plaquear"
+  },
+  {
+   "cle": "vpp-10",
+   "id": "100372",
+   "nom": "Vis de plaque (dans le plateau)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -6.4,
+    72.4,
+    -29.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 9.0,
+    "echelle": 2.0
+   },
+   "note": "6 trous ø5 du plateau, 580 et 64 (AA-391813-9 ; notice p. 7).",
+   "suit": "plaquear"
+  },
+  {
+   "cle": "vpp-11",
+   "id": "100372",
+   "nom": "Vis de plaque (dans le plateau)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    0.0,
+    72.4,
+    -29.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 9.0,
+    "echelle": 2.0
+   },
+   "note": "6 trous ø5 du plateau, 580 et 64 (AA-391813-9 ; notice p. 7).",
+   "suit": "plaquear"
+  },
+  {
+   "cle": "vpp-12",
+   "id": "100372",
+   "nom": "Vis de plaque (dans le plateau)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    6.4,
+    72.4,
+    -29.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 9.0,
+    "echelle": 2.0
+   },
+   "note": "6 trous ø5 du plateau, 580 et 64 (AA-391813-9 ; notice p. 7).",
+   "suit": "plaquear"
+  },
+  {
+   "cle": "plaqueav",
+   "id": "120139",
+   "nom": "Plaque de liaison",
+   "type": "assemblage",
+   "matiere": "acier",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    0,
+    71.675,
+    29.0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      19.5,
+      0.25,
+      1.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#B4B9BE"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      -9.05,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      -6.4,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      6.4,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.26,
+     "pos": [
+      9.05,
+      0.0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#55595E"
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "Sur les 2 traverses hautes (notice p. 5, étape 2).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "cle": "vpr1-1",
+   "id": "100372",
+   "nom": "Vis de plaque (dans la traverse)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -9.05,
+    70.95,
+    29.0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 7.0,
+    "echelle": 2.0
+   },
+   "note": "Trou ø5,5 x 18 de la traverse haute, à 55 du bout (AA-760456-10 ; notice p. 5).",
+   "suit": "plaqueav"
+  },
+  {
+   "cle": "vpr11",
+   "id": "100372",
+   "nom": "Vis de plaque (dans la traverse)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    9.05,
+    70.95,
+    29.0
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 7.0,
+    "echelle": 2.0
+   },
+   "note": "Trou ø5,5 x 18 de la traverse haute, à 55 du bout (AA-760456-10 ; notice p. 5).",
+   "suit": "plaqueav"
+  },
+  {
+   "cle": "vpp10",
+   "id": "100372",
+   "nom": "Vis de plaque (dans le plateau)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -6.4,
+    72.4,
+    29.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 9.0,
+    "echelle": 2.0
+   },
+   "note": "6 trous ø5 du plateau, 580 et 64 (AA-391813-9 ; notice p. 7).",
+   "suit": "plaqueav"
+  },
+  {
+   "cle": "vpp11",
+   "id": "100372",
+   "nom": "Vis de plaque (dans le plateau)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    0.0,
+    72.4,
+    29.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 9.0,
+    "echelle": 2.0
+   },
+   "note": "6 trous ø5 du plateau, 580 et 64 (AA-391813-9 ; notice p. 7).",
+   "suit": "plaqueav"
+  },
+  {
+   "cle": "vpp12",
+   "id": "100372",
+   "nom": "Vis de plaque (dans le plateau)",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    6.4,
+    72.4,
+    29.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 9.0,
+    "echelle": 2.0
+   },
+   "note": "6 trous ø5 du plateau, 580 et 64 (AA-391813-9 ; notice p. 7).",
+   "suit": "plaqueav"
+  },
+  {
+   "cle": "plateau",
+   "id": "pd-plateau",
+   "nom": "Plateau central",
+   "dims": [
+    26.0,
+    2.4,
+    80
+   ],
+   "pos": [
+    0,
+    73.0,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 26.0,
+    "echelle": 1
+   },
+   "note": "800 x 260 x 24 (AA-391813-9).",
+   "fil": "z",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "rabatg",
+   "id": "pd-rabat",
+   "nom": "Rabat",
+   "dims": [
+    63.0,
+    2.4,
+    80
+   ],
+   "pos": [
+    -44.6,
+    73.0,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 9.0,
+    "echelle": 1
+   },
+   "note": "800 x 630 x 24 (AA-391815-9).",
+   "fil": "z",
+   "suit": "plateau",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "toulg",
+   "id": "101363",
+   "nom": "Tourillon du rabat",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 2.5,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -66.25,
+    72.05,
+    0
+   ],
+   "suit": "rabatg",
+   "demontage": {
+    "etape": 15,
+    "echelle": 1.8
+   },
+   "note": "Trou ø10 x 15 à 98,5 du bout du rabat, au milieu (AA-391815-9) ; il entre dans le pied mobile. Collé en usine."
+  },
+  {
+   "cle": "chgar",
+   "id": "10005601",
+   "nom": "Charnière du rabat",
+   "type": "assemblage",
+   "matiere": "noir",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -13.05,
+    71.675,
+    -25.0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      -2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      -1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      0.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 9.0,
+    "echelle": 1.4
+   },
+   "note": "110 x 55 x 2,5, à cheval sur le joint (AA-2355032-2 ; notice p. 5, étape 3).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "plateau"
+  },
+  {
+   "cle": "vchgar1",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -17.5,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "vchgar2",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -17.5,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "vchgar3",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -14.7,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "vchgar4",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -14.7,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "vchgar5",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -11.4,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "vchgar6",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -11.4,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "vchgar7",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -8.6,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "vchgar8",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -8.6,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgar"
+  },
+  {
+   "cle": "chgav",
+   "id": "10005601",
+   "nom": "Charnière du rabat",
+   "type": "assemblage",
+   "matiere": "noir",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -13.05,
+    71.675,
+    25.0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      -2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      -1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      0.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 9.0,
+    "echelle": 1.4
+   },
+   "note": "110 x 55 x 2,5, à cheval sur le joint (AA-2355032-2 ; notice p. 5, étape 3).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "plateau"
+  },
+  {
+   "cle": "vchgav1",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -17.5,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "vchgav2",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -17.5,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "vchgav3",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -14.7,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "vchgav4",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -14.7,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "vchgav5",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -11.4,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "vchgav6",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -11.4,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "vchgav7",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -8.6,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "vchgav8",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    -8.6,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chgav"
+  },
+  {
+   "cle": "rabatd",
+   "id": "pd-rabat",
+   "nom": "Rabat",
+   "dims": [
+    63.0,
+    2.4,
+    80
+   ],
+   "pos": [
+    44.6,
+    73.0,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 9.0,
+    "echelle": 1
+   },
+   "note": "800 x 630 x 24 (AA-391815-9).",
+   "fil": "z",
+   "suit": "plateau",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "tould",
+   "id": "101363",
+   "nom": "Tourillon du rabat",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 2.5,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    66.25,
+    72.05,
+    0
+   ],
+   "suit": "rabatd",
+   "demontage": {
+    "etape": 15,
+    "echelle": 1.8
+   },
+   "note": "Trou ø10 x 15 à 98,5 du bout du rabat, au milieu (AA-391815-9) ; il entre dans le pied mobile. Collé en usine."
+  },
+  {
+   "cle": "chdar",
+   "id": "10005601",
+   "nom": "Charnière du rabat",
+   "type": "assemblage",
+   "matiere": "noir",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    13.05,
+    71.675,
+    -25.0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      -2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      -1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      0.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 9.0,
+    "echelle": 1.4
+   },
+   "note": "110 x 55 x 2,5, à cheval sur le joint (AA-2355032-2 ; notice p. 5, étape 3).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "plateau"
+  },
+  {
+   "cle": "vchdar1",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    8.6,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "vchdar2",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    8.6,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "vchdar3",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    11.4,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "vchdar4",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    11.4,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "vchdar5",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    14.7,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "vchdar6",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    14.7,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "vchdar7",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    17.5,
+    72.4,
+    -26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "vchdar8",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    17.5,
+    72.4,
+    -23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdar"
+  },
+  {
+   "cle": "chdav",
+   "id": "10005601",
+   "nom": "Charnière du rabat",
+   "type": "assemblage",
+   "matiere": "noir",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    13.05,
+    71.675,
+    25.0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      -2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.4,
+      0.25,
+      5.5
+     ],
+     "pos": [
+      2.8,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      -1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      0.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.3,
+      1.83
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "couleur": "#232427"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 9.0,
+    "echelle": 1.4
+   },
+   "note": "110 x 55 x 2,5, à cheval sur le joint (AA-2355032-2 ; notice p. 5, étape 3).",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "plateau"
+  },
+  {
+   "cle": "vchdav1",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    8.6,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "vchdav2",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    8.6,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "vchdav3",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    11.4,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "vchdav4",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    11.4,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "vchdav5",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    14.7,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "vchdav6",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    14.7,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "vchdav7",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    17.5,
+    72.4,
+    23.2
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "vchdav8",
+   "id": "100372",
+   "nom": "Vis de charnière",
+   "type": "vis",
+   "len": 1.7,
+   "d": 0.62,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "pos": [
+    17.5,
+    72.4,
+    26.8
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.0,
+    "echelle": 2.0
+   },
+   "note": "Trous ø5 à 16,5 et 44,5 du joint, pas de 36 (AA-391813-9, AA-391815-9 ; notice p. 5).",
+   "suit": "chdav"
+  },
+  {
+   "cle": "t1g",
+   "id": "pd-tiroir-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      -7.775,
+      52.65
+     ],
+     [
+      -6.525,
+      52.65
+     ],
+     [
+      -6.525,
+      53.65
+     ],
+     [
+      -7.125,
+      53.65
+     ],
+     [
+      -7.125,
+      54.05
+     ],
+     [
+      -6.525,
+      54.05
+     ],
+     [
+      -6.525,
+      71.45
+     ],
+     [
+      -7.775,
+      71.45
+     ],
+     [
+      -7.775,
+      68.3
+     ],
+     [
+      -7.175,
+      68.3
+     ],
+     [
+      -7.175,
+      67.0
+     ],
+     [
+      -7.775,
+      67.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.95
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 45.0,
+    "depl": [
+     0,
+     18.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12).",
+   "fil": "z",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trg0"
+   ]
+  },
+  {
+   "cle": "t1f",
+   "id": "pd-tiroir-facade",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -7.95,
+      0
+     ],
+     [
+      7.95,
+      0
+     ],
+     [
+      7.95,
+      18.9
+     ],
+     [
+      1.4,
+      18.9
+     ],
+     [
+      1.1,
+      16.1
+     ],
+     [
+      0.85,
+      15.9
+     ],
+     [
+      -0.85,
+      15.9
+     ],
+     [
+      -1.1,
+      16.1
+     ],
+     [
+      -1.4,
+      18.9
+     ],
+     [
+      -7.95,
+      18.9
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    52.65,
+    38.1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "159 x 189 x 18, encoche 28/20 x 30 (AA-391974-12).",
+   "fil": "y",
+   "suit": "t1g",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "t1d",
+   "id": "pd-tiroir-cote-d",
+   "nom": "Côté droit de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      7.775,
+      52.65
+     ],
+     [
+      6.525,
+      52.65
+     ],
+     [
+      6.525,
+      53.65
+     ],
+     [
+      7.125,
+      53.65
+     ],
+     [
+      7.125,
+      54.05
+     ],
+     [
+      6.525,
+      54.05
+     ],
+     [
+      6.525,
+      71.45
+     ],
+     [
+      7.775,
+      71.45
+     ],
+     [
+      7.775,
+      68.3
+     ],
+     [
+      7.175,
+      68.3
+     ],
+     [
+      7.175,
+      67.0
+     ],
+     [
+      7.775,
+      67.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.95
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12), en miroir.",
+   "fil": "z",
+   "suit": "t1g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trd0"
+   ]
+  },
+  {
+   "cle": "t1a",
+   "id": "pd-tiroir-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    13.05,
+    18.5,
+    1.25
+   ],
+   "pos": [
+    0,
+    61.9,
+    1.5
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "185 x 131 x 12,5 (AA-391973-8) ; à 1,75 du bout des côtés (trous ø6,5 à 8 du bout).",
+   "fil": "y",
+   "suit": "t1g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t1g",
+    "t1d"
+   ]
+  },
+  {
+   "cle": "t1b",
+   "id": "pd-tiroir-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    14.2,
+    0.32,
+    36.2
+   ],
+   "pos": [
+    0,
+    53.85,
+    19.7
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "362 x 142 x 3,2 (AA-391975-7), dans les rainures.",
+   "matiere": "plastique_blanc",
+   "couleur": "#F3F3F0",
+   "suit": "t1g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t1g",
+    "t1d",
+    "t1a",
+    "t1f"
+   ]
+  },
+  {
+   "cle": "t1gj-10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    58.9,
+    37.2
+   ],
+   "suit": "t1f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1ex-10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    58.9,
+    33.8
+   ],
+   "suit": "t1g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1gj10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    58.9,
+    37.2
+   ],
+   "suit": "t1f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1ex10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    58.9,
+    33.8
+   ],
+   "suit": "t1d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1gj-11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    65.3,
+    37.2
+   ],
+   "suit": "t1f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1ex-11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    65.3,
+    33.8
+   ],
+   "suit": "t1g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1gj11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    65.3,
+    37.2
+   ],
+   "suit": "t1f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1ex11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    65.3,
+    33.8
+   ],
+   "suit": "t1d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1to-1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    62.1,
+    36.95
+   ],
+   "suit": "t1g",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1kd-10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    56.55,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t1g"
+  },
+  {
+   "cle": "t1kd-11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    66.15,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t1g"
+  },
+  {
+   "cle": "t1to1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    62.1,
+    36.95
+   ],
+   "suit": "t1d",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t1kd10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    56.55,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t1d"
+  },
+  {
+   "cle": "t1kd11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    66.15,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t1d"
+  },
+  {
+   "cle": "t2g",
+   "id": "pd-tiroir-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      -7.775,
+      33.45
+     ],
+     [
+      -6.525,
+      33.45
+     ],
+     [
+      -6.525,
+      34.45
+     ],
+     [
+      -7.125,
+      34.45
+     ],
+     [
+      -7.125,
+      34.85
+     ],
+     [
+      -6.525,
+      34.85
+     ],
+     [
+      -6.525,
+      52.25
+     ],
+     [
+      -7.775,
+      52.25
+     ],
+     [
+      -7.775,
+      49.1
+     ],
+     [
+      -7.175,
+      49.1
+     ],
+     [
+      -7.175,
+      47.8
+     ],
+     [
+      -7.775,
+      47.8
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.95
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 45.0,
+    "depl": [
+     0,
+     9.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12).",
+   "fil": "z",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trg1"
+   ]
+  },
+  {
+   "cle": "t2f",
+   "id": "pd-tiroir-facade",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -7.95,
+      0
+     ],
+     [
+      7.95,
+      0
+     ],
+     [
+      7.95,
+      18.9
+     ],
+     [
+      1.4,
+      18.9
+     ],
+     [
+      1.1,
+      16.1
+     ],
+     [
+      0.85,
+      15.9
+     ],
+     [
+      -0.85,
+      15.9
+     ],
+     [
+      -1.1,
+      16.1
+     ],
+     [
+      -1.4,
+      18.9
+     ],
+     [
+      -7.95,
+      18.9
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    33.45,
+    38.1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "159 x 189 x 18, encoche 28/20 x 30 (AA-391974-12).",
+   "fil": "y",
+   "suit": "t2g",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "t2d",
+   "id": "pd-tiroir-cote-d",
+   "nom": "Côté droit de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      7.775,
+      33.45
+     ],
+     [
+      6.525,
+      33.45
+     ],
+     [
+      6.525,
+      34.45
+     ],
+     [
+      7.125,
+      34.45
+     ],
+     [
+      7.125,
+      34.85
+     ],
+     [
+      6.525,
+      34.85
+     ],
+     [
+      6.525,
+      52.25
+     ],
+     [
+      7.775,
+      52.25
+     ],
+     [
+      7.775,
+      49.1
+     ],
+     [
+      7.175,
+      49.1
+     ],
+     [
+      7.175,
+      47.8
+     ],
+     [
+      7.775,
+      47.8
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.95
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12), en miroir.",
+   "fil": "z",
+   "suit": "t2g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trd1"
+   ]
+  },
+  {
+   "cle": "t2a",
+   "id": "pd-tiroir-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    13.05,
+    18.5,
+    1.25
+   ],
+   "pos": [
+    0,
+    42.7,
+    1.5
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "185 x 131 x 12,5 (AA-391973-8) ; à 1,75 du bout des côtés (trous ø6,5 à 8 du bout).",
+   "fil": "y",
+   "suit": "t2g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t2g",
+    "t2d"
+   ]
+  },
+  {
+   "cle": "t2b",
+   "id": "pd-tiroir-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    14.2,
+    0.32,
+    36.2
+   ],
+   "pos": [
+    0,
+    34.65,
+    19.7
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "362 x 142 x 3,2 (AA-391975-7), dans les rainures.",
+   "matiere": "plastique_blanc",
+   "couleur": "#F3F3F0",
+   "suit": "t2g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t2g",
+    "t2d",
+    "t2a",
+    "t2f"
+   ]
+  },
+  {
+   "cle": "t2gj-10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    39.7,
+    37.2
+   ],
+   "suit": "t2f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2ex-10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    39.7,
+    33.8
+   ],
+   "suit": "t2g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2gj10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    39.7,
+    37.2
+   ],
+   "suit": "t2f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2ex10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    39.7,
+    33.8
+   ],
+   "suit": "t2d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2gj-11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    46.1,
+    37.2
+   ],
+   "suit": "t2f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2ex-11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    46.1,
+    33.8
+   ],
+   "suit": "t2g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2gj11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    46.1,
+    37.2
+   ],
+   "suit": "t2f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2ex11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    46.1,
+    33.8
+   ],
+   "suit": "t2d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2to-1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    42.9,
+    36.95
+   ],
+   "suit": "t2g",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2kd-10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    37.35,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t2g"
+  },
+  {
+   "cle": "t2kd-11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    46.95,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t2g"
+  },
+  {
+   "cle": "t2to1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    42.9,
+    36.95
+   ],
+   "suit": "t2d",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t2kd10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    37.35,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t2d"
+  },
+  {
+   "cle": "t2kd11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    46.95,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t2d"
+  },
+  {
+   "cle": "t3g",
+   "id": "pd-tiroir-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      -7.775,
+      14.25
+     ],
+     [
+      -6.525,
+      14.25
+     ],
+     [
+      -6.525,
+      15.25
+     ],
+     [
+      -7.125,
+      15.25
+     ],
+     [
+      -7.125,
+      15.65
+     ],
+     [
+      -6.525,
+      15.65
+     ],
+     [
+      -6.525,
+      33.05
+     ],
+     [
+      -7.775,
+      33.05
+     ],
+     [
+      -7.775,
+      29.9
+     ],
+     [
+      -7.175,
+      29.9
+     ],
+     [
+      -7.175,
+      28.6
+     ],
+     [
+      -7.775,
+      28.6
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.95
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 45.0,
+    "depl": [
+     0,
+     0.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12).",
+   "fil": "z",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trg2"
+   ]
+  },
+  {
+   "cle": "t3f",
+   "id": "pd-tiroir-facade",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -7.95,
+      0
+     ],
+     [
+      7.95,
+      0
+     ],
+     [
+      7.95,
+      18.9
+     ],
+     [
+      1.4,
+      18.9
+     ],
+     [
+      1.1,
+      16.1
+     ],
+     [
+      0.85,
+      15.9
+     ],
+     [
+      -0.85,
+      15.9
+     ],
+     [
+      -1.1,
+      16.1
+     ],
+     [
+      -1.4,
+      18.9
+     ],
+     [
+      -7.95,
+      18.9
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    14.25,
+    38.1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "159 x 189 x 18, encoche 28/20 x 30 (AA-391974-12).",
+   "fil": "y",
+   "suit": "t3g",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "t3d",
+   "id": "pd-tiroir-cote-d",
+   "nom": "Côté droit de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      7.775,
+      14.25
+     ],
+     [
+      6.525,
+      14.25
+     ],
+     [
+      6.525,
+      15.25
+     ],
+     [
+      7.125,
+      15.25
+     ],
+     [
+      7.125,
+      15.65
+     ],
+     [
+      6.525,
+      15.65
+     ],
+     [
+      6.525,
+      33.05
+     ],
+     [
+      7.775,
+      33.05
+     ],
+     [
+      7.775,
+      29.9
+     ],
+     [
+      7.175,
+      29.9
+     ],
+     [
+      7.175,
+      28.6
+     ],
+     [
+      7.775,
+      28.6
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.95
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12), en miroir.",
+   "fil": "z",
+   "suit": "t3g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trd2"
+   ]
+  },
+  {
+   "cle": "t3a",
+   "id": "pd-tiroir-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    13.05,
+    18.5,
+    1.25
+   ],
+   "pos": [
+    0,
+    23.5,
+    1.5
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "185 x 131 x 12,5 (AA-391973-8) ; à 1,75 du bout des côtés (trous ø6,5 à 8 du bout).",
+   "fil": "y",
+   "suit": "t3g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t3g",
+    "t3d"
+   ]
+  },
+  {
+   "cle": "t3b",
+   "id": "pd-tiroir-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    14.2,
+    0.32,
+    36.2
+   ],
+   "pos": [
+    0,
+    15.45,
+    19.7
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "362 x 142 x 3,2 (AA-391975-7), dans les rainures.",
+   "matiere": "plastique_blanc",
+   "couleur": "#F3F3F0",
+   "suit": "t3g",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t3g",
+    "t3d",
+    "t3a",
+    "t3f"
+   ]
+  },
+  {
+   "cle": "t3gj-10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    20.5,
+    37.2
+   ],
+   "suit": "t3f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3ex-10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    20.5,
+    33.8
+   ],
+   "suit": "t3g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3gj10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    20.5,
+    37.2
+   ],
+   "suit": "t3f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3ex10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    20.5,
+    33.8
+   ],
+   "suit": "t3d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3gj-11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    26.9,
+    37.2
+   ],
+   "suit": "t3f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3ex-11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    26.9,
+    33.8
+   ],
+   "suit": "t3g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3gj11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    26.9,
+    37.2
+   ],
+   "suit": "t3f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3ex11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    26.9,
+    33.8
+   ],
+   "suit": "t3d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3to-1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    23.7,
+    36.95
+   ],
+   "suit": "t3g",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3kd-10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    18.15,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t3g"
+  },
+  {
+   "cle": "t3kd-11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    27.75,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t3g"
+  },
+  {
+   "cle": "t3to1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    23.7,
+    36.95
+   ],
+   "suit": "t3d",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t3kd10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    18.15,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t3d"
+  },
+  {
+   "cle": "t3kd11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    27.75,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t3d"
+  },
+  {
+   "cle": "t4g",
+   "id": "pd-tiroir-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      7.775,
+      52.65
+     ],
+     [
+      6.525,
+      52.65
+     ],
+     [
+      6.525,
+      53.65
+     ],
+     [
+      7.125,
+      53.65
+     ],
+     [
+      7.125,
+      54.05
+     ],
+     [
+      6.525,
+      54.05
+     ],
+     [
+      6.525,
+      71.45
+     ],
+     [
+      7.775,
+      71.45
+     ],
+     [
+      7.775,
+      68.3
+     ],
+     [
+      7.175,
+      68.3
+     ],
+     [
+      7.175,
+      67.0
+     ],
+     [
+      7.775,
+      67.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.95
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 45.0,
+    "depl": [
+     0,
+     18.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12).",
+   "fil": "z",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trd0"
+   ]
+  },
+  {
+   "cle": "t4f",
+   "id": "pd-tiroir-facade",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -7.95,
+      0
+     ],
+     [
+      7.95,
+      0
+     ],
+     [
+      7.95,
+      18.9
+     ],
+     [
+      1.4,
+      18.9
+     ],
+     [
+      1.1,
+      16.1
+     ],
+     [
+      0.85,
+      15.9
+     ],
+     [
+      -0.85,
+      15.9
+     ],
+     [
+      -1.1,
+      16.1
+     ],
+     [
+      -1.4,
+      18.9
+     ],
+     [
+      -7.95,
+      18.9
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    52.65,
+    -38.1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "159 x 189 x 18, encoche 28/20 x 30 (AA-391974-12).",
+   "fil": "y",
+   "suit": "t4g",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "t4d",
+   "id": "pd-tiroir-cote-d",
+   "nom": "Côté droit de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      -7.775,
+      52.65
+     ],
+     [
+      -6.525,
+      52.65
+     ],
+     [
+      -6.525,
+      53.65
+     ],
+     [
+      -7.125,
+      53.65
+     ],
+     [
+      -7.125,
+      54.05
+     ],
+     [
+      -6.525,
+      54.05
+     ],
+     [
+      -6.525,
+      71.45
+     ],
+     [
+      -7.775,
+      71.45
+     ],
+     [
+      -7.775,
+      68.3
+     ],
+     [
+      -7.175,
+      68.3
+     ],
+     [
+      -7.175,
+      67.0
+     ],
+     [
+      -7.775,
+      67.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.95
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12), en miroir.",
+   "fil": "z",
+   "suit": "t4g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trg0"
+   ]
+  },
+  {
+   "cle": "t4a",
+   "id": "pd-tiroir-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    13.05,
+    18.5,
+    1.25
+   ],
+   "pos": [
+    0,
+    61.9,
+    -1.5
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "185 x 131 x 12,5 (AA-391973-8) ; à 1,75 du bout des côtés (trous ø6,5 à 8 du bout).",
+   "fil": "y",
+   "suit": "t4g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t4g",
+    "t4d"
+   ]
+  },
+  {
+   "cle": "t4b",
+   "id": "pd-tiroir-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    14.2,
+    0.32,
+    36.2
+   ],
+   "pos": [
+    0,
+    53.85,
+    -19.7
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "362 x 142 x 3,2 (AA-391975-7), dans les rainures.",
+   "matiere": "plastique_blanc",
+   "couleur": "#F3F3F0",
+   "suit": "t4g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t4g",
+    "t4d",
+    "t4a",
+    "t4f"
+   ]
+  },
+  {
+   "cle": "t4gj-10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    58.9,
+    -37.2
+   ],
+   "suit": "t4f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4ex-10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    58.9,
+    -33.8
+   ],
+   "suit": "t4g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4gj10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    58.9,
+    -37.2
+   ],
+   "suit": "t4f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4ex10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    58.9,
+    -33.8
+   ],
+   "suit": "t4d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4gj-11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    65.3,
+    -37.2
+   ],
+   "suit": "t4f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4ex-11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    65.3,
+    -33.8
+   ],
+   "suit": "t4g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4gj11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    65.3,
+    -37.2
+   ],
+   "suit": "t4f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4ex11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    65.3,
+    -33.8
+   ],
+   "suit": "t4d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4to-1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    62.1,
+    -36.95
+   ],
+   "suit": "t4g",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4kd-10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    56.55,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t4g"
+  },
+  {
+   "cle": "t4kd-11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    66.15,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t4g"
+  },
+  {
+   "cle": "t4to1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    62.1,
+    -36.95
+   ],
+   "suit": "t4d",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t4kd10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    56.55,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t4d"
+  },
+  {
+   "cle": "t4kd11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    66.15,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t4d"
+  },
+  {
+   "cle": "t5g",
+   "id": "pd-tiroir-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      7.775,
+      33.45
+     ],
+     [
+      6.525,
+      33.45
+     ],
+     [
+      6.525,
+      34.45
+     ],
+     [
+      7.125,
+      34.45
+     ],
+     [
+      7.125,
+      34.85
+     ],
+     [
+      6.525,
+      34.85
+     ],
+     [
+      6.525,
+      52.25
+     ],
+     [
+      7.775,
+      52.25
+     ],
+     [
+      7.775,
+      49.1
+     ],
+     [
+      7.175,
+      49.1
+     ],
+     [
+      7.175,
+      47.8
+     ],
+     [
+      7.775,
+      47.8
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.95
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 45.0,
+    "depl": [
+     0,
+     9.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12).",
+   "fil": "z",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trd1"
+   ]
+  },
+  {
+   "cle": "t5f",
+   "id": "pd-tiroir-facade",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -7.95,
+      0
+     ],
+     [
+      7.95,
+      0
+     ],
+     [
+      7.95,
+      18.9
+     ],
+     [
+      1.4,
+      18.9
+     ],
+     [
+      1.1,
+      16.1
+     ],
+     [
+      0.85,
+      15.9
+     ],
+     [
+      -0.85,
+      15.9
+     ],
+     [
+      -1.1,
+      16.1
+     ],
+     [
+      -1.4,
+      18.9
+     ],
+     [
+      -7.95,
+      18.9
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    33.45,
+    -38.1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "159 x 189 x 18, encoche 28/20 x 30 (AA-391974-12).",
+   "fil": "y",
+   "suit": "t5g",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "t5d",
+   "id": "pd-tiroir-cote-d",
+   "nom": "Côté droit de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      -7.775,
+      33.45
+     ],
+     [
+      -6.525,
+      33.45
+     ],
+     [
+      -6.525,
+      34.45
+     ],
+     [
+      -7.125,
+      34.45
+     ],
+     [
+      -7.125,
+      34.85
+     ],
+     [
+      -6.525,
+      34.85
+     ],
+     [
+      -6.525,
+      52.25
+     ],
+     [
+      -7.775,
+      52.25
+     ],
+     [
+      -7.775,
+      49.1
+     ],
+     [
+      -7.175,
+      49.1
+     ],
+     [
+      -7.175,
+      47.8
+     ],
+     [
+      -7.775,
+      47.8
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.95
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12), en miroir.",
+   "fil": "z",
+   "suit": "t5g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trg1"
+   ]
+  },
+  {
+   "cle": "t5a",
+   "id": "pd-tiroir-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    13.05,
+    18.5,
+    1.25
+   ],
+   "pos": [
+    0,
+    42.7,
+    -1.5
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "185 x 131 x 12,5 (AA-391973-8) ; à 1,75 du bout des côtés (trous ø6,5 à 8 du bout).",
+   "fil": "y",
+   "suit": "t5g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t5g",
+    "t5d"
+   ]
+  },
+  {
+   "cle": "t5b",
+   "id": "pd-tiroir-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    14.2,
+    0.32,
+    36.2
+   ],
+   "pos": [
+    0,
+    34.65,
+    -19.7
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "362 x 142 x 3,2 (AA-391975-7), dans les rainures.",
+   "matiere": "plastique_blanc",
+   "couleur": "#F3F3F0",
+   "suit": "t5g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t5g",
+    "t5d",
+    "t5a",
+    "t5f"
+   ]
+  },
+  {
+   "cle": "t5gj-10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    39.7,
+    -37.2
+   ],
+   "suit": "t5f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5ex-10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    39.7,
+    -33.8
+   ],
+   "suit": "t5g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5gj10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    39.7,
+    -37.2
+   ],
+   "suit": "t5f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5ex10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    39.7,
+    -33.8
+   ],
+   "suit": "t5d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5gj-11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    46.1,
+    -37.2
+   ],
+   "suit": "t5f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5ex-11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    46.1,
+    -33.8
+   ],
+   "suit": "t5g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5gj11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    46.1,
+    -37.2
+   ],
+   "suit": "t5f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5ex11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    46.1,
+    -33.8
+   ],
+   "suit": "t5d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5to-1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    42.9,
+    -36.95
+   ],
+   "suit": "t5g",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5kd-10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    37.35,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t5g"
+  },
+  {
+   "cle": "t5kd-11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    46.95,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t5g"
+  },
+  {
+   "cle": "t5to1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    42.9,
+    -36.95
+   ],
+   "suit": "t5d",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t5kd10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    37.35,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t5d"
+  },
+  {
+   "cle": "t5kd11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    46.95,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t5d"
+  },
+  {
+   "cle": "t6g",
+   "id": "pd-tiroir-cote-g",
+   "nom": "Côté gauche de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      7.775,
+      14.25
+     ],
+     [
+      6.525,
+      14.25
+     ],
+     [
+      6.525,
+      15.25
+     ],
+     [
+      7.125,
+      15.25
+     ],
+     [
+      7.125,
+      15.65
+     ],
+     [
+      6.525,
+      15.65
+     ],
+     [
+      6.525,
+      33.05
+     ],
+     [
+      7.775,
+      33.05
+     ],
+     [
+      7.775,
+      29.9
+     ],
+     [
+      7.175,
+      29.9
+     ],
+     [
+      7.175,
+      28.6
+     ],
+     [
+      7.775,
+      28.6
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.95
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 45.0,
+    "depl": [
+     0,
+     0.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12).",
+   "fil": "z",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trd2"
+   ]
+  },
+  {
+   "cle": "t6f",
+   "id": "pd-tiroir-facade",
+   "nom": "Façade de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -7.95,
+      0
+     ],
+     [
+      7.95,
+      0
+     ],
+     [
+      7.95,
+      18.9
+     ],
+     [
+      1.4,
+      18.9
+     ],
+     [
+      1.1,
+      16.1
+     ],
+     [
+      0.85,
+      15.9
+     ],
+     [
+      -0.85,
+      15.9
+     ],
+     [
+      -1.1,
+      16.1
+     ],
+     [
+      -1.4,
+      18.9
+     ],
+     [
+      -7.95,
+      18.9
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    14.25,
+    -38.1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 8.0,
+    "echelle": 1
+   },
+   "note": "159 x 189 x 18, encoche 28/20 x 30 (AA-391974-12).",
+   "fil": "y",
+   "suit": "t6g",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "cle": "t6d",
+   "id": "pd-tiroir-cote-d",
+   "nom": "Côté droit de tiroir",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 36.5,
+    "points": [
+     [
+      -7.775,
+      14.25
+     ],
+     [
+      -6.525,
+      14.25
+     ],
+     [
+      -6.525,
+      15.25
+     ],
+     [
+      -7.125,
+      15.25
+     ],
+     [
+      -7.125,
+      15.65
+     ],
+     [
+      -6.525,
+      15.65
+     ],
+     [
+      -6.525,
+      33.05
+     ],
+     [
+      -7.775,
+      33.05
+     ],
+     [
+      -7.775,
+      29.9
+     ],
+     [
+      -7.175,
+      29.9
+     ],
+     [
+      -7.175,
+      28.6
+     ],
+     [
+      -7.775,
+      28.6
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.95
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "365 x 188 x 12,5 (AA-391972-12), en miroir.",
+   "fil": "z",
+   "suit": "t6g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "trg2"
+   ]
+  },
+  {
+   "cle": "t6a",
+   "id": "pd-tiroir-arriere",
+   "nom": "Arrière de tiroir",
+   "dims": [
+    13.05,
+    18.5,
+    1.25
+   ],
+   "pos": [
+    0,
+    23.5,
+    -1.5
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1
+   },
+   "note": "185 x 131 x 12,5 (AA-391973-8) ; à 1,75 du bout des côtés (trous ø6,5 à 8 du bout).",
+   "fil": "y",
+   "suit": "t6g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t6g",
+    "t6d"
+   ]
+  },
+  {
+   "cle": "t6b",
+   "id": "pd-tiroir-fond",
+   "nom": "Fond de tiroir",
+   "dims": [
+    14.2,
+    0.32,
+    36.2
+   ],
+   "pos": [
+    0,
+    15.45,
+    -19.7
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 1
+   },
+   "note": "362 x 142 x 3,2 (AA-391975-7), dans les rainures.",
+   "matiere": "plastique_blanc",
+   "couleur": "#F3F3F0",
+   "suit": "t6g",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "t6g",
+    "t6d",
+    "t6a",
+    "t6f"
+   ]
+  },
+  {
+   "cle": "t6gj-10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    20.5,
+    -37.2
+   ],
+   "suit": "t6f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6ex-10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    20.5,
+    -33.8
+   ],
+   "suit": "t6g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6gj10",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    20.5,
+    -37.2
+   ],
+   "suit": "t6f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6ex10",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    20.5,
+    -33.8
+   ],
+   "suit": "t6d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6gj-11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    7.15,
+    26.9,
+    -37.2
+   ],
+   "suit": "t6f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6ex-11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    6.525,
+    26.9,
+    -33.8
+   ],
+   "suit": "t6g",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6gj11",
+   "id": "112996",
+   "nom": "Goujon d'excentrique",
+   "type": "goujon",
+   "d": 0.7,
+   "filet": 1.1,
+   "len": 3.4,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -7.15,
+    26.9,
+    -37.2
+   ],
+   "suit": "t6f",
+   "demontage": {
+    "etape": 4,
+    "sortie": 5.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø5 x 13 de la façade, 143 entre les côtés (AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6ex11",
+   "id": "110689",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.05,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -6.525,
+    26.9,
+    -33.8
+   ],
+   "suit": "t6d",
+   "demontage": {
+    "etape": 2,
+    "sortie": 5.0,
+    "tours": 1,
+    "echelle": 2.2
+   },
+   "note": "Trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout (AA-391972-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6to-1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    7.15,
+    23.7,
+    -36.95
+   ],
+   "suit": "t6g",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6kd-10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    18.15,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t6g"
+  },
+  {
+   "cle": "t6kd-11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    7.775,
+    27.75,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t6g"
+  },
+  {
+   "cle": "t6to1",
+   "id": "101345",
+   "nom": "Tourillon de façade",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -7.15,
+    23.7,
+    -36.95
+   ],
+   "suit": "t6d",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.0,
+    "echelle": 1.8
+   },
+   "note": "Trou ø6 x 20 au bout du côté, à 94 du bas (AA-391972-12, AA-391974-12 ; notice p. 11)."
+  },
+  {
+   "cle": "t6kd10",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    18.15,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t6d"
+  },
+  {
+   "cle": "t6kd11",
+   "id": "110519",
+   "nom": "Cheville de montage",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    -7.775,
+    27.75,
+    -1.5
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    },
+    {
+     "forme": "tore",
+     "d": 0.62,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E6DC"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6.0,
+    "echelle": 1.6
+   },
+   "note": "Par le trou ø6,5 du côté, dans le trou ø5,5 x 30 de l'arrière (AA-391972-12, AA-391973-8 ; notice p. 9 et 10).",
+   "suit": "t6d"
+  },
+  {
+   "cle": "tournevis",
+   "id": "110018",
+   "nom": "Tournevis",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "outil": true,
+   "pos": [
+    30.0,
+    45.0,
+    62.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 5.0,
+     "pos": [
+      0,
+      3.0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3A6EA5"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 5.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#C2C6CA"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 0.0,
+    "echelle": 1.2
+   },
+   "note": "Outil fourni (notice p. 3 et 11)."
+  },
+  {
+   "cle": "cle",
+   "id": "10083377",
+   "nom": "Clé hexagonale",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "outil": true,
+   "pos": [
+    36.0,
+    14.0,
+    45.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.8,
+     "pos": [
+      -2.2,
+      1.9,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 4.4,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -32
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.8,
+     "pos": [
+      2.2,
+      -1.9,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 0.0,
+    "echelle": 1.4
+   },
+   "note": "Outil fourni (notice p. 3 et 6)."
+  }
+ ]
+}
