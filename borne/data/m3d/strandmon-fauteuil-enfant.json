@@ -1,0 +1,4822 @@
+{
+ "notice": "AA-2026481-3",
+ "titre": "STRANDMON Fauteuil enfant",
+ "params": {},
+ "sources": {
+  "cotes": "PDoc AA-2031696, 2031694, 2683840, 2031695, 2031697",
+  "montage": "notice AA-2026481-3, étapes 1 à 11"
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 pieds",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Dévisser les 2 vis du côté droit, retirer les rondelles",
+   "notice": "étapes 10 et 9"
+  },
+  {
+   "titre": "Retirer l'accoudoir droit (vers l'arrière, puis le soulever)",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Dévisser les 2 vis du côté gauche, retirer les rondelles",
+   "notice": "étapes 7 et 6"
+  },
+  {
+   "titre": "Retirer l'accoudoir gauche (vers l'arrière, puis le soulever)",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 équerres à goupille",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Dévisser les 2 écrous dans l'assise, retirer les rondelles",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Séparer l'assise du dossier",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 2 goujons filetés du dossier",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "matiere": "tissu",
+   "couleur": "#75777b",
+   "id": "pd-dossier",
+   "cle": "dos",
+   "nom": "dossier",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 6.4,
+    "points": [
+     [
+      -16.25,
+      0
+     ],
+     [
+      16.25,
+      0
+     ],
+     [
+      21.5,
+      56
+     ],
+     {
+      "q": [
+       21.6,
+       59.8,
+       17,
+       59.8
+      ]
+     },
+     [
+      -17,
+      59.8
+     ],
+     {
+      "q": [
+       -21.6,
+       59.8,
+       -21.5,
+       56
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0.0,
+    8.5,
+    -13.65
+   ],
+   "rot": [
+    -12.8,
+    0,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 8,
+    "sortie": 0
+   }
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#75777b",
+   "partie": true,
+   "suit": "dos",
+   "demontage": {
+    "etape": 8
+   },
+   "id": "pd-dossier",
+   "cle": "dos-mousse",
+   "nom": "dossier rembourrage",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.6,
+    "points": [
+     [
+      -15.5,
+      16
+     ],
+     [
+      15.5,
+      16
+     ],
+     [
+      19.8,
+      52
+     ],
+     {
+      "q": [
+       20,
+       58.5,
+       15,
+       58.5
+      ]
+     },
+     [
+      -15,
+      58.5
+     ],
+     {
+      "q": [
+       -20,
+       58.5,
+       -19.8,
+       52
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0.0,
+    9.519,
+    -9.164
+   ],
+   "rot": [
+    -12.8,
+    0,
+    0
+   ],
+   "fil": "x",
+   "estime": true,
+   "dans": [
+    "dos"
+   ]
+  },
+  {
+   "partie": true,
+   "suit": "dos",
+   "demontage": {
+    "etape": 8,
+    "echelle": 1
+   },
+   "id": "pd-dossier",
+   "cle": "boutons",
+   "nom": "boutons",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "estime": true,
+   "dans": [
+    "dos",
+    "dos-mousse"
+   ],
+   "elements": [
+    {
+     "forme": "sphere",
+     "d": 3.0,
+     "pos": [
+      -8.5,
+      50.786,
+      -17.104
+     ],
+     "matiere": "tissu",
+     "couleur": "#696b70"
+    },
+    {
+     "forme": "sphere",
+     "d": 3.0,
+     "pos": [
+      0.0,
+      50.786,
+      -17.104
+     ],
+     "matiere": "tissu",
+     "couleur": "#696b70"
+    },
+    {
+     "forme": "sphere",
+     "d": 3.0,
+     "pos": [
+      8.5,
+      50.786,
+      -17.104
+     ],
+     "matiere": "tissu",
+     "couleur": "#696b70"
+    }
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "rail-1",
+   "nom": "assise cote",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.8,
+    "points": [
+     [
+      -10.45,
+      9.2
+     ],
+     [
+      29.15,
+      8.5
+     ],
+     [
+      29.15,
+      18.5
+     ],
+     [
+      -10.45,
+      14.2
+     ]
+    ]
+   },
+   "pos": [
+    -17.181,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    -7.181,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_clair",
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "depl": [
+     0,
+     -3,
+     15
+    ]
+   }
+  },
+  {
+   "id": "pd-assise",
+   "cle": "rail1",
+   "nom": "assise cote",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.8,
+    "points": [
+     [
+      -10.45,
+      9.2
+     ],
+     [
+      29.15,
+      8.5
+     ],
+     [
+      29.15,
+      18.5
+     ],
+     [
+      -10.45,
+      14.2
+     ]
+    ]
+   },
+   "pos": [
+    17.181,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    7.181,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 8
+   },
+   "dans": [
+    "rail-1"
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "partie": true,
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 8
+   },
+   "cle": "r-arr",
+   "nom": "assise traverse arriere",
+   "dims": [
+    30.6,
+    5.6,
+    1.8
+   ],
+   "pos": [
+    0.0,
+    11.2,
+    -9.55
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "dans": [
+    "rail-1",
+    "rail1"
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "partie": true,
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 8
+   },
+   "matiere": "tissu",
+   "couleur": "#75777b",
+   "cle": "tablier",
+   "nom": "assise tablier avant",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 12.6,
+    "points": [
+     [
+      -22.15,
+      23.95
+     ],
+     [
+      22.15,
+      23.95
+     ],
+     [
+      22.15,
+      28.15
+     ],
+     {
+      "q": [
+       22.15,
+       30.85,
+       17,
+       30.85
+      ]
+     },
+     [
+      -17,
+      30.85
+     ],
+     {
+      "q": [
+       -22.15,
+       30.85,
+       -22.15,
+       28.15
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    14.8,
+    0
+   ],
+   "fil": "x",
+   "dans": [
+    "rail-1",
+    "rail1"
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "partie": true,
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 8
+   },
+   "matiere": "tissu",
+   "couleur": "#75777b",
+   "cle": "coussin",
+   "nom": "assise coussin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 6.5,
+    "points": [
+     [
+      -16.4,
+      -10.25
+     ],
+     [
+      16.4,
+      -10.25
+     ],
+     [
+      21.8,
+      25.15
+     ],
+     [
+      22.15,
+      28.65
+     ],
+     {
+      "q": [
+       22.15,
+       30.85,
+       17,
+       30.85
+      ]
+     },
+     [
+      -17,
+      30.85
+     ],
+     {
+      "q": [
+       -22.15,
+       30.85,
+       -22.15,
+       28.65
+      ]
+     },
+     [
+      -21.8,
+      25.15
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    24.4,
+    0
+   ],
+   "fil": "x",
+   "estime": true,
+   "dans": [
+    "rail-1",
+    "rail1",
+    "tablier",
+    "r-arr"
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "partie": true,
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 8
+   },
+   "cle": "sangle",
+   "nom": "assise dessus",
+   "dims": [
+    30,
+    0.5,
+    34
+   ],
+   "pos": [
+    0.0,
+    19.5,
+    7.15
+   ],
+   "matiere": "bois_brut",
+   "estime": true,
+   "dans": [
+    "rail-1",
+    "rail1",
+    "coussin",
+    "tablier",
+    "r-arr"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#75777b",
+   "id": "pd-acc-d",
+   "cle": "acc-d",
+   "nom": "accoudoir droit",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      -27.25,
+      67.977
+     ],
+     [
+      -26.596,
+      69.72
+     ],
+     [
+      -16.139,
+      71.027
+     ],
+     [
+      -12.653,
+      70.374
+     ],
+     [
+      -10.692,
+      68.195
+     ],
+     [
+      -10.257,
+      63.838
+     ],
+     [
+      -10.257,
+      55.123
+     ],
+     [
+      -11.564,
+      51.419
+     ],
+     [
+      -13.089,
+      49.241
+     ],
+     [
+      -12.871,
+      44.23
+     ],
+     [
+      -11.564,
+      39.219
+     ],
+     [
+      -9.167,
+      35.951
+     ],
+     [
+      -5.681,
+      35.951
+     ],
+     [
+      22.641,
+      41.18
+     ],
+     [
+      24.166,
+      40.308
+     ],
+     [
+      23.077,
+      8.5
+     ],
+     [
+      -18.1,
+      8.5
+     ],
+     [
+      -22.239,
+      20.918
+     ],
+     [
+      -25.289,
+      40.526
+     ],
+     [
+      -26.814,
+      57.302
+     ]
+    ]
+   },
+   "pos": [
+    17.852,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    7.181,
+    -7.463
+   ],
+   "fil": "y",
+   "dans": [
+    "dos",
+    "dos-mousse",
+    "rail-1",
+    "rail1",
+    "coussin",
+    "tablier",
+    "r-arr",
+    "sangle"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     17,
+     7,
+     -2
+    ]
+   }
+  },
+  {
+   "id": "pd-acc-d",
+   "partie": true,
+   "cle": "bourrelet-d",
+   "nom": "bourrelet",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "acc-d",
+   "estime": true,
+   "dans": [
+    "acc-d",
+    "dos",
+    "dos-mousse",
+    "coussin",
+    "tablier"
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 5.8,
+     "points": [
+      [
+       19.539,
+       33.569,
+       -9.603
+      ],
+      [
+       20.668,
+       34.222,
+       -1.324
+      ],
+      [
+       22.629,
+       36.619,
+       11.748
+      ],
+      [
+       24.256,
+       38.144,
+       23.077
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#75777b"
+    },
+    {
+     "forme": "courbe",
+     "d": 2.6,
+     "points": [
+      [
+       23.039,
+       68.849,
+       -24.853
+      ],
+      [
+       24.416,
+       69.72,
+       -14.832
+      ],
+      [
+       24.343,
+       66.016,
+       -11.564
+      ],
+      [
+       22.83,
+       54.469,
+       -11.564
+      ],
+      [
+       21.73,
+       48.587,
+       -14.178
+      ],
+      [
+       20.726,
+       39.873,
+       -13.089
+      ],
+      [
+       20.68,
+       36.169,
+       -9.603
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#75777b"
+    },
+    {
+     "forme": "sphere",
+     "d": 5.8,
+     "pos": [
+      24.256,
+      38.144,
+      23.077
+     ],
+     "matiere": "tissu",
+     "couleur": "#75777b"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "150022",
+   "type": "assemblage",
+   "nom": "150022 d",
+   "cle": "eq-d",
+   "pos": [
+    20.114,
+    52.2,
+    -23.219
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      5.4,
+      3.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.8,
+     "pos": [
+      0.5,
+      -1.6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.7,
+     "points": [
+      [
+       0,
+       -1.3,
+       0
+      ],
+      [
+       -1.8,
+       -1.3,
+       0
+      ],
+      [
+       -2.4,
+       -1.9,
+       0
+      ],
+      [
+       -2.6,
+       -3.2,
+       0
+      ],
+      [
+       -3.0,
+       -4.2,
+       0
+      ]
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "acc-d",
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "echelle": 1.3
+   }
+  },
+  {
+   "id": "101084",
+   "type": "assemblage",
+   "nom": "101084 d",
+   "pos": [
+    21.006,
+    53.598,
+    -23.546
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.2,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.125,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.86,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.58,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.29999999999999993,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.019999999999999907,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2600000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.5400000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "acc-d",
+   "demontage": {
+    "etape": 6,
+    "sortie": 10,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "120924",
+   "type": "assemblage",
+   "nom": "120924 d 0",
+   "pos": [
+    17.74,
+    11.55,
+    -3.503
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.4,
+     "segments": 6,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 4.5,
+     "pos": [
+      0,
+      -0.20000000000000018,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.31,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0300000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.47,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.19,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.34999999999999987,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2100000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.4900000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.77,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.0500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.3300000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.6100000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.8900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100829",
+   "type": "rondelle",
+   "nom": "100829 d 0",
+   "pos": [
+    15.76,
+    11.55,
+    -3.503
+   ],
+   "d": 1.6,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "120924",
+   "type": "assemblage",
+   "nom": "120924 d 1",
+   "pos": [
+    20.1,
+    14.818,
+    15.234
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.4,
+     "segments": 6,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 4.5,
+     "pos": [
+      0,
+      -0.20000000000000018,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.31,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0300000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.47,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.19,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.34999999999999987,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2100000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.4900000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.77,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.0500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.3300000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.6100000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.8900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100829",
+   "type": "rondelle",
+   "nom": "100829 d 1",
+   "pos": [
+    18.12,
+    14.818,
+    15.234
+   ],
+   "d": 1.6,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#75777b",
+   "id": "pd-acc-g",
+   "cle": "acc-g",
+   "nom": "accoudoir gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      -27.25,
+      67.977
+     ],
+     [
+      -26.596,
+      69.72
+     ],
+     [
+      -16.139,
+      71.027
+     ],
+     [
+      -12.653,
+      70.374
+     ],
+     [
+      -10.692,
+      68.195
+     ],
+     [
+      -10.257,
+      63.838
+     ],
+     [
+      -10.257,
+      55.123
+     ],
+     [
+      -11.564,
+      51.419
+     ],
+     [
+      -13.089,
+      49.241
+     ],
+     [
+      -12.871,
+      44.23
+     ],
+     [
+      -11.564,
+      39.219
+     ],
+     [
+      -9.167,
+      35.951
+     ],
+     [
+      -5.681,
+      35.951
+     ],
+     [
+      22.641,
+      41.18
+     ],
+     [
+      24.166,
+      40.308
+     ],
+     [
+      23.077,
+      8.5
+     ],
+     [
+      -18.1,
+      8.5
+     ],
+     [
+      -22.239,
+      20.918
+     ],
+     [
+      -25.289,
+      40.526
+     ],
+     [
+      -26.814,
+      57.302
+     ]
+    ]
+   },
+   "pos": [
+    -17.852,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    -7.181,
+    7.463
+   ],
+   "fil": "y",
+   "dans": [
+    "dos",
+    "dos-mousse",
+    "rail-1",
+    "rail1",
+    "coussin",
+    "tablier",
+    "r-arr",
+    "sangle"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 0,
+    "depl": [
+     -17,
+     7,
+     -2
+    ]
+   }
+  },
+  {
+   "id": "pd-acc-g",
+   "partie": true,
+   "cle": "bourrelet-g",
+   "nom": "bourrelet",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "acc-g",
+   "estime": true,
+   "dans": [
+    "acc-g",
+    "dos",
+    "dos-mousse",
+    "coussin",
+    "tablier"
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 5.8,
+     "points": [
+      [
+       -19.539,
+       33.569,
+       -9.603
+      ],
+      [
+       -20.668,
+       34.222,
+       -1.324
+      ],
+      [
+       -22.629,
+       36.619,
+       11.748
+      ],
+      [
+       -24.256,
+       38.144,
+       23.077
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#75777b"
+    },
+    {
+     "forme": "courbe",
+     "d": 2.6,
+     "points": [
+      [
+       -23.039,
+       68.849,
+       -24.853
+      ],
+      [
+       -24.416,
+       69.72,
+       -14.832
+      ],
+      [
+       -24.343,
+       66.016,
+       -11.564
+      ],
+      [
+       -22.83,
+       54.469,
+       -11.564
+      ],
+      [
+       -21.73,
+       48.587,
+       -14.178
+      ],
+      [
+       -20.726,
+       39.873,
+       -13.089
+      ],
+      [
+       -20.68,
+       36.169,
+       -9.603
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#75777b"
+    },
+    {
+     "forme": "sphere",
+     "d": 5.8,
+     "pos": [
+      -24.256,
+      38.144,
+      23.077
+     ],
+     "matiere": "tissu",
+     "couleur": "#75777b"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "150022",
+   "type": "assemblage",
+   "nom": "150022 g",
+   "cle": "eq-g",
+   "pos": [
+    -20.114,
+    52.2,
+    -23.219
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      5.4,
+      3.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.8,
+     "pos": [
+      -0.5,
+      -1.6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.7,
+     "points": [
+      [
+       0,
+       -1.3,
+       0
+      ],
+      [
+       1.8,
+       -1.3,
+       0
+      ],
+      [
+       2.4,
+       -1.9,
+       0
+      ],
+      [
+       2.6,
+       -3.2,
+       0
+      ],
+      [
+       3.0,
+       -4.2,
+       0
+      ]
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "suit": "acc-g",
+   "demontage": {
+    "etape": 6,
+    "sortie": 6,
+    "echelle": 1.3
+   }
+  },
+  {
+   "id": "101084",
+   "type": "assemblage",
+   "nom": "101084 g",
+   "pos": [
+    -21.006,
+    53.598,
+    -23.546
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.2,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 1.75,
+     "pos": [
+      0,
+      -0.125,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.86,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.58,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.29999999999999993,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.019999999999999907,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2600000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.5400000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "acc-g",
+   "demontage": {
+    "etape": 6,
+    "sortie": 10,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "120924",
+   "type": "assemblage",
+   "nom": "120924 g 0",
+   "pos": [
+    -17.74,
+    11.55,
+    -3.503
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.4,
+     "segments": 6,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 4.5,
+     "pos": [
+      0,
+      -0.20000000000000018,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.31,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0300000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.47,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.19,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.34999999999999987,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2100000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.4900000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.77,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.0500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.3300000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.6100000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.8900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100829",
+   "type": "rondelle",
+   "nom": "100829 g 0",
+   "pos": [
+    -15.76,
+    11.55,
+    -3.503
+   ],
+   "d": 1.6,
+   "e": 0.15,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "120924",
+   "type": "assemblage",
+   "nom": "120924 g 1",
+   "pos": [
+    -20.1,
+    14.818,
+    15.234
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.4,
+     "segments": 6,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 4.5,
+     "pos": [
+      0,
+      -0.20000000000000018,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.31,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0300000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.47,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.19,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.6299999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.34999999999999987,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2100000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.4900000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.77,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.0500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.3300000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.6100000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.8900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100829",
+   "type": "rondelle",
+   "nom": "100829 g 1",
+   "pos": [
+    -18.12,
+    14.818,
+    15.234
+   ],
+   "d": 1.6,
+   "e": 0.15,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3,
+    "depl": [
+     0,
+     -15,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "pd-acc-d",
+   "partie": true,
+   "cle": "ame-haut-d",
+   "nom": "ame haut",
+   "pos": [
+    24.26,
+    70.3,
+    -19.85
+   ],
+   "dims": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "fil": "y",
+   "suit": "acc-d",
+   "dans": [
+    "acc-d",
+    "dos",
+    "dos-mousse",
+    "coussin",
+    "tablier"
+   ],
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-acc-d",
+   "partie": true,
+   "cle": "ame-av-d",
+   "nom": "ame av",
+   "pos": [
+    27.35,
+    38.5,
+    22.35
+   ],
+   "dims": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "fil": "y",
+   "suit": "acc-d",
+   "dans": [
+    "acc-d",
+    "dos",
+    "dos-mousse",
+    "coussin",
+    "tablier"
+   ],
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-acc-g",
+   "partie": true,
+   "cle": "ame-haut-g",
+   "nom": "ame haut",
+   "pos": [
+    -24.26,
+    70.3,
+    -19.85
+   ],
+   "dims": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "fil": "y",
+   "suit": "acc-g",
+   "dans": [
+    "acc-g",
+    "dos",
+    "dos-mousse",
+    "coussin",
+    "tablier"
+   ],
+   "demontage": {
+    "etape": 5
+   }
+  },
+  {
+   "id": "pd-acc-g",
+   "partie": true,
+   "cle": "ame-av-g",
+   "nom": "ame av",
+   "pos": [
+    -27.35,
+    38.5,
+    22.35
+   ],
+   "dims": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "fil": "y",
+   "suit": "acc-g",
+   "dans": [
+    "acc-g",
+    "dos",
+    "dos-mousse",
+    "coussin",
+    "tablier"
+   ],
+   "demontage": {
+    "etape": 5
+   }
+  },
+  {
+   "id": "pd-dossier",
+   "partie": true,
+   "cle": "ame-ar",
+   "nom": "ame arriere",
+   "pos": [
+    0.0,
+    65.391,
+    -29.549
+   ],
+   "dims": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "fil": "y",
+   "suit": "dos",
+   "dans": [
+    "dos",
+    "dos-mousse"
+   ],
+   "demontage": {
+    "etape": 8
+   }
+  },
+  {
+   "id": "100016",
+   "type": "assemblage",
+   "nom": "100016 g",
+   "pos": [
+    -9.4,
+    11.0,
+    -9.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 4.8,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.26,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.9799999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.6999999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.4199999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.1399999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.8599999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.5799999999999996,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.2999999999999996,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.019999999999999574,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2600000000000007,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.5400000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.8200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.1000000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.3800000000000008,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.6600000000000006,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.9400000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      2.2200000000000006,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100829",
+   "type": "rondelle",
+   "nom": "100829 tige g",
+   "pos": [
+    -9.4,
+    11.0,
+    -8.57
+   ],
+   "d": 1.6,
+   "e": 0.15,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 4,
+    "depl": [
+     0,
+     -11,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "100710",
+   "type": "assemblage",
+   "nom": "100710 g",
+   "pos": [
+    -9.4,
+    11.0,
+    -8.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.5,
+     "segments": 6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.52,
+     "matiere": "noir",
+     "tourne": true
+    }
+   ],
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     -11,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "100016",
+   "type": "assemblage",
+   "nom": "100016 d",
+   "pos": [
+    9.4,
+    11.0,
+    -9.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.516,
+     "len": 4.8,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.26,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.9799999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.6999999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.4199999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.1399999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.8599999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.5799999999999996,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.2999999999999996,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.019999999999999574,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.2600000000000007,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.5400000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      0.8200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.1000000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.3800000000000008,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.6600000000000006,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      1.9400000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.54,
+     "e": 0.1,
+     "pos": [
+      0,
+      2.2200000000000006,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100829",
+   "type": "rondelle",
+   "nom": "100829 tige d",
+   "pos": [
+    9.4,
+    11.0,
+    -8.57
+   ],
+   "d": 1.6,
+   "e": 0.15,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 4,
+    "depl": [
+     0,
+     -11,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "100710",
+   "type": "assemblage",
+   "nom": "100710 d",
+   "pos": [
+    9.4,
+    11.0,
+    -8.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.5,
+     "segments": 6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.52,
+     "matiere": "noir",
+     "tourne": true
+    }
+   ],
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     -11,
+     0
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "191111",
+   "type": "assemblage",
+   "nom": "191111 g av",
+   "cle": "pied-gav",
+   "estime": true,
+   "pos": [
+    -18.5,
+    4.25,
+    25.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -4.25
+      ],
+      [
+       0.95,
+       -4.25
+      ],
+      [
+       1.05,
+       -3.9
+      ],
+      [
+       1.75,
+       4.1
+      ],
+      [
+       1.6,
+       4.25
+      ],
+      [
+       0,
+       4.25
+      ]
+     ],
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#221e1c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6880000000000001,
+     "len": 2.0,
+     "pos": [
+      0,
+      5.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.39,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.67,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.949999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.2299999999999995,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.51,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.79,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      6.07,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "191111",
+   "partie": true,
+   "cle": "ame-gav",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    8.5,
+    0.6
+   ],
+   "pos": [
+    -18.5,
+    4.25,
+    25.75
+   ],
+   "fil": "y",
+   "suit": "pied-gav",
+   "dans": [
+    "pied-gav"
+   ],
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "191111",
+   "type": "assemblage",
+   "nom": "191111 g ar",
+   "cle": "pied-gar",
+   "estime": true,
+   "pos": [
+    -14.5,
+    4.25,
+    -14.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -4.25
+      ],
+      [
+       0.95,
+       -4.25
+      ],
+      [
+       1.05,
+       -3.9
+      ],
+      [
+       1.75,
+       4.1
+      ],
+      [
+       1.6,
+       4.25
+      ],
+      [
+       0,
+       4.25
+      ]
+     ],
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#221e1c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6880000000000001,
+     "len": 2.0,
+     "pos": [
+      0,
+      5.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.39,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.67,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.949999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.2299999999999995,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.51,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.79,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      6.07,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "191111",
+   "partie": true,
+   "cle": "ame-gar",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    8.5,
+    0.6
+   ],
+   "pos": [
+    -14.5,
+    4.25,
+    -14.35
+   ],
+   "fil": "y",
+   "suit": "pied-gar",
+   "dans": [
+    "pied-gar"
+   ],
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "191111",
+   "type": "assemblage",
+   "nom": "191111 d av",
+   "cle": "pied-dav",
+   "estime": true,
+   "pos": [
+    18.5,
+    4.25,
+    25.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -4.25
+      ],
+      [
+       0.95,
+       -4.25
+      ],
+      [
+       1.05,
+       -3.9
+      ],
+      [
+       1.75,
+       4.1
+      ],
+      [
+       1.6,
+       4.25
+      ],
+      [
+       0,
+       4.25
+      ]
+     ],
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#221e1c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6880000000000001,
+     "len": 2.0,
+     "pos": [
+      0,
+      5.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.39,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.67,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.949999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.2299999999999995,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.51,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.79,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      6.07,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "rail-1",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "191111",
+   "partie": true,
+   "cle": "ame-dav",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    8.5,
+    0.6
+   ],
+   "pos": [
+    18.5,
+    4.25,
+    25.75
+   ],
+   "fil": "y",
+   "suit": "pied-dav",
+   "dans": [
+    "pied-dav"
+   ],
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "191111",
+   "type": "assemblage",
+   "nom": "191111 d ar",
+   "cle": "pied-dar",
+   "estime": true,
+   "pos": [
+    14.5,
+    4.25,
+    -14.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -4.25
+      ],
+      [
+       0.95,
+       -4.25
+      ],
+      [
+       1.05,
+       -3.9
+      ],
+      [
+       1.75,
+       4.1
+      ],
+      [
+       1.6,
+       4.25
+      ],
+      [
+       0,
+       4.25
+      ]
+     ],
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#221e1c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6880000000000001,
+     "len": 2.0,
+     "pos": [
+      0,
+      5.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.39,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.67,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      4.949999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.2299999999999995,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.51,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      5.79,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.7200000000000001,
+     "e": 0.1,
+     "pos": [
+      0,
+      6.07,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "191111",
+   "partie": true,
+   "cle": "ame-dar",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    8.5,
+    0.6
+   ],
+   "pos": [
+    14.5,
+    4.25,
+    -14.35
+   ],
+   "fil": "y",
+   "suit": "pied-dar",
+   "dans": [
+    "pied-dar"
+   ],
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "100089",
+   "type": "assemblage",
+   "nom": "cle 100089",
+   "outil": true,
+   "pos": [
+    34,
+    10,
+    22
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      11,
+      0.35
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.8,
+      0.35
+     ],
+     "pos": [
+      -0.75,
+      6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -20
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.8,
+      0.35
+     ],
+     "pos": [
+      0.75,
+      6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      20
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.8,
+      0.35
+     ],
+     "pos": [
+      -0.75,
+      -6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      20
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.8,
+      0.35
+     ],
+     "pos": [
+      0.75,
+      -6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -20
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  }
+ ]
+}

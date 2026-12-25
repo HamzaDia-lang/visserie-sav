@@ -1,0 +1,1016 @@
+{
+ "notice": "AA-1805955",
+ "titre": "ELVARLI tringle 80",
+ "sources": {
+  "cotes": "dessins PDoc 2526292, 2525014, 2525013, 2525016, 2525015, 2525018",
+  "montage": "notice AA-1805955-5, p. 3 à 5 (entre montants) ; p. 6 et 7 (sous un rail)"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Dévisser les 2 vis sous les supports",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Sortir la tringle des supports",
+   "notice": "étape 3 (p. 5)"
+  },
+  {
+   "titre": "Retirer les 2 vis (clé 4 mm) et les 2 supports",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Retirer les 2 écrous des montants",
+   "notice": "étape 1 (p. 3)"
+  },
+  {
+   "titre": "Pose sous un rail ou une échelle : 2 vis longues (clé 3 mm)",
+   "notice": "étape 1 des pages 6 et 7 : autre montage, à la place des supports"
+  }
+ ],
+ "vue": {
+  "demonte": [
+   0.25,
+   0.35,
+   0.9
+  ]
+ },
+ "pieces": [
+  {
+   "cle": "rail",
+   "id": "pd-tringle",
+   "nom": "Tringle",
+   "dims": [
+    79.8,
+    2.54,
+    2.54
+   ],
+   "forme": "cylindre",
+   "r": 1.27,
+   "h": 79.8,
+   "axe": "x",
+   "pos": [
+    0,
+    1.55,
+    0
+   ],
+   "note": "AA-2525014-1 : 798 x ø25,4, embouts posés en usine ; tube AA-2525013-1 ø25, L=795",
+   "demontage": {
+    "etape": 2,
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-support",
+   "nom": "Support gauche",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -41.1,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.125,
+      1.55,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "dims": [
+      0.25,
+      1.54,
+      3.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.34,
+      1.935,
+      -1.45
+     ],
+     "matiere": "plastique_blanc",
+     "dims": [
+      2.68,
+      0.77,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.34,
+      1.935,
+      1.45
+     ],
+     "matiere": "plastique_blanc",
+     "dims": [
+      2.68,
+      0.77,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.34,
+      1.1019,
+      -1.379
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      72,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.34,
+      0.3769,
+      -0.8523
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      36,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.34,
+      0.1,
+      0.0
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.34,
+      0.3769,
+      0.8523
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      -36,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.34,
+      1.1019,
+      1.379
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      -72,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "sup-1",
+   "dans": [
+    "rail"
+   ],
+   "teinte": true,
+   "note": "AA-2525016-1 : 31 de large, 26,8 de long"
+  },
+  {
+   "id": "100356",
+   "nom": "Vis sous le support",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.5,
+   "tete": "fraisee",
+   "pos": [
+    -39.15,
+    1.25,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "rail",
+    "sup-1"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4,
+    "tours": 6,
+    "echelle": 2.5
+   },
+   "etiquette": false,
+   "note": "M5x25 : vissée par le dessous, à travers le support, dans l'écrou de l'embout (p. 5 ; AA-2525018-1 : trou à 7,5 du bout)"
+  },
+  {
+   "id": "117784",
+   "nom": "Vis du support",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    -41.45,
+    1.32,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "rail",
+    "sup-1"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.5,
+    "depl": [
+     3,
+     0,
+     4
+    ],
+    "tours": 6,
+    "echelle": 2.5
+   },
+   "etiquette": false,
+   "note": "M6x12 : à travers le fond du support, dans l'écrou 146693 (p. 4)"
+  },
+  {
+   "id": "146693",
+   "nom": "Écrou du montant gauche",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -41.375,
+    1.32,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.06,
+     "len": 0.55
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.22,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.4,
+     "len": 0.1
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3,
+    "depl": [
+     -2,
+     -3,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": false,
+   "note": "Glissé dans le trou en forme de serrure du montant (p. 3) ; le montant n'est pas fourni"
+  },
+  {
+   "id": "pd-support",
+   "nom": "Support droit",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    41.1,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.125,
+      1.55,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "dims": [
+      0.25,
+      1.54,
+      3.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.34,
+      1.935,
+      -1.45
+     ],
+     "matiere": "plastique_blanc",
+     "dims": [
+      2.68,
+      0.77,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.34,
+      1.935,
+      1.45
+     ],
+     "matiere": "plastique_blanc",
+     "dims": [
+      2.68,
+      0.77,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.34,
+      1.1019,
+      -1.379
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      72,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.34,
+      0.3769,
+      -0.8523
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      36,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.34,
+      0.1,
+      0.0
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.34,
+      0.3769,
+      0.8523
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      -36,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.34,
+      1.1019,
+      1.379
+     ],
+     "matiere": "plastique_blanc",
+     "rot": [
+      -72,
+      0,
+      0
+     ],
+     "dims": [
+      2.68,
+      0.18,
+      0.98
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "sup1",
+   "dans": [
+    "rail"
+   ],
+   "teinte": true,
+   "note": "AA-2525016-1 : 31 de large, 26,8 de long"
+  },
+  {
+   "id": "100356",
+   "nom": "Vis sous le support",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.5,
+   "tete": "fraisee",
+   "pos": [
+    39.15,
+    1.25,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "rail",
+    "sup1"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4,
+    "tours": 6,
+    "echelle": 2.5
+   },
+   "etiquette": true,
+   "note": "M5x25 : vissée par le dessous, à travers le support, dans l'écrou de l'embout (p. 5 ; AA-2525018-1 : trou à 7,5 du bout)"
+  },
+  {
+   "id": "117784",
+   "nom": "Vis du support",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    41.45,
+    1.32,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "rail",
+    "sup1"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 3.5,
+    "depl": [
+     -3,
+     0,
+     4
+    ],
+    "tours": 6,
+    "echelle": 2.5
+   },
+   "etiquette": true,
+   "note": "M6x12 : à travers le fond du support, dans l'écrou 146693 (p. 4)"
+  },
+  {
+   "id": "146693",
+   "nom": "Écrou du montant droit",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    41.375,
+    1.32,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.06,
+     "len": 0.55
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.22,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.4,
+     "len": 0.1
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3,
+    "depl": [
+     2,
+     -3,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true,
+   "note": "Glissé dans le trou en forme de serrure du montant (p. 3) ; le montant n'est pas fourni"
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -35,
+    -7.5,
+    4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "droit": true,
+     "points": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       6.199999999999999,
+       0
+      ],
+      [
+       0.1,
+       6.4799999999999995,
+       0
+      ],
+      [
+       0.4,
+       6.6,
+       0
+      ],
+      [
+       2.4,
+       6.6,
+       0
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "outil": true,
+   "etiquette": true,
+   "note": "Clé fournie (notice p. 2)"
+  },
+  {
+   "id": "148599",
+   "nom": "Vis longue (pose sous un rail)",
+   "type": "vis",
+   "len": 7.5,
+   "d": 0.5,
+   "tete": "fraisee",
+   "pos": [
+    -20,
+    3.6,
+    3.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 5,
+    "sortie": 0.5,
+    "echelle": 1.5
+   },
+   "etiquette": false,
+   "note": "M5x75 (p. 6 et 7) : traverse le rail et la pièce d'écartement jusqu'à l'écrou de l'embout. Posée à côté : non utilisée avec les supports"
+  },
+  {
+   "id": "pd-entretoise",
+   "nom": "Pièce d'écartement (pose sous un rail)",
+   "dims": [
+    5.95,
+    2.1,
+    0.95
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.95,
+    "points": [
+     [
+      -2.975,
+      -1.05
+     ],
+     {
+      "q": [
+       -1.7,
+       0,
+       -2.975,
+       1.05
+      ]
+     },
+     [
+      2.975,
+      1.05
+     ],
+     [
+      2.975,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    -20,
+    1.05,
+    3.5
+   ],
+   "matiere": "plastique_blanc",
+   "outil": true,
+   "demontage": {
+    "etape": 5,
+    "sortie": 0.5
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "AA-2525015-1 : 59,5 x 21 x 9,5, bout creusé à la forme du tube"
+  },
+  {
+   "id": "148599",
+   "nom": "Vis longue (pose sous un rail)",
+   "type": "vis",
+   "len": 7.5,
+   "d": 0.5,
+   "tete": "fraisee",
+   "pos": [
+    20,
+    3.6,
+    3.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 5,
+    "sortie": 0.5,
+    "echelle": 1.5
+   },
+   "etiquette": true,
+   "note": "M5x75 (p. 6 et 7) : traverse le rail et la pièce d'écartement jusqu'à l'écrou de l'embout. Posée à côté : non utilisée avec les supports"
+  },
+  {
+   "id": "pd-entretoise",
+   "nom": "Pièce d'écartement (pose sous un rail)",
+   "dims": [
+    5.95,
+    2.1,
+    0.95
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.95,
+    "points": [
+     [
+      -2.975,
+      -1.05
+     ],
+     {
+      "q": [
+       -1.7,
+       0,
+       -2.975,
+       1.05
+      ]
+     },
+     [
+      2.975,
+      1.05
+     ],
+     [
+      2.975,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    20,
+    1.05,
+    3.5
+   ],
+   "matiere": "plastique_blanc",
+   "outil": true,
+   "demontage": {
+    "etape": 5,
+    "sortie": 0.5
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "note": "AA-2525015-1 : 59,5 x 21 x 9,5, bout creusé à la forme du tube"
+  },
+  {
+   "id": "100006",
+   "nom": "Clé hexagonale 3 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    34,
+    -7.5,
+    4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "droit": true,
+     "points": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       5.6,
+       0
+      ],
+      [
+       0.1,
+       5.88,
+       0
+      ],
+      [
+       0.4,
+       6.0,
+       0
+      ],
+      [
+       2.0,
+       6.0,
+       0
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "outil": true,
+   "etiquette": true,
+   "note": "Clé fournie (notice p. 2)"
+  }
+ ]
+}

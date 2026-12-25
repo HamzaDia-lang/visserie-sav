@@ -1,0 +1,5813 @@
+{
+ "notice": "AA-2612890-1",
+ "titre": "STRANDMON Repose-pieds avec rangement",
+ "params": {
+  "C": 0
+ },
+ "vue": {
+  "demonte": [
+   0.55,
+   0.12,
+   0.83
+  ]
+ },
+ "sources": {
+  "cotes": "PDoc AA-2584905, 2584862, 2584823, 2583526, 2583536, 2583553, 2583555, 2583565, 2583583, 2583597, 2583605, 2583701, 2584129, 2584138",
+  "montage": "notice AA-2612890-1, étapes 1 à 3"
+ },
+ "etapes": [
+  {
+   "titre": "Soulever et retirer le couvercle",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 4 plots sous le couvercle",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 4 patins sous les pieds",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 4 pieds",
+   "notice": "étape 1"
+  },
+  {
+   "titre": "Retirer les 4 rondelles",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-caisse",
+   "cle": "cote-av",
+   "nom": "grand cote avant",
+   "dims": [
+    53.2,
+    18,
+    1.5
+   ],
+   "pos": [
+    0,
+    23.3,
+    15.85
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair"
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "cote-arr",
+   "nom": "grand cote arriere",
+   "dims": [
+    53.2,
+    18,
+    1.5
+   ],
+   "pos": [
+    0,
+    23.3,
+    -15.85
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "cote-c-1",
+   "nom": "petit cote",
+   "dims": [
+    1.5,
+    18,
+    30.2
+   ],
+   "pos": [
+    -25.85,
+    23.3,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "trav-pied-1",
+   "nom": "traverse des pieds",
+   "dims": [
+    5.5,
+    1.5,
+    33.2
+   ],
+   "pos": [
+    -23.85,
+    13.25,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "trav-1",
+   "nom": "traverse",
+   "dims": [
+    42.2,
+    1.5,
+    2.5
+   ],
+   "pos": [
+    0,
+    13.25,
+    -15.35
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "cote-c1",
+   "nom": "petit cote",
+   "dims": [
+    1.5,
+    18,
+    30.2
+   ],
+   "pos": [
+    25.85,
+    23.3,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "trav-pied1",
+   "nom": "traverse des pieds",
+   "dims": [
+    5.5,
+    1.5,
+    33.2
+   ],
+   "pos": [
+    23.85,
+    13.25,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "trav1",
+   "nom": "traverse",
+   "dims": [
+    42.2,
+    1.5,
+    2.5
+   ],
+   "pos": [
+    0,
+    13.25,
+    15.35
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_clair",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "fond",
+   "nom": "fond",
+   "dims": [
+    53.2,
+    0.3,
+    33.2
+   ],
+   "pos": [
+    0,
+    14.15,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "bois_brut",
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "partie": true,
+   "cle": "grille",
+   "nom": "grille d'aeration",
+   "type": "cylindre",
+   "d": 4.6,
+   "len": 0.12,
+   "pos": [
+    0,
+    13.93,
+    0
+   ],
+   "matiere": "noir",
+   "suit": "cote-av",
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 5,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l0-1",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    -17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c0-1",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    -27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l01",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c01",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l1-1",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    -17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c1-1",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    -27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l11",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c11",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l2-1",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    -17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c2-1",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    -27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l21",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c21",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l3-1",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    -17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c3-1",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    -27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l31",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c31",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l4-1",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    -17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c4-1",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    -27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l41",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c41",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l5-1",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    -17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c5-1",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    -27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-l51",
+   "nom": "tissu",
+   "dims": [
+    54.8,
+    19.8,
+    0.8
+   ],
+   "pos": [
+    0,
+    22.4,
+    17.0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-caisse",
+   "cle": "tissu-c51",
+   "nom": "tissu",
+   "dims": [
+    0.8,
+    19.8,
+    33.2
+   ],
+   "pos": [
+    27.0,
+    22.4,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 5
+   },
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "estime": true,
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av",
+    "cote-arr",
+    "cote-c-1",
+    "cote-c1",
+    "trav-pied-1",
+    "trav-pied1",
+    "trav-1",
+    "trav1",
+    "fond"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "couv",
+   "nom": "traverse avant du couvercle",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.2,
+    "points": [
+     [
+      -19,
+      32.3
+     ],
+     [
+      19,
+      32.3
+     ],
+     [
+      19,
+      33.8
+     ],
+     [
+      27.5,
+      33.8
+     ],
+     [
+      27.5,
+      36.9
+     ],
+     [
+      -27.5,
+      36.9
+     ],
+     [
+      -27.5,
+      33.8
+     ],
+     [
+      -19,
+      33.8
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    16.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     22,
+     -4
+    ]
+   }
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "couv-arr",
+   "nom": "traverse arriere du couvercle",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.2,
+    "points": [
+     [
+      -19,
+      32.3
+     ],
+     [
+      19,
+      32.3
+     ],
+     [
+      19,
+      33.8
+     ],
+     [
+      27.5,
+      33.8
+     ],
+     [
+      27.5,
+      36.9
+     ],
+     [
+      -27.5,
+      36.9
+     ],
+     [
+      -27.5,
+      33.8
+     ],
+     [
+      -19,
+      33.8
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -16.4
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "couv"
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "couv-c-1",
+   "nom": "traverse de cote du couvercle",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.2,
+    "points": [
+     [
+      -9,
+      32.3
+     ],
+     [
+      9,
+      32.3
+     ],
+     [
+      9,
+      33.8
+     ],
+     [
+      15.3,
+      33.8
+     ],
+     [
+      15.3,
+      36.9
+     ],
+     [
+      -15.3,
+      36.9
+     ],
+     [
+      -15.3,
+      33.8
+     ],
+     [
+      -9,
+      33.8
+     ]
+    ]
+   },
+   "pos": [
+    -26.4,
+    0,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_clair",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "couv"
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "couv-c1",
+   "nom": "traverse de cote du couvercle",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.2,
+    "points": [
+     [
+      -9,
+      32.3
+     ],
+     [
+      9,
+      32.3
+     ],
+     [
+      9,
+      33.8
+     ],
+     [
+      15.3,
+      33.8
+     ],
+     [
+      15.3,
+      36.9
+     ],
+     [
+      -15.3,
+      36.9
+     ],
+     [
+      -15.3,
+      33.8
+     ],
+     [
+      -9,
+      33.8
+     ]
+    ]
+   },
+   "pos": [
+    26.4,
+    0,
+    0
+   ],
+   "fil": "z",
+   "matiere": "bois_clair",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "couv"
+  },
+  {
+   "partie": true,
+   "suit": "couv",
+   "demontage": {
+    "etape": 1
+   },
+   "id": "pd-couvercle",
+   "cle": "gousset-1-1",
+   "nom": "gousset de coin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      -27.5,
+      -17.5
+     ],
+     [
+      -19.0,
+      -17.5
+     ],
+     [
+      -19.0,
+      -15.3
+     ],
+     [
+      -25.3,
+      -9.0
+     ],
+     [
+      -27.5,
+      -9.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    33.05,
+    0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1"
+   ]
+  },
+  {
+   "partie": true,
+   "suit": "couv",
+   "demontage": {
+    "etape": 1
+   },
+   "id": "pd-couvercle",
+   "cle": "gousset-11",
+   "nom": "gousset de coin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      -27.5,
+      17.5
+     ],
+     [
+      -19.0,
+      17.5
+     ],
+     [
+      -19.0,
+      15.3
+     ],
+     [
+      -25.3,
+      9.0
+     ],
+     [
+      -27.5,
+      9.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    33.05,
+    0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1"
+   ]
+  },
+  {
+   "partie": true,
+   "suit": "couv",
+   "demontage": {
+    "etape": 1
+   },
+   "id": "pd-couvercle",
+   "cle": "gousset1-1",
+   "nom": "gousset de coin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      27.5,
+      -17.5
+     ],
+     [
+      19.0,
+      -17.5
+     ],
+     [
+      19.0,
+      -15.3
+     ],
+     [
+      25.3,
+      -9.0
+     ],
+     [
+      27.5,
+      -9.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    33.05,
+    0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1"
+   ]
+  },
+  {
+   "partie": true,
+   "suit": "couv",
+   "demontage": {
+    "etape": 1
+   },
+   "id": "pd-couvercle",
+   "cle": "gousset11",
+   "nom": "gousset de coin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      27.5,
+      17.5
+     ],
+     [
+      19.0,
+      17.5
+     ],
+     [
+      19.0,
+      15.3
+     ],
+     [
+      25.3,
+      9.0
+     ],
+     [
+      27.5,
+      9.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    33.05,
+    0
+   ],
+   "fil": "x",
+   "matiere": "bois_clair",
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "sangle-c0",
+   "nom": "sangle",
+   "dims": [
+    4.5,
+    0.2,
+    35
+   ],
+   "pos": [
+    -13.5,
+    37.0,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1
+   },
+   "matiere": "noir",
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv",
+    "couv-arr"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "sangle-c1",
+   "nom": "sangle",
+   "dims": [
+    4.5,
+    0.2,
+    35
+   ],
+   "pos": [
+    -4.5,
+    37.0,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1
+   },
+   "matiere": "noir",
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv",
+    "couv-arr"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "sangle-c2",
+   "nom": "sangle",
+   "dims": [
+    4.5,
+    0.2,
+    35
+   ],
+   "pos": [
+    4.5,
+    37.0,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1
+   },
+   "matiere": "noir",
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv",
+    "couv-arr"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "sangle-c3",
+   "nom": "sangle",
+   "dims": [
+    4.5,
+    0.2,
+    35
+   ],
+   "pos": [
+    13.5,
+    37.0,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1
+   },
+   "matiere": "noir",
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv",
+    "couv-arr"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "sangle-l-1",
+   "nom": "sangle",
+   "dims": [
+    55,
+    0.2,
+    4.5
+   ],
+   "pos": [
+    0,
+    37.2,
+    -6
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1
+   },
+   "matiere": "noir",
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv-c-1",
+    "couv-c1",
+    "sangle-c0",
+    "sangle-c1",
+    "sangle-c2",
+    "sangle-c3"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "cle": "sangle-l1",
+   "nom": "sangle",
+   "dims": [
+    55,
+    0.2,
+    4.5
+   ],
+   "pos": [
+    0,
+    37.2,
+    6
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 1
+   },
+   "matiere": "noir",
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv-c-1",
+    "couv-c1",
+    "sangle-c0",
+    "sangle-c1",
+    "sangle-c2",
+    "sangle-c3"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "coussin0",
+   "nom": "coussin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 39.6,
+    "points": [
+     [
+      -30,
+      37.3
+     ],
+     [
+      30,
+      37.3
+     ],
+     [
+      30,
+      41.5
+     ],
+     {
+      "q": [
+       30,
+       43.6,
+       27,
+       43.8
+      ]
+     },
+     [
+      12,
+      44
+     ],
+     [
+      -12,
+      44
+     ],
+     [
+      -27,
+      43.8
+     ],
+     {
+      "q": [
+       -30,
+       43.6,
+       -30,
+       41.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dans": [
+    "sangle-l-1",
+    "sangle-l1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l0-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin0"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c0-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    -28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin0"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l01",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin0"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#55595d",
+   "si": "C==0",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c01",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin0"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "coussin1",
+   "nom": "coussin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 39.6,
+    "points": [
+     [
+      -30,
+      37.3
+     ],
+     [
+      30,
+      37.3
+     ],
+     [
+      30,
+      41.5
+     ],
+     {
+      "q": [
+       30,
+       43.6,
+       27,
+       43.8
+      ]
+     },
+     [
+      12,
+      44
+     ],
+     [
+      -12,
+      44
+     ],
+     [
+      -27,
+      43.8
+     ],
+     {
+      "q": [
+       -30,
+       43.6,
+       -30,
+       41.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dans": [
+    "sangle-l-1",
+    "sangle-l1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l1-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c1-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    -28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l11",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#9c3a22",
+   "si": "C==1",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c11",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "coussin2",
+   "nom": "coussin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 39.6,
+    "points": [
+     [
+      -30,
+      37.3
+     ],
+     [
+      30,
+      37.3
+     ],
+     [
+      30,
+      41.5
+     ],
+     {
+      "q": [
+       30,
+       43.6,
+       27,
+       43.8
+      ]
+     },
+     [
+      12,
+      44
+     ],
+     [
+      -12,
+      44
+     ],
+     [
+      -27,
+      43.8
+     ],
+     {
+      "q": [
+       -30,
+       43.6,
+       -30,
+       41.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dans": [
+    "sangle-l-1",
+    "sangle-l1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l2-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin2"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c2-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    -28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin2"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l21",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin2"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#d8c3a0",
+   "si": "C==2",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c21",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin2"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "coussin3",
+   "nom": "coussin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 39.6,
+    "points": [
+     [
+      -30,
+      37.3
+     ],
+     [
+      30,
+      37.3
+     ],
+     [
+      30,
+      41.5
+     ],
+     {
+      "q": [
+       30,
+       43.6,
+       27,
+       43.8
+      ]
+     },
+     [
+      12,
+      44
+     ],
+     [
+      -12,
+      44
+     ],
+     [
+      -27,
+      43.8
+     ],
+     {
+      "q": [
+       -30,
+       43.6,
+       -30,
+       41.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dans": [
+    "sangle-l-1",
+    "sangle-l1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l3-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin3"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c3-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    -28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin3"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l31",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin3"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#e6c062",
+   "si": "C==3",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c31",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin3"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "coussin4",
+   "nom": "coussin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 39.6,
+    "points": [
+     [
+      -30,
+      37.3
+     ],
+     [
+      30,
+      37.3
+     ],
+     [
+      30,
+      41.5
+     ],
+     {
+      "q": [
+       30,
+       43.6,
+       27,
+       43.8
+      ]
+     },
+     [
+      12,
+      44
+     ],
+     [
+      -12,
+      44
+     ],
+     [
+      -27,
+      43.8
+     ],
+     {
+      "q": [
+       -30,
+       43.6,
+       -30,
+       41.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dans": [
+    "sangle-l-1",
+    "sangle-l1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l4-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin4"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c4-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    -28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin4"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l41",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin4"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#a59b8e",
+   "si": "C==4",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c41",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin4"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "coussin5",
+   "nom": "coussin",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 39.6,
+    "points": [
+     [
+      -30,
+      37.3
+     ],
+     [
+      30,
+      37.3
+     ],
+     [
+      30,
+      41.5
+     ],
+     {
+      "q": [
+       30,
+       43.6,
+       27,
+       43.8
+      ]
+     },
+     [
+      12,
+      44
+     ],
+     [
+      -12,
+      44
+     ],
+     [
+      -27,
+      43.8
+     ],
+     {
+      "q": [
+       -30,
+       43.6,
+       -30,
+       41.5
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dans": [
+    "sangle-l-1",
+    "sangle-l1"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l5-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin5"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c5-1",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    -28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin5"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-l51",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -29.5,
+      32.5
+     ],
+     [
+      29.5,
+      32.5
+     ],
+     [
+      29.5,
+      37.3
+     ],
+     [
+      -29.5,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    18.6
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin5"
+   ]
+  },
+  {
+   "id": "pd-couvercle",
+   "partie": true,
+   "matiere": "tissu",
+   "couleur": "#6e604e",
+   "si": "C==5",
+   "suit": "couv",
+   "estime": true,
+   "demontage": {
+    "etape": 1
+   },
+   "cle": "bande-c51",
+   "nom": "tissu bande",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.0,
+    "points": [
+     [
+      -17.6,
+      32.5
+     ],
+     [
+      17.6,
+      32.5
+     ],
+     [
+      17.6,
+      37.3
+     ],
+     [
+      -17.6,
+      37.3
+     ]
+    ]
+   },
+   "pos": [
+    28.5,
+    0,
+    0
+   ],
+   "dans": [
+    "couv",
+    "couv-arr",
+    "couv-c-1",
+    "couv-c1",
+    "coussin5"
+   ]
+  },
+  {
+   "id": "112353",
+   "type": "assemblage",
+   "nom": "112353 -1-1",
+   "pos": [
+    -23.4,
+    31.4,
+    -13.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.5,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "couv",
+   "demontage": {
+    "etape": 2,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "112353",
+   "type": "assemblage",
+   "nom": "112353 -11",
+   "pos": [
+    -23.4,
+    31.4,
+    13.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.5,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "couv",
+   "demontage": {
+    "etape": 2,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "112353",
+   "type": "assemblage",
+   "nom": "112353 1-1",
+   "pos": [
+    23.4,
+    31.4,
+    -13.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.5,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "couv",
+   "demontage": {
+    "etape": 2,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "112353",
+   "type": "assemblage",
+   "nom": "112353 11",
+   "pos": [
+    23.4,
+    31.4,
+    13.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.5,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.3,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.05,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "suit": "couv",
+   "demontage": {
+    "etape": 2,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "108014",
+   "type": "rondelle",
+   "nom": "108014 -1-1",
+   "pos": [
+    -22.9,
+    12.4,
+    -12.9
+   ],
+   "d": 4.0,
+   "e": 0.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#e8ecee",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "10129460",
+   "type": "assemblage",
+   "nom": "10129460 -1-1",
+   "cle": "pied10129460-1-1",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    -22.9,
+    6.3,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#262422"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129460",
+   "partie": true,
+   "si": "C==0||C==2||C==5",
+   "cle": "ame10129460-1-1",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    -22.9,
+    6.3,
+    -12.9
+   ],
+   "fil": "y",
+   "suit": "pied10129460-1-1",
+   "dans": [
+    "pied10129460-1-1"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin -1-1",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    -22.9,
+    0.15,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied10129460-1-1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10129490",
+   "type": "assemblage",
+   "nom": "10129490 -1-1",
+   "cle": "pied10129490-1-1",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    -22.9,
+    6.3,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "bois_clair",
+     "couleur": "#d6b07c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129490",
+   "partie": true,
+   "si": "C==1||C==3||C==4",
+   "cle": "ame10129490-1-1",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    -22.9,
+    6.3,
+    -12.9
+   ],
+   "fil": "y",
+   "suit": "pied10129490-1-1",
+   "dans": [
+    "pied10129490-1-1"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin -1-1",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    -22.9,
+    0.15,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied10129490-1-1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "108014",
+   "type": "rondelle",
+   "nom": "108014 -11",
+   "pos": [
+    -22.9,
+    12.4,
+    12.9
+   ],
+   "d": 4.0,
+   "e": 0.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#e8ecee",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "10129460",
+   "type": "assemblage",
+   "nom": "10129460 -11",
+   "cle": "pied10129460-11",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    -22.9,
+    6.3,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#262422"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129460",
+   "partie": true,
+   "si": "C==0||C==2||C==5",
+   "cle": "ame10129460-11",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    -22.9,
+    6.3,
+    12.9
+   ],
+   "fil": "y",
+   "suit": "pied10129460-11",
+   "dans": [
+    "pied10129460-11"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin -11",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    -22.9,
+    0.15,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied10129460-11",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10129490",
+   "type": "assemblage",
+   "nom": "10129490 -11",
+   "cle": "pied10129490-11",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    -22.9,
+    6.3,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "bois_clair",
+     "couleur": "#d6b07c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129490",
+   "partie": true,
+   "si": "C==1||C==3||C==4",
+   "cle": "ame10129490-11",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    -22.9,
+    6.3,
+    12.9
+   ],
+   "fil": "y",
+   "suit": "pied10129490-11",
+   "dans": [
+    "pied10129490-11"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin -11",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    -22.9,
+    0.15,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied10129490-11",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "108014",
+   "type": "rondelle",
+   "nom": "108014 1-1",
+   "pos": [
+    22.9,
+    12.4,
+    -12.9
+   ],
+   "d": 4.0,
+   "e": 0.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#e8ecee",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "10129460",
+   "type": "assemblage",
+   "nom": "10129460 1-1",
+   "cle": "pied101294601-1",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    22.9,
+    6.3,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#262422"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129460",
+   "partie": true,
+   "si": "C==0||C==2||C==5",
+   "cle": "ame101294601-1",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    22.9,
+    6.3,
+    -12.9
+   ],
+   "fil": "y",
+   "suit": "pied101294601-1",
+   "dans": [
+    "pied101294601-1"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin 1-1",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    22.9,
+    0.15,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied101294601-1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10129490",
+   "type": "assemblage",
+   "nom": "10129490 1-1",
+   "cle": "pied101294901-1",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    22.9,
+    6.3,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "bois_clair",
+     "couleur": "#d6b07c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129490",
+   "partie": true,
+   "si": "C==1||C==3||C==4",
+   "cle": "ame101294901-1",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    22.9,
+    6.3,
+    -12.9
+   ],
+   "fil": "y",
+   "suit": "pied101294901-1",
+   "dans": [
+    "pied101294901-1"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin 1-1",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    22.9,
+    0.15,
+    -12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied101294901-1",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "108014",
+   "type": "rondelle",
+   "nom": "108014 11",
+   "pos": [
+    22.9,
+    12.4,
+    12.9
+   ],
+   "d": 4.0,
+   "e": 0.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#e8ecee",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "10129460",
+   "type": "assemblage",
+   "nom": "10129460 11",
+   "cle": "pied1012946011",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    22.9,
+    6.3,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "plastique_noir",
+     "couleur": "#262422"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129460",
+   "partie": true,
+   "si": "C==0||C==2||C==5",
+   "cle": "ame1012946011",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    22.9,
+    6.3,
+    12.9
+   ],
+   "fil": "y",
+   "suit": "pied1012946011",
+   "dans": [
+    "pied1012946011"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin 11",
+   "si": "C==0||C==2||C==5",
+   "pos": [
+    22.9,
+    0.15,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied1012946011",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10129490",
+   "type": "assemblage",
+   "nom": "10129490 11",
+   "cle": "pied1012949011",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    22.9,
+    6.3,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "tourne": true,
+     "matiere": "bois_clair",
+     "couleur": "#d6b07c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      6.75,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      6.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.12,
+     "pos": [
+      0,
+      7.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10129490",
+   "partie": true,
+   "si": "C==1||C==3||C==4",
+   "cle": "ame1012949011",
+   "nom": "ame pied",
+   "dims": [
+    0.6,
+    12,
+    0.6
+   ],
+   "pos": [
+    22.9,
+    6.3,
+    12.9
+   ],
+   "fil": "y",
+   "suit": "pied1012949011",
+   "dans": [
+    "pied1012949011"
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "10081375",
+   "type": "assemblage",
+   "nom": "patin 11",
+   "si": "C==1||C==3||C==4",
+   "pos": [
+    22.9,
+    0.15,
+    12.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied1012949011",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.3,
+     "segments": 6,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 1.6
+   }
+  }
+ ]
+}
