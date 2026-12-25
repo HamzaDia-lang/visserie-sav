@@ -1,0 +1,2350 @@
+{
+ "notice": "AA-2620960-2",
+ "titre": "EKENÄSET Repose-pieds",
+ "params": {
+  "C": 0
+ },
+ "sources": {
+  "cotes": "PDoc AA-2603215, 2603212, 2603213, 2603214, 2603211, 2603210, 2603209, 2603286, 2603288, 2603289",
+  "montage": "notice AA-2620960-2, étapes 1 à 4"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 4 patins sous les pieds",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Dévisser les 4 vis et retirer les rondelles",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Soulever l'assise pour la séparer des 2 piétements",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 8 tourillons",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-cadre-assise",
+   "cle": "cadre",
+   "nom": "cadre traverse avant",
+   "pos": [
+    0,
+    29.8,
+    18.25
+   ],
+   "dims": [
+    55,
+    3.5,
+    3
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 14
+   }
+  },
+  {
+   "id": "pd-cadre-assise",
+   "partie": true,
+   "cle": "cadre-ar",
+   "nom": "cadre traverse arriere",
+   "pos": [
+    0,
+    29.8,
+    -18.25
+   ],
+   "dims": [
+    55,
+    3.5,
+    3
+   ],
+   "fil": "x",
+   "suit": "cadre",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-cadre-assise",
+   "partie": true,
+   "cle": "court-1",
+   "nom": "cadre traverse courte",
+   "pos": [
+    -26,
+    29.8,
+    0
+   ],
+   "dims": [
+    3,
+    3.5,
+    33.5
+   ],
+   "fil": "z",
+   "suit": "cadre",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-cadre-assise",
+   "partie": true,
+   "cle": "court1",
+   "nom": "cadre traverse courte",
+   "pos": [
+    26,
+    29.8,
+    0
+   ],
+   "dims": [
+    3,
+    3.5,
+    33.5
+   ],
+   "fil": "z",
+   "suit": "cadre",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#cbc1b6",
+   "si": "C==0",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "cle": "mousse0",
+   "nom": "coussin",
+   "pos": [
+    0,
+    35.53,
+    0
+   ],
+   "dims": [
+    59,
+    8.94,
+    43
+   ],
+   "arrondi": 0.9,
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "court-1",
+    "court1"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#cbc1b6",
+   "si": "C==0",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    0,
+    29.8,
+    -20.65
+   ],
+   "dims": [
+    59,
+    3.5,
+    1.7
+   ],
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "mousse0"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#cbc1b6",
+   "si": "C==0",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    0,
+    29.8,
+    20.65
+   ],
+   "dims": [
+    59,
+    3.5,
+    1.7
+   ],
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "mousse0"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#cbc1b6",
+   "si": "C==0",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    -28.5,
+    29.8,
+    0
+   ],
+   "dims": [
+    2,
+    3.5,
+    39.5
+   ],
+   "dans": [
+    "court-1",
+    "court1",
+    "mousse0"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#cbc1b6",
+   "si": "C==0",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    28.5,
+    29.8,
+    0
+   ],
+   "dims": [
+    2,
+    3.5,
+    39.5
+   ],
+   "dans": [
+    "court-1",
+    "court1",
+    "mousse0"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#dedcd2",
+   "si": "C==1",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "cle": "mousse1",
+   "nom": "coussin",
+   "pos": [
+    0,
+    35.53,
+    0
+   ],
+   "dims": [
+    59,
+    8.94,
+    43
+   ],
+   "arrondi": 0.9,
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "court-1",
+    "court1"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#dedcd2",
+   "si": "C==1",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    0,
+    29.8,
+    -20.65
+   ],
+   "dims": [
+    59,
+    3.5,
+    1.7
+   ],
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "mousse1"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#dedcd2",
+   "si": "C==1",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    0,
+    29.8,
+    20.65
+   ],
+   "dims": [
+    59,
+    3.5,
+    1.7
+   ],
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "mousse1"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#dedcd2",
+   "si": "C==1",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    -28.5,
+    29.8,
+    0
+   ],
+   "dims": [
+    2,
+    3.5,
+    39.5
+   ],
+   "dans": [
+    "court-1",
+    "court1",
+    "mousse1"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#dedcd2",
+   "si": "C==1",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    28.5,
+    29.8,
+    0
+   ],
+   "dims": [
+    2,
+    3.5,
+    39.5
+   ],
+   "dans": [
+    "court-1",
+    "court1",
+    "mousse1"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#3b5869",
+   "si": "C==2",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "cle": "mousse2",
+   "nom": "coussin",
+   "pos": [
+    0,
+    35.53,
+    0
+   ],
+   "dims": [
+    59,
+    8.94,
+    43
+   ],
+   "arrondi": 0.9,
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "court-1",
+    "court1"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#3b5869",
+   "si": "C==2",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    0,
+    29.8,
+    -20.65
+   ],
+   "dims": [
+    59,
+    3.5,
+    1.7
+   ],
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "mousse2"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#3b5869",
+   "si": "C==2",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    0,
+    29.8,
+    20.65
+   ],
+   "dims": [
+    59,
+    3.5,
+    1.7
+   ],
+   "dans": [
+    "cadre",
+    "cadre-ar",
+    "mousse2"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#3b5869",
+   "si": "C==2",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    -28.5,
+    29.8,
+    0
+   ],
+   "dims": [
+    2,
+    3.5,
+    39.5
+   ],
+   "dans": [
+    "court-1",
+    "court1",
+    "mousse2"
+   ]
+  },
+  {
+   "matiere": "tissu",
+   "couleur": "#3b5869",
+   "si": "C==2",
+   "demontage": {
+    "etape": 3
+   },
+   "suit": "cadre",
+   "estime": true,
+   "id": "pd-mousse-assise",
+   "partie": true,
+   "nom": "bord du coussin",
+   "pos": [
+    28.5,
+    29.8,
+    0
+   ],
+   "dims": [
+    2,
+    3.5,
+    39.5
+   ],
+   "dans": [
+    "court-1",
+    "court1",
+    "mousse2"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "pietement g",
+   "cle": "piedgav",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      20.975,
+      0.3
+     ],
+     [
+      17.74,
+      0.3
+     ],
+     [
+      10.4,
+      28.05
+     ],
+     [
+      16.0,
+      28.05
+     ]
+    ]
+   },
+   "pos": [
+    -24.5,
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "barreg",
+    "cadre",
+    "court-1"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "pietement g",
+   "partie": true,
+   "cle": "piedgar",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      -20.975,
+      0.3
+     ],
+     [
+      -17.74,
+      0.3
+     ],
+     [
+      -10.4,
+      28.05
+     ],
+     [
+      -16.0,
+      28.05
+     ]
+    ]
+   },
+   "pos": [
+    -24.5,
+    0,
+    0
+   ],
+   "fil": "y",
+   "suit": "piedgav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "barreg",
+    "cadre-ar",
+    "court-1"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "languette du pied",
+   "partie": true,
+   "cle": "langg-1",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -10.4,
+      28.05
+     ],
+     [
+      -16.0,
+      28.05
+     ],
+     [
+      -15.68,
+      31.05
+     ],
+     [
+      -9.69,
+      31.05
+     ]
+    ]
+   },
+   "pos": [
+    -23.75,
+    0,
+    0
+   ],
+   "fil": "y",
+   "suit": "piedgav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "court-1",
+    "piedgav",
+    "piedgar",
+    "cadre",
+    "cadre-ar"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "languette du pied",
+   "partie": true,
+   "cle": "langg1",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      10.4,
+      28.05
+     ],
+     [
+      16.0,
+      28.05
+     ],
+     [
+      15.68,
+      31.05
+     ],
+     [
+      9.69,
+      31.05
+     ]
+    ]
+   },
+   "pos": [
+    -23.75,
+    0,
+    0
+   ],
+   "fil": "y",
+   "suit": "piedgav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "court-1",
+    "piedgav",
+    "piedgar",
+    "cadre",
+    "cadre-ar"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "barre du pietement",
+   "partie": true,
+   "cle": "barreg",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.9,
+    "points": [
+     [
+      -14.39,
+      14.15
+     ],
+     [
+      14.39,
+      14.15
+     ],
+     [
+      13.23,
+      19.05
+     ],
+     [
+      -13.23,
+      19.05
+     ]
+    ]
+   },
+   "pos": [
+    -24.5,
+    0,
+    0
+   ],
+   "fil": "z",
+   "suit": "piedgav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "piedgav",
+    "piedgar"
+   ]
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 g 0",
+   "pos": [
+    -25.25,
+    28.05,
+    -15.7
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 g 1",
+   "pos": [
+    -25.25,
+    28.05,
+    -12.5
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 g 2",
+   "pos": [
+    -25.25,
+    28.05,
+    12.5
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 g 3",
+   "pos": [
+    -25.25,
+    28.05,
+    15.7
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "105111",
+   "type": "assemblage",
+   "nom": "105111 g -14.4",
+   "pos": [
+    -22.85,
+    28.95,
+    -14.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "piedgav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.28,
+     "pos": [
+      0,
+      -0.14,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.3,
+     "segments": 6,
+     "pos": [
+      0,
+      -0.01,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 4.5,
+     "pos": [
+      0,
+      -2.53,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.32,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.74,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.16,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.58,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.42,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.84,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -4.26,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "nom": "100854 g -14.4",
+   "pos": [
+    -22.925,
+    28.95,
+    -14.4
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "piedgav",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "105111",
+   "type": "assemblage",
+   "nom": "105111 g 14.4",
+   "pos": [
+    -22.85,
+    28.95,
+    14.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "piedgav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.28,
+     "pos": [
+      0,
+      -0.14,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.3,
+     "segments": 6,
+     "pos": [
+      0,
+      -0.01,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 4.5,
+     "pos": [
+      0,
+      -2.53,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.32,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.74,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.16,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.58,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.42,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.84,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -4.26,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "nom": "100854 g 14.4",
+   "pos": [
+    -22.925,
+    28.95,
+    14.4
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "piedgav",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "nom": "patin g 0",
+   "pos": [
+    -24.5,
+    0.15,
+    -19.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "piedgav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 0.3,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "nom": "patin g 1",
+   "pos": [
+    -24.5,
+    0.15,
+    19.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "piedgav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 0.3,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "pietement d",
+   "cle": "pieddav",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      20.975,
+      0.3
+     ],
+     [
+      17.74,
+      0.3
+     ],
+     [
+      10.4,
+      28.05
+     ],
+     [
+      16.0,
+      28.05
+     ]
+    ]
+   },
+   "pos": [
+    24.5,
+    0,
+    0
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "barred",
+    "cadre",
+    "court1"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "pietement d",
+   "partie": true,
+   "cle": "pieddar",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3,
+    "points": [
+     [
+      -20.975,
+      0.3
+     ],
+     [
+      -17.74,
+      0.3
+     ],
+     [
+      -10.4,
+      28.05
+     ],
+     [
+      -16.0,
+      28.05
+     ]
+    ]
+   },
+   "pos": [
+    24.5,
+    0,
+    0
+   ],
+   "fil": "y",
+   "suit": "pieddav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "barred",
+    "cadre-ar",
+    "court1"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "languette du pied",
+   "partie": true,
+   "cle": "langd-1",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -10.4,
+      28.05
+     ],
+     [
+      -16.0,
+      28.05
+     ],
+     [
+      -15.68,
+      31.05
+     ],
+     [
+      -9.69,
+      31.05
+     ]
+    ]
+   },
+   "pos": [
+    23.75,
+    0,
+    0
+   ],
+   "fil": "y",
+   "suit": "pieddav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "court1",
+    "pieddav",
+    "pieddar",
+    "cadre",
+    "cadre-ar"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "languette du pied",
+   "partie": true,
+   "cle": "langd1",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      10.4,
+      28.05
+     ],
+     [
+      16.0,
+      28.05
+     ],
+     [
+      15.68,
+      31.05
+     ],
+     [
+      9.69,
+      31.05
+     ]
+    ]
+   },
+   "pos": [
+    23.75,
+    0,
+    0
+   ],
+   "fil": "y",
+   "suit": "pieddav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "court1",
+    "pieddav",
+    "pieddar",
+    "cadre",
+    "cadre-ar"
+   ]
+  },
+  {
+   "id": "pd-pietement",
+   "nom": "barre du pietement",
+   "partie": true,
+   "cle": "barred",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.9,
+    "points": [
+     [
+      -14.39,
+      14.15
+     ],
+     [
+      14.39,
+      14.15
+     ],
+     [
+      13.23,
+      19.05
+     ],
+     [
+      -13.23,
+      19.05
+     ]
+    ]
+   },
+   "pos": [
+    24.5,
+    0,
+    0
+   ],
+   "fil": "z",
+   "suit": "pieddav",
+   "demontage": {
+    "etape": 3
+   },
+   "dans": [
+    "pieddav",
+    "pieddar"
+   ]
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 d 0",
+   "pos": [
+    25.25,
+    28.05,
+    -15.7
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 d 1",
+   "pos": [
+    25.25,
+    28.05,
+    -12.5
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 d 2",
+   "pos": [
+    25.25,
+    28.05,
+    12.5
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "101372",
+   "type": "tourillon",
+   "nom": "101372 d 3",
+   "pos": [
+    25.25,
+    28.05,
+    15.7
+   ],
+   "d": 0.6,
+   "len": 4,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cadre",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "105111",
+   "type": "assemblage",
+   "nom": "105111 d -14.4",
+   "pos": [
+    22.85,
+    28.95,
+    -14.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pieddav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.28,
+     "pos": [
+      0,
+      -0.14,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.3,
+     "segments": 6,
+     "pos": [
+      0,
+      -0.01,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 4.5,
+     "pos": [
+      0,
+      -2.53,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.32,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.74,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.16,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.58,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.42,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.84,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -4.26,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "nom": "100854 d -14.4",
+   "pos": [
+    22.925,
+    28.95,
+    -14.4
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pieddav",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "105111",
+   "type": "assemblage",
+   "nom": "105111 d 14.4",
+   "pos": [
+    22.85,
+    28.95,
+    14.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pieddav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.28,
+     "pos": [
+      0,
+      -0.14,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.3,
+     "segments": 6,
+     "pos": [
+      0,
+      -0.01,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.56,
+     "len": 4.5,
+     "pos": [
+      0,
+      -2.53,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.32,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -1.74,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.16,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -2.58,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.42,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -3.84,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.1,
+     "pos": [
+      0,
+      -4.26,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "nom": "100854 d 14.4",
+   "pos": [
+    22.925,
+    28.95,
+    14.4
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "pieddav",
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -5,
+     0
+    ],
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "nom": "patin d 0",
+   "pos": [
+    24.5,
+    0.15,
+    -19.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pieddav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 0.3,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "nom": "patin d 1",
+   "pos": [
+    24.5,
+    0.15,
+    19.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pieddav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 0.3,
+     "matiere": "plastique_gris",
+     "couleur": "#8a8c8e"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "130445",
+   "type": "assemblage",
+   "nom": "cle 130445",
+   "outil": true,
+   "pos": [
+    8,
+    22,
+    14
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.45,
+     "droit": true,
+     "points": [
+      [
+       -7,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       0
+      ],
+      [
+       6.4,
+       -0.4,
+       0
+      ],
+      [
+       6.4,
+       -2.8,
+       0
+      ]
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1.2
+   }
+  }
+ ]
+}
