@@ -1,0 +1,651 @@
+{
+ "notice": "AA-2556221-1",
+ "titre": "KNIVSHULT face de tiroir moyen 40",
+ "sources": {
+  "cotes": "dessins PDoc 2553573, 2552115, 2552969",
+  "montage": "notice AA-2556221-1, p. 2 à 4"
+ },
+ "params": {},
+ "vue": {
+  "demonte": [
+   0.8,
+   0.45,
+   0.4
+  ]
+ },
+ "etapes": [
+  {
+   "titre": "Tirer la façade de devant (vendue à part)",
+   "notice": "p. 4"
+  },
+  {
+   "titre": "Dévisser les 2 vis de la poignée",
+   "notice": "p. 4"
+  },
+  {
+   "titre": "Retirer les 2 butoirs",
+   "notice": "p. 4"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "face",
+   "id": "pd-face",
+   "nom": "Face de tiroir",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 1.4,
+    "points": [
+     [
+      -17.75,
+      0
+     ],
+     [
+      17.75,
+      0
+     ],
+     [
+      17.75,
+      14.5
+     ],
+     [
+      11.25,
+      14.5
+     ],
+     [
+      11.25,
+      8
+     ],
+     [
+      -11.25,
+      8
+     ],
+     [
+      -11.25,
+      14.5
+     ],
+     [
+      -17.75,
+      14.5
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -16.65,
+       3.8,
+       -0.7
+      ],
+      [
+       -16.65,
+       5.7,
+       -0.7
+      ],
+      [
+       -16.65,
+       11.6,
+       -0.7
+      ],
+      [
+       -16.65,
+       13.5,
+       -0.7
+      ],
+      [
+       16.65,
+       3.8,
+       -0.7
+      ],
+      [
+       16.65,
+       5.7,
+       -0.7
+      ],
+      [
+       16.65,
+       11.6,
+       -0.7
+      ],
+      [
+       16.65,
+       13.5,
+       -0.7
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "verre",
+   "id": "pd-face",
+   "nom": "Vitre",
+   "partie": true,
+   "suit": "face",
+   "dans": [
+    "face"
+   ],
+   "dims": [
+    24.4,
+    7.35,
+    0.4
+   ],
+   "pos": [
+    0,
+    10.825,
+    0
+   ],
+   "matiere": "verre",
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "joint0",
+   "id": "pd-face",
+   "nom": "Joint",
+   "partie": true,
+   "suit": "face",
+   "dans": [
+    "face"
+   ],
+   "dims": [
+    0.06,
+    8,
+    0.02
+   ],
+   "pos": [
+    -11.25,
+    4,
+    0.7
+   ],
+   "matiere": "plastique_noir",
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "joint1",
+   "id": "pd-face",
+   "nom": "Joint",
+   "partie": true,
+   "suit": "face",
+   "dans": [
+    "face"
+   ],
+   "dims": [
+    0.06,
+    8,
+    0.02
+   ],
+   "pos": [
+    11.25,
+    4,
+    0.7
+   ],
+   "matiere": "plastique_noir",
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "voisin-tiroir",
+   "nom": "Côté du tiroir (vendu à part)",
+   "type": "assemblage",
+   "pos": [
+    -16.65,
+    6,
+    -5.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      1.0,
+      9,
+      10
+     ]
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     -0.01
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-tiroir",
+   "nom": "Côté du tiroir (vendu à part)",
+   "type": "assemblage",
+   "pos": [
+    16.65,
+    6,
+    -5.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      1.0,
+      9,
+      10
+     ]
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     -0.01
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-facade",
+   "cle": "fd",
+   "nom": "Façade de devant (vendue à part)",
+   "type": "assemblage",
+   "pos": [
+    0,
+    12.0,
+    2.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      39.7,
+      2.6,
+      1.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 33,
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 3,
+     "pos": [
+      -14.5,
+      0,
+      2.3
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 3,
+     "pos": [
+      14.5,
+      0,
+      2.3
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     16
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-vis",
+   "nom": "Vis de la poignée",
+   "type": "assemblage",
+   "suit": "fd",
+   "pos": [
+    -14.5,
+    12.0,
+    1.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.8,
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "echelle": 1.6,
+    "tours": 6
+   }
+  },
+  {
+   "id": "114678",
+   "nom": "Butoir",
+   "type": "assemblage",
+   "suit": "fd",
+   "pos": [
+    -14.5,
+    12.0,
+    1.2
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "forme": "tore",
+     "d": 1.17,
+     "e": 0.14,
+     "pos": [
+      0,
+      0,
+      -0.28
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "forme": "tore",
+     "d": 1.17,
+     "e": 0.14,
+     "pos": [
+      0,
+      0,
+      -0.16
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "forme": "tore",
+     "d": 0.85,
+     "e": 0.45,
+     "pos": [
+      0,
+      0,
+      -0.07
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  },
+  {
+   "id": "voisin-vis",
+   "nom": "Vis de la poignée",
+   "type": "assemblage",
+   "suit": "fd",
+   "pos": [
+    14.5,
+    12.0,
+    1.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 2.8,
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 9,
+    "echelle": 1.6,
+    "tours": 6
+   }
+  },
+  {
+   "id": "114678",
+   "nom": "Butoir",
+   "type": "assemblage",
+   "suit": "fd",
+   "pos": [
+    14.5,
+    12.0,
+    1.2
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "forme": "tore",
+     "d": 1.17,
+     "e": 0.14,
+     "pos": [
+      0,
+      0,
+      -0.28
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "forme": "tore",
+     "d": 1.17,
+     "e": 0.14,
+     "pos": [
+      0,
+      0,
+      -0.16
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2",
+     "forme": "tore",
+     "d": 0.85,
+     "e": 0.45,
+     "pos": [
+      0,
+      0,
+      -0.07
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "echelle": 2.4
+   }
+  }
+ ]
+}

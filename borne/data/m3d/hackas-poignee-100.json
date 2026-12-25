@@ -1,0 +1,608 @@
+{
+ "notice": "AA-2552508",
+ "titre": "HACKÅS poignée 100 mm",
+ "sources": {
+  "cotes": "dessin PDoc 1873228 p.1-2",
+  "montage": "notice AA-2552508-1, étapes 1 à 3"
+ },
+ "params": {},
+ "vue": {
+  "demonte": [
+   0.86,
+   0.28,
+   0.42
+  ]
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 vis derrière les façades",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 2 poignées",
+   "notice": "étape 3"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-voisin-bas",
+   "cle": "fbas",
+   "nom": "Façade (voisine)",
+   "pos": [
+    0,
+    7.0,
+    0
+   ],
+   "dims": [
+    8.0,
+    14.0,
+    1.6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#C9CCCF",
+   "teinte": false,
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "id": "pd-poignee",
+   "cle": "p0",
+   "nom": "Poignée",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.3,
+    "points": [
+     [
+      -0.75,
+      -5.0
+     ],
+     [
+      0.75,
+      -5.0
+     ],
+     {
+      "q": [
+       1.2,
+       -5.0,
+       1.2,
+       -4.55
+      ]
+     },
+     [
+      1.2,
+      4.55
+     ],
+     {
+      "q": [
+       1.2,
+       5.0,
+       0.75,
+       5.0
+      ]
+     },
+     [
+      -0.75,
+      5.0
+     ],
+     {
+      "q": [
+       -1.2,
+       5.0,
+       -1.2,
+       4.55
+      ]
+     },
+     [
+      -1.2,
+      -4.55
+     ],
+     {
+      "q": [
+       -1.2,
+       -5.0,
+       -0.75,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    7.0,
+    2.45
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#2B2C2E",
+   "teinte": false,
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "pd-poignee",
+   "partie": true,
+   "cle": "p0r",
+   "nom": "Nervure",
+   "pos": [
+    0,
+    7.0,
+    1.55
+   ],
+   "dims": [
+    0.7,
+    10.0,
+    1.5
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#2B2C2E",
+   "teinte": false,
+   "suit": "p0",
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "id": "pd-poignee",
+   "partie": true,
+   "type": "assemblage",
+   "nom": "Fentes et trous M4",
+   "pos": [
+    0,
+    7.0,
+    0.79
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.2,
+      0.04
+     ],
+     "pos": [
+      0,
+      -4.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.6,
+      0.04
+     ],
+     "pos": [
+      0,
+      -1.55,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.6,
+      0.04
+     ],
+     "pos": [
+      0,
+      1.55,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.2,
+      0.04
+     ],
+     "pos": [
+      0,
+      4.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 0.05,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 0.05,
+     "pos": [
+      0,
+      3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    }
+   ],
+   "suit": "p0",
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "100413",
+   "type": "vis",
+   "pos": [
+    0,
+    3.8,
+    0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 2.5,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100413",
+   "type": "vis",
+   "pos": [
+    0,
+    10.2,
+    0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 2.5,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "pd-voisin-haut",
+   "cle": "fhaut",
+   "nom": "Façade (voisine)",
+   "pos": [
+    0,
+    21.3,
+    0
+   ],
+   "dims": [
+    8.0,
+    14.0,
+    1.6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#C9CCCF",
+   "teinte": false,
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "id": "pd-poignee",
+   "cle": "p1",
+   "nom": "Poignée",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.3,
+    "points": [
+     [
+      -0.75,
+      -5.0
+     ],
+     [
+      0.75,
+      -5.0
+     ],
+     {
+      "q": [
+       1.2,
+       -5.0,
+       1.2,
+       -4.55
+      ]
+     },
+     [
+      1.2,
+      4.55
+     ],
+     {
+      "q": [
+       1.2,
+       5.0,
+       0.75,
+       5.0
+      ]
+     },
+     [
+      -0.75,
+      5.0
+     ],
+     {
+      "q": [
+       -1.2,
+       5.0,
+       -1.2,
+       4.55
+      ]
+     },
+     [
+      -1.2,
+      -4.55
+     ],
+     {
+      "q": [
+       -1.2,
+       -5.0,
+       -0.75,
+       -5.0
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    21.3,
+    2.45
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#2B2C2E",
+   "teinte": false,
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "pd-poignee",
+   "partie": true,
+   "cle": "p1r",
+   "nom": "Nervure",
+   "pos": [
+    0,
+    21.3,
+    1.55
+   ],
+   "dims": [
+    0.7,
+    10.0,
+    1.5
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#2B2C2E",
+   "teinte": false,
+   "suit": "p1",
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "id": "pd-poignee",
+   "partie": true,
+   "type": "assemblage",
+   "nom": "Fentes et trous M4",
+   "pos": [
+    0,
+    21.3,
+    0.79
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.2,
+      0.04
+     ],
+     "pos": [
+      0,
+      -4.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.6,
+      0.04
+     ],
+     "pos": [
+      0,
+      -1.55,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.6,
+      0.04
+     ],
+     "pos": [
+      0,
+      1.55,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      1.2,
+      0.04
+     ],
+     "pos": [
+      0,
+      4.15,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 0.05,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 0.05,
+     "pos": [
+      0,
+      3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#0A0A0A"
+    }
+   ],
+   "suit": "p1",
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "100413",
+   "type": "vis",
+   "pos": [
+    0,
+    18.1,
+    0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 2.5,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.4
+   }
+  },
+  {
+   "id": "100413",
+   "type": "vis",
+   "pos": [
+    0,
+    24.5,
+    0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 2.5,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 1.4
+   }
+  }
+ ]
+}

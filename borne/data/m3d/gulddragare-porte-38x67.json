@@ -1,0 +1,1067 @@
+{
+ "notice": "AA-2640124-1",
+ "titre": "GULDDRAGARE porte 38x67",
+ "sources": {
+  "cotes": "dessins PDoc 2568904, 2568905, 2568908, 2568909, 2568910, 2608228",
+  "montage": "notice AA-2640124-1, p. 3 à 6"
+ },
+ "params": {},
+ "vue": {
+  "demonte": [
+   0.75,
+   0.3,
+   -0.6
+  ]
+ },
+ "etapes": [
+  {
+   "titre": "Décoller les 2 butoirs",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Dévisser le bouton",
+   "notice": "étape 3 (p. 6)"
+  },
+  {
+   "titre": "Détacher les 2 charnières du montant et sortir la porte",
+   "notice": "étape 2 (p. 5)"
+  },
+  {
+   "titre": "Dévisser les 2 charnières de la porte",
+   "notice": "étape 1 (p. 4)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "cadre",
+   "id": "pd-porte",
+   "nom": "Porte",
+   "forme": "profil",
+   "fil": "y",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 1.6,
+    "points": [
+     [
+      -18.875,
+      0
+     ],
+     [
+      -18.875,
+      67.2
+     ],
+     [
+      18.875,
+      67.2
+     ],
+     [
+      18.875,
+      0
+     ],
+     [
+      12.875,
+      0
+     ],
+     [
+      12.875,
+      61.2
+     ],
+     [
+      -12.875,
+      61.2
+     ],
+     [
+      -12.875,
+      0
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.3,
+     "pts": [
+      [
+       -17.075,
+       6.1,
+       -0.8
+      ],
+      [
+       -17.075,
+       61.1,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.175,
+     "pts": [
+      [
+       -16.025,
+       4.5,
+       -0.8
+      ],
+      [
+       -16.025,
+       7.699999999999999,
+       -0.8
+      ],
+      [
+       -16.025,
+       59.5,
+       -0.8
+      ],
+      [
+       -16.025,
+       62.7,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       16.375,
+       2.5,
+       -0.8
+      ],
+      [
+       16.375,
+       64.7,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     0,
+     12
+    ]
+   }
+  },
+  {
+   "cle": "tb",
+   "id": "pd-porte",
+   "nom": "Traverse basse",
+   "partie": true,
+   "suit": "cadre",
+   "dans": [
+    "cadre"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "dims": [
+    25.75,
+    6,
+    1.6
+   ],
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "fil": "x"
+  },
+  {
+   "cle": "pa",
+   "id": "pd-porte",
+   "nom": "Panneau",
+   "partie": true,
+   "suit": "cadre",
+   "dans": [
+    "cadre",
+    "tb"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "dims": [
+    27.65,
+    57.1,
+    0.3
+   ],
+   "pos": [
+    0,
+    33.6,
+    0
+   ],
+   "fil": "y"
+  },
+  {
+   "cle": "mo0",
+   "id": "pd-porte",
+   "nom": "Moulure",
+   "partie": true,
+   "suit": "cadre",
+   "dans": [
+    "cadre",
+    "tb",
+    "pa"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "dims": [
+    25.75,
+    0.9,
+    0.5
+   ],
+   "pos": [
+    0,
+    6.45,
+    0.4
+   ],
+   "fil": "x"
+  },
+  {
+   "cle": "mo1",
+   "id": "pd-porte",
+   "nom": "Moulure",
+   "partie": true,
+   "suit": "cadre",
+   "dans": [
+    "cadre",
+    "tb",
+    "pa"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "dims": [
+    25.75,
+    0.9,
+    0.5
+   ],
+   "pos": [
+    0,
+    60.75,
+    0.4
+   ],
+   "fil": "x"
+  },
+  {
+   "cle": "mo2",
+   "id": "pd-porte",
+   "nom": "Moulure",
+   "partie": true,
+   "suit": "cadre",
+   "dans": [
+    "cadre",
+    "tb",
+    "pa"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "dims": [
+    0.9,
+    53.4,
+    0.5
+   ],
+   "pos": [
+    -12.425,
+    33.6,
+    0.4
+   ],
+   "fil": "y"
+  },
+  {
+   "cle": "mo3",
+   "id": "pd-porte",
+   "nom": "Moulure",
+   "partie": true,
+   "suit": "cadre",
+   "dans": [
+    "cadre",
+    "tb",
+    "pa"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "dims": [
+    0.9,
+    53.4,
+    0.5
+   ],
+   "pos": [
+    12.425,
+    33.6,
+    0.4
+   ],
+   "fil": "y"
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir",
+   "type": "assemblage",
+   "suit": "cadre",
+   "pos": [
+    17.275,
+    1.0,
+    -0.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.18,
+     "pos": [
+      0,
+      0,
+      -0.09
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#E4E6E8"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir",
+   "type": "assemblage",
+   "suit": "cadre",
+   "pos": [
+    17.275,
+    66.0,
+    -0.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.18,
+     "pos": [
+      0,
+      0,
+      -0.09
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#E4E6E8"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10006309",
+   "cle": "bt",
+   "nom": "Bouton",
+   "type": "assemblage",
+   "suit": "cadre",
+   "pos": [
+    16.375,
+    2.5,
+    0.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C6A969",
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0.15
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C6A969",
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 1.1,
+     "pos": [
+      0,
+      0,
+      0.85
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C6A969",
+     "forme": "cylindre",
+     "d": 2.7,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      1.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "119976",
+   "nom": "Vis de bouton",
+   "type": "vis",
+   "tete": "euro",
+   "suit": "cadre",
+   "pos": [
+    16.375,
+    2.5,
+    0.44999999999999996
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 2.5,
+   "d": 0.4,
+   "demontage": {
+    "etape": 2,
+    "sortie": 8,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10124777",
+   "cle": "ch0",
+   "nom": "Charnière",
+   "type": "assemblage",
+   "suit": "cadre",
+   "pos": [
+    -17.075,
+    6.1,
+    -0.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "cylindre",
+     "d": 2.55,
+     "len": 1.2,
+     "pos": [
+      0.0,
+      0,
+      0.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      1.5,
+      4.4,
+      0.2
+     ],
+     "pos": [
+      0.9,
+      0,
+      -0.1
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      2.0,
+      1.2,
+      0.6
+     ],
+     "pos": [
+      0.1,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.4,
+      1.2
+     ],
+     "pos": [
+      -0.8,
+      0,
+      -1.3
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.4,
+      3.0
+     ],
+     "pos": [
+      -1.2,
+      0,
+      -3.0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      0.25,
+      4.6,
+      3.6
+     ],
+     "pos": [
+      -1.675,
+      0,
+      -2.75
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.25,
+     "pos": [
+      1.05,
+      -1.6,
+      -0.3
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.0,
+     "pos": [
+      1.05,
+      -1.6,
+      0.35
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.25,
+     "pos": [
+      1.05,
+      1.6,
+      -0.3
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.0,
+     "pos": [
+      1.05,
+      1.6,
+      0.35
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.25,
+     "pos": [
+      -1.43,
+      -1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.3,
+     "pos": [
+      -2.45,
+      -1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.25,
+     "pos": [
+      -1.43,
+      1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.3,
+     "pos": [
+      -2.45,
+      1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "10124777",
+   "cle": "ch1",
+   "nom": "Charnière",
+   "type": "assemblage",
+   "suit": "cadre",
+   "pos": [
+    -17.075,
+    61.1,
+    -0.8
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "cylindre",
+     "d": 2.55,
+     "len": 1.2,
+     "pos": [
+      0.0,
+      0,
+      0.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      1.5,
+      4.4,
+      0.2
+     ],
+     "pos": [
+      0.9,
+      0,
+      -0.1
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      2.0,
+      1.2,
+      0.6
+     ],
+     "pos": [
+      0.1,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.4,
+      1.2
+     ],
+     "pos": [
+      -0.8,
+      0,
+      -1.3
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.4,
+      3.0
+     ],
+     "pos": [
+      -1.2,
+      0,
+      -3.0
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#C4C9CE",
+     "forme": "boite",
+     "dims": [
+      0.25,
+      4.6,
+      3.6
+     ],
+     "pos": [
+      -1.675,
+      0,
+      -2.75
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.25,
+     "pos": [
+      1.05,
+      -1.6,
+      -0.3
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.0,
+     "pos": [
+      1.05,
+      -1.6,
+      0.35
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.25,
+     "pos": [
+      1.05,
+      1.6,
+      -0.3
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.0,
+     "pos": [
+      1.05,
+      1.6,
+      0.35
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.25,
+     "pos": [
+      -1.43,
+      -1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.3,
+     "pos": [
+      -2.45,
+      -1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.25,
+     "pos": [
+      -1.43,
+      1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.3,
+     "pos": [
+      -2.45,
+      1.27,
+      -1.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#D9DDE1",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.5
+   }
+  },
+  {
+   "id": "voisin-montant",
+   "nom": "Montant du meuble (vendu à part)",
+   "type": "assemblage",
+   "pos": [
+    -20.025,
+    33.6,
+    -2.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      2.2,
+      73.2,
+      7
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     -10,
+     0,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  }
+ ]
+}

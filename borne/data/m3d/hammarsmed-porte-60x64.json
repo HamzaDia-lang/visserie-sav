@@ -1,0 +1,694 @@
+{
+ "notice": "AA-2444861-1",
+ "titre": "HAMMARSMED porte 60x64",
+ "sources": {
+  "cotes": "dessins PDoc 2422139, 2422315, 2423467, 2295632",
+  "montage": "notice AA-2444861-1, p. 2 à 4"
+ },
+ "params": {},
+ "vue": {
+  "demonte": [
+   -0.65,
+   0.35,
+   -0.68
+  ]
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 2 caches des trous libres",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Décrocher la porte de ses charnières (vendues à part)",
+   "notice": "étape 2 (p. 4)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "porte",
+   "id": "pd-porte",
+   "nom": "Porte",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 59.6,
+    "points": [
+     [
+      -0.95,
+      0
+     ],
+     [
+      0.95,
+      0
+     ],
+     [
+      0.95,
+      59.48
+     ],
+     {
+      "q": [
+       0.45,
+       61.58,
+       -0.3,
+       63.58
+      ]
+     },
+     [
+      -0.95,
+      63.58
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       -27.55,
+       7.85,
+       -0.95
+      ],
+      [
+       -27.55,
+       55.85,
+       -0.95
+      ],
+      [
+       27.55,
+       7.85,
+       -0.95
+      ],
+      [
+       27.55,
+       55.85,
+       -0.95
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.15,
+     "pts": [
+      [
+       -26.6,
+       5.6,
+       -0.95
+      ],
+      [
+       -26.6,
+       10.1,
+       -0.95
+      ],
+      [
+       -26.6,
+       53.6,
+       -0.95
+      ],
+      [
+       -26.6,
+       58.1,
+       -0.95
+      ],
+      [
+       26.6,
+       5.6,
+       -0.95
+      ],
+      [
+       26.6,
+       10.1,
+       -0.95
+      ],
+      [
+       26.6,
+       53.6,
+       -0.95
+      ],
+      [
+       26.6,
+       58.1,
+       -0.95
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     14
+    ]
+   }
+  },
+  {
+   "cle": "poidos",
+   "id": "pd-porte",
+   "nom": "Poignée",
+   "partie": true,
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "dims": [
+    59.6,
+    3.5,
+    0.12
+   ],
+   "pos": [
+    0,
+    61.949999999999996,
+    -1.01
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "cle": "poihaut",
+   "id": "pd-porte",
+   "nom": "Poignée",
+   "partie": true,
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "dims": [
+    59.6,
+    0.12,
+    1.84
+   ],
+   "pos": [
+    0,
+    63.64,
+    -0.1499999999999998
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "cle": "poiaile",
+   "id": "pd-porte",
+   "nom": "Poignée",
+   "partie": true,
+   "suit": "porte",
+   "dans": [
+    "porte"
+   ],
+   "dims": [
+    59.6,
+    0.6,
+    0.12
+   ],
+   "pos": [
+    0,
+    63.28,
+    0.71
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 2
+   }
+  },
+  {
+   "id": "10118331",
+   "nom": "Cache de trou",
+   "type": "assemblage",
+   "suit": "porte",
+   "pos": [
+    -27.55,
+    7.85,
+    -0.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "teinte": true,
+   "elements": [
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 3.9,
+     "len": 0.15,
+     "pos": [
+      0,
+      0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      2.0,
+      0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      2.0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      -2.0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "tore",
+     "d": 3.2,
+     "e": 0.25,
+     "pos": [
+      0,
+      0,
+      0.55
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "10118331",
+   "nom": "Cache de trou",
+   "type": "assemblage",
+   "suit": "porte",
+   "pos": [
+    -27.55,
+    55.85,
+    -0.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "teinte": true,
+   "elements": [
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 3.9,
+     "len": 0.15,
+     "pos": [
+      0,
+      0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.15,
+     "pos": [
+      2.0,
+      0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      2.0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      -2.0,
+      -0.075
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "tore",
+     "d": 3.2,
+     "e": 0.25,
+     "pos": [
+      0,
+      0,
+      0.55
+     ]
+    },
+    {
+     "matiere": "plastique_blanc",
+     "forme": "cylindre",
+     "d": 2.8,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "voisin-meuble",
+   "cle": "cote",
+   "nom": "Côté du meuble (vendu à part)",
+   "type": "assemblage",
+   "pos": [
+    29.1,
+    31.79,
+    -5.55
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      1.8,
+      63.58,
+      8
+     ]
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     -0.01
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-charniere",
+   "nom": "Charnière (vendue à part)",
+   "type": "assemblage",
+   "pos": [
+    27.55,
+    7.85,
+    -0.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      2.6,
+      5.6,
+      0.25
+     ],
+     "pos": [
+      0,
+      0,
+      -0.13
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      2.2,
+      1.4,
+      0.9
+     ],
+     "pos": [
+      -0.1,
+      0,
+      -0.7
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.4,
+      4.0
+     ],
+     "pos": [
+      0.25,
+      0,
+      -2.5
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      0.4,
+      4.6,
+      4.0
+     ],
+     "pos": [
+      0.95,
+      0,
+      -3.3
+     ]
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     -0.01
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-charniere",
+   "nom": "Charnière (vendue à part)",
+   "type": "assemblage",
+   "pos": [
+    27.55,
+    55.85,
+    -0.95
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      2.6,
+      5.6,
+      0.25
+     ],
+     "pos": [
+      0,
+      0,
+      -0.13
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      2.2,
+      1.4,
+      0.9
+     ],
+     "pos": [
+      -0.1,
+      0,
+      -0.7
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.4,
+      4.0
+     ],
+     "pos": [
+      0.25,
+      0,
+      -2.5
+     ]
+    },
+    {
+     "matiere": "plastique_gris",
+     "couleur": "#A9ADB2",
+     "forme": "boite",
+     "dims": [
+      0.4,
+      4.6,
+      4.0
+     ],
+     "pos": [
+      0.95,
+      0,
+      -3.3
+     ]
+    }
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     -0.01
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  }
+ ]
+}
