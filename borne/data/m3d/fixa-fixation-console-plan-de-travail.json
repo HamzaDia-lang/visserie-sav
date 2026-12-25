@@ -1,0 +1,489 @@
+{
+ "notice": "AA-1519280-3",
+ "titre": "FIXA fixation console de soutien",
+ "sources": {
+  "cotes": "PDoc AA-968369-4",
+  "montage": "notice AA-1519280-3, p. 2 et 3"
+ },
+ "aere": false,
+ "vue": {
+  "monte": [
+   -0.72,
+   0.34,
+   0.6
+  ],
+  "demonte": [
+   -0.72,
+   0.34,
+   0.6
+  ]
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Sous l'aile, dévisser les 2 vis du plan de travail",
+   "notice": "page 3, encadré du bas"
+  },
+  {
+   "titre": "Soulever le plan de travail",
+   "notice": "page 3, encadré du bas"
+  },
+  {
+   "titre": "Dévisser les 4 vis de la console sur le côté du grand élément",
+   "notice": "page 3, encadré du bas"
+  },
+  {
+   "titre": "Retirer la console",
+   "notice": "page 3, encadré du bas"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "voisin-element",
+   "cle": "el",
+   "nom": "Côté du grand élément (non fourni)",
+   "dims": [
+    1.8,
+    22,
+    44
+   ],
+   "pos": [
+    0.9,
+    11,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#96999E",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-plan",
+   "cle": "pt",
+   "nom": "Plan de travail (non fourni)",
+   "dims": [
+    14,
+    3.8,
+    41.0
+   ],
+   "pos": [
+    -7,
+    13.9,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#A9ACB0",
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     -3,
+     12,
+     0
+    ],
+    "ligne": false,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-console",
+   "cle": "co",
+   "nom": "Fixation console",
+   "forme": "profil",
+   "pos": [
+    0,
+    12.0,
+    0
+   ],
+   "profil": {
+    "plan": "xy",
+    "ep": 39.0,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -1.7,
+      0
+     ],
+     [
+      -1.7,
+      -0.2
+     ],
+     [
+      -0.2,
+      -0.2
+     ],
+     [
+      -0.2,
+      -4.1
+     ],
+     [
+      0,
+      -4.1
+     ]
+    ]
+   },
+   "matiere": "plastique_gris",
+   "couleur": "#C8CACD",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.2,
+       -3.35,
+       -12.32
+      ],
+      [
+       -0.2,
+       -3.35,
+       12.68
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.3,
+     "pts": [
+      [
+       -0.2,
+       -3.35,
+       0.18
+      ],
+      [
+       -0.2,
+       -3.35,
+       4.18
+      ]
+     ]
+    },
+    {
+     "normale": "+y",
+     "r": 0.32,
+     "pts": [
+      [
+       -1.1,
+       0,
+       0.18
+      ],
+      [
+       -1.1,
+       0,
+       4.18
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "el",
+    "pt"
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     -11,
+     -8,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-console",
+   "cle": "lu",
+   "nom": "Lumières de l'aile",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    0,
+    12.0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.02,
+      4.0
+     ],
+     "pos": [
+      -1.1,
+      0.012,
+      -16.95
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3A3E44"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.02,
+      4.0
+     ],
+     "pos": [
+      -1.1,
+      0.012,
+      -9.202
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3A3E44"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.02,
+      4.0
+     ],
+     "pos": [
+      -1.1,
+      0.012,
+      -3.15
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3A3E44"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.02,
+      2.0
+     ],
+     "pos": [
+      -1.1,
+      0.012,
+      2.18
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3A3E44"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.02,
+      5.5
+     ],
+     "pos": [
+      -1.1,
+      0.012,
+      8.303
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3A3E44"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.02,
+      4.0
+     ],
+     "pos": [
+      -1.1,
+      0.012,
+      16.85
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3A3E44"
+    }
+   ],
+   "suit": "co",
+   "dans": [
+    "co",
+    "pt"
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "109598",
+   "nom": "Vis de la console sur le côté",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    0.6,
+    8.65,
+    -12.32
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "co",
+    "el"
+   ],
+   "estime": true,
+   "note": "Trou coté au dessin ; la notice ne dit pas quels trous recevoir les vis.",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109598",
+   "nom": "Vis de la console sur le côté",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    0.6,
+    8.65,
+    0.18
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "co",
+    "el"
+   ],
+   "estime": true,
+   "note": "Trou coté au dessin ; la notice ne dit pas quels trous recevoir les vis.",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109598",
+   "nom": "Vis de la console sur le côté",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    0.6,
+    8.65,
+    4.18
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "co",
+    "el"
+   ],
+   "estime": true,
+   "note": "Trou coté au dessin ; la notice ne dit pas quels trous recevoir les vis.",
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109598",
+   "nom": "Vis de la console sur le côté",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    0.6,
+    8.65,
+    12.68
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "co",
+    "el"
+   ],
+   "estime": true,
+   "note": "Trou coté au dessin ; la notice ne dit pas quels trous recevoir les vis.",
+   "etiquette": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109598",
+   "nom": "Vis de la console sous le plan de travail",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    -1.1,
+    12.6,
+    -16.95
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "co",
+    "pt"
+   ],
+   "estime": true,
+   "note": "Emploi des 2 vis restantes et lumières choisies : non montrés par la notice.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109598",
+   "nom": "Vis de la console sous le plan de travail",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.45,
+   "tete": "euro",
+   "pos": [
+    -1.1,
+    12.6,
+    16.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "co",
+    "pt"
+   ],
+   "estime": true,
+   "note": "Emploi des 2 vis restantes et lumières choisies : non montrés par la notice.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "echelle": 2
+   }
+  }
+ ]
+}

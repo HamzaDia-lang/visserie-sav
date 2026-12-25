@@ -1,0 +1,599 @@
+{
+ "notice": "AA-817834-1",
+ "titre": "FÖRBÄTTRA bande couvrante et fixations",
+ "sources": {
+  "cotes": "PDoc AA-755684-1",
+  "montage": "notice AA-817834-1, étapes 1 à 5"
+ },
+ "aere": false,
+ "vue": {
+  "monte": [
+   0.42,
+   0.46,
+   0.78
+  ],
+  "demonte": [
+   0.62,
+   0.52,
+   0.6
+  ]
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 vis des pattes sur les côtés du meuble",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Sortir la bande et ses pattes vers l'avant",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Dévisser les 4 vis des pattes au dos de la bande",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 2 pattes",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Décoller la bande couvrante du chant",
+   "notice": "étapes 2 et 3 (p. 5)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "voisin-meuble",
+   "cle": "cg",
+   "nom": "Côté du meuble (non fourni)",
+   "dims": [
+    1.8,
+    30,
+    12
+   ],
+   "pos": [
+    -29.1,
+    15,
+    -6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8E9196",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-meuble",
+   "cle": "cd",
+   "nom": "Côté du meuble (non fourni)",
+   "dims": [
+    1.8,
+    30,
+    12
+   ],
+   "pos": [
+    29.1,
+    15,
+    -6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8E9196",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   },
+   "partie": true
+  },
+  {
+   "id": "voisin-bande",
+   "cle": "pn",
+   "nom": "Bande de bois (non fournie)",
+   "dims": [
+    59.7,
+    10.0,
+    2.2
+   ],
+   "pos": [
+    0,
+    15.0,
+    1.1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#A9ACB0",
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "ligne": false,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-bande",
+   "cle": "bd",
+   "nom": "Bande couvrante",
+   "forme": "profil",
+   "pos": [
+    0,
+    20.0,
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": 59.7,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      2.2,
+      0
+     ],
+     [
+      2.2,
+      -0.17
+     ],
+     [
+      2.3,
+      -0.17
+     ],
+     [
+      2.3,
+      0.13
+     ],
+     [
+      0,
+      0.13
+     ]
+    ]
+   },
+   "matiere": "plastique_gris",
+   "couleur": "#D3D5D8",
+   "suit": "pn",
+   "dans": [
+    "pn"
+   ],
+   "estime": true,
+   "note": "Chant du haut ou du bas : la notice ne le dit pas.",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     12,
+     0
+    ],
+    "ligne": true,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "119256",
+   "cle": "eq0",
+   "nom": "Patte de fixation gauche",
+   "type": "assemblage",
+   "pos": [
+    -28.2,
+    15.0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      1.5,
+      0.15
+     ],
+     "pos": [
+      1.5,
+      0,
+      -0.075
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC5"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.5,
+      6.3
+     ],
+     "pos": [
+      0.075,
+      0,
+      -3.15
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC5"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.55,
+      0.02
+     ],
+     "pos": [
+      1.7,
+      0,
+      -0.16
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2F3338"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.02,
+      0.55,
+      4.2
+     ],
+     "pos": [
+      0.16,
+      0,
+      -3.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2F3338"
+    }
+   ],
+   "suit": "pn",
+   "dans": [
+    "pn",
+    "cg"
+   ],
+   "estime": true,
+   "note": "Écart au bout coté 16,5 mm (p. 6) ; hauteur sur la bande non cotée.",
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     3,
+     0,
+     -9
+    ],
+    "echelle": 1.7,
+    "ligne": true
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur la bande",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -27.0,
+    15.0,
+    0.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pn",
+   "dans": [
+    "pn",
+    "eq0"
+   ],
+   "estime": true,
+   "note": "Place dans la petite fente non cotée.",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur la bande",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -26.0,
+    15.0,
+    0.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pn",
+   "dans": [
+    "pn",
+    "eq0"
+   ],
+   "estime": true,
+   "note": "Place dans la petite fente non cotée.",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur le meuble",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -28.85,
+    15.0,
+    -2.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "eq0",
+    "cg"
+   ],
+   "estime": true,
+   "note": "Place dans la longue fente non cotée.",
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur le meuble",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -28.85,
+    15.0,
+    -5.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "eq0",
+    "cg"
+   ],
+   "estime": true,
+   "note": "Place dans la longue fente non cotée.",
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "119256",
+   "cle": "eq1",
+   "nom": "Patte de fixation droite",
+   "type": "assemblage",
+   "pos": [
+    28.2,
+    15.0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      1.5,
+      0.15
+     ],
+     "pos": [
+      -1.5,
+      0,
+      -0.075
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC5"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.5,
+      6.3
+     ],
+     "pos": [
+      -0.075,
+      0,
+      -3.15
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC5"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.55,
+      0.02
+     ],
+     "pos": [
+      -1.7,
+      0,
+      -0.16
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2F3338"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.02,
+      0.55,
+      4.2
+     ],
+     "pos": [
+      -0.16,
+      0,
+      -3.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2F3338"
+    }
+   ],
+   "suit": "pn",
+   "dans": [
+    "pn",
+    "cd"
+   ],
+   "estime": true,
+   "note": "Écart au bout coté 16,5 mm (p. 6) ; hauteur sur la bande non cotée.",
+   "etiquette": true,
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     -3,
+     0,
+     -9
+    ],
+    "echelle": 1.7,
+    "ligne": true
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur la bande",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    27.0,
+    15.0,
+    0.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pn",
+   "dans": [
+    "pn",
+    "eq1"
+   ],
+   "estime": true,
+   "note": "Place dans la petite fente non cotée.",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur la bande",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    26.0,
+    15.0,
+    0.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "pn",
+   "dans": [
+    "pn",
+    "eq1"
+   ],
+   "estime": true,
+   "note": "Place dans la petite fente non cotée.",
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur le meuble",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    28.85,
+    15.0,
+    -2.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "eq1",
+    "cd"
+   ],
+   "estime": true,
+   "note": "Place dans la longue fente non cotée.",
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "109049",
+   "nom": "Vis de la patte sur le meuble",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    28.85,
+    15.0,
+    -5.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "eq1",
+    "cd"
+   ],
+   "estime": true,
+   "note": "Place dans la longue fente non cotée.",
+   "etiquette": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2
+   }
+  }
+ ]
+}

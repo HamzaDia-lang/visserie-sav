@@ -1,0 +1,318 @@
+{
+ "notice": "AA-2429316-2",
+ "titre": "FÖRBÄTTRA panneau latéral de finition 39x86",
+ "sources": {
+  "cotes": "PDoc AA-580230-7",
+  "montage": "notice AA-2429316-2, p. 6 à 8"
+ },
+ "aere": false,
+ "vue": {
+  "monte": [
+   -0.55,
+   0.3,
+   0.78
+  ],
+  "demonte": [
+   -0.45,
+   0.34,
+   0.82
+  ]
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 vis, depuis l'intérieur de l'élément",
+   "notice": "étape 3 (p. 8) ; montage avec découpe : étape 9 (p. 6)"
+  },
+  {
+   "titre": "Retirer le panneau de finition sur le côté",
+   "notice": "étapes 1 et 2 (p. 7) ; montage avec découpe : étapes 6 à 8 (p. 6)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "voisin-element",
+   "cle": "cg",
+   "nom": "Élément mural (non fourni) : côté gauche",
+   "dims": [
+    1.8,
+    80.0,
+    37.0
+   ],
+   "pos": [
+    -28.5,
+    46.0,
+    -0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B9BBBE",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   },
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0,
+       35.0,
+       14.8
+      ],
+      [
+       0,
+       35.0,
+       -14.8
+      ],
+      [
+       0,
+       -35.0,
+       14.8
+      ],
+      [
+       0,
+       -35.0,
+       -14.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "voisin-element",
+   "cle": "cd",
+   "nom": "Élément mural : côté droit",
+   "dims": [
+    1.8,
+    80.0,
+    37.0
+   ],
+   "pos": [
+    29.7,
+    46.0,
+    -0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B9BBBE",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   },
+   "partie": true
+  },
+  {
+   "id": "voisin-element",
+   "cle": "cb",
+   "nom": "Élément mural : dessous",
+   "dims": [
+    56.4,
+    1.8,
+    37.0
+   ],
+   "pos": [
+    0.6,
+    6.9,
+    -0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B9BBBE",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   },
+   "partie": true
+  },
+  {
+   "id": "voisin-element",
+   "cle": "ch",
+   "nom": "Élément mural : dessus",
+   "dims": [
+    56.4,
+    1.8,
+    37.0
+   ],
+   "pos": [
+    0.6,
+    85.1,
+    -0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B9BBBE",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   },
+   "partie": true
+  },
+  {
+   "id": "voisin-element",
+   "cle": "cf",
+   "nom": "Élément mural : fond",
+   "dims": [
+    56.4,
+    76.4,
+    0.4
+   ],
+   "pos": [
+    0.6,
+    46.0,
+    -18.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B9BBBE",
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   },
+   "partie": true
+  },
+  {
+   "id": "pd-panneau",
+   "cle": "pn",
+   "nom": "Panneau latéral de finition",
+   "dims": [
+    1.2,
+    86.0,
+    39.0
+   ],
+   "pos": [
+    -30.0,
+    43.0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F3EE",
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     -16,
+     0,
+     0
+    ],
+    "ligne": false,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "117494",
+   "nom": "Vis du panneau",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -28.95,
+    81.0,
+    14.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg",
+    "pn"
+   ],
+   "etiquette": false,
+   "estime": true,
+   "note": "Bonne pièce et bonne face (p. 6 ét. 9, p. 8 ét. 3) ; place exacte non cotée.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "117494",
+   "nom": "Vis du panneau",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -28.95,
+    81.0,
+    -15.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg",
+    "pn"
+   ],
+   "etiquette": false,
+   "estime": true,
+   "note": "Bonne pièce et bonne face (p. 6 ét. 9, p. 8 ét. 3) ; place exacte non cotée.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "117494",
+   "nom": "Vis du panneau",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -28.95,
+    11.0,
+    14.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg",
+    "pn"
+   ],
+   "etiquette": true,
+   "estime": true,
+   "note": "Bonne pièce et bonne face (p. 6 ét. 9, p. 8 ét. 3) ; place exacte non cotée.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "117494",
+   "nom": "Vis du panneau",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "pos": [
+    -28.95,
+    11.0,
+    -15.3
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "cg",
+    "pn"
+   ],
+   "etiquette": false,
+   "estime": true,
+   "note": "Bonne pièce et bonne face (p. 6 ét. 9, p. 8 ét. 3) ; place exacte non cotée.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.5
+   }
+  }
+ ]
+}
