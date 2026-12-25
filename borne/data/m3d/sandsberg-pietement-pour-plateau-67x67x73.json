@@ -1,0 +1,1216 @@
+{
+"notice": "AA-2274889-4",
+"titre": "SANDSBERG piètement 67x67x73",
+"sources": {
+"cotes": "dessins PDoc AA-2246315, 2246381, 2246397, 2246399, 2246400, 2246643, 2246646",
+"montage": "notice AA-2274889-4, étapes 1 à 5"
+},
+"params": {
+"L": 66.2,
+"H": 73.4,
+"P": 66.2
+},
+"etapes": [
+{
+"titre": "Desserrer et retirer les 4 boulons et rondelles",
+"notice": "étapes 5 et 4"
+},
+{
+"titre": "Retirer les 4 pieds",
+"notice": "étape 4"
+},
+{
+"titre": "Retirer les deux traverses sans vis",
+"notice": "étape 3"
+},
+{
+"titre": "Sortir les 4 ferrures d'angle",
+"notice": "étape 2"
+},
+{
+"titre": "Dévisser les deux traverses fixées au plateau",
+"notice": "étape 1"
+}
+],
+"pieces": [
+{
+"id": "pd-pied",
+"cle": "piedavg",
+"nom": "pied",
+"forme": "cylindre",
+"r": 1.6,
+"h": 72.9,
+"axe": "y",
+"dims": [
+3.2,
+72.9,
+3.2
+],
+"pos": [
+-31.5,
+36.95,
+31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"demontage": {
+"etape": 2,
+"depl": [
+-9,
+0,
+9
+]
+}
+},
+{
+"id": "pd-pied",
+"cle": "piedavge",
+"nom": "embout du pied",
+"partie": true,
+"forme": "cylindre",
+"r": 1.625,
+"h": 0.5,
+"axe": "y",
+"dims": [
+3.25,
+0.5,
+3.25
+],
+"pos": [
+-31.5,
+0.25,
+31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#141414",
+"teinte": false,
+"suit": "piedavg",
+"demontage": {
+"etape": 2
+}
+},
+{
+"id": "pd-pied",
+"cle": "piedarg",
+"nom": "pied",
+"forme": "cylindre",
+"r": 1.6,
+"h": 72.9,
+"axe": "y",
+"dims": [
+3.2,
+72.9,
+3.2
+],
+"pos": [
+-31.5,
+36.95,
+-31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"demontage": {
+"etape": 2,
+"depl": [
+-9,
+0,
+-9
+]
+}
+},
+{
+"id": "pd-pied",
+"cle": "piedarge",
+"nom": "embout du pied",
+"partie": true,
+"forme": "cylindre",
+"r": 1.625,
+"h": 0.5,
+"axe": "y",
+"dims": [
+3.25,
+0.5,
+3.25
+],
+"pos": [
+-31.5,
+0.25,
+-31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#141414",
+"teinte": false,
+"suit": "piedarg",
+"demontage": {
+"etape": 2
+}
+},
+{
+"id": "pd-pied",
+"cle": "piedavd",
+"nom": "pied",
+"forme": "cylindre",
+"r": 1.6,
+"h": 72.9,
+"axe": "y",
+"dims": [
+3.2,
+72.9,
+3.2
+],
+"pos": [
+31.5,
+36.95,
+31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"demontage": {
+"etape": 2,
+"depl": [
+9,
+0,
+9
+]
+}
+},
+{
+"id": "pd-pied",
+"cle": "piedavde",
+"nom": "embout du pied",
+"partie": true,
+"forme": "cylindre",
+"r": 1.625,
+"h": 0.5,
+"axe": "y",
+"dims": [
+3.25,
+0.5,
+3.25
+],
+"pos": [
+31.5,
+0.25,
+31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#141414",
+"teinte": false,
+"suit": "piedavd",
+"demontage": {
+"etape": 2
+}
+},
+{
+"id": "pd-pied",
+"cle": "piedard",
+"nom": "pied",
+"forme": "cylindre",
+"r": 1.6,
+"h": 72.9,
+"axe": "y",
+"dims": [
+3.2,
+72.9,
+3.2
+],
+"pos": [
+31.5,
+36.95,
+-31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"demontage": {
+"etape": 2,
+"depl": [
+9,
+0,
+-9
+]
+}
+},
+{
+"id": "pd-pied",
+"cle": "piedarde",
+"nom": "embout du pied",
+"partie": true,
+"forme": "cylindre",
+"r": 1.625,
+"h": 0.5,
+"axe": "y",
+"dims": [
+3.25,
+0.5,
+3.25
+],
+"pos": [
+31.5,
+0.25,
+-31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#141414",
+"teinte": false,
+"suit": "piedard",
+"demontage": {
+"etape": 2
+}
+},
+{
+"id": "pd-traverse-vissee",
+"cle": "tvg",
+"nom": "traverse à 2 trous g",
+"dims": [
+2,
+4,
+60.35
+],
+"pos": [
+-31.5,
+71.4,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"fil": "z",
+"dans": [
+"piedavg",
+"piedarg"
+],
+"demontage": {
+"etape": 5,
+"depl": [
+-4,
+0,
+0
+]
+}
+},
+{
+"id": "pd-traverse-vissee",
+"cle": "tvd",
+"nom": "traverse à 2 trous d",
+"dims": [
+2,
+4,
+60.35
+],
+"pos": [
+31.5,
+71.4,
+0.0
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"fil": "z",
+"dans": [
+"piedavd",
+"piedard"
+],
+"demontage": {
+"etape": 5,
+"depl": [
+4,
+0,
+0
+]
+}
+},
+{
+"id": "pd-traverse-simple",
+"cle": "tsav",
+"nom": "traverse av",
+"dims": [
+60.35,
+4,
+2
+],
+"pos": [
+0.0,
+71.4,
+31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"fil": "x",
+"dans": [
+"piedavg",
+"piedavd"
+],
+"demontage": {
+"etape": 3,
+"depl": [
+0,
+0,
+12
+]
+}
+},
+{
+"id": "pd-traverse-simple",
+"cle": "tsar",
+"nom": "traverse ar",
+"dims": [
+60.35,
+4,
+2
+],
+"pos": [
+0.0,
+71.4,
+-31.5
+],
+"matiere": "plastique_noir",
+"couleur": "#1F1F21",
+"teinte": false,
+"fil": "x",
+"dans": [
+"piedarg",
+"piedard"
+],
+"demontage": {
+"etape": 3,
+"depl": [
+0,
+0,
+-12
+]
+}
+},
+{
+"id": "131128",
+"type": "vis",
+"pos": [
+-30.192,
+71.4,
+30.192
+],
+"dir": [
+0.707,
+0.0,
+-0.707
+],
+"len": 3.5,
+"d": 0.8,
+"tete": "euro",
+"demontage": {
+"etape": 1,
+"sortie": 9
+}
+},
+{
+"id": "100843",
+"type": "rondelle",
+"pos": [
+-29.025,
+71.4,
+29.025
+],
+"dir": [
+0.707,
+0.0,
+-0.707
+],
+"d": 1.48,
+"e": 0.2,
+"demontage": {
+"etape": 1,
+"sortie": 5
+}
+},
+{
+"id": "131337",
+"type": "assemblage",
+"pos": [
+-29.308,
+71.4,
+29.308
+],
+"dir": [
+0,
+1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"haut": [
+0.707,
+0.0,
+-0.707
+],
+"demontage": {
+"etape": 4,
+"depl": [
+3.536,
+-9.0,
+-3.536
+],
+"echelle": 1.6
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.4,
+2.3,
+0.6
+],
+"pos": [
+0,
+0,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+-2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+-45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "cylindre",
+"d": 0.85,
+"len": 0.05,
+"pos": [
+0,
+0,
+0.31
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "noir"
+}
+]
+},
+{
+"id": "131128",
+"type": "vis",
+"pos": [
+-30.192,
+71.4,
+-30.192
+],
+"dir": [
+0.707,
+0.0,
+0.707
+],
+"len": 3.5,
+"d": 0.8,
+"tete": "euro",
+"demontage": {
+"etape": 1,
+"sortie": 9
+}
+},
+{
+"id": "100843",
+"type": "rondelle",
+"pos": [
+-29.025,
+71.4,
+-29.025
+],
+"dir": [
+0.707,
+0.0,
+0.707
+],
+"d": 1.48,
+"e": 0.2,
+"demontage": {
+"etape": 1,
+"sortie": 5
+}
+},
+{
+"id": "131337",
+"type": "assemblage",
+"pos": [
+-29.308,
+71.4,
+-29.308
+],
+"dir": [
+0,
+1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"haut": [
+0.707,
+0.0,
+0.707
+],
+"demontage": {
+"etape": 4,
+"depl": [
+3.536,
+-9.0,
+3.536
+],
+"echelle": 1.6
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.4,
+2.3,
+0.6
+],
+"pos": [
+0,
+0,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+-2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+-45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "cylindre",
+"d": 0.85,
+"len": 0.05,
+"pos": [
+0,
+0,
+0.31
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "noir"
+}
+]
+},
+{
+"id": "131128",
+"type": "vis",
+"pos": [
+30.192,
+71.4,
+30.192
+],
+"dir": [
+-0.707,
+0.0,
+-0.707
+],
+"len": 3.5,
+"d": 0.8,
+"tete": "euro",
+"demontage": {
+"etape": 1,
+"sortie": 9
+}
+},
+{
+"id": "100843",
+"type": "rondelle",
+"pos": [
+29.025,
+71.4,
+29.025
+],
+"dir": [
+-0.707,
+0.0,
+-0.707
+],
+"d": 1.48,
+"e": 0.2,
+"demontage": {
+"etape": 1,
+"sortie": 5
+}
+},
+{
+"id": "131337",
+"type": "assemblage",
+"pos": [
+29.308,
+71.4,
+29.308
+],
+"dir": [
+0,
+1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"haut": [
+-0.707,
+0.0,
+-0.707
+],
+"demontage": {
+"etape": 4,
+"depl": [
+-3.536,
+-9.0,
+-3.536
+],
+"echelle": 1.6
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.4,
+2.3,
+0.6
+],
+"pos": [
+0,
+0,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+-2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+-45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "cylindre",
+"d": 0.85,
+"len": 0.05,
+"pos": [
+0,
+0,
+0.31
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "noir"
+}
+]
+},
+{
+"id": "131128",
+"type": "vis",
+"pos": [
+30.192,
+71.4,
+-30.192
+],
+"dir": [
+-0.707,
+0.0,
+0.707
+],
+"len": 3.5,
+"d": 0.8,
+"tete": "euro",
+"demontage": {
+"etape": 1,
+"sortie": 9
+}
+},
+{
+"id": "100843",
+"type": "rondelle",
+"pos": [
+29.025,
+71.4,
+-29.025
+],
+"dir": [
+-0.707,
+0.0,
+0.707
+],
+"d": 1.48,
+"e": 0.2,
+"demontage": {
+"etape": 1,
+"sortie": 5
+}
+},
+{
+"id": "131337",
+"type": "assemblage",
+"pos": [
+29.308,
+71.4,
+-29.308
+],
+"dir": [
+0,
+1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"haut": [
+-0.707,
+0.0,
+0.707
+],
+"demontage": {
+"etape": 4,
+"depl": [
+-3.536,
+-9.0,
+3.536
+],
+"echelle": 1.6
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.4,
+2.3,
+0.6
+],
+"pos": [
+0,
+0,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+-2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+-45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+2.3,
+0.6
+],
+"pos": [
+2.0,
+0,
+-0.45
+],
+"rot": [
+0,
+45,
+0
+],
+"matiere": "alu"
+},
+{
+"forme": "cylindre",
+"d": 0.85,
+"len": 0.05,
+"pos": [
+0,
+0,
+0.31
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "noir"
+}
+]
+},
+{
+"id": "100241",
+"type": "vis",
+"pos": [
+-31.5,
+71.95,
+-24.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"len": 5.1,
+"d": 0.6,
+"tete": "euro",
+"demontage": {
+"etape": 5,
+"sortie": 9,
+"depl": [
+-4,
+0,
+0
+]
+}
+},
+{
+"id": "100241",
+"type": "vis",
+"pos": [
+-31.5,
+71.95,
+24.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"len": 5.1,
+"d": 0.6,
+"tete": "euro",
+"demontage": {
+"etape": 5,
+"sortie": 9,
+"depl": [
+-4,
+0,
+0
+]
+}
+},
+{
+"id": "100241",
+"type": "vis",
+"pos": [
+31.5,
+71.95,
+-24.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"len": 5.1,
+"d": 0.6,
+"tete": "euro",
+"demontage": {
+"etape": 5,
+"sortie": 9,
+"depl": [
+4,
+0,
+0
+]
+}
+},
+{
+"id": "100241",
+"type": "vis",
+"pos": [
+31.5,
+71.95,
+24.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"len": 5.1,
+"d": 0.6,
+"tete": "euro",
+"demontage": {
+"etape": 5,
+"sortie": 9,
+"depl": [
+4,
+0,
+0
+]
+}
+},
+{
+"id": "108490",
+"type": "assemblage",
+"pos": [
+42,
+1,
+20
+],
+"dir": [
+0,
+1,
+0
+],
+"outil": true,
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 5,
+"echelle": 1
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.55,
+"points": [
+[
+0,
+0,
+0
+],
+[
+6.5,
+0,
+0
+],
+[
+7.8,
+0.4,
+0
+],
+[
+8.2,
+1.6,
+0
+],
+[
+8.2,
+3,
+0
+]
+],
+"matiere": "zinc"
+}
+]
+},
+{
+"id": "128632",
+"type": "assemblage",
+"pos": [
+42,
+1,
+30
+],
+"dir": [
+0,
+1,
+0
+],
+"outil": true,
+"oriente": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 1,
+"echelle": 1
+},
+"elements": [
+{
+"forme": "boite",
+"dims": [
+11,
+0.4,
+1.1
+],
+"pos": [
+0,
+0,
+0
+],
+"matiere": "zinc"
+},
+{
+"forme": "tore",
+"d": 2.0,
+"e": 0.55,
+"pos": [
+6.3,
+0,
+0
+],
+"matiere": "zinc"
+},
+{
+"forme": "boite",
+"dims": [
+2.2,
+0.4,
+0.6
+],
+"pos": [
+-6.3,
+0,
+0.7
+],
+"rot": [
+0,
+15,
+0
+],
+"matiere": "zinc"
+},
+{
+"forme": "boite",
+"dims": [
+2.2,
+0.4,
+0.6
+],
+"pos": [
+-6.3,
+0,
+-0.7
+],
+"rot": [
+0,
+-15,
+0
+],
+"matiere": "zinc"
+}
+]
+}
+]
+}

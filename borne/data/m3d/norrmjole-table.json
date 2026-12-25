@@ -1,0 +1,1223 @@
+{
+ "notice": "AA-2688021-2",
+ "titre": "NORRMJÖLE table ronde 105",
+ "sources": {
+  "cotes": "dessins PDoc 2644254, 2644253, 2644255, 2650141",
+  "montage": "notice AA-2688021-2, étapes 1 à 9"
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser la vis centrale, côté plateau",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer la pièce de liaison côté plateau",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer la pièce de liaison du bas",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Sortir l'écrou de la pièce de liaison",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Dévisser les 8 vis des pieds sous le plateau",
+   "notice": "étapes 5 à 2"
+  },
+  {
+   "titre": "Séparer les 4 pieds du plateau",
+   "notice": "étapes 2 à 5"
+  },
+  {
+   "titre": "Retirer les 8 embouts des pieds",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "top",
+   "id": "pd-plateau",
+   "nom": "Plateau",
+   "forme": "cylindre",
+   "r": 52.5,
+   "h": 1.8,
+   "pos": [
+    0,
+    74.7,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#232326",
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     20,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-plateau",
+   "partie": true,
+   "suit": "top",
+   "nom": "Dessus",
+   "forme": "cylindre",
+   "r": 51.7,
+   "h": 0.08,
+   "pos": [
+    0,
+    75.62,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 6
+   }
+  },
+  {
+   "cle": "C",
+   "id": "pd-pied",
+   "nom": "Pied arrière",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 6,
+    "points": [
+     [
+      36.664,
+      0.5
+     ],
+     [
+      40.8,
+      0.5
+     ],
+     [
+      -28.247,
+      73.26
+     ],
+     [
+      -32.382,
+      73.26
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -4.05
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#232326",
+   "dans": [
+    "D",
+    "A",
+    "B"
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "D",
+   "id": "pd-pied",
+   "nom": "Pied avant",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 6,
+    "points": [
+     [
+      -36.664,
+      0.5
+     ],
+     [
+      -40.8,
+      0.5
+     ],
+     [
+      28.247,
+      73.26
+     ],
+     [
+      32.382,
+      73.26
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    4.05
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#232326",
+   "dans": [
+    "C",
+    "A",
+    "B"
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     -8,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "A",
+   "id": "pd-pied",
+   "nom": "Pied gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 6,
+    "points": [
+     [
+      -36.664,
+      0.5
+     ],
+     [
+      -40.8,
+      0.5
+     ],
+     [
+      28.247,
+      73.26
+     ],
+     [
+      32.382,
+      73.26
+     ]
+    ]
+   },
+   "pos": [
+    -4.05,
+    0,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#232326",
+   "dans": [
+    "C",
+    "D",
+    "B"
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     0,
+     -8
+    ]
+   }
+  },
+  {
+   "cle": "B",
+   "id": "pd-pied",
+   "nom": "Pied droite",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 6,
+    "points": [
+     [
+      36.664,
+      0.5
+     ],
+     [
+      40.8,
+      0.5
+     ],
+     [
+      -28.247,
+      73.26
+     ],
+     [
+      -32.382,
+      73.26
+     ]
+    ]
+   },
+   "pos": [
+    4.05,
+    0,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#232326",
+   "dans": [
+    "C",
+    "D",
+    "A"
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     0,
+     8
+    ]
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    38.932,
+    0.25,
+    -4.05
+   ],
+   "suit": "C",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.14,
+      0.5,
+      6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      2.6,
+      5.6
+     ],
+     "pos": [
+      -1.095,
+      1.193,
+      -0.0
+     ],
+     "rot": [
+      0,
+      0,
+      -46.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0.688,
+     -0.725,
+     0.0
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    -30.515,
+    73.53,
+    -4.05
+   ],
+   "suit": "C",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.14,
+      0.5,
+      6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      2.6,
+      5.6
+     ],
+     "pos": [
+      1.095,
+      -1.213,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      -46.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -0.688,
+     0.725,
+     -0.0
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    -38.932,
+    0.25,
+    4.05
+   ],
+   "suit": "D",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.14,
+      0.5,
+      6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      2.6,
+      5.6
+     ],
+     "pos": [
+      1.095,
+      1.193,
+      -0.0
+     ],
+     "rot": [
+      0,
+      0,
+      46.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -0.688,
+     -0.725,
+     0.0
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    30.515,
+    73.53,
+    4.05
+   ],
+   "suit": "D",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.14,
+      0.5,
+      6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      2.6,
+      5.6
+     ],
+     "pos": [
+      -1.095,
+      -1.213,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      46.5
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0.688,
+     0.725,
+     -0.0
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    -4.05,
+    0.25,
+    -38.932
+   ],
+   "suit": "A",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6,
+      0.5,
+      4.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.6,
+      2.6,
+      2.2
+     ],
+     "pos": [
+      -0.0,
+      1.193,
+      1.095
+     ],
+     "rot": [
+      -46.5,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0.0,
+     -0.725,
+     -0.688
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    -4.05,
+    73.53,
+    30.515
+   ],
+   "suit": "A",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6,
+      0.5,
+      4.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.6,
+      2.6,
+      2.2
+     ],
+     "pos": [
+      0.0,
+      -1.213,
+      -1.095
+     ],
+     "rot": [
+      -46.5,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -0.0,
+     0.725,
+     0.688
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    4.05,
+    0.25,
+    38.932
+   ],
+   "suit": "B",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6,
+      0.5,
+      4.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.6,
+      2.6,
+      2.2
+     ],
+     "pos": [
+      -0.0,
+      1.193,
+      -1.095
+     ],
+     "rot": [
+      46.5,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0.0,
+     -0.725,
+     0.688
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10157834",
+   "type": "assemblage",
+   "nom": "Embout",
+   "pos": [
+    4.05,
+    73.53,
+    -30.515
+   ],
+   "suit": "B",
+   "matiere": "plastique_noir",
+   "couleur": "#2e2e31",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6,
+      0.5,
+      4.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.6,
+      2.6,
+      2.2
+     ],
+     "pos": [
+      0.0,
+      -1.213,
+      1.095
+     ],
+     "rot": [
+      46.5,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -0.0,
+     0.725,
+     -0.688
+    ],
+    "sortie": 7,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    -31,
+    74.2,
+    -5.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    -31,
+    74.2,
+    -2.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    31,
+    74.2,
+    2.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    31,
+    74.2,
+    5.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    -5.75,
+    74.2,
+    31
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    -2.35,
+    74.2,
+    31
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    2.35,
+    74.2,
+    -31
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "id": "10046006",
+   "type": "vis",
+   "nom": "Vis M6 x 20",
+   "pos": [
+    5.75,
+    74.2,
+    -31
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 2,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 1.2
+   }
+  },
+  {
+   "cle": "lh",
+   "id": "10168236",
+   "type": "assemblage",
+   "nom": "Pièce de liaison",
+   "pos": [
+    0,
+    42.7,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.62,
+      1.2,
+      2.1
+     ],
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      1.2,
+      5.5
+     ],
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 2.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.6,
+      1.3
+     ],
+     "pos": [
+      2.6,
+      -0.6,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.6,
+      1.3
+     ],
+     "pos": [
+      -2.6,
+      -0.6,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0,
+      -0.6,
+      2.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0,
+      -0.6,
+      -2.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     10,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "cle": "lb",
+   "id": "10168236",
+   "type": "assemblage",
+   "nom": "Pièce de liaison",
+   "pos": [
+    0,
+    40.0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.62,
+      1.2,
+      2.1
+     ],
+     "pos": [
+      0,
+      -0.7,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      1.2,
+      5.5
+     ],
+     "pos": [
+      0,
+      -0.7,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 2.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.6,
+      1.3
+     ],
+     "pos": [
+      2.6,
+      0.6,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.6,
+      1.3
+     ],
+     "pos": [
+      -2.6,
+      0.6,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0,
+      0.6,
+      2.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0,
+      0.6,
+      -2.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35353a"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     -11,
+     0
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "100710",
+   "type": "assemblage",
+   "nom": "Écrou M6",
+   "pos": [
+    0,
+    38.9,
+    0
+   ],
+   "suit": "lb",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.5,
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.52,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     -8,
+     0
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "117001",
+   "type": "vis",
+   "nom": "Vis M6 longue",
+   "pos": [
+    0,
+    40.6,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 6,
+   "d": 0.6,
+   "matiere": "plastique_noir",
+   "couleur": "#3a3a3e",
+   "demontage": {
+    "etape": 1,
+    "sortie": 19,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100092",
+   "type": "assemblage",
+   "nom": "Clé hexagonale",
+   "outil": true,
+   "pos": [
+    -20,
+    0.3,
+    55
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 6.6,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 2.4,
+     "pos": [
+      3.3,
+      0,
+      1.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 2
+   }
+  }
+ ]
+}

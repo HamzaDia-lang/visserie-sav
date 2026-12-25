@@ -1,0 +1,2403 @@
+{
+ "notice": "AA-2439255-2",
+ "titre": "SEGRARE bureau assis/debout 110x60",
+ "sources": {
+  "cotes": "dessins PDoc 2442673, 2442640, 2442636, 2442650, 2442672, 2442669, 2442663, 2442666, 2442668, 2442638, 2442684, 2442660, 2442662, 2442630, 2442631, 2442649",
+  "montage": "notice AA-2439255-2, étapes 1 à 12 (manivelle à droite, pages 8 à 12)"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Retirer le piètement : 4 vis et 4 rondelles sous le longeron",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Retirer les 2 vis du support de manivelle",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser la vis à tête moletée, à l'arrière",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Sortir la manivelle par l'avant",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer la butée de la manivelle : 2 vis",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer le boîtier d'engrenage : 4 vis",
+   "notice": "étapes 6 et 7"
+  },
+  {
+   "titre": "Dévisser les 8 vis des joues sous le plateau",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 2 joues : 2 vis à chaque bout",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer le plateau : 2 vis au milieu",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 2 vis de la colonne, à l'arrière",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 2 vis de la colonne et sortir la colonne",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-plateau",
+   "cle": "plateau",
+   "nom": "Plateau",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.6,
+    "points": [
+     [
+      -40,
+      -30
+     ],
+     [
+      40,
+      -30
+     ],
+     {
+      "q": [
+       55,
+       -30,
+       55,
+       -15
+      ]
+     },
+     [
+      55,
+      15
+     ],
+     {
+      "q": [
+       55,
+       30,
+       40,
+       30
+      ]
+     },
+     [
+      -40,
+      30
+     ],
+     {
+      "q": [
+       -55,
+       30,
+       -55,
+       15
+      ]
+     },
+     [
+      -55,
+      -15
+     ],
+     {
+      "q": [
+       -55,
+       -30,
+       -40,
+       -30
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    74.1,
+    0
+   ],
+   "couleur": "#636260",
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     0,
+     22,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-traverse",
+   "cle": "poutre",
+   "nom": "Traverse sous le plateau",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      71.3,
+      1.07
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      82.0,
+      4.0,
+      0.26
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      73.17,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      82.0,
+      0.25,
+      2.4
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      69.43,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      82.0,
+      0.25,
+      2.4
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -7.5,
+      71.85,
+      1.21
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.9,
+     "len": 0.12,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      7.5,
+      71.85,
+      1.21
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.9,
+     "len": 0.12,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -24,
+      70.7,
+      1.22
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.4,
+     "len": 0.06,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      24,
+      70.7,
+      1.22
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.4,
+     "len": 0.06,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      71.3,
+      -9.07
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      82.0,
+      4.0,
+      0.26
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      73.17,
+      -8.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      82.0,
+      0.25,
+      2.4
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      69.43,
+      -8.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      82.0,
+      0.25,
+      2.4
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -7.5,
+      71.85,
+      -9.21
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.9,
+     "len": 0.12,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      7.5,
+      71.85,
+      -9.21
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.9,
+     "len": 0.12,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -24,
+      70.7,
+      -9.22
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.4,
+     "len": 0.06,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      24,
+      70.7,
+      -9.22
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.4,
+     "len": 0.06,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -41.15,
+      71.3,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      0.3,
+      3.9,
+      10.4
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      41.15,
+      71.3,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      0.3,
+      3.9,
+      10.4
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -10.3,
+      73.2,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.4,
+      0.2,
+      9.9
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      10.3,
+      73.2,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.4,
+      0.2,
+      9.9
+     ],
+     "couleur": "#62615f"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-joue",
+   "cle": "joue-g",
+   "nom": "Joue sous le plateau",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -41.425,
+      72.3,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      0.25,
+      2.0,
+      45
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -41.425,
+      70.3,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      0.25,
+      2.0,
+      39
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -41.425,
+      71.3,
+      -19.5
+     ],
+     "matiere": "plastique_gris",
+     "d": 4.0,
+     "len": 0.25,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -41.425,
+      71.3,
+      19.5
+     ],
+     "matiere": "plastique_gris",
+     "d": 4.0,
+     "len": 0.25,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -42.55,
+      73.175,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.5,
+      0.25,
+      45
+     ],
+     "couleur": "#62615f"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "echelle": 1,
+    "depl": [
+     -14,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-joue",
+   "cle": "joue-d",
+   "nom": "Joue sous le plateau",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      41.425,
+      72.3,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      0.25,
+      2.0,
+      45
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      41.425,
+      70.3,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      0.25,
+      2.0,
+      39
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      41.425,
+      71.3,
+      -19.5
+     ],
+     "matiere": "plastique_gris",
+     "d": 4.0,
+     "len": 0.25,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      41.425,
+      71.3,
+      19.5
+     ],
+     "matiere": "plastique_gris",
+     "d": 4.0,
+     "len": 0.25,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      42.55,
+      73.175,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.5,
+      0.25,
+      45
+     ],
+     "couleur": "#62615f"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "echelle": 1,
+    "depl": [
+     14,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-colonne",
+   "cle": "colonne",
+   "nom": "Colonne réglable",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      36.5,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.999999999999999,
+      64.5,
+      5.7
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.5,
+      36.5,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 5.7,
+     "len": 64.5,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.5,
+      36.5,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 5.7,
+     "len": 64.5,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      68.925,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.8,
+      0.3499999999999943,
+      4.8
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.4,
+      68.925,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 4.8,
+     "len": 0.3499999999999943,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.4,
+      68.925,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 4.8,
+     "len": 0.3499999999999943,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      71.15,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      16.7,
+      4.25,
+      5.7
+     ],
+     "couleur": "#62615f"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 1,
+    "depl": [
+     0,
+     -9,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied",
+   "nom": "Piètement",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "d": 3.5,
+     "points": [
+      [
+       -45.0,
+       2.75,
+       26.75
+      ],
+      [
+       -45.0,
+       2.75,
+       -15.25
+      ],
+      [
+       -45.0,
+       2.75,
+       -15.25
+      ],
+      [
+       -44.659,
+       2.75,
+       -17.838
+      ],
+      [
+       -43.66,
+       2.75,
+       -20.25
+      ],
+      [
+       -42.071,
+       2.75,
+       -22.321
+      ],
+      [
+       -40.0,
+       2.75,
+       -23.91
+      ],
+      [
+       -37.588,
+       2.75,
+       -24.909
+      ],
+      [
+       -35.0,
+       2.75,
+       -25.25
+      ],
+      [
+       35.0,
+       2.75,
+       -25.25
+      ],
+      [
+       37.588,
+       2.75,
+       -24.909
+      ],
+      [
+       40.0,
+       2.75,
+       -23.91
+      ],
+      [
+       42.071,
+       2.75,
+       -22.321
+      ],
+      [
+       43.66,
+       2.75,
+       -20.25
+      ],
+      [
+       44.659,
+       2.75,
+       -17.838
+      ],
+      [
+       45.0,
+       2.75,
+       -15.25
+      ],
+      [
+       45.0,
+       2.75,
+       26.75
+      ]
+     ],
+     "droit": true,
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.75,
+      -4.0
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      86.8,
+      3.0,
+      6.0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      2.75,
+      -7.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 3.0,
+     "len": 89.8,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      2.75,
+      -1.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 3.0,
+     "len": 89.8,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -45,
+      2.75,
+      27.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 3.6,
+     "len": 0.5,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      45,
+      2.75,
+      27.0
+     ],
+     "matiere": "plastique_gris",
+     "d": 3.6,
+     "len": 0.5,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -45,
+      0.4,
+      24.35
+     ],
+     "matiere": "plastique_gris",
+     "d": 5.0,
+     "len": 0.8,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -45,
+      1.0,
+      24.35
+     ],
+     "matiere": "plastique_gris",
+     "d": 0.8,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      45,
+      0.4,
+      24.35
+     ],
+     "matiere": "plastique_gris",
+     "d": 5.0,
+     "len": 0.8,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      45,
+      1.0,
+      24.35
+     ],
+     "matiere": "plastique_gris",
+     "d": 0.8,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -42.07,
+      0.4,
+      -21.9
+     ],
+     "matiere": "plastique_gris",
+     "d": 5.0,
+     "len": 0.8,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -42.07,
+      1.0,
+      -21.9
+     ],
+     "matiere": "plastique_gris",
+     "d": 0.8,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      42.07,
+      0.4,
+      -21.9
+     ],
+     "matiere": "plastique_gris",
+     "d": 5.0,
+     "len": 0.8,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      42.07,
+      1.0,
+      -21.9
+     ],
+     "matiere": "plastique_gris",
+     "d": 0.8,
+     "len": 0.5,
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#8b8b8e"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1,
+    "depl": [
+     0,
+     -20,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-pied",
+   "partie": true,
+   "suit": "pied",
+   "nom": "Âme d'un patin (hauteur)",
+   "pos": [
+    45,
+    0.4,
+    24.35
+   ],
+   "dims": [
+    1,
+    0.8,
+    1
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8b8b8e",
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "pd-reducteur",
+   "cle": "reducteur",
+   "nom": "Boîtier d'engrenage et sa barre",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      23.95,
+      73.1,
+      -4.1
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      7.6,
+      0.4,
+      4.15
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      23.95,
+      71.0,
+      -4.1
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      5.0,
+      3.8,
+      4.0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      23.95,
+      70.7,
+      -6.3
+     ],
+     "matiere": "plastique_gris",
+     "d": 2.2,
+     "len": 1.2,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#b9bcc0"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      8.75,
+      70.7,
+      -4.1
+     ],
+     "matiere": "acier",
+     "d": 0.7,
+     "len": 25.4,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "echelle": 1,
+    "depl": [
+     0,
+     -14,
+     0
+    ],
+    "sortie": 6
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-manivelle",
+   "cle": "manivelle",
+   "nom": "Manivelle et son support",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      24,
+      70.7,
+      7.8
+     ],
+     "matiere": "acier",
+     "d": 1.26,
+     "len": 21.0,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      30.6,
+      70.7,
+      18.3
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.26,
+     "len": 13.2,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "sphere",
+     "pos": [
+      24,
+      70.7,
+      18.3
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.26,
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "sphere",
+     "pos": [
+      37.2,
+      70.7,
+      18.3
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.26,
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      37.2,
+      70.7,
+      22.2
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.26,
+     "len": 7.8,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      37.2,
+      70.7,
+      22.3
+     ],
+     "matiere": "plastique_gris",
+     "d": 2.59,
+     "len": 7.6,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      23.95,
+      73.15,
+      14.5
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      9.0,
+      0.3,
+      3.0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      23.95,
+      72.0,
+      14.5
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.4,
+      2.0,
+      3.0
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      23.95,
+      70.7,
+      14.5
+     ],
+     "matiere": "plastique_gris",
+     "d": 2.0,
+     "len": 3.0,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#62615f"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 1,
+    "depl": [
+     0,
+     -12,
+     0
+    ],
+    "sortie": 10
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-butee",
+   "cle": "butee",
+   "nom": "Butée de la manivelle",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      31.75,
+      73.15,
+      18.325
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      2.5,
+      0.3,
+      5.8
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      31.75,
+      72.0,
+      18.325
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      1.5,
+      2.1,
+      0.9
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      31.75,
+      70.7,
+      17.575
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      1.5,
+      1.3,
+      0.25
+     ],
+     "couleur": "#62615f"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      31.75,
+      70.7,
+      19.075
+     ],
+     "matiere": "plastique_gris",
+     "dims": [
+      1.5,
+      1.3,
+      0.25
+     ],
+     "couleur": "#62615f"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "echelle": 1,
+    "depl": [
+     0,
+     -9,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-vis-moletee",
+   "cle": "moletee",
+   "nom": "Vis à tête moletée de la manivelle",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      24,
+      70.7,
+      -9.7
+     ],
+     "matiere": "plastique_gris",
+     "d": 2.0,
+     "len": 1.0,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      24,
+      70.7,
+      -7.55
+     ],
+     "matiere": "plastique_gris",
+     "d": 1.0,
+     "len": 3.3,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "couleur": "#2b2b2e"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      24,
+      70.7,
+      -5.5
+     ],
+     "matiere": "acier",
+     "d": 0.5,
+     "len": 0.8,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 1,
+    "sortie": 12
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -7.5,
+    71.85,
+    0.67
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 8
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    7.5,
+    71.85,
+    0.67
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 8
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -7.5,
+    71.85,
+    -8.67
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 8
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    7.5,
+    71.85,
+    -8.67
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 8
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -10.3,
+    73.7,
+    -4.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    10.3,
+    73.7,
+    -4.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -40.95,
+    71.3,
+    -8.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -40.95,
+    71.3,
+    0.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -43.1,
+    73.65,
+    21.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -43.1,
+    73.65,
+    10.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -43.1,
+    73.65,
+    -10.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -43.1,
+    73.65,
+    -21.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    40.95,
+    71.3,
+    -8.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    40.95,
+    71.3,
+    0.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    43.1,
+    73.65,
+    21.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    43.1,
+    73.65,
+    10.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    43.1,
+    73.65,
+    -10.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    43.1,
+    73.65,
+    -21.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    20.9,
+    73.5,
+    -2.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    20.9,
+    73.5,
+    -5.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    27.0,
+    73.5,
+    -2.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    27.0,
+    73.5,
+    -5.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    31.75,
+    73.6,
+    20.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    31.75,
+    73.6,
+    16.3
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    20.9,
+    73.6,
+    14.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "122898",
+   "nom": "Vis M6x12",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    27.0,
+    73.6,
+    14.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "10113580",
+   "nom": "Vis M8x45",
+   "type": "vis",
+   "len": 4.5,
+   "d": 0.8,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -2.5,
+    3.3,
+    -5.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort M8",
+   "type": "rondelle",
+   "d": 1.48,
+   "e": 0.2,
+   "pos": [
+    -2.5,
+    1.15,
+    -5.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "10113580",
+   "nom": "Vis M8x45",
+   "type": "vis",
+   "len": 4.5,
+   "d": 0.8,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    -2.5,
+    3.3,
+    -2.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort M8",
+   "type": "rondelle",
+   "d": 1.48,
+   "e": 0.2,
+   "pos": [
+    -2.5,
+    1.15,
+    -2.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "10113580",
+   "nom": "Vis M8x45",
+   "type": "vis",
+   "len": 4.5,
+   "d": 0.8,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    2.5,
+    3.3,
+    -5.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort M8",
+   "type": "rondelle",
+   "d": 1.48,
+   "e": 0.2,
+   "pos": [
+    2.5,
+    1.15,
+    -5.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "10113580",
+   "nom": "Vis M8x45",
+   "type": "vis",
+   "len": 4.5,
+   "d": 0.8,
+   "tete": "euro",
+   "couleur": "#2b2b2e",
+   "pos": [
+    2.5,
+    3.3,
+    -2.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort M8",
+   "type": "rondelle",
+   "d": 1.48,
+   "e": 0.2,
+   "pos": [
+    2.5,
+    1.15,
+    -2.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "pied",
+   "demontage": {
+    "etape": 1,
+    "sortie": 3.5
+   }
+  },
+  {
+   "id": "124345",
+   "nom": "Clé six pans 5 mm",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    62,
+    0.3,
+    20
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "d": 0.55,
+     "len": 10,
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.75,
+      0,
+      -5
+     ],
+     "matiere": "zinc",
+     "d": 0.55,
+     "len": 3.5,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "sphere",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "matiere": "zinc",
+     "d": 0.55
+    }
+   ]
+  }
+ ]
+}

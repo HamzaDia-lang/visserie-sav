@@ -1,0 +1,2351 @@
+{
+ "notice": "AA-2595050-3",
+ "titre": "LÄNGDHOPP bureau coulissant",
+ "sources": {
+  "cotes": "dessins PDoc AA-2585308-7, 2585309-2, 2585312-6, 2585314-2, 2585315-1, 2585317-2, 2585319-1",
+  "montage": "notice AA-2595050-3, étapes 1 à 17"
+ },
+ "params": {
+  "L": 90,
+  "H": 87,
+  "P": 39.2
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les coulisses sous le plateau coulissant",
+   "notice": "étape 17, p. 12"
+  },
+  {
+   "titre": "Sortir le plateau coulissant par l'avant",
+   "notice": "étape 16, p. 12"
+  },
+  {
+   "titre": "Retirer les 2 roulettes",
+   "notice": "étape 15, p. 11"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 pieds du plateau",
+   "notice": "étape 14, p. 11"
+  },
+  {
+   "titre": "Retirer les 2 platines des pieds",
+   "notice": "étape 13, p. 10"
+  },
+  {
+   "titre": "Retirer les 4 caches",
+   "notice": "étape 12, p. 10"
+  },
+  {
+   "titre": "Desserrer et soulever le dessus",
+   "notice": "étape 11, p. 9"
+  },
+  {
+   "titre": "Retirer les 4 grands excentriques",
+   "notice": "étape 10, p. 8"
+  },
+  {
+   "titre": "Dévisser les 4 goujons du dessus",
+   "notice": "étape 9, p. 8"
+  },
+  {
+   "titre": "Retirer les 4 tourillons",
+   "notice": "étape 8, p. 7"
+  },
+  {
+   "titre": "Desserrer les 2 excentriques du côté droit",
+   "notice": "étape 7, p. 7"
+  },
+  {
+   "titre": "Retirer le côté droit",
+   "notice": "étape 6, p. 6"
+  },
+  {
+   "titre": "Desserrer les 2 excentriques du côté gauche",
+   "notice": "étape 5, p. 6"
+  },
+  {
+   "titre": "Retirer le panneau arrière",
+   "notice": "étape 4, p. 5"
+  },
+  {
+   "titre": "Dévisser les coulisses des côtés",
+   "notice": "étape 3, p. 5"
+  },
+  {
+   "titre": "Dévisser les 4 goujons des côtés",
+   "notice": "étape 2, p. 4"
+  },
+  {
+   "titre": "Retirer les 4 patins",
+   "notice": "étape 1, p. 4"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-dessus",
+   "cle": "dessus",
+   "nom": "Dessus",
+   "pos": [
+    0,
+    85.15,
+    0
+   ],
+   "dims": [
+    90,
+    3.7,
+    39.2
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0,
+     18,
+     0
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F1"
+  },
+  {
+   "id": "pd-cote-g",
+   "cle": "cote-g",
+   "nom": "Côté gauche",
+   "pos": [
+    -43.0,
+    41.9,
+    0
+   ],
+   "dims": [
+    3.7,
+    82.8,
+    38.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     -14,
+     0,
+     0
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F1"
+  },
+  {
+   "id": "pd-cote-d",
+   "cle": "cote-d",
+   "nom": "Côté droit",
+   "pos": [
+    43.0,
+    41.9,
+    0
+   ],
+   "dims": [
+    3.7,
+    82.8,
+    38.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "depl": [
+     20,
+     0,
+     0
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F1"
+  },
+  {
+   "id": "pd-dos",
+   "cle": "dos",
+   "nom": "Panneau arrière",
+   "pos": [
+    0,
+    72.3,
+    -18.5
+   ],
+   "dims": [
+    82.3,
+    22,
+    1.6
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 14,
+    "depl": [
+     0,
+     0,
+     -14
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F1"
+  },
+  {
+   "id": "pd-plateau",
+   "cle": "plateau",
+   "nom": "Plateau coulissant",
+   "estime": true,
+   "note": "position fermee (profondeur) non cotee : mis en butee contre le dos",
+   "pos": [
+    0,
+    73.15,
+    0.2
+   ],
+   "dims": [
+    81.8,
+    3.7,
+    35.8
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "cote-g",
+    "cote-d",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     14,
+     50
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F1"
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied-g",
+   "nom": "Pied du plateau",
+   "pos": [
+    -38.55,
+    35.65,
+    15.95
+   ],
+   "dims": [
+    3.7,
+    70.3,
+    3.7
+   ],
+   "suit": "plateau",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "plateau",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     -12,
+     -10,
+     4
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F1"
+  },
+  {
+   "id": "pd-pied",
+   "partie": true,
+   "cle": "pied-g-ins",
+   "nom": "Embout du pied",
+   "pos": [
+    -38.55,
+    0.65,
+    15.95
+   ],
+   "dims": [
+    3.66,
+    0.3,
+    3.66
+   ],
+   "suit": "pied-g",
+   "dans": [
+    "pied-g"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "pd-platine",
+   "cle": "plat-g",
+   "nom": "Platine du pied",
+   "pos": [
+    0,
+    71.05,
+    0
+   ],
+   "forme": "profil",
+   "suit": "pied-g",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "plateau",
+    "pied-g"
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 0.48,
+    "points": [
+     [
+      -40.4,
+      17.8
+     ],
+     [
+      -40.4,
+      11.3
+     ],
+     [
+      -36.7,
+      11.3
+     ],
+     [
+      -36.7,
+      13.1
+     ],
+     {
+      "q": [
+       -36.699999999999996,
+       14.100000000000001,
+       -35.699999999999996,
+       14.100000000000001
+      ]
+     },
+     [
+      -33.9,
+      14.1
+     ],
+     [
+      -33.9,
+      17.8
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     6,
+     6
+    ]
+   },
+   "matiere": "acier"
+  },
+  {
+   "id": "10092237",
+   "cle": "m8g",
+   "nom": "Vis M8",
+   "type": "vis",
+   "tete": "fraisee",
+   "pos": [
+    -38.55,
+    70.55,
+    15.95
+   ],
+   "d": 0.8,
+   "len": 1.5,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied-g",
+   "dans": [
+    "pied-g",
+    "plat-g"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 11,
+    "depl": [
+     0,
+     0,
+     6
+    ]
+   }
+  },
+  {
+   "id": "110078",
+   "cle": "m6g0",
+   "nom": "Vis M6 à tête bombée",
+   "type": "vis",
+   "pos": [
+    -39.4,
+    72.3,
+    12.3
+   ],
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "plat-g",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "110078",
+   "cle": "m6g1",
+   "nom": "Vis M6 à tête bombée",
+   "type": "vis",
+   "pos": [
+    -34.9,
+    72.3,
+    16.8
+   ],
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "plat-g",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "10123556",
+   "cle": "roul-g",
+   "nom": "Roulette",
+   "type": "assemblage",
+   "pos": [
+    -38.55,
+    1.3,
+    15.95
+   ],
+   "suit": "plateau",
+   "dans": [
+    "pied-g",
+    "pied-g-ins",
+    "cote-g"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 2.4,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 2.8,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10135708",
+   "cle": "coul-g",
+   "nom": "Coulisse à billes",
+   "type": "assemblage",
+   "pos": [
+    -40.7,
+    69.0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "plateau",
+    "coul-g-rail"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.4,
+      34.8
+     ],
+     "pos": [
+      -0.35,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      34.8
+     ],
+     "pos": [
+      0,
+      1.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      34.8
+     ],
+     "pos": [
+      0,
+      -1.1,
+      0
+     ]
+    }
+   ],
+   "matiere": "zinc",
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "depl": [
+     8,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10135708",
+   "partie": true,
+   "cle": "coul-g-rail",
+   "nom": "Rail mobile",
+   "type": "assemblage",
+   "pos": [
+    -39.9,
+    70.0,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-g",
+    "cote-g",
+    "pied-g"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.4,
+      34.8
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      0.2,
+      34.8
+     ],
+     "pos": [
+      0.95,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "matiere": "zinc",
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "117494",
+   "cle": "tlg0",
+   "nom": "Vis à bois",
+   "type": "vis",
+   "pos": [
+    -42.15,
+    69.0,
+    -14.65
+   ],
+   "d": 0.4,
+   "len": 2.7,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "coul-g",
+    "coul-g-rail",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 14
+   }
+  },
+  {
+   "id": "117494",
+   "cle": "tlg1",
+   "nom": "Vis à bois",
+   "type": "vis",
+   "pos": [
+    -42.15,
+    69.0,
+    14.65
+   ],
+   "d": 0.4,
+   "len": 2.7,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "coul-g",
+    "coul-g-rail",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 14
+   }
+  },
+  {
+   "id": "120639",
+   "cle": "eug0",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    -38.6,
+    72.0,
+    9.25
+   ],
+   "d": 0.62,
+   "len": 2.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-g-rail",
+    "pied-g"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "120639",
+   "cle": "eug1",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    -38.6,
+    72.0,
+    -3.55
+   ],
+   "d": 0.62,
+   "len": 2.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-g-rail",
+    "pied-g"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "120639",
+   "cle": "eug2",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    -38.6,
+    72.0,
+    -16.35
+   ],
+   "d": 0.62,
+   "len": 2.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-g-rail",
+    "pied-g"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "115348",
+   "cle": "gjg0",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    -42.05,
+    83.3,
+    -11.2
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 0.9,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "115349",
+   "cle": "ecg0",
+   "nom": "Grand excentrique",
+   "type": "excentrique",
+   "pos": [
+    -41.15,
+    79.9,
+    -11.2
+   ],
+   "d": 2.5,
+   "h": 1.4,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "gjg0"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "tours": 1
+   }
+  },
+  {
+   "id": "115348",
+   "cle": "gjg1",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    -42.05,
+    83.3,
+    11.2
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 0.9,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus",
+    "cote-g"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "115349",
+   "cle": "ecg1",
+   "nom": "Grand excentrique",
+   "type": "excentrique",
+   "pos": [
+    -41.15,
+    79.9,
+    11.2
+   ],
+   "d": 2.5,
+   "h": 1.4,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "gjg1"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "tours": 1
+   }
+  },
+  {
+   "id": "101372",
+   "cle": "twg0",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "pos": [
+    -42.05,
+    83.3,
+    -16.0
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "dessus"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "101372",
+   "cle": "twg1",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "pos": [
+    -42.05,
+    83.3,
+    16.0
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "dessus"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "118331",
+   "cle": "gdg0",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    -41.15,
+    80.3,
+    -18.5
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 1.1,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "102509",
+   "cle": "edg0",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "pos": [
+    -37.75,
+    80.3,
+    -17.7
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "dos",
+   "dans": [
+    "dos",
+    "gdg0"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 4,
+    "tours": 1
+   }
+  },
+  {
+   "id": "124257",
+   "cle": "cacheg0",
+   "nom": "Cache-trou",
+   "type": "assemblage",
+   "pos": [
+    -41.15,
+    80.3,
+    18.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "118331",
+   "cle": "gdg1",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    -41.15,
+    64.3,
+    -18.5
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 1.1,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "102509",
+   "cle": "edg1",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "pos": [
+    -37.75,
+    64.3,
+    -17.7
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "dos",
+   "dans": [
+    "dos",
+    "gdg1"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 4,
+    "tours": 1
+   }
+  },
+  {
+   "id": "124257",
+   "cle": "cacheg1",
+   "nom": "Cache-trou",
+   "type": "assemblage",
+   "pos": [
+    -41.15,
+    64.3,
+    18.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "153549",
+   "cle": "patg0",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    -43.0,
+    0.5,
+    -16.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.5,
+      4.2
+     ],
+     "pos": [
+      0,
+      0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      -1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      1.6
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 17,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "153549",
+   "cle": "patg1",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    -43.0,
+    0.5,
+    16.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cote-g",
+   "dans": [
+    "cote-g"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.5,
+      4.2
+     ],
+     "pos": [
+      0,
+      0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      -1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      1.6
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 17,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied-d",
+   "nom": "Pied du plateau",
+   "pos": [
+    38.55,
+    35.65,
+    15.95
+   ],
+   "dims": [
+    3.7,
+    70.3,
+    3.7
+   ],
+   "suit": "plateau",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "plateau",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     12,
+     -10,
+     4
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F1"
+  },
+  {
+   "id": "pd-pied",
+   "partie": true,
+   "cle": "pied-d-ins",
+   "nom": "Embout du pied",
+   "pos": [
+    38.55,
+    0.65,
+    15.95
+   ],
+   "dims": [
+    3.66,
+    0.3,
+    3.66
+   ],
+   "suit": "pied-d",
+   "dans": [
+    "pied-d"
+   ],
+   "demontage": {
+    "etape": 4
+   },
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "pd-platine",
+   "cle": "plat-d",
+   "nom": "Platine du pied",
+   "pos": [
+    0,
+    71.05,
+    0
+   ],
+   "forme": "profil",
+   "suit": "pied-d",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "plateau",
+    "pied-d"
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 0.48,
+    "points": [
+     [
+      40.4,
+      17.8
+     ],
+     [
+      40.4,
+      11.3
+     ],
+     [
+      36.7,
+      11.3
+     ],
+     [
+      36.7,
+      13.1
+     ],
+     {
+      "q": [
+       36.699999999999996,
+       14.100000000000001,
+       35.699999999999996,
+       14.100000000000001
+      ]
+     },
+     [
+      33.9,
+      14.1
+     ],
+     [
+      33.9,
+      17.8
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     6,
+     6
+    ]
+   },
+   "matiere": "acier"
+  },
+  {
+   "id": "10092237",
+   "cle": "m8d",
+   "nom": "Vis M8",
+   "type": "vis",
+   "tete": "fraisee",
+   "pos": [
+    38.55,
+    70.55,
+    15.95
+   ],
+   "d": 0.8,
+   "len": 1.5,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pied-d",
+   "dans": [
+    "pied-d",
+    "plat-d"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 11,
+    "depl": [
+     0,
+     0,
+     6
+    ]
+   }
+  },
+  {
+   "id": "110078",
+   "cle": "m6d0",
+   "nom": "Vis M6 à tête bombée",
+   "type": "vis",
+   "pos": [
+    39.4,
+    72.3,
+    12.3
+   ],
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "plat-d",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "110078",
+   "cle": "m6d1",
+   "nom": "Vis M6 à tête bombée",
+   "type": "vis",
+   "pos": [
+    34.9,
+    72.3,
+    16.8
+   ],
+   "d": 0.6,
+   "len": 3.0,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "plat-d",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "10123556",
+   "cle": "roul-d",
+   "nom": "Roulette",
+   "type": "assemblage",
+   "pos": [
+    38.55,
+    1.3,
+    15.95
+   ],
+   "suit": "plateau",
+   "dans": [
+    "pied-d",
+    "pied-d-ins",
+    "cote-d"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 2.4,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 2.8,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "10135708",
+   "cle": "coul-d",
+   "nom": "Coulisse à billes",
+   "type": "assemblage",
+   "pos": [
+    40.7,
+    69.0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "plateau",
+    "coul-d-rail"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.4,
+      34.8
+     ],
+     "pos": [
+      0.35,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      34.8
+     ],
+     "pos": [
+      0,
+      1.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      34.8
+     ],
+     "pos": [
+      0,
+      -1.1,
+      0
+     ]
+    }
+   ],
+   "matiere": "zinc",
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "depl": [
+     -8,
+     0,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10135708",
+   "partie": true,
+   "cle": "coul-d-rail",
+   "nom": "Rail mobile",
+   "type": "assemblage",
+   "pos": [
+    39.9,
+    70.0,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-d",
+    "cote-d",
+    "pied-d"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      2.4,
+      34.8
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      0.2,
+      34.8
+     ],
+     "pos": [
+      -0.95,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "matiere": "zinc",
+   "demontage": {
+    "etape": 2,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "117494",
+   "cle": "tld0",
+   "nom": "Vis à bois",
+   "type": "vis",
+   "pos": [
+    42.15,
+    69.0,
+    -14.65
+   ],
+   "d": 0.4,
+   "len": 2.7,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "coul-d",
+    "coul-d-rail",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 14
+   }
+  },
+  {
+   "id": "117494",
+   "cle": "tld1",
+   "nom": "Vis à bois",
+   "type": "vis",
+   "pos": [
+    42.15,
+    69.0,
+    14.65
+   ],
+   "d": 0.4,
+   "len": 2.7,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "coul-d",
+    "coul-d-rail",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 14
+   }
+  },
+  {
+   "id": "120639",
+   "cle": "eud0",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    38.6,
+    72.0,
+    9.25
+   ],
+   "d": 0.62,
+   "len": 2.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-d-rail",
+    "pied-d"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "120639",
+   "cle": "eud1",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    38.6,
+    72.0,
+    -3.55
+   ],
+   "d": 0.62,
+   "len": 2.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-d-rail",
+    "pied-d"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "120639",
+   "cle": "eud2",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "pos": [
+    38.6,
+    72.0,
+    -16.35
+   ],
+   "d": 0.62,
+   "len": 2.2,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "plateau",
+   "dans": [
+    "plateau",
+    "coul-d-rail",
+    "pied-d"
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "115348",
+   "cle": "gjd0",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    42.05,
+    83.3,
+    -11.2
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 0.9,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "115349",
+   "cle": "ecd0",
+   "nom": "Grand excentrique",
+   "type": "excentrique",
+   "pos": [
+    41.15,
+    79.9,
+    -11.2
+   ],
+   "d": 2.5,
+   "h": 1.4,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "gjd0"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "tours": 1
+   }
+  },
+  {
+   "id": "115348",
+   "cle": "gjd1",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    42.05,
+    83.3,
+    11.2
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 0.9,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "dessus",
+   "dans": [
+    "dessus",
+    "cote-d"
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "115349",
+   "cle": "ecd1",
+   "nom": "Grand excentrique",
+   "type": "excentrique",
+   "pos": [
+    41.15,
+    79.9,
+    11.2
+   ],
+   "d": 2.5,
+   "h": 1.4,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "gjd1"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "tours": 1
+   }
+  },
+  {
+   "id": "101372",
+   "cle": "twd0",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "pos": [
+    42.05,
+    83.3,
+    -16.0
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "dessus"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "101372",
+   "cle": "twd1",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "pos": [
+    42.05,
+    83.3,
+    16.0
+   ],
+   "d": 0.6,
+   "len": 4.0,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "dessus"
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "118331",
+   "cle": "gdd0",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    41.15,
+    80.3,
+    -18.5
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 1.1,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "102509",
+   "cle": "edd0",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "pos": [
+    37.75,
+    80.3,
+    -17.7
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "dos",
+   "dans": [
+    "dos",
+    "gdd0"
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 4,
+    "tours": 1
+   }
+  },
+  {
+   "id": "124257",
+   "cle": "cached0",
+   "nom": "Cache-trou",
+   "type": "assemblage",
+   "pos": [
+    41.15,
+    80.3,
+    18.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "118331",
+   "cle": "gdd1",
+   "nom": "Goujon à visser",
+   "type": "goujon",
+   "pos": [
+    41.15,
+    64.3,
+    -18.5
+   ],
+   "d": 0.7,
+   "len": 3.0,
+   "filet": 1.1,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d",
+    "dos"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 5
+   }
+  },
+  {
+   "id": "102509",
+   "cle": "edd1",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "pos": [
+    37.75,
+    64.3,
+    -17.7
+   ],
+   "d": 1.5,
+   "h": 1.2,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "dos",
+   "dans": [
+    "dos",
+    "gdd1"
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 4,
+    "tours": 1
+   }
+  },
+  {
+   "id": "124257",
+   "cle": "cached1",
+   "nom": "Cache-trou",
+   "type": "assemblage",
+   "pos": [
+    41.15,
+    64.3,
+    18.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.15,
+     "pos": [
+      0,
+      0.07,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "153549",
+   "cle": "patd0",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    43.0,
+    0.5,
+    -16.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.5,
+      4.2
+     ],
+     "pos": [
+      0,
+      0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      -1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      1.6
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 17,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "153549",
+   "cle": "patd1",
+   "nom": "Patin",
+   "type": "assemblage",
+   "pos": [
+    43.0,
+    0.5,
+    16.85
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "cote-d",
+   "dans": [
+    "cote-d"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.4,
+      0.5,
+      4.2
+     ],
+     "pos": [
+      0,
+      0.25,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      -1.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.0,
+     "pos": [
+      0,
+      -0.5,
+      1.6
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 17,
+    "sortie": 5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "124345",
+   "cle": "cle6",
+   "nom": "Clé hexagonale de 5",
+   "type": "assemblage",
+   "pos": [
+    30,
+    45,
+    30
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 10.0,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 3.0,
+     "pos": [
+      -5,
+      -1.5,
+      0
+     ]
+    }
+   ],
+   "matiere": "zinc",
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   }
+  }
+ ]
+}
