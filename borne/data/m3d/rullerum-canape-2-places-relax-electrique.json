@@ -1,0 +1,7368 @@
+{
+ "notice": "AA-2635285-2",
+ "titre": "RULLERUM canapé 2 places relax électrique",
+ "params": {},
+ "vue": {
+  "demonte": [
+   0.45,
+   0.55,
+   0.7
+  ]
+ },
+ "sources": {
+  "cotes": "PDoc AA-2642594, 2642591, 2449259, 2449247, 2449285, 2449262, 2449236, 2448562, 2449283",
+  "montage": "notice AA-2635285, modules p.6-11 et canapé 2 places p.16-20, 28, 29"
+ },
+ "etapes": [
+  {
+   "titre": "Débrancher et retirer le câble secteur",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Débrancher le boîtier et le câble double",
+   "notice": "étapes 8 et 5"
+  },
+  {
+   "titre": "Dévisser l'écrou à oreilles côté droit",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer la rondelle côté droit",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Sortir la tige par la gauche, avec sa rondelle",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Dévisser l'écrou à oreilles de la tige",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Séparer les 2 modules",
+   "notice": "étapes 2 et 1"
+  },
+  {
+   "titre": "Déclipser et retirer les 2 dossiers",
+   "notice": "étapes 6 à 3 (chaque module)"
+  },
+  {
+   "titre": "Dévisser les 4 pieds centraux",
+   "notice": "étape 2 (chaque module)"
+  },
+  {
+   "titre": "Retirer les patins sous les pieds",
+   "notice": "étape 1 (chaque module)"
+  },
+  {
+   "titre": "Dévisser les 4 pieds des accoudoirs",
+   "notice": "étape 1 (chaque module)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-module-gauche",
+   "cle": "module gauche",
+   "nom": "module gauche",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "xy",
+    "ep": 91,
+    "points": [
+     [
+      -89.2,
+      59.5
+     ],
+     [
+      -79.9,
+      59.5
+     ],
+     [
+      -77,
+      36
+     ],
+     [
+      -72.45,
+      36
+     ],
+     [
+      -72.45,
+      12
+     ],
+     [
+      -86.8,
+      12
+     ],
+     [
+      -91,
+      31.4
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     -26,
+     0,
+     0
+    ]
+   },
+   "dans": []
+  },
+  {
+   "id": "pd-module-gauche",
+   "cle": "paroi gauche",
+   "nom": "paroi gauche",
+   "forme": "profil",
+   "pos": [
+    -1.7,
+    0,
+    0
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -44,
+      10.6
+     ],
+     [
+      25.4,
+      10.6
+     ],
+     [
+      25.4,
+      25.4
+     ],
+     [
+      -23.7,
+      20.7
+     ],
+     {
+      "q": [
+       -30,
+       22,
+       -44,
+       33
+      ]
+     }
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.53,
+     "pts": [
+      [
+       1.52,
+       15,
+       22.8
+      ]
+     ]
+    }
+   ],
+   "suit": "module gauche",
+   "partie": true,
+   "dans": [
+    "module gauche"
+   ]
+  },
+  {
+   "id": "pd-module-gauche",
+   "cle": "traverse arriere gauche",
+   "nom": "traverse arriere gauche",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -44.65
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      -72.45,
+      12
+     ],
+     [
+      -3.2,
+      12
+     ],
+     [
+      -3.2,
+      33
+     ],
+     [
+      -72.45,
+      33
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module gauche",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche"
+   ]
+  },
+  {
+   "id": "pd-module-gauche",
+   "type": "assemblage",
+   "cle": "entretoise gauche",
+   "nom": "entretoise gauche",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2,
+     "len": 69,
+     "pos": [
+      -37.8,
+      14,
+      4.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.4,
+      7
+     ],
+     "pos": [
+      -2.4,
+      10.9,
+      -34.9
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.4,
+      7
+     ],
+     "pos": [
+      -2.4,
+      10.9,
+      17.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      7,
+      4
+     ],
+     "pos": [
+      -3.4,
+      17,
+      -36
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      7,
+      4
+     ],
+     "pos": [
+      -3.4,
+      17,
+      12
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module gauche",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche"
+   ]
+  },
+  {
+   "id": "pd-module-droit",
+   "cle": "module droit",
+   "nom": "module droit",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "xy",
+    "ep": 91,
+    "points": [
+     [
+      89.2,
+      59.5
+     ],
+     [
+      79.9,
+      59.5
+     ],
+     [
+      77,
+      36
+     ],
+     [
+      72.45,
+      36
+     ],
+     [
+      72.45,
+      12
+     ],
+     [
+      86.8,
+      12
+     ],
+     [
+      91,
+      31.4
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     26,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche"
+   ]
+  },
+  {
+   "id": "pd-module-droit",
+   "cle": "paroi droit",
+   "nom": "paroi droit",
+   "forme": "profil",
+   "pos": [
+    1.7,
+    0,
+    0
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -44,
+      10.6
+     ],
+     [
+      25.4,
+      10.6
+     ],
+     [
+      25.4,
+      25.4
+     ],
+     [
+      -23.7,
+      20.7
+     ],
+     {
+      "q": [
+       -30,
+       22,
+       -44,
+       33
+      ]
+     }
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.53,
+     "pts": [
+      [
+       -1.52,
+       15,
+       22.8
+      ]
+     ]
+    }
+   ],
+   "suit": "module droit",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit"
+   ]
+  },
+  {
+   "id": "pd-module-droit",
+   "cle": "traverse arriere droit",
+   "nom": "traverse arriere droit",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -44.65
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      3.2,
+      12
+     ],
+     [
+      72.45,
+      12
+     ],
+     [
+      72.45,
+      33
+     ],
+     [
+      3.2,
+      33
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module droit",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit"
+   ]
+  },
+  {
+   "id": "pd-module-droit",
+   "type": "assemblage",
+   "cle": "entretoise droit",
+   "nom": "entretoise droit",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2,
+     "len": 69,
+     "pos": [
+      37.8,
+      14,
+      4.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.4,
+      7
+     ],
+     "pos": [
+      2.4,
+      10.9,
+      -34.9
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.4,
+      7
+     ],
+     "pos": [
+      2.4,
+      10.9,
+      17.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      7,
+      4
+     ],
+     "pos": [
+      3.4,
+      17,
+      -36
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      7,
+      4
+     ],
+     "pos": [
+      3.4,
+      17,
+      12
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module droit",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit"
+   ]
+  },
+  {
+   "id": "pd-assise-gauche",
+   "cle": "chassis gauche",
+   "nom": "chassis gauche",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    2.85
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "xy",
+    "ep": 76.5,
+    "points": [
+     [
+      -72.0,
+      29.2
+     ],
+     [
+      -2.0,
+      29.2
+     ],
+     [
+      -2.0,
+      33
+     ],
+     [
+      -72.0,
+      33
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module gauche",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit"
+   ]
+  },
+  {
+   "id": "pd-assise-gauche",
+   "type": "assemblage",
+   "cle": "ressorts gauche",
+   "nom": "ressorts gauche",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       -55.0,
+       33.1,
+       -28
+      ],
+      [
+       -53.0,
+       33.1,
+       -24.9
+      ],
+      [
+       -57.0,
+       33.1,
+       -21.8
+      ],
+      [
+       -53.0,
+       33.1,
+       -18.7
+      ],
+      [
+       -57.0,
+       33.1,
+       -15.6
+      ],
+      [
+       -53.0,
+       33.1,
+       -12.5
+      ],
+      [
+       -57.0,
+       33.1,
+       -9.4
+      ],
+      [
+       -53.0,
+       33.1,
+       -6.3
+      ],
+      [
+       -57.0,
+       33.1,
+       -3.2
+      ],
+      [
+       -53.0,
+       33.1,
+       -0.1
+      ],
+      [
+       -57.0,
+       33.1,
+       3.0
+      ],
+      [
+       -53.0,
+       33.1,
+       6.1
+      ],
+      [
+       -57.0,
+       33.1,
+       9.2
+      ],
+      [
+       -53.0,
+       33.1,
+       12.3
+      ],
+      [
+       -57.0,
+       33.1,
+       15.4
+      ],
+      [
+       -53.0,
+       33.1,
+       18.5
+      ],
+      [
+       -57.0,
+       33.1,
+       21.6
+      ],
+      [
+       -53.0,
+       33.1,
+       24.7
+      ],
+      [
+       -57.0,
+       33.1,
+       27.8
+      ],
+      [
+       -53.0,
+       33.1,
+       30.9
+      ],
+      [
+       -55.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       -43.0,
+       33.1,
+       -28
+      ],
+      [
+       -41.0,
+       33.1,
+       -24.9
+      ],
+      [
+       -45.0,
+       33.1,
+       -21.8
+      ],
+      [
+       -41.0,
+       33.1,
+       -18.7
+      ],
+      [
+       -45.0,
+       33.1,
+       -15.6
+      ],
+      [
+       -41.0,
+       33.1,
+       -12.5
+      ],
+      [
+       -45.0,
+       33.1,
+       -9.4
+      ],
+      [
+       -41.0,
+       33.1,
+       -6.3
+      ],
+      [
+       -45.0,
+       33.1,
+       -3.2
+      ],
+      [
+       -41.0,
+       33.1,
+       -0.1
+      ],
+      [
+       -45.0,
+       33.1,
+       3.0
+      ],
+      [
+       -41.0,
+       33.1,
+       6.1
+      ],
+      [
+       -45.0,
+       33.1,
+       9.2
+      ],
+      [
+       -41.0,
+       33.1,
+       12.3
+      ],
+      [
+       -45.0,
+       33.1,
+       15.4
+      ],
+      [
+       -41.0,
+       33.1,
+       18.5
+      ],
+      [
+       -45.0,
+       33.1,
+       21.6
+      ],
+      [
+       -41.0,
+       33.1,
+       24.7
+      ],
+      [
+       -45.0,
+       33.1,
+       27.8
+      ],
+      [
+       -41.0,
+       33.1,
+       30.9
+      ],
+      [
+       -43.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       -31.0,
+       33.1,
+       -28
+      ],
+      [
+       -29.0,
+       33.1,
+       -24.9
+      ],
+      [
+       -33.0,
+       33.1,
+       -21.8
+      ],
+      [
+       -29.0,
+       33.1,
+       -18.7
+      ],
+      [
+       -33.0,
+       33.1,
+       -15.6
+      ],
+      [
+       -29.0,
+       33.1,
+       -12.5
+      ],
+      [
+       -33.0,
+       33.1,
+       -9.4
+      ],
+      [
+       -29.0,
+       33.1,
+       -6.3
+      ],
+      [
+       -33.0,
+       33.1,
+       -3.2
+      ],
+      [
+       -29.0,
+       33.1,
+       -0.1
+      ],
+      [
+       -33.0,
+       33.1,
+       3.0
+      ],
+      [
+       -29.0,
+       33.1,
+       6.1
+      ],
+      [
+       -33.0,
+       33.1,
+       9.2
+      ],
+      [
+       -29.0,
+       33.1,
+       12.3
+      ],
+      [
+       -33.0,
+       33.1,
+       15.4
+      ],
+      [
+       -29.0,
+       33.1,
+       18.5
+      ],
+      [
+       -33.0,
+       33.1,
+       21.6
+      ],
+      [
+       -29.0,
+       33.1,
+       24.7
+      ],
+      [
+       -33.0,
+       33.1,
+       27.8
+      ],
+      [
+       -29.0,
+       33.1,
+       30.9
+      ],
+      [
+       -31.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       -19.0,
+       33.1,
+       -28
+      ],
+      [
+       -17.0,
+       33.1,
+       -24.9
+      ],
+      [
+       -21.0,
+       33.1,
+       -21.8
+      ],
+      [
+       -17.0,
+       33.1,
+       -18.7
+      ],
+      [
+       -21.0,
+       33.1,
+       -15.6
+      ],
+      [
+       -17.0,
+       33.1,
+       -12.5
+      ],
+      [
+       -21.0,
+       33.1,
+       -9.4
+      ],
+      [
+       -17.0,
+       33.1,
+       -6.3
+      ],
+      [
+       -21.0,
+       33.1,
+       -3.2
+      ],
+      [
+       -17.0,
+       33.1,
+       -0.1
+      ],
+      [
+       -21.0,
+       33.1,
+       3.0
+      ],
+      [
+       -17.0,
+       33.1,
+       6.1
+      ],
+      [
+       -21.0,
+       33.1,
+       9.2
+      ],
+      [
+       -17.0,
+       33.1,
+       12.3
+      ],
+      [
+       -21.0,
+       33.1,
+       15.4
+      ],
+      [
+       -17.0,
+       33.1,
+       18.5
+      ],
+      [
+       -21.0,
+       33.1,
+       21.6
+      ],
+      [
+       -17.0,
+       33.1,
+       24.7
+      ],
+      [
+       -21.0,
+       33.1,
+       27.8
+      ],
+      [
+       -17.0,
+       33.1,
+       30.9
+      ],
+      [
+       -19.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "chassis gauche",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche"
+   ]
+  },
+  {
+   "id": "pd-assise-gauche",
+   "type": "assemblage",
+   "cle": "mecanisme gauche",
+   "nom": "mecanisme gauche",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      5,
+      62
+     ],
+     "pos": [
+      -5.5,
+      25,
+      2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      -5.5,
+      21,
+      -18
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      -5.5,
+      21,
+      24
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      2.5,
+      40
+     ],
+     "pos": [
+      -5.5,
+      17,
+      6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      5,
+      62
+     ],
+     "pos": [
+      -69,
+      25,
+      2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      -69,
+      21,
+      -18
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      -69,
+      21,
+      24
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      2.5,
+      40
+     ],
+     "pos": [
+      -69,
+      17,
+      6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "chassis gauche",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche"
+   ]
+  },
+  {
+   "id": "pd-assise-gauche",
+   "cle": "coussin assise gauche",
+   "nom": "coussin assise gauche",
+   "forme": "profil",
+   "pos": [
+    -37.0,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "zy",
+    "ep": 70.6,
+    "points": [
+     [
+      -22,
+      33.2
+     ],
+     [
+      45.5,
+      33.2
+     ],
+     [
+      45.5,
+      40
+     ],
+     {
+      "q": [
+       45.5,
+       46,
+       38,
+       46
+      ]
+     },
+     [
+      -22,
+      45
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "chassis gauche",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche"
+   ]
+  },
+  {
+   "id": "pd-assise-droit",
+   "cle": "chassis droit",
+   "nom": "chassis droit",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    2.85
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "xy",
+    "ep": 76.5,
+    "points": [
+     [
+      2.0,
+      29.2
+     ],
+     [
+      72.0,
+      29.2
+     ],
+     [
+      72.0,
+      33
+     ],
+     [
+      2.0,
+      33
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module droit",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche"
+   ]
+  },
+  {
+   "id": "pd-assise-droit",
+   "type": "assemblage",
+   "cle": "ressorts droit",
+   "nom": "ressorts droit",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       19.0,
+       33.1,
+       -28
+      ],
+      [
+       21.0,
+       33.1,
+       -24.9
+      ],
+      [
+       17.0,
+       33.1,
+       -21.8
+      ],
+      [
+       21.0,
+       33.1,
+       -18.7
+      ],
+      [
+       17.0,
+       33.1,
+       -15.6
+      ],
+      [
+       21.0,
+       33.1,
+       -12.5
+      ],
+      [
+       17.0,
+       33.1,
+       -9.4
+      ],
+      [
+       21.0,
+       33.1,
+       -6.3
+      ],
+      [
+       17.0,
+       33.1,
+       -3.2
+      ],
+      [
+       21.0,
+       33.1,
+       -0.1
+      ],
+      [
+       17.0,
+       33.1,
+       3.0
+      ],
+      [
+       21.0,
+       33.1,
+       6.1
+      ],
+      [
+       17.0,
+       33.1,
+       9.2
+      ],
+      [
+       21.0,
+       33.1,
+       12.3
+      ],
+      [
+       17.0,
+       33.1,
+       15.4
+      ],
+      [
+       21.0,
+       33.1,
+       18.5
+      ],
+      [
+       17.0,
+       33.1,
+       21.6
+      ],
+      [
+       21.0,
+       33.1,
+       24.7
+      ],
+      [
+       17.0,
+       33.1,
+       27.8
+      ],
+      [
+       21.0,
+       33.1,
+       30.9
+      ],
+      [
+       19.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       31.0,
+       33.1,
+       -28
+      ],
+      [
+       33.0,
+       33.1,
+       -24.9
+      ],
+      [
+       29.0,
+       33.1,
+       -21.8
+      ],
+      [
+       33.0,
+       33.1,
+       -18.7
+      ],
+      [
+       29.0,
+       33.1,
+       -15.6
+      ],
+      [
+       33.0,
+       33.1,
+       -12.5
+      ],
+      [
+       29.0,
+       33.1,
+       -9.4
+      ],
+      [
+       33.0,
+       33.1,
+       -6.3
+      ],
+      [
+       29.0,
+       33.1,
+       -3.2
+      ],
+      [
+       33.0,
+       33.1,
+       -0.1
+      ],
+      [
+       29.0,
+       33.1,
+       3.0
+      ],
+      [
+       33.0,
+       33.1,
+       6.1
+      ],
+      [
+       29.0,
+       33.1,
+       9.2
+      ],
+      [
+       33.0,
+       33.1,
+       12.3
+      ],
+      [
+       29.0,
+       33.1,
+       15.4
+      ],
+      [
+       33.0,
+       33.1,
+       18.5
+      ],
+      [
+       29.0,
+       33.1,
+       21.6
+      ],
+      [
+       33.0,
+       33.1,
+       24.7
+      ],
+      [
+       29.0,
+       33.1,
+       27.8
+      ],
+      [
+       33.0,
+       33.1,
+       30.9
+      ],
+      [
+       31.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       43.0,
+       33.1,
+       -28
+      ],
+      [
+       45.0,
+       33.1,
+       -24.9
+      ],
+      [
+       41.0,
+       33.1,
+       -21.8
+      ],
+      [
+       45.0,
+       33.1,
+       -18.7
+      ],
+      [
+       41.0,
+       33.1,
+       -15.6
+      ],
+      [
+       45.0,
+       33.1,
+       -12.5
+      ],
+      [
+       41.0,
+       33.1,
+       -9.4
+      ],
+      [
+       45.0,
+       33.1,
+       -6.3
+      ],
+      [
+       41.0,
+       33.1,
+       -3.2
+      ],
+      [
+       45.0,
+       33.1,
+       -0.1
+      ],
+      [
+       41.0,
+       33.1,
+       3.0
+      ],
+      [
+       45.0,
+       33.1,
+       6.1
+      ],
+      [
+       41.0,
+       33.1,
+       9.2
+      ],
+      [
+       45.0,
+       33.1,
+       12.3
+      ],
+      [
+       41.0,
+       33.1,
+       15.4
+      ],
+      [
+       45.0,
+       33.1,
+       18.5
+      ],
+      [
+       41.0,
+       33.1,
+       21.6
+      ],
+      [
+       45.0,
+       33.1,
+       24.7
+      ],
+      [
+       41.0,
+       33.1,
+       27.8
+      ],
+      [
+       45.0,
+       33.1,
+       30.9
+      ],
+      [
+       43.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "points": [
+      [
+       55.0,
+       33.1,
+       -28
+      ],
+      [
+       57.0,
+       33.1,
+       -24.9
+      ],
+      [
+       53.0,
+       33.1,
+       -21.8
+      ],
+      [
+       57.0,
+       33.1,
+       -18.7
+      ],
+      [
+       53.0,
+       33.1,
+       -15.6
+      ],
+      [
+       57.0,
+       33.1,
+       -12.5
+      ],
+      [
+       53.0,
+       33.1,
+       -9.4
+      ],
+      [
+       57.0,
+       33.1,
+       -6.3
+      ],
+      [
+       53.0,
+       33.1,
+       -3.2
+      ],
+      [
+       57.0,
+       33.1,
+       -0.1
+      ],
+      [
+       53.0,
+       33.1,
+       3.0
+      ],
+      [
+       57.0,
+       33.1,
+       6.1
+      ],
+      [
+       53.0,
+       33.1,
+       9.2
+      ],
+      [
+       57.0,
+       33.1,
+       12.3
+      ],
+      [
+       53.0,
+       33.1,
+       15.4
+      ],
+      [
+       57.0,
+       33.1,
+       18.5
+      ],
+      [
+       53.0,
+       33.1,
+       21.6
+      ],
+      [
+       57.0,
+       33.1,
+       24.7
+      ],
+      [
+       53.0,
+       33.1,
+       27.8
+      ],
+      [
+       57.0,
+       33.1,
+       30.9
+      ],
+      [
+       55.0,
+       33.1,
+       34
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "chassis droit",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit"
+   ]
+  },
+  {
+   "id": "pd-assise-droit",
+   "type": "assemblage",
+   "cle": "mecanisme droit",
+   "nom": "mecanisme droit",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      5,
+      62
+     ],
+     "pos": [
+      5.5,
+      25,
+      2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      5.5,
+      21,
+      -18
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      5.5,
+      21,
+      24
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      2.5,
+      40
+     ],
+     "pos": [
+      5.5,
+      17,
+      6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      5,
+      62
+     ],
+     "pos": [
+      69,
+      25,
+      2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      69,
+      21,
+      -18
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      9,
+      4
+     ],
+     "pos": [
+      69,
+      21,
+      24
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1,
+      2.5,
+      40
+     ],
+     "pos": [
+      69,
+      17,
+      6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "chassis droit",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit"
+   ]
+  },
+  {
+   "id": "pd-assise-droit",
+   "cle": "coussin assise droit",
+   "nom": "coussin assise droit",
+   "forme": "profil",
+   "pos": [
+    37.0,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "zy",
+    "ep": 70.6,
+    "points": [
+     [
+      -22,
+      33.2
+     ],
+     [
+      45.5,
+      33.2
+     ],
+     [
+      45.5,
+      40
+     ],
+     {
+      "q": [
+       45.5,
+       46,
+       38,
+       46
+      ]
+     },
+     [
+      -22,
+      45
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "chassis droit",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit"
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-gauche",
+   "cle": "planche gauche",
+   "nom": "planche gauche",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    42.15
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.3,
+    "points": [
+     [
+      -70.1,
+      14.2
+     ],
+     [
+      -3.1,
+      14.2
+     ],
+     [
+      -3.1,
+      27.2
+     ],
+     [
+      -70.1,
+      27.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module gauche",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit"
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-gauche",
+   "cle": "garniture gauche",
+   "nom": "garniture gauche",
+   "forme": "profil",
+   "pos": [
+    -37.4,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#ba7750",
+   "profil": {
+    "plan": "zy",
+    "ep": 70.6,
+    "points": [
+     [
+      43.9,
+      14
+     ],
+     [
+      45.5,
+      15
+     ],
+     [
+      45.5,
+      24
+     ],
+     [
+      44.6,
+      25
+     ],
+     [
+      45.5,
+      26
+     ],
+     [
+      45.5,
+      33
+     ],
+     [
+      43.9,
+      33
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "planche gauche",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche"
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-droit",
+   "cle": "planche droit",
+   "nom": "planche droit",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    42.15
+   ],
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.3,
+    "points": [
+     [
+      3.1,
+      14.2
+     ],
+     [
+      70.1,
+      14.2
+     ],
+     [
+      70.1,
+      27.2
+     ],
+     [
+      3.1,
+      27.2
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "module droit",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche"
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-droit",
+   "cle": "garniture droit",
+   "nom": "garniture droit",
+   "forme": "profil",
+   "pos": [
+    37.4,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#ba7750",
+   "profil": {
+    "plan": "zy",
+    "ep": 70.6,
+    "points": [
+     [
+      43.9,
+      14
+     ],
+     [
+      45.5,
+      15
+     ],
+     [
+      45.5,
+      24
+     ],
+     [
+      44.6,
+      25
+     ],
+     [
+      45.5,
+      26
+     ],
+     [
+      45.5,
+      33
+     ],
+     [
+      43.9,
+      33
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "planche droit",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit"
+   ]
+  },
+  {
+   "id": "pd-dossier-gauche",
+   "cle": "dossier gauche",
+   "nom": "dossier gauche",
+   "forme": "profil",
+   "pos": [
+    -36.6,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "zy",
+    "ep": 72.5,
+    "points": [
+     [
+      -45.5,
+      37.7
+     ],
+     [
+      -21.5,
+      37.7
+     ],
+     [
+      -40.5,
+      85
+     ],
+     {
+      "q": [
+       -41,
+       87,
+       -43,
+       86.6
+      ]
+     },
+     [
+      -45.5,
+      85.1
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 8,
+    "sortie": 30,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     0,
+     4,
+     -18
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "module gauche",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit"
+   ]
+  },
+  {
+   "id": "pd-dossier-gauche",
+   "cle": "lombaire gauche",
+   "nom": "lombaire gauche",
+   "forme": "profil",
+   "pos": [
+    -36.6,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "zy",
+    "ep": 71,
+    "points": [
+     [
+      -23,
+      45
+     ],
+     [
+      -13,
+      47
+     ],
+     {
+      "q": [
+       -10,
+       57,
+       -20,
+       65
+      ]
+     },
+     [
+      -31,
+      64
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier gauche",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche"
+   ]
+  },
+  {
+   "id": "pd-dossier-gauche",
+   "cle": "appui-tete gauche",
+   "nom": "appui-tete gauche",
+   "forme": "profil",
+   "pos": [
+    -36.6,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#ba7750",
+   "profil": {
+    "plan": "zy",
+    "ep": 71,
+    "points": [
+     [
+      -31,
+      65
+     ],
+     [
+      -22,
+      66.5
+     ],
+     {
+      "q": [
+       -22,
+       78,
+       -32,
+       89
+      ]
+     },
+     {
+      "q": [
+       -36,
+       92,
+       -40,
+       86
+      ]
+     }
+    ]
+   },
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier gauche",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche"
+   ]
+  },
+  {
+   "id": "pd-dossier-gauche",
+   "type": "assemblage",
+   "cle": "rabat gauche",
+   "nom": "rabat gauche",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      70,
+      25,
+      0.3
+     ],
+     "pos": [
+      -36.6,
+      25,
+      -45.7
+     ],
+     "matiere": "tissu",
+     "couleur": "#ba7750"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier gauche",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche"
+   ]
+  },
+  {
+   "id": "pd-dossier-gauche",
+   "type": "assemblage",
+   "cle": "charnieres gauche",
+   "nom": "charnieres gauche",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      14,
+      3
+     ],
+     "pos": [
+      -63.6,
+      40,
+      -32
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      -22,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 1.2,
+     "pos": [
+      -63.6,
+      46,
+      -34.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      14,
+      3
+     ],
+     "pos": [
+      -9.6,
+      40,
+      -32
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      -22,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 1.2,
+     "pos": [
+      -9.6,
+      46,
+      -34.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier gauche",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche"
+   ]
+  },
+  {
+   "id": "pd-dossier-droit",
+   "cle": "dossier droit",
+   "nom": "dossier droit",
+   "forme": "profil",
+   "pos": [
+    36.6,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "zy",
+    "ep": 72.5,
+    "points": [
+     [
+      -45.5,
+      37.7
+     ],
+     [
+      -21.5,
+      37.7
+     ],
+     [
+      -40.5,
+      85
+     ],
+     {
+      "q": [
+       -41,
+       87,
+       -43,
+       86.6
+      ]
+     },
+     [
+      -45.5,
+      85.1
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 8,
+    "sortie": 30,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     0,
+     4,
+     -18
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "module droit",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche"
+   ]
+  },
+  {
+   "id": "pd-dossier-droit",
+   "cle": "lombaire droit",
+   "nom": "lombaire droit",
+   "forme": "profil",
+   "pos": [
+    36.6,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#c8845c",
+   "profil": {
+    "plan": "zy",
+    "ep": 71,
+    "points": [
+     [
+      -23,
+      45
+     ],
+     [
+      -13,
+      47
+     ],
+     {
+      "q": [
+       -10,
+       57,
+       -20,
+       65
+      ]
+     },
+     [
+      -31,
+      64
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier droit",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit"
+   ]
+  },
+  {
+   "id": "pd-dossier-droit",
+   "cle": "appui-tete droit",
+   "nom": "appui-tete droit",
+   "forme": "profil",
+   "pos": [
+    36.6,
+    0,
+    0
+   ],
+   "matiere": "tissu",
+   "teinte": false,
+   "couleur": "#ba7750",
+   "profil": {
+    "plan": "zy",
+    "ep": 71,
+    "points": [
+     [
+      -31,
+      65
+     ],
+     [
+      -22,
+      66.5
+     ],
+     {
+      "q": [
+       -22,
+       78,
+       -32,
+       89
+      ]
+     },
+     {
+      "q": [
+       -36,
+       92,
+       -40,
+       86
+      ]
+     }
+    ]
+   },
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier droit",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit"
+   ]
+  },
+  {
+   "id": "pd-dossier-droit",
+   "type": "assemblage",
+   "cle": "rabat droit",
+   "nom": "rabat droit",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      70,
+      25,
+      0.3
+     ],
+     "pos": [
+      36.6,
+      25,
+      -45.7
+     ],
+     "matiere": "tissu",
+     "couleur": "#ba7750"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier droit",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit"
+   ]
+  },
+  {
+   "id": "pd-dossier-droit",
+   "type": "assemblage",
+   "cle": "charnieres droit",
+   "nom": "charnieres droit",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      14,
+      3
+     ],
+     "pos": [
+      9.6,
+      40,
+      -32
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      -22,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 1.2,
+     "pos": [
+      9.6,
+      46,
+      -34.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      14,
+      3
+     ],
+     "pos": [
+      63.6,
+      40,
+      -32
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      -22,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 1.2,
+     "pos": [
+      63.6,
+      46,
+      -34.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "dossier droit",
+   "partie": true,
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit"
+   ]
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied gauche arriere",
+   "nom": "pied gauche arriere",
+   "forme": "cylindre",
+   "r": 2.0,
+   "h": 12,
+   "axe": "y",
+   "pos": [
+    -81.5,
+    6,
+    -39.5
+   ],
+   "matiere": "bois_brut",
+   "teinte": false,
+   "couleur": "#2d1c17",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit"
+   ],
+   "suit": "module gauche",
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     -9,
+     0,
+     -6
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied",
+   "type": "assemblage",
+   "cle": "corps pied gauche arriere",
+   "nom": "corps pied gauche arriere",
+   "pos": [
+    -81.5,
+    6,
+    -39.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 4.0,
+     "d2": 7.0,
+     "len": 12,
+     "matiere": "bois_brut",
+     "couleur": "#2d1c17"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.5,
+     "pos": [
+      0,
+      7.25,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "pied gauche arriere",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere"
+   ],
+   "estime": true
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "cle": "patin gauche arriere",
+   "nom": "patin gauche arriere",
+   "pos": [
+    -81.5,
+    0.2,
+    -39.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6,
+    "echelle": 2.4,
+    "ligne": false,
+    "depl": [
+     -9,
+     0,
+     -6
+    ]
+   },
+   "suit": "module gauche",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied gauche avant",
+   "nom": "pied gauche avant",
+   "forme": "cylindre",
+   "r": 2.0,
+   "h": 12,
+   "axe": "y",
+   "pos": [
+    -81.5,
+    6,
+    39.6
+   ],
+   "matiere": "bois_brut",
+   "teinte": false,
+   "couleur": "#2d1c17",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere"
+   ],
+   "suit": "module gauche",
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     -9,
+     0,
+     6
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied",
+   "type": "assemblage",
+   "cle": "corps pied gauche avant",
+   "nom": "corps pied gauche avant",
+   "pos": [
+    -81.5,
+    6,
+    39.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 4.0,
+     "d2": 7.0,
+     "len": 12,
+     "matiere": "bois_brut",
+     "couleur": "#2d1c17"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.5,
+     "pos": [
+      0,
+      7.25,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "pied gauche avant",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant"
+   ],
+   "estime": true
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "cle": "patin gauche avant",
+   "nom": "patin gauche avant",
+   "pos": [
+    -81.5,
+    0.2,
+    39.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6,
+    "echelle": 2.4,
+    "ligne": false,
+    "depl": [
+     -9,
+     0,
+     6
+    ]
+   },
+   "suit": "module gauche",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied droit arriere",
+   "nom": "pied droit arriere",
+   "forme": "cylindre",
+   "r": 2.0,
+   "h": 12,
+   "axe": "y",
+   "pos": [
+    81.5,
+    6,
+    -39.5
+   ],
+   "matiere": "bois_brut",
+   "teinte": false,
+   "couleur": "#2d1c17",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant"
+   ],
+   "suit": "module droit",
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     9,
+     0,
+     -6
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied",
+   "type": "assemblage",
+   "cle": "corps pied droit arriere",
+   "nom": "corps pied droit arriere",
+   "pos": [
+    81.5,
+    6,
+    -39.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 4.0,
+     "d2": 7.0,
+     "len": 12,
+     "matiere": "bois_brut",
+     "couleur": "#2d1c17"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.5,
+     "pos": [
+      0,
+      7.25,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "pied droit arriere",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere"
+   ],
+   "estime": true
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "cle": "patin droit arriere",
+   "nom": "patin droit arriere",
+   "pos": [
+    81.5,
+    0.2,
+    -39.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6,
+    "echelle": 2.4,
+    "ligne": false,
+    "depl": [
+     9,
+     0,
+     -6
+    ]
+   },
+   "suit": "module droit",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied droit avant",
+   "nom": "pied droit avant",
+   "forme": "cylindre",
+   "r": 2.0,
+   "h": 12,
+   "axe": "y",
+   "pos": [
+    81.5,
+    6,
+    39.6
+   ],
+   "matiere": "bois_brut",
+   "teinte": false,
+   "couleur": "#2d1c17",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere"
+   ],
+   "suit": "module droit",
+   "demontage": {
+    "etape": 11,
+    "sortie": 9,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     9,
+     0,
+     6
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied",
+   "type": "assemblage",
+   "cle": "corps pied droit avant",
+   "nom": "corps pied droit avant",
+   "pos": [
+    81.5,
+    6,
+    39.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 4.0,
+     "d2": 7.0,
+     "len": 12,
+     "matiere": "bois_brut",
+     "couleur": "#2d1c17"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.5,
+     "pos": [
+      0,
+      7.25,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "pied droit avant",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant"
+   ],
+   "estime": true
+  },
+  {
+   "id": "10050334",
+   "type": "assemblage",
+   "cle": "patin droit avant",
+   "nom": "patin droit avant",
+   "pos": [
+    81.5,
+    0.2,
+    39.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      -0.75
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      -0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.35,
+     "pos": [
+      0.9,
+      0,
+      0.8
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 6,
+    "echelle": 2.4,
+    "ligne": false,
+    "depl": [
+     9,
+     0,
+     6
+    ]
+   },
+   "suit": "module droit",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "cle": "central gauche arriere",
+   "nom": "pied central gauche arriere",
+   "forme": "cylindre",
+   "r": 0.95,
+   "h": 10.7,
+   "axe": "y",
+   "pos": [
+    -2.4,
+    5.35,
+    -34.9
+   ],
+   "matiere": "plastique_gris",
+   "teinte": false,
+   "couleur": "#2f3033",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant"
+   ],
+   "suit": "module gauche",
+   "demontage": {
+    "etape": 9,
+    "sortie": 8,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     -4,
+     0,
+     -10
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "type": "assemblage",
+   "cle": "platine central gauche arriere",
+   "nom": "platine central gauche arriere",
+   "pos": [
+    -2.4,
+    5.35,
+    -34.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      5.15,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2f3033"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.9,
+     "pos": [
+      0,
+      -4.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.0,
+     "pos": [
+      0,
+      5.85,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "central gauche arriere",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "cle": "central gauche avant",
+   "nom": "pied central gauche avant",
+   "forme": "cylindre",
+   "r": 0.95,
+   "h": 10.7,
+   "axe": "y",
+   "pos": [
+    -2.4,
+    5.35,
+    17.4
+   ],
+   "matiere": "plastique_gris",
+   "teinte": false,
+   "couleur": "#2f3033",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere"
+   ],
+   "suit": "module gauche",
+   "demontage": {
+    "etape": 9,
+    "sortie": 8,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     -4,
+     0,
+     10
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "type": "assemblage",
+   "cle": "platine central gauche avant",
+   "nom": "platine central gauche avant",
+   "pos": [
+    -2.4,
+    5.35,
+    17.4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      5.15,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2f3033"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.9,
+     "pos": [
+      0,
+      -4.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.0,
+     "pos": [
+      0,
+      5.85,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "central gauche avant",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "cle": "central droit arriere",
+   "nom": "pied central droit arriere",
+   "forme": "cylindre",
+   "r": 0.95,
+   "h": 10.7,
+   "axe": "y",
+   "pos": [
+    2.4,
+    5.35,
+    -34.9
+   ],
+   "matiere": "plastique_gris",
+   "teinte": false,
+   "couleur": "#2f3033",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant"
+   ],
+   "suit": "module droit",
+   "demontage": {
+    "etape": 9,
+    "sortie": 8,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     4,
+     0,
+     -10
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "type": "assemblage",
+   "cle": "platine central droit arriere",
+   "nom": "platine central droit arriere",
+   "pos": [
+    2.4,
+    5.35,
+    -34.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      5.15,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2f3033"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.9,
+     "pos": [
+      0,
+      -4.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.0,
+     "pos": [
+      0,
+      5.85,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "central droit arriere",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "cle": "central droit avant",
+   "nom": "pied central droit avant",
+   "forme": "cylindre",
+   "r": 0.95,
+   "h": 10.7,
+   "axe": "y",
+   "pos": [
+    2.4,
+    5.35,
+    17.4
+   ],
+   "matiere": "plastique_gris",
+   "teinte": false,
+   "couleur": "#2f3033",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere"
+   ],
+   "suit": "module droit",
+   "demontage": {
+    "etape": 9,
+    "sortie": 8,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     4,
+     0,
+     10
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "pd-pied-central",
+   "type": "assemblage",
+   "cle": "platine central droit avant",
+   "nom": "platine central droit avant",
+   "pos": [
+    2.4,
+    5.35,
+    17.4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 0.4,
+     "pos": [
+      0,
+      5.15,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#2f3033"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 0.9,
+     "pos": [
+      0,
+      -4.9,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.0,
+     "pos": [
+      0,
+      5.85,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "suit": "central droit avant",
+   "partie": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant"
+   ],
+   "estime": true
+  },
+  {
+   "id": "10120254",
+   "type": "assemblage",
+   "cle": "tige de liaison",
+   "nom": "tige de liaison",
+   "pos": [
+    0,
+    15.0,
+    22.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.0,
+     "pos": [
+      0,
+      3.75,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 2.0,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 5.5,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -4.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -3.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -3.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 10,
+    "echelle": 3.0,
+    "ligne": false,
+    "depl": [
+     -6,
+     0,
+     34
+    ]
+   },
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant"
+   ]
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou gauche",
+   "nom": "ecrou gauche",
+   "pos": [
+    -3.95,
+    15.0,
+    22.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.9,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      0.35
+     ],
+     "pos": [
+      -1.2,
+      0.5,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      0.35
+     ],
+     "pos": [
+      1.2,
+      0.5,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      -25
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 5,
+    "echelle": 3.0,
+    "ligne": false
+   },
+   "suit": "tige de liaison",
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison"
+   ]
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou droit",
+   "nom": "ecrou droit",
+   "pos": [
+    3.95,
+    15.0,
+    22.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.9,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      0.35
+     ],
+     "pos": [
+      -1.2,
+      0.5,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      0.35
+     ],
+     "pos": [
+      1.2,
+      0.5,
+      0
+     ],
+     "matiere": "zinc",
+     "couleur": "#c8ccd1",
+     "rot": [
+      0,
+      0,
+      -25
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "echelle": 3.0,
+    "ligne": false,
+    "depl": [
+     0,
+     0,
+     32
+    ]
+   },
+   "estime": true,
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rondelle droite",
+   "nom": "rondelle droite",
+   "pos": [
+    3.35,
+    15.0,
+    22.8
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.5,
+    "echelle": 3.0,
+    "ligne": false,
+    "depl": [
+     0,
+     0,
+     26
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rondelle gauche",
+   "nom": "rondelle gauche",
+   "pos": [
+    -3.35,
+    15.0,
+    22.8
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 10,
+    "echelle": 3.0,
+    "ligne": false,
+    "depl": [
+     -4,
+     0,
+     34
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "10222387",
+   "type": "assemblage",
+   "cle": "interrupteur gauche",
+   "nom": "interrupteur gauche",
+   "pos": [
+    -78.8,
+    54.5,
+    18.4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      4,
+      10
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.5,
+     "pos": [
+      0.7,
+      0,
+      -2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#4a4d52",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.5,
+     "pos": [
+      0.7,
+      0,
+      2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#4a4d52",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1.3,
+    "ligne": false
+   },
+   "suit": "module gauche",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite",
+    "rondelle gauche"
+   ],
+   "estime": true
+  },
+  {
+   "id": "10222403",
+   "type": "assemblage",
+   "cle": "interrupteur droit",
+   "nom": "interrupteur droit",
+   "pos": [
+    78.8,
+    54.5,
+    18.4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      4,
+      10
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.5,
+     "pos": [
+      -0.7,
+      0,
+      -2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#4a4d52",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.9,
+     "len": 0.5,
+     "pos": [
+      -0.7,
+      0,
+      2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#4a4d52",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1.3,
+    "ligne": false
+   },
+   "suit": "module droit",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite",
+    "rondelle gauche",
+    "interrupteur gauche"
+   ],
+   "estime": true
+  },
+  {
+   "id": "10222526",
+   "type": "assemblage",
+   "cle": "verin gauche",
+   "nom": "verin gauche",
+   "pos": [
+    -44,
+    21.5,
+    33
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.6,
+     "len": 14,
+     "pos": [
+      -16,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3c40",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      7,
+      6,
+      6
+     ],
+     "pos": [
+      -8,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 28,
+     "pos": [
+      9,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.6,
+     "len": 3,
+     "pos": [
+      23.5,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "module gauche",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite",
+    "rondelle gauche",
+    "interrupteur gauche",
+    "interrupteur droit"
+   ]
+  },
+  {
+   "id": "10222526",
+   "type": "assemblage",
+   "cle": "verin droit",
+   "nom": "verin droit",
+   "pos": [
+    34,
+    21.5,
+    33
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.6,
+     "len": 14,
+     "pos": [
+      -16,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3c40",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      7,
+      6,
+      6
+     ],
+     "pos": [
+      -8,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 28,
+     "pos": [
+      9,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8d9096",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.6,
+     "len": 3,
+     "pos": [
+      23.5,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#26272a",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": true,
+   "suit": "module droit",
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite",
+    "rondelle gauche",
+    "interrupteur gauche",
+    "interrupteur droit",
+    "verin gauche"
+   ]
+  },
+  {
+   "id": "10222404",
+   "type": "assemblage",
+   "cle": "cable double",
+   "nom": "cable double",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.6,
+     "matiere": "plastique_noir",
+     "points": [
+      [
+       -40,
+       20,
+       20
+      ],
+      [
+       -30,
+       8,
+       -20
+      ],
+      [
+       -14,
+       0.5,
+       -48
+      ],
+      [
+       -12,
+       0.5,
+       -55
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.6,
+     "matiere": "plastique_noir",
+     "points": [
+      [
+       35,
+       20,
+       20
+      ],
+      [
+       10,
+       8,
+       -20
+      ],
+      [
+       -8,
+       0.5,
+       -48
+      ],
+      [
+       -12,
+       0.5,
+       -55
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.6,
+     "matiere": "plastique_noir",
+     "points": [
+      [
+       -12,
+       0.5,
+       -55
+      ],
+      [
+       -7,
+       0.6,
+       -58
+      ]
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      2.2,
+      3
+     ],
+     "pos": [
+      -40,
+      20,
+      20
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      2.2,
+      3
+     ],
+     "pos": [
+      35,
+      20,
+      20
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      1.6,
+      2.2
+     ],
+     "pos": [
+      -7,
+      0.9,
+      -58
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#1d1e20"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     0,
+     0,
+     98
+    ]
+   },
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite",
+    "rondelle gauche",
+    "interrupteur gauche",
+    "interrupteur droit",
+    "verin gauche",
+    "verin droit"
+   ]
+  },
+  {
+   "id": "10222384",
+   "type": "assemblage",
+   "cle": "boitier alimentation",
+   "nom": "boitier alimentation",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      17,
+      6.5,
+      8
+     ],
+     "pos": [
+      10,
+      3.3,
+      -58
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#1d1e20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      13,
+      0.2,
+      5
+     ],
+     "pos": [
+      10,
+      6.65,
+      -58
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#4a4d52"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.6,
+     "matiere": "plastique_noir",
+     "points": [
+      [
+       1.5,
+       3,
+       -58
+      ],
+      [
+       -3,
+       0.5,
+       -60
+      ],
+      [
+       -5.2,
+       0.9,
+       -58
+      ]
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      2.2,
+      4
+     ],
+     "pos": [
+      -4,
+      1.1,
+      -58
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#c8ccd1"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     -90,
+     0,
+     110
+    ]
+   },
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite",
+    "rondelle gauche",
+    "interrupteur gauche",
+    "interrupteur droit",
+    "verin gauche",
+    "verin droit",
+    "cable double"
+   ]
+  },
+  {
+   "id": "10222383",
+   "type": "assemblage",
+   "cle": "cable secteur",
+   "nom": "cable secteur",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.6,
+     "matiere": "plastique_noir",
+     "points": [
+      [
+       19,
+       3,
+       -58
+      ],
+      [
+       26,
+       0.4,
+       -60
+      ],
+      [
+       33,
+       0.4,
+       -53
+      ],
+      [
+       28,
+       0.4,
+       -50
+      ],
+      [
+       37,
+       0.4,
+       -52
+      ],
+      [
+       45,
+       1.2,
+       -58
+      ]
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3,
+      2.2,
+      2
+     ],
+     "pos": [
+      19.5,
+      3,
+      -58
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#1d1e20"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      2,
+      3
+     ],
+     "pos": [
+      46,
+      1.2,
+      -58
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#1d1e20"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 2,
+     "pos": [
+      45.2,
+      1.2,
+      -60.4
+     ],
+     "matiere": "acier",
+     "couleur": "#c8ccd1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 2,
+     "pos": [
+      46.8,
+      1.2,
+      -60.4
+     ],
+     "matiere": "acier",
+     "couleur": "#c8ccd1",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "echelle": 1,
+    "ligne": false,
+    "depl": [
+     -60,
+     0,
+     134
+    ]
+   },
+   "dans": [
+    "module gauche",
+    "paroi gauche",
+    "traverse arriere gauche",
+    "entretoise gauche",
+    "module droit",
+    "paroi droit",
+    "traverse arriere droit",
+    "entretoise droit",
+    "chassis gauche",
+    "ressorts gauche",
+    "mecanisme gauche",
+    "coussin assise gauche",
+    "chassis droit",
+    "ressorts droit",
+    "mecanisme droit",
+    "coussin assise droit",
+    "planche gauche",
+    "garniture gauche",
+    "planche droit",
+    "garniture droit",
+    "dossier gauche",
+    "lombaire gauche",
+    "appui-tete gauche",
+    "rabat gauche",
+    "charnieres gauche",
+    "dossier droit",
+    "lombaire droit",
+    "appui-tete droit",
+    "rabat droit",
+    "charnieres droit",
+    "pied gauche arriere",
+    "corps pied gauche arriere",
+    "patin gauche arriere",
+    "pied gauche avant",
+    "corps pied gauche avant",
+    "patin gauche avant",
+    "pied droit arriere",
+    "corps pied droit arriere",
+    "patin droit arriere",
+    "pied droit avant",
+    "corps pied droit avant",
+    "patin droit avant",
+    "central gauche arriere",
+    "platine central gauche arriere",
+    "central gauche avant",
+    "platine central gauche avant",
+    "central droit arriere",
+    "platine central droit arriere",
+    "central droit avant",
+    "platine central droit avant",
+    "tige de liaison",
+    "ecrou gauche",
+    "ecrou droit",
+    "rondelle droite",
+    "rondelle gauche",
+    "interrupteur gauche",
+    "interrupteur droit",
+    "verin gauche",
+    "verin droit",
+    "cable double",
+    "boitier alimentation"
+   ]
+  }
+ ]
+}
