@@ -1,0 +1,3189 @@
+{
+ "notice": "AA-114934-7",
+ "titre": "LÄTT Table et 2 chaises enfant",
+ "sources": {
+  "cotes": "dessins PDoc 2606128, 574528 à 574548, 2141988, 2141990, 2142028",
+  "montage": "notice AA-114934-7 : table p. 3 à 5, chaises p. 6 à 8"
+ },
+ "params": {
+  "L": 90,
+  "H": 50.4,
+  "P": 76
+ },
+ "etapes": [
+  {
+   "titre": "Chaises : dévisser les 2 vis du cadre du dossier",
+   "notice": "chaises, étapes 7 et 6 (p. 8)"
+  },
+  {
+   "titre": "Chaises : sortir les 2 écrous barillets côté dossier",
+   "notice": "chaises, étape 6 (p. 8)"
+  },
+  {
+   "titre": "Chaises : retirer le cadre du dossier",
+   "notice": "chaises, étape 5 (p. 7)"
+  },
+  {
+   "titre": "Chaises : faire glisser l'assise hors des rainures",
+   "notice": "chaises, étape 4 (p. 7)"
+  },
+  {
+   "titre": "Chaises : dévisser les 2 vis du cadre avant",
+   "notice": "chaises, étape 3 (p. 7)"
+  },
+  {
+   "titre": "Chaises : sortir les 2 écrous barillets côté avant",
+   "notice": "chaises, étape 3 (p. 7)"
+  },
+  {
+   "titre": "Chaises : écarter les 2 traverses de côté",
+   "notice": "chaises, étape 2 (p. 6)"
+  },
+  {
+   "titre": "Chaises : retirer les 4 tourillons des traverses",
+   "notice": "chaises, étape 1 (p. 6)"
+  },
+  {
+   "titre": "Table : dévisser les 2 vis du cadre avant",
+   "notice": "table, étapes 7 et 6 (p. 5)"
+  },
+  {
+   "titre": "Table : sortir les 2 écrous barillets côté avant",
+   "notice": "table, étape 6 (p. 5)"
+  },
+  {
+   "titre": "Table : retirer le cadre avant",
+   "notice": "table, étape 5 (p. 4)"
+  },
+  {
+   "titre": "Table : faire glisser le plateau hors des rainures",
+   "notice": "table, étape 4 (p. 4)"
+  },
+  {
+   "titre": "Table : dévisser les 2 vis du cadre arrière",
+   "notice": "table, étape 3 (p. 4)"
+  },
+  {
+   "titre": "Table : sortir les 2 écrous barillets côté arrière",
+   "notice": "table, étape 3 (p. 4)"
+  },
+  {
+   "titre": "Table : écarter les 2 traverses de côté",
+   "notice": "table, étape 2 (p. 3)"
+  },
+  {
+   "titre": "Table : retirer les 4 tourillons des traverses",
+   "notice": "table, étape 1 (p. 3)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "t_car",
+   "id": "pd-table-cadre",
+   "nom": "Cadre arrière de la table",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 45.5,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    -17.75,
+    22.75,
+    -36.75
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 16
+   }
+  },
+  {
+   "cle": "t_car_p2",
+   "id": "pd-table-cadre",
+   "nom": "Cadre arrière de la table (2e pied)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 45.5,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    43.75,
+    22.75,
+    -36.75
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 16
+   },
+   "partie": true,
+   "suit": "t_car"
+  },
+  {
+   "cle": "t_car_r0",
+   "id": "pd-table-cadre",
+   "nom": "Cadre arrière de la table : traverse",
+   "pos": [
+    13.0,
+    42.15,
+    -36.75
+   ],
+   "dims": [
+    59.0,
+    6.7,
+    1.8
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 16
+   },
+   "partie": true,
+   "suit": "t_car",
+   "dans": [
+    "t_car",
+    "t_car_p2"
+   ]
+  },
+  {
+   "cle": "t_cav",
+   "id": "pd-table-cadre",
+   "nom": "Cadre avant de la table",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 45.5,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    -17.75,
+    22.75,
+    9.45
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 11,
+    "depl": [
+     0,
+     0,
+     24
+    ]
+   }
+  },
+  {
+   "cle": "t_cav_p2",
+   "id": "pd-table-cadre",
+   "nom": "Cadre avant de la table (2e pied)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 45.5,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    43.75,
+    22.75,
+    9.45
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 11
+   },
+   "partie": true,
+   "suit": "t_cav"
+  },
+  {
+   "cle": "t_cav_r0",
+   "id": "pd-table-cadre",
+   "nom": "Cadre avant de la table : traverse",
+   "pos": [
+    13.0,
+    42.15,
+    9.45
+   ],
+   "dims": [
+    59.0,
+    6.7,
+    1.8
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 11
+   },
+   "partie": true,
+   "suit": "t_cav",
+   "dans": [
+    "t_cav",
+    "t_cav_p2"
+   ]
+  },
+  {
+   "cle": "t_trg",
+   "id": "pd-table-traverse",
+   "nom": "Traverse de côté gauche de la table",
+   "pos": [
+    -17.75,
+    42.15,
+    -13.65
+   ],
+   "dims": [
+    1.8,
+    6.7,
+    43.7
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     -6,
+     0,
+     7
+    ]
+   },
+   "dans": [
+    "t_car",
+    "t_cav"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.55,
+     "pts": [
+      [
+       0.9,
+       0.85,
+       -19.75
+      ],
+      [
+       0.9,
+       0.85,
+       19.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "t_trd",
+   "id": "pd-table-traverse",
+   "nom": "Traverse de côté droite de la table",
+   "pos": [
+    43.75,
+    42.15,
+    -13.65
+   ],
+   "dims": [
+    1.8,
+    6.7,
+    43.7
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     6,
+     0,
+     7
+    ]
+   },
+   "dans": [
+    "t_car",
+    "t_cav"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.55,
+     "pts": [
+      [
+       -0.9,
+       0.85,
+       -19.75
+      ],
+      [
+       -0.9,
+       0.85,
+       19.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "t_plateau",
+   "id": "pd-table-plateau",
+   "nom": "Plateau de la table",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 0.5,
+    "points": [
+     [
+      -29.45,
+      -22.75
+     ],
+     [
+      29.45,
+      -22.75
+     ],
+     [
+      29.45,
+      -21.8
+     ],
+     [
+      30.4,
+      -21.8
+     ],
+     [
+      30.4,
+      21.8
+     ],
+     [
+      29.45,
+      21.8
+     ],
+     [
+      29.45,
+      22.75
+     ],
+     [
+      -29.45,
+      22.75
+     ],
+     [
+      -29.45,
+      21.8
+     ],
+     [
+      -30.4,
+      21.8
+     ],
+     [
+      -30.4,
+      -21.8
+     ],
+     [
+      -29.45,
+      -21.8
+     ]
+    ]
+   },
+   "pos": [
+    13.0,
+    44.6,
+    -13.65
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F1ECE2",
+   "demontage": {
+    "etape": 12,
+    "depl": [
+     0,
+     0,
+     14
+    ]
+   },
+   "dans": [
+    "t_trg",
+    "t_trd",
+    "t_car_r0",
+    "t_cav_r0",
+    "t_car",
+    "t_cav",
+    "t_car_p2",
+    "t_cav_p2"
+   ]
+  },
+  {
+   "id": "105117",
+   "nom": "Vis table -11",
+   "type": "assemblage",
+   "pos": [
+    -17.75,
+    43.0,
+    10.7
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trg",
+    "t_cav"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   },
+   "suit": "t_cav"
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet table -11",
+   "type": "assemblage",
+   "pos": [
+    -17.65,
+    43.0,
+    6.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis table 11",
+   "type": "assemblage",
+   "pos": [
+    43.75,
+    43.0,
+    10.7
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trd",
+    "t_cav"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   },
+   "suit": "t_cav"
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet table 11",
+   "type": "assemblage",
+   "pos": [
+    43.65,
+    43.0,
+    6.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis table -1-1",
+   "type": "assemblage",
+   "pos": [
+    -17.75,
+    43.0,
+    -38.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   }
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet table -1-1",
+   "type": "assemblage",
+   "pos": [
+    -17.65,
+    43.0,
+    -33.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis table 1-1",
+   "type": "assemblage",
+   "pos": [
+    43.75,
+    43.0,
+    -38.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   }
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet table 1-1",
+   "type": "assemblage",
+   "pos": [
+    43.65,
+    43.0,
+    -33.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "t_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon table -11",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -17.75,
+    39.8,
+    8.2
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "t_trg",
+   "dans": [
+    "t_trg"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon table 11",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    43.75,
+    39.8,
+    8.2
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "t_trd",
+   "dans": [
+    "t_trd"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon table -1-1",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -17.75,
+    39.8,
+    -35.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "t_trg",
+   "dans": [
+    "t_trg"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon table 1-1",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    43.75,
+    39.8,
+    -35.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "t_trd",
+   "dans": [
+    "t_trd"
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "cle": "g_cav",
+   "id": "pd-chaise-cadre-avant",
+   "nom": "Cadre avant, chaise de gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 28.0,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    -17.75,
+    14.0,
+    -0.65
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 8
+   }
+  },
+  {
+   "cle": "g_cav_p2",
+   "id": "pd-chaise-cadre-avant",
+   "nom": "Cadre avant, chaise de gauche (2e pied)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 28.0,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    -17.75,
+    14.0,
+    -26.65
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 8
+   },
+   "partie": true,
+   "suit": "g_cav"
+  },
+  {
+   "cle": "g_cav_r0",
+   "id": "pd-chaise-cadre-avant",
+   "nom": "Cadre avant, chaise de gauche : traverse",
+   "pos": [
+    -17.75,
+    24.65,
+    -13.65
+   ],
+   "dims": [
+    1.8,
+    6.7,
+    23.5
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 8
+   },
+   "partie": true,
+   "suit": "g_cav",
+   "dans": [
+    "g_cav",
+    "g_cav_p2"
+   ]
+  },
+  {
+   "cle": "g_car",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 50.4,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    -43.75,
+    25.2,
+    -0.65
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     -20,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "g_car_p2",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de gauche (2e pied)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 50.4,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    -43.75,
+    25.2,
+    -26.65
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "g_car"
+  },
+  {
+   "cle": "g_car_r0",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de gauche : traverse basse",
+   "pos": [
+    -43.75,
+    24.65,
+    -13.65
+   ],
+   "dims": [
+    1.8,
+    6.7,
+    23.5
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "g_car",
+   "dans": [
+    "g_car",
+    "g_car_p2"
+   ]
+  },
+  {
+   "cle": "g_car_r1",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de gauche : dossier",
+   "pos": [
+    -43.75,
+    47.05,
+    -13.65
+   ],
+   "dims": [
+    1.8,
+    6.7,
+    23.5
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "g_car",
+   "dans": [
+    "g_car",
+    "g_car_p2"
+   ]
+  },
+  {
+   "cle": "g_trg",
+   "id": "pd-chaise-traverse",
+   "nom": "Traverse de côté gauche, chaise de gauche",
+   "pos": [
+    -30.75,
+    24.65,
+    -0.65
+   ],
+   "dims": [
+    23.5,
+    6.7,
+    1.8
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -5,
+     0,
+     6
+    ]
+   },
+   "dans": [
+    "g_car",
+    "g_cav"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.55,
+     "pts": [
+      [
+       -9.65,
+       0.85,
+       -0.9
+      ],
+      [
+       9.65,
+       0.85,
+       -0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "g_trd",
+   "id": "pd-chaise-traverse",
+   "nom": "Traverse de côté droite, chaise de gauche",
+   "pos": [
+    -30.75,
+    24.65,
+    -26.65
+   ],
+   "dims": [
+    23.5,
+    6.7,
+    1.8
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -5,
+     0,
+     -6
+    ]
+   },
+   "dans": [
+    "g_car",
+    "g_cav"
+   ],
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.55,
+     "pts": [
+      [
+       -9.65,
+       0.85,
+       0.9
+      ],
+      [
+       9.65,
+       0.85,
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "g_assise",
+   "id": "pd-chaise-assise",
+   "nom": "Assise, chaise de gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 0.5,
+    "points": [
+     [
+      -12.9,
+      11.7
+     ],
+     [
+      -12.9,
+      -11.7
+     ],
+     [
+      -11.7,
+      -11.7
+     ],
+     [
+      -11.7,
+      -12.9
+     ],
+     [
+      11.7,
+      -12.9
+     ],
+     [
+      11.7,
+      -11.7
+     ],
+     [
+      12.9,
+      -11.7
+     ],
+     [
+      12.9,
+      11.7
+     ],
+     [
+      11.7,
+      11.7
+     ],
+     [
+      11.7,
+      12.9
+     ],
+     [
+      -11.7,
+      12.9
+     ],
+     [
+      -11.7,
+      11.7
+     ]
+    ]
+   },
+   "pos": [
+    -30.75,
+    27.1,
+    -13.65
+   ],
+   "fil": "z",
+   "teinte": false,
+   "couleur": "#F1ECE2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     -11,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "g_trg",
+    "g_trd",
+    "g_car_r0",
+    "g_cav_r0",
+    "g_car",
+    "g_cav",
+    "g_car_p2",
+    "g_cav_p2"
+   ]
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de gauche -1-1",
+   "type": "assemblage",
+   "pos": [
+    -45.0,
+    25.5,
+    -0.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trg",
+    "g_car"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   },
+   "suit": "g_car"
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de gauche -1-1",
+   "type": "assemblage",
+   "pos": [
+    -40.4,
+    25.5,
+    -0.75
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de gauche 1-1",
+   "type": "assemblage",
+   "pos": [
+    -45.0,
+    25.5,
+    -26.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trd",
+    "g_car"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   },
+   "suit": "g_car"
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de gauche 1-1",
+   "type": "assemblage",
+   "pos": [
+    -40.4,
+    25.5,
+    -26.55
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de gauche -11",
+   "type": "assemblage",
+   "pos": [
+    -16.5,
+    25.5,
+    -0.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   }
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de gauche -11",
+   "type": "assemblage",
+   "pos": [
+    -21.1,
+    25.5,
+    -0.75
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de gauche 11",
+   "type": "assemblage",
+   "pos": [
+    -16.5,
+    25.5,
+    -26.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   }
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de gauche 11",
+   "type": "assemblage",
+   "pos": [
+    -21.1,
+    25.5,
+    -26.55
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "g_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de gauche -11",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -19.0,
+    22.3,
+    -0.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "g_trg",
+   "dans": [
+    "g_trg"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de gauche 11",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -19.0,
+    22.3,
+    -26.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "g_trd",
+   "dans": [
+    "g_trd"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de gauche -1-1",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -42.5,
+    22.3,
+    -0.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "g_trg",
+   "dans": [
+    "g_trg"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de gauche 1-1",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -42.5,
+    22.3,
+    -26.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "g_trd",
+   "dans": [
+    "g_trd"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "cle": "a_cav",
+   "id": "pd-chaise-cadre-avant",
+   "nom": "Cadre avant, chaise de devant",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 28.0,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    26.0,
+    14.0,
+    10.75
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 8
+   }
+  },
+  {
+   "cle": "a_cav_p2",
+   "id": "pd-chaise-cadre-avant",
+   "nom": "Cadre avant, chaise de devant (2e pied)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 28.0,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    0.0,
+    14.0,
+    10.75
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 8
+   },
+   "partie": true,
+   "suit": "a_cav"
+  },
+  {
+   "cle": "a_cav_r0",
+   "id": "pd-chaise-cadre-avant",
+   "nom": "Cadre avant, chaise de devant : traverse",
+   "pos": [
+    13.0,
+    24.65,
+    10.75
+   ],
+   "dims": [
+    23.5,
+    6.7,
+    1.8
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 8
+   },
+   "partie": true,
+   "suit": "a_cav",
+   "dans": [
+    "a_cav",
+    "a_cav_p2"
+   ]
+  },
+  {
+   "cle": "a_car",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de devant",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 50.4,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    26.0,
+    25.2,
+    36.75
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     0,
+     20
+    ]
+   }
+  },
+  {
+   "cle": "a_car_p2",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de devant (2e pied)",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 50.4,
+    "points": [
+     [
+      -1.05,
+      -1.25
+     ],
+     [
+      1.05,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.05
+     ],
+     [
+      1.25,
+      1.05
+     ],
+     [
+      1.05,
+      1.25
+     ],
+     [
+      -1.05,
+      1.25
+     ],
+     [
+      -1.25,
+      1.05
+     ],
+     [
+      -1.25,
+      -1.05
+     ]
+    ]
+   },
+   "pos": [
+    0.0,
+    25.2,
+    36.75
+   ],
+   "fil": "y",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "a_car"
+  },
+  {
+   "cle": "a_car_r0",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de devant : traverse basse",
+   "pos": [
+    13.0,
+    24.65,
+    36.75
+   ],
+   "dims": [
+    23.5,
+    6.7,
+    1.8
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "a_car",
+   "dans": [
+    "a_car",
+    "a_car_p2"
+   ]
+  },
+  {
+   "cle": "a_car_r1",
+   "id": "pd-chaise-cadre-arriere",
+   "nom": "Cadre du dossier, chaise de devant : dossier",
+   "pos": [
+    13.0,
+    47.05,
+    36.75
+   ],
+   "dims": [
+    23.5,
+    6.7,
+    1.8
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "a_car",
+   "dans": [
+    "a_car",
+    "a_car_p2"
+   ]
+  },
+  {
+   "cle": "a_trg",
+   "id": "pd-chaise-traverse",
+   "nom": "Traverse de côté gauche, chaise de devant",
+   "pos": [
+    26.0,
+    24.65,
+    23.75
+   ],
+   "dims": [
+    1.8,
+    6.7,
+    23.5
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     6,
+     0,
+     5
+    ]
+   },
+   "dans": [
+    "a_car",
+    "a_cav"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.55,
+     "pts": [
+      [
+       -0.9,
+       0.85,
+       9.65
+      ],
+      [
+       -0.9,
+       0.85,
+       -9.65
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "a_trd",
+   "id": "pd-chaise-traverse",
+   "nom": "Traverse de côté droite, chaise de devant",
+   "pos": [
+    0.0,
+    24.65,
+    23.75
+   ],
+   "dims": [
+    1.8,
+    6.7,
+    23.5
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -6,
+     0,
+     5
+    ]
+   },
+   "dans": [
+    "a_car",
+    "a_cav"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.55,
+     "pts": [
+      [
+       0.9,
+       0.85,
+       9.65
+      ],
+      [
+       0.9,
+       0.85,
+       -9.65
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "a_assise",
+   "id": "pd-chaise-assise",
+   "nom": "Assise, chaise de devant",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 0.5,
+    "points": [
+     [
+      -11.7,
+      -12.9
+     ],
+     [
+      11.7,
+      -12.9
+     ],
+     [
+      11.7,
+      -11.7
+     ],
+     [
+      12.9,
+      -11.7
+     ],
+     [
+      12.9,
+      11.7
+     ],
+     [
+      11.7,
+      11.7
+     ],
+     [
+      11.7,
+      12.9
+     ],
+     [
+      -11.7,
+      12.9
+     ],
+     [
+      -11.7,
+      11.7
+     ],
+     [
+      -12.9,
+      11.7
+     ],
+     [
+      -12.9,
+      -11.7
+     ],
+     [
+      -11.7,
+      -11.7
+     ]
+    ]
+   },
+   "pos": [
+    13.0,
+    27.1,
+    23.75
+   ],
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#F1ECE2",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     0,
+     11
+    ]
+   },
+   "dans": [
+    "a_trg",
+    "a_trd",
+    "a_car_r0",
+    "a_cav_r0",
+    "a_car",
+    "a_cav",
+    "a_car_p2",
+    "a_cav_p2"
+   ]
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de devant -1-1",
+   "type": "assemblage",
+   "pos": [
+    26.0,
+    25.5,
+    38.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trg",
+    "a_car"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   },
+   "suit": "a_car"
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de devant -1-1",
+   "type": "assemblage",
+   "pos": [
+    25.9,
+    25.5,
+    33.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de devant 1-1",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    25.5,
+    38.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trd",
+    "a_car"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   },
+   "suit": "a_car"
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de devant 1-1",
+   "type": "assemblage",
+   "pos": [
+    0.1,
+    25.5,
+    33.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de devant -11",
+   "type": "assemblage",
+   "pos": [
+    26.0,
+    25.5,
+    9.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   }
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de devant -11",
+   "type": "assemblage",
+   "pos": [
+    25.9,
+    25.5,
+    14.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trg"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "105117",
+   "nom": "Vis chaise de devant 11",
+   "type": "assemblage",
+   "pos": [
+    0.0,
+    25.5,
+    9.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 6.5,
+     "pos": [
+      0,
+      -3.25,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "couleur": "#333333",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "echelle": 1.2,
+    "tours": 8
+   }
+  },
+  {
+   "id": "100514",
+   "nom": "Écrou barillet chaise de devant 11",
+   "type": "assemblage",
+   "pos": [
+    0.1,
+    25.5,
+    14.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "zinc",
+   "dans": [
+    "a_trd"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.95,
+      0.06,
+      0.18
+     ],
+     "pos": [
+      0,
+      0.71,
+      0
+     ],
+     "couleur": "#333333"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 4.5,
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de devant -11",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    26.0,
+    22.3,
+    12.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "a_trg",
+   "dans": [
+    "a_trg"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de devant 11",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    0.0,
+    22.3,
+    12.0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "a_trd",
+   "dans": [
+    "a_trd"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de devant -1-1",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    26.0,
+    22.3,
+    35.5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "a_trg",
+   "dans": [
+    "a_trg"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon chaise de devant 1-1",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    0.0,
+    22.3,
+    35.5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "a_trd",
+   "dans": [
+    "a_trd"
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 3.5,
+    "echelle": 1.7
+   }
+  },
+  {
+   "id": "100001",
+   "nom": "Clé six pans 4 mm",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    -8,
+    0.25,
+    14
+   ],
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.45,
+     "droit": true,
+     "points": [
+      [
+       -0.2,
+       0,
+       -3.0
+      ],
+      [
+       1.2,
+       0,
+       -2.4
+      ],
+      [
+       1.2,
+       0,
+       -1.9
+      ],
+      [
+       -1.2,
+       0,
+       1.9
+      ],
+      [
+       -1.2,
+       0,
+       2.4
+      ],
+      [
+       0.2,
+       0,
+       3.0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1
+   }
+  }
+ ]
+}
