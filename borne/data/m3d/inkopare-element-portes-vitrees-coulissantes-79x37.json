@@ -1,0 +1,3801 @@
+{
+"notice": "AA-2711157-2",
+"titre": "INKÖPARE élément portes vitrées coulissantes 79x37",
+"sources": {
+"cotes": "dessins AA-2639141, 2639152, 2639154, 2639155, 2639367, 2639592, 2639147, 2639150",
+"montage": "notice AA-2711157-2, étapes 1 à 21"
+},
+"params": {},
+"etapes": [
+{
+"titre": "Sortir la porte vitrée de gauche (devant)",
+"notice": "étape 21"
+},
+{
+"titre": "Sortir la porte vitrée de droite (derrière)",
+"notice": "étape 20"
+},
+{
+"titre": "Démonter les boutons des 2 portes",
+"notice": "étape 19"
+},
+{
+"titre": "Retirer les 2 caches à l'arrière",
+"notice": "étape 18"
+},
+{
+"titre": "Sortir la tablette en verre",
+"notice": "étape 17"
+},
+{
+"titre": "Retirer les 4 supports de la tablette (réglables)",
+"notice": "étape 16"
+},
+{
+"titre": "Sortir les 2 rails des portes",
+"notice": "étape 15"
+},
+{
+"titre": "Desserrer les 8 gros excentriques des côtés",
+"notice": "étape 14"
+},
+{
+"titre": "Desserrer les 4 excentriques du fond",
+"notice": "étape 13"
+},
+{
+"titre": "Retirer le dessus",
+"notice": "étape 12"
+},
+{
+"titre": "Décoller les 2 butées du dessus",
+"notice": "étape 11"
+},
+{
+"titre": "Dévisser les 6 goujons du dessus",
+"notice": "étape 10"
+},
+{
+"titre": "Retirer les 4 crochets du dessus",
+"notice": "étape 9"
+},
+{
+"titre": "Sortir les 2 côtés par le haut",
+"notice": "étape 8"
+},
+{
+"titre": "Retirer les 8 tourillons des côtés",
+"notice": "étape 7"
+},
+{
+"titre": "Sortir le panneau du fond",
+"notice": "étape 6"
+},
+{
+"titre": "Retirer les 5 tourillons du fond",
+"notice": "étape 5"
+},
+{
+"titre": "Soulever le dessous hors de la structure",
+"notice": "étape 4"
+},
+{
+"titre": "Décoller les 2 butées du dessous",
+"notice": "étape 3"
+},
+{
+"titre": "Dévisser les 6 goujons du dessous",
+"notice": "étape 2"
+},
+{
+"titre": "Retirer les 4 crochets du dessous",
+"notice": "étape 1"
+}
+],
+"pieces": [
+{
+"cle": "bas",
+"id": "pd-dessous",
+"nom": "Dessous",
+"pos": [
+0.0,
+1.1,
+0.0
+],
+"dims": [
+76.4,
+2.2,
+36.0
+],
+"fil": "x",
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 18,
+"sortie": 10
+}
+},
+{
+"cle": "top",
+"id": "pd-dessus",
+"nom": "Dessus",
+"pos": [
+0.0,
+36.1,
+0.0
+],
+"dims": [
+76.4,
+2.2,
+36.0
+],
+"fil": "x",
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 10,
+"sortie": 20
+}
+},
+{
+"cle": "cg",
+"id": "pd-cote",
+"nom": "Côté gauche",
+"pos": [
+-37.25,
+18.6,
+0.75
+],
+"dims": [
+1.8,
+32.8,
+34.2
+],
+"fil": "y",
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 14,
+"sortie": 8,
+"depl": [
+-18,
+0,
+0
+]
+},
+"trous": [
+{
+"normale": "+x",
+"r": 0.15,
+"pts": [
+[
+0.9,
+-5.0,
+12.1
+],
+[
+0.9,
+-5.0,
+-12.9
+],
+[
+0.9,
+0.0,
+12.1
+],
+[
+0.9,
+0.0,
+-12.9
+],
+[
+0.9,
+5.0,
+12.1
+],
+[
+0.9,
+5.0,
+-12.9
+]
+]
+}
+]
+},
+{
+"cle": "cd",
+"id": "pd-cote",
+"nom": "Côté droit",
+"pos": [
+37.25,
+18.6,
+0.75
+],
+"dims": [
+1.8,
+32.8,
+34.2
+],
+"fil": "y",
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 14,
+"sortie": 8,
+"depl": [
+18,
+0,
+0
+]
+},
+"trous": [
+{
+"normale": "-x",
+"r": 0.15,
+"pts": [
+[
+-0.9,
+-5.0,
+12.1
+],
+[
+-0.9,
+-5.0,
+-12.9
+],
+[
+-0.9,
+0.0,
+12.1
+],
+[
+-0.9,
+0.0,
+-12.9
+],
+[
+-0.9,
+5.0,
+12.1
+],
+[
+-0.9,
+5.0,
+-12.9
+]
+]
+}
+]
+},
+{
+"cle": "dos",
+"id": "pd-fond",
+"nom": "Panneau du fond",
+"pos": [
+0.0,
+18.6,
+-15.0
+],
+"dims": [
+73.6,
+32.8,
+1.2
+],
+"fil": "y",
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 16,
+"sortie": 10,
+"depl": [
+0,
+0,
+-18
+]
+},
+"dans": [
+"cg",
+"cd"
+],
+"trous": [
+{
+"normale": "+z",
+"r": 0.75,
+"pts": [
+[
+-34.8,
+13.95,
+0.6
+],
+[
+34.8,
+13.95,
+0.6
+]
+]
+}
+]
+},
+{
+"cle": "crbasg0",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+-38.2,
+1.1,
+14.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+-0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+-0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+-0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 21,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "bas",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "crbasg1",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+-38.2,
+1.1,
+-14.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+-0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+-0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+-0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 21,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "bas",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "crbasd0",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+38.2,
+1.1,
+13.1
+],
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+-2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 21,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "bas",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "crbasd1",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+38.2,
+1.1,
+-15.7
+],
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+-2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 21,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "bas",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "crtopg0",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+-38.2,
+36.1,
+14.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+-0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+-0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+-0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "top",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "crtopg1",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+-38.2,
+36.1,
+-14.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+-0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+-0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+-0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "top",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "crtopd0",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+38.2,
+36.1,
+13.1
+],
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+-2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "top",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "crtopd1",
+"id": "10154679",
+"nom": "Crochet de fixation à la structure",
+"type": "assemblage",
+"pos": [
+38.2,
+36.1,
+-15.7
+],
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 4.8,
+"pos": [
+-2.4,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.2,
+"pos": [
+0.1,
+0.0,
+0.0
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.6,
+1.1
+],
+"pos": [
+0.7,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+0.6,
+0.3,
+1.1
+],
+"pos": [
+0.4,
+0.7,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 8,
+"echelle": 2
+},
+"suit": "top",
+"teinte": true,
+"dans": [
+"bas",
+"top"
+]
+},
+{
+"cle": "gjbas0",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+-37.25,
+2.2,
+10.55
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 20,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "bas",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjbas1",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+-37.25,
+2.2,
+-11.85
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 20,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "bas",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjbas2",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+37.25,
+2.2,
+10.55
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 20,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "bas",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjbas3",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+37.25,
+2.2,
+-11.85
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 20,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "bas",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjbas4",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+-12.8,
+2.2,
+-15.0
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 20,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "bas",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjbas5",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+12.8,
+2.2,
+-15.0
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 20,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "bas",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjtop0",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+-37.25,
+35.0,
+10.55
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 12,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "top",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjtop1",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+-37.25,
+35.0,
+-11.85
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 12,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "top",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjtop2",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+37.25,
+35.0,
+10.55
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 12,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "top",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjtop3",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+37.25,
+35.0,
+-11.85
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 12,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "top",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjtop4",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+-12.8,
+35.0,
+-15.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 12,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "top",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "gjtop5",
+"id": "100481",
+"type": "goujon",
+"nom": "Goujon d'excentrique",
+"pos": [
+12.8,
+35.0,
+-15.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 12,
+"sortie": 3.5,
+"echelle": 2
+},
+"len": 2.65,
+"filet": 0.78,
+"d": 0.7,
+"suit": "top",
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "bubas0",
+"id": "10068954",
+"nom": "Butée adhésive",
+"type": "assemblage",
+"pos": [
+-24.0,
+1.1,
+-18.0
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.36,
+1.36,
+0.6
+],
+"pos": [
+0.0,
+0.0,
+-0.3
+],
+"matiere": "plastique_gris",
+"couleur": "#E4E6E8"
+}
+],
+"demontage": {
+"etape": 19,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "bas",
+"estime": true
+},
+{
+"cle": "bubas1",
+"id": "10068954",
+"nom": "Butée adhésive",
+"type": "assemblage",
+"pos": [
+24.0,
+1.1,
+-18.0
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.36,
+1.36,
+0.6
+],
+"pos": [
+0.0,
+0.0,
+-0.3
+],
+"matiere": "plastique_gris",
+"couleur": "#E4E6E8"
+}
+],
+"demontage": {
+"etape": 19,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "bas",
+"estime": true
+},
+{
+"cle": "butop0",
+"id": "10068954",
+"nom": "Butée adhésive",
+"type": "assemblage",
+"pos": [
+-24.0,
+36.1,
+-18.0
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.36,
+1.36,
+0.6
+],
+"pos": [
+0.0,
+0.0,
+-0.3
+],
+"matiere": "plastique_gris",
+"couleur": "#E4E6E8"
+}
+],
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "top",
+"estime": true
+},
+{
+"cle": "butop1",
+"id": "10068954",
+"nom": "Butée adhésive",
+"type": "assemblage",
+"pos": [
+24.0,
+36.1,
+-18.0
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.36,
+1.36,
+0.6
+],
+"pos": [
+0.0,
+0.0,
+-0.3
+],
+"matiere": "plastique_gris",
+"couleur": "#E4E6E8"
+}
+],
+"demontage": {
+"etape": 11,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "top",
+"estime": true
+},
+{
+"cle": "tcgh0",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+-37.25,
+34.7,
+7.35
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cg",
+"dans": [
+"bas",
+"top",
+"cg"
+]
+},
+{
+"cle": "tcgh1",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+-37.25,
+34.7,
+-8.65
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cg",
+"dans": [
+"bas",
+"top",
+"cg"
+]
+},
+{
+"cle": "tcgb0",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+-37.25,
+2.5,
+7.35
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cg",
+"dans": [
+"bas",
+"top",
+"cg"
+]
+},
+{
+"cle": "tcgb1",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+-37.25,
+2.5,
+-8.65
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cg",
+"dans": [
+"bas",
+"top",
+"cg"
+]
+},
+{
+"cle": "tcdh0",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+37.25,
+34.7,
+7.35
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cd",
+"dans": [
+"bas",
+"top",
+"cd"
+]
+},
+{
+"cle": "tcdh1",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+37.25,
+34.7,
+-8.65
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cd",
+"dans": [
+"bas",
+"top",
+"cd"
+]
+},
+{
+"cle": "tcdb0",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+37.25,
+2.5,
+7.35
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cd",
+"dans": [
+"bas",
+"top",
+"cd"
+]
+},
+{
+"cle": "tcdb1",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+37.25,
+2.5,
+-8.65
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "cd",
+"dans": [
+"bas",
+"top",
+"cd"
+]
+},
+{
+"cle": "td0",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+-28.8,
+2.5,
+-15.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 17,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "dos",
+"dans": [
+"bas",
+"top",
+"dos"
+]
+},
+{
+"cle": "td1",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+-3.2,
+2.5,
+-15.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 17,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "dos",
+"dans": [
+"bas",
+"top",
+"dos"
+]
+},
+{
+"cle": "td2",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+28.8,
+2.5,
+-15.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 17,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "dos",
+"dans": [
+"bas",
+"top",
+"dos"
+]
+},
+{
+"cle": "td3",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+-28.8,
+34.7,
+-15.0
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 17,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "dos",
+"dans": [
+"bas",
+"top",
+"dos"
+]
+},
+{
+"cle": "td4",
+"id": "101345",
+"type": "tourillon",
+"nom": "Tourillon",
+"pos": [
+28.8,
+34.7,
+-15.0
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 17,
+"sortie": 4,
+"echelle": 2
+},
+"d": 0.6,
+"len": 3,
+"suit": "dos",
+"dans": [
+"bas",
+"top",
+"dos"
+]
+},
+{
+"cle": "exg0",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+-36.35,
+4.65,
+10.55
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cg",
+"dans": [
+"cg"
+]
+},
+{
+"cle": "exg1",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+-36.35,
+4.65,
+-11.85
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cg",
+"dans": [
+"cg"
+]
+},
+{
+"cle": "exg2",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+-36.35,
+32.55,
+10.55
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cg",
+"dans": [
+"cg"
+]
+},
+{
+"cle": "exg3",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+-36.35,
+32.55,
+-11.85
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cg",
+"dans": [
+"cg"
+]
+},
+{
+"cle": "exd0",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+36.35,
+4.65,
+10.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cd",
+"dans": [
+"cd"
+]
+},
+{
+"cle": "exd1",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+36.35,
+4.65,
+-11.85
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cd",
+"dans": [
+"cd"
+]
+},
+{
+"cle": "exd2",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+36.35,
+32.55,
+10.55
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cd",
+"dans": [
+"cd"
+]
+},
+{
+"cle": "exd3",
+"id": "119253",
+"type": "excentrique",
+"nom": "Gros excentrique",
+"pos": [
+36.35,
+32.55,
+-11.85
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.4,
+"suit": "cd",
+"dans": [
+"cd"
+]
+},
+{
+"cle": "exd0",
+"id": "119030",
+"type": "excentrique",
+"nom": "Petit excentrique",
+"pos": [
+-12.8,
+4.65,
+-14.4
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 9,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.05,
+"suit": "dos",
+"dans": [
+"dos"
+]
+},
+{
+"cle": "exd1",
+"id": "119030",
+"type": "excentrique",
+"nom": "Petit excentrique",
+"pos": [
+-12.8,
+32.55,
+-14.4
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 9,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.05,
+"suit": "dos",
+"dans": [
+"dos"
+]
+},
+{
+"cle": "exd2",
+"id": "119030",
+"type": "excentrique",
+"nom": "Petit excentrique",
+"pos": [
+12.8,
+4.65,
+-14.4
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 9,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.05,
+"suit": "dos",
+"dans": [
+"dos"
+]
+},
+{
+"cle": "exd3",
+"id": "119030",
+"type": "excentrique",
+"nom": "Petit excentrique",
+"pos": [
+12.8,
+32.55,
+-14.4
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 9,
+"sortie": 4,
+"echelle": 2,
+"tours": 1
+},
+"d": 1.5,
+"h": 1.05,
+"suit": "dos",
+"dans": [
+"dos"
+]
+},
+{
+"cle": "tv",
+"id": "10156653",
+"nom": "Tablette en verre",
+"type": "assemblage",
+"pos": [
+0.0,
+18.6,
+0.35
+],
+"dir": [
+0,
+0,
+1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+71.9,
+0.5,
+29.5
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "verre"
+}
+],
+"demontage": {
+"etape": 5,
+"sortie": 30,
+"depl": [
+0,
+42,
+0
+],
+"echelle": 1
+},
+"dans": [
+"cg",
+"cd",
+"dos"
+]
+},
+{
+"cle": "rh",
+"id": "10154798",
+"nom": "Rail du haut",
+"type": "assemblage",
+"pos": [
+0.0,
+35.4,
+16.64
+],
+"dir": [
+0,
+-1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.1,
+1.3
+],
+"pos": [
+0.0,
+0.4,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.9,
+0.1
+],
+"pos": [
+0.0,
+0.0,
+-0.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.9,
+0.1
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.9,
+0.1
+],
+"pos": [
+0.0,
+0.0,
+0.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 7,
+"sortie": 4,
+"depl": [
+0,
+0,
+20
+],
+"echelle": 1
+},
+"teinte": true,
+"dans": [
+"top",
+"bas",
+"cg",
+"cd",
+"pg",
+"pd"
+]
+},
+{
+"cle": "rb",
+"id": "10154914",
+"nom": "Rail du bas",
+"type": "assemblage",
+"pos": [
+0.0,
+2.0,
+16.64
+],
+"dir": [
+0,
+1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.1,
+1.3
+],
+"pos": [
+0.0,
+-0.2,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.5,
+0.1
+],
+"pos": [
+0.0,
+0.0,
+-0.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.5,
+0.1
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+72.7,
+0.5,
+0.1
+],
+"pos": [
+0.0,
+0.0,
+0.6
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 7,
+"sortie": 4,
+"depl": [
+0,
+0,
+20
+],
+"echelle": 1
+},
+"teinte": true,
+"dans": [
+"top",
+"bas",
+"cg",
+"cd",
+"pg",
+"pd"
+]
+},
+{
+"cle": "pg",
+"id": "10153178",
+"nom": "Porte vitrée gauche",
+"type": "assemblage",
+"pos": [
+-17.75,
+18.575,
+16.94
+],
+"dir": [
+0,
+0,
+1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+37.2,
+33.45,
+0.4
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "verre"
+}
+],
+"demontage": {
+"etape": 1,
+"sortie": 32,
+"depl": [
+-16,
+0,
+0
+],
+"echelle": 1
+},
+"dans": [
+"rh",
+"rb",
+"top",
+"bas"
+]
+},
+{
+"cle": "entg",
+"id": "10152266",
+"nom": "Entretoise du bouton",
+"type": "assemblage",
+"pos": [
+-33.9,
+18.6,
+17.14
+],
+"dir": [
+0,
+0,
+1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.4,
+"len": 1.4,
+"pos": [
+0.0,
+0.0,
+0.7
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 3,
+"echelle": 1.6
+},
+"suit": "pg",
+"teinte": true,
+"estime": true,
+"dans": [
+"pg"
+]
+},
+{
+"cle": "btg",
+"id": "10152454",
+"nom": "Bouton",
+"type": "assemblage",
+"pos": [
+-33.9,
+18.6,
+18.54
+],
+"dir": [
+0,
+0,
+1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 1.2,
+"pos": [
+0.0,
+0.0,
+-0.6
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.8,
+"len": 0.2,
+"pos": [
+0.0,
+0.0,
+0.1
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 7,
+"echelle": 1.6
+},
+"suit": "pg",
+"teinte": true,
+"estime": true,
+"dans": [
+"entg"
+]
+},
+{
+"cle": "rog",
+"id": "104704",
+"nom": "Rondelle du bouton",
+"type": "assemblage",
+"pos": [
+-33.9,
+18.6,
+16.7
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.9,
+"len": 0.08,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#EDEDE8"
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.4
+},
+"suit": "pg",
+"estime": true,
+"dans": [
+"pg"
+]
+},
+{
+"cle": "vbg",
+"id": "102930",
+"type": "vis",
+"nom": "Vis du bouton",
+"pos": [
+-33.9,
+18.6,
+17.26
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 3,
+"sortie": 10,
+"echelle": 2
+},
+"len": 1.2,
+"d": 0.4,
+"tete": "euro",
+"suit": "pg",
+"estime": true,
+"dans": [
+"pg",
+"rog",
+"entg",
+"btg"
+]
+},
+{
+"cle": "cag",
+"id": "139251",
+"nom": "Cache du fond",
+"type": "assemblage",
+"pos": [
+-34.8,
+32.55,
+-15.6
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.1,
+"pos": [
+0.0,
+0.0,
+-0.05
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F2F2EE"
+},
+{
+"forme": "cylindre",
+"d": 1.5,
+"len": 0.8,
+"pos": [
+0.0,
+0.0,
+0.4
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F2F2EE"
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 5,
+"echelle": 2.4
+},
+"suit": "dos",
+"dans": [
+"dos"
+]
+},
+{
+"cle": "sug0",
+"id": "114996",
+"nom": "Support de tablette en verre",
+"type": "assemblage",
+"pos": [
+-36.35,
+18.6,
+12.85
+],
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.2,
+1.6,
+1.3
+],
+"pos": [
+0.1,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+0.7,
+0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+0.7,
+-0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.3,
+"pos": [
+0.8,
+-0.75,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "cg",
+"teinte": true,
+"dans": [
+"cg",
+"tv"
+]
+},
+{
+"cle": "vsug0",
+"id": "116637",
+"type": "vis",
+"nom": "Vis du support de tablette",
+"pos": [
+-36.9,
+18.6,
+12.85
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 2
+},
+"len": 1.5,
+"d": 0.4,
+"tete": "fraisee",
+"suit": "sug0",
+"dans": [
+"cg",
+"sug0"
+]
+},
+{
+"cle": "sug1",
+"id": "114996",
+"nom": "Support de tablette en verre",
+"type": "assemblage",
+"pos": [
+-36.35,
+18.6,
+-12.15
+],
+"dir": [
+1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.2,
+1.6,
+1.3
+],
+"pos": [
+0.1,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+0.7,
+0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+0.7,
+-0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.3,
+"pos": [
+0.8,
+-0.75,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "cg",
+"teinte": true,
+"dans": [
+"cg",
+"tv"
+]
+},
+{
+"cle": "vsug1",
+"id": "116637",
+"type": "vis",
+"nom": "Vis du support de tablette",
+"pos": [
+-36.9,
+18.6,
+-12.15
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 2
+},
+"len": 1.5,
+"d": 0.4,
+"tete": "fraisee",
+"suit": "sug1",
+"dans": [
+"cg",
+"sug1"
+]
+},
+{
+"cle": "pd",
+"id": "10153178",
+"nom": "Porte vitrée droite",
+"type": "assemblage",
+"pos": [
+17.75,
+18.575,
+16.34
+],
+"dir": [
+0,
+0,
+1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+37.2,
+33.45,
+0.4
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "verre"
+}
+],
+"demontage": {
+"etape": 2,
+"sortie": 22,
+"depl": [
+16,
+0,
+0
+],
+"echelle": 1
+},
+"dans": [
+"rh",
+"rb",
+"top",
+"bas"
+]
+},
+{
+"cle": "entd",
+"id": "10152266",
+"nom": "Entretoise du bouton",
+"type": "assemblage",
+"pos": [
+33.9,
+18.6,
+16.54
+],
+"dir": [
+0,
+0,
+1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.4,
+"len": 1.4,
+"pos": [
+0.0,
+0.0,
+0.7
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 3,
+"echelle": 1.6
+},
+"suit": "pd",
+"teinte": true,
+"estime": true,
+"dans": [
+"pd"
+]
+},
+{
+"cle": "btd",
+"id": "10152454",
+"nom": "Bouton",
+"type": "assemblage",
+"pos": [
+33.9,
+18.6,
+17.94
+],
+"dir": [
+0,
+0,
+1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 1.2,
+"pos": [
+0.0,
+0.0,
+-0.6
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 1.8,
+"len": 0.2,
+"pos": [
+0.0,
+0.0,
+0.1
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 7,
+"echelle": 1.6
+},
+"suit": "pd",
+"teinte": true,
+"estime": true,
+"dans": [
+"entd"
+]
+},
+{
+"cle": "rod",
+"id": "104704",
+"nom": "Rondelle du bouton",
+"type": "assemblage",
+"pos": [
+33.9,
+18.6,
+16.1
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.9,
+"len": 0.08,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#EDEDE8"
+}
+],
+"demontage": {
+"etape": 3,
+"sortie": 4,
+"echelle": 2.4
+},
+"suit": "pd",
+"estime": true,
+"dans": [
+"pd"
+]
+},
+{
+"cle": "vbd",
+"id": "102930",
+"type": "vis",
+"nom": "Vis du bouton",
+"pos": [
+33.9,
+18.6,
+16.66
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 3,
+"sortie": 10,
+"echelle": 2
+},
+"len": 1.2,
+"d": 0.4,
+"tete": "euro",
+"suit": "pd",
+"estime": true,
+"dans": [
+"pd",
+"rod",
+"entd",
+"btd"
+]
+},
+{
+"cle": "cad",
+"id": "139251",
+"nom": "Cache du fond",
+"type": "assemblage",
+"pos": [
+34.8,
+32.55,
+-15.6
+],
+"dir": [
+0,
+0,
+-1
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.1,
+"pos": [
+0.0,
+0.0,
+-0.05
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F2F2EE"
+},
+{
+"forme": "cylindre",
+"d": 1.5,
+"len": 0.8,
+"pos": [
+0.0,
+0.0,
+0.4
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "plastique_blanc",
+"couleur": "#F2F2EE"
+}
+],
+"demontage": {
+"etape": 4,
+"sortie": 5,
+"echelle": 2.4
+},
+"suit": "dos",
+"dans": [
+"dos"
+]
+},
+{
+"cle": "sud0",
+"id": "114996",
+"nom": "Support de tablette en verre",
+"type": "assemblage",
+"pos": [
+36.35,
+18.6,
+12.85
+],
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.2,
+1.6,
+1.3
+],
+"pos": [
+-0.1,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+-0.7,
+0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+-0.7,
+-0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.3,
+"pos": [
+-0.8,
+-0.75,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "cd",
+"teinte": true,
+"dans": [
+"cd",
+"tv"
+]
+},
+{
+"cle": "vsud0",
+"id": "116637",
+"type": "vis",
+"nom": "Vis du support de tablette",
+"pos": [
+36.9,
+18.6,
+12.85
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 2
+},
+"len": 1.5,
+"d": 0.4,
+"tete": "fraisee",
+"suit": "sud0",
+"dans": [
+"cd",
+"sud0"
+]
+},
+{
+"cle": "sud1",
+"id": "114996",
+"nom": "Support de tablette en verre",
+"type": "assemblage",
+"pos": [
+36.35,
+18.6,
+-12.15
+],
+"dir": [
+-1,
+0,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.2,
+1.6,
+1.3
+],
+"pos": [
+-0.1,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+-0.7,
+0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+0.3,
+1.3
+],
+"pos": [
+-0.7,
+-0.5,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+},
+{
+"forme": "cylindre",
+"d": 0.7,
+"len": 0.3,
+"pos": [
+-0.8,
+-0.75,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C9CDD2"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 5,
+"echelle": 2
+},
+"suit": "cd",
+"teinte": true,
+"dans": [
+"cd",
+"tv"
+]
+},
+{
+"cle": "vsud1",
+"id": "116637",
+"type": "vis",
+"nom": "Vis du support de tablette",
+"pos": [
+36.9,
+18.6,
+-12.15
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 2
+},
+"len": 1.5,
+"d": 0.4,
+"tete": "fraisee",
+"suit": "sud1",
+"dans": [
+"cd",
+"sud1"
+]
+},
+{
+"cle": "tn",
+"id": "110018",
+"nom": "Tournevis fourni",
+"type": "assemblage",
+"pos": [
+44.0,
+6.0,
+12.0
+],
+"dir": [
+0,
+1,
+0
+],
+"oriente": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 2.8,
+"len": 5.5,
+"pos": [
+0.0,
+2.7,
+0.0
+],
+"couleur": "#E8E8E8",
+"matiere": "plastique_blanc"
+},
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 6.0,
+"pos": [
+0.0,
+-3.0,
+0.0
+],
+"matiere": "zinc"
+}
+],
+"demontage": {
+"etape": 6,
+"sortie": 2,
+"echelle": 1
+},
+"outil": true,
+"estime": true
+}
+]
+}
