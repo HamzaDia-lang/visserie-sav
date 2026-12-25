@@ -78,24 +78,24 @@
    "notice": "étape 8"
   },
   {
-   "titre": "Desserrer les 6 excentriques du haut",
-   "notice": "étape 7"
+   "titre": "Desserrer les 6 excentriques et écarter le côté droit",
+   "notice": "étape 7 (p. 10)"
   },
   {
-   "titre": "Retirer le panneau du haut et ses 6 tourillons",
-   "notice": "étape 6"
+   "titre": "Retirer les 6 tourillons du côté droit",
+   "notice": "étape 6 (p. 9)"
   },
   {
    "titre": "Retirer le fond (il sort vers le haut)",
-   "notice": "étape 5"
+   "notice": "étape 5 (p. 9)"
   },
   {
-   "titre": "Desserrer les 6 excentriques du bas",
-   "notice": "étape 4"
+   "titre": "Desserrer les 6 excentriques et écarter le côté gauche",
+   "notice": "étape 4 (p. 8)"
   },
   {
-   "titre": "Écarter les côtés du panneau du bas, retirer ses 6 tourillons",
-   "notice": "étape 3"
+   "titre": "Retirer les 6 tourillons du côté gauche",
+   "notice": "étape 3 (p. 8)"
   },
   {
    "titre": "Dévisser les 2 équerres de suspension (6 vis)",
@@ -298,7 +298,7 @@
     }
    ],
    "demontage": {
-    "etape": 17,
+    "etape": 16,
     "depl": [
      -34,
      0,
@@ -497,7 +497,7 @@
     }
    ],
    "demontage": {
-    "etape": 17,
+    "etape": 13,
     "depl": [
      34,
      0,
@@ -517,68 +517,6 @@
    "pos": [
     0,
     "yb",
-    0.125
-   ],
-   "fil": "x",
-   "trous": [
-    {
-     "normale": "+y",
-     "r": 0.75,
-     "pts": [
-      [
-       "-1*(xi-3.4)",
-       0.9,
-       "zg1-0.125"
-      ],
-      [
-       "-1*(xi-3.4)",
-       0.9,
-       "zg2-0.125"
-      ],
-      [
-       "-1*(xi-3.4)",
-       0.9,
-       "zg3-0.125"
-      ],
-      [
-       "1*(xi-3.4)",
-       0.9,
-       "zg1-0.125"
-      ],
-      [
-       "1*(xi-3.4)",
-       0.9,
-       "zg2-0.125"
-      ],
-      [
-       "1*(xi-3.4)",
-       0.9,
-       "zg3-0.125"
-      ]
-     ]
-    }
-   ],
-   "demontage": {
-    "etape": 17,
-    "depl": [
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "cle": "haut",
-   "id": "pd-dessus",
-   "nom": "Panneau du haut",
-   "dims": [
-    "2*xi",
-    1.8,
-    58.75
-   ],
-   "pos": [
-    0,
-    "yt",
     0.125
    ],
    "fil": "x",
@@ -621,14 +559,74 @@
     }
    ],
    "demontage": {
-    "etape": 14,
-    "sortie": 4,
+    "etape": 16,
     "depl": [
      0,
-     62,
+     0,
      0
-    ],
-    "ligne": false
+    ]
+   }
+  },
+  {
+   "cle": "haut",
+   "id": "pd-dessus",
+   "nom": "Panneau du haut",
+   "dims": [
+    "2*xi",
+    1.8,
+    58.75
+   ],
+   "pos": [
+    0,
+    "yt",
+    0.125
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.75,
+     "pts": [
+      [
+       "-1*(xi-3.4)",
+       0.9,
+       "zg1-0.125"
+      ],
+      [
+       "-1*(xi-3.4)",
+       0.9,
+       "zg2-0.125"
+      ],
+      [
+       "-1*(xi-3.4)",
+       0.9,
+       "zg3-0.125"
+      ],
+      [
+       "1*(xi-3.4)",
+       0.9,
+       "zg1-0.125"
+      ],
+      [
+       "1*(xi-3.4)",
+       0.9,
+       "zg2-0.125"
+      ],
+      [
+       "1*(xi-3.4)",
+       0.9,
+       "zg3-0.125"
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "depl": [
+     0,
+     0,
+     0
+    ]
    }
   },
   {
@@ -875,17 +873,17 @@
     "zd1"
    ],
    "dir": [
-    1,
+    -1,
     0,
     0
    ],
-   "suit": "coteG",
-   "ancre": "coteG",
+   "suit": "bas",
+   "ancre": "bas",
    "demontage": {
     "etape": 17,
     "sortie": 1.6,
     "depl": [
-     5,
+     -5,
      0,
      0
     ],
@@ -903,17 +901,17 @@
     "zd2"
    ],
    "dir": [
-    1,
+    -1,
     0,
     0
    ],
-   "suit": "coteG",
-   "ancre": "coteG",
+   "suit": "bas",
+   "ancre": "bas",
    "demontage": {
     "etape": 17,
     "sortie": 1.6,
     "depl": [
-     5,
+     -5,
      0,
      0
     ],
@@ -931,17 +929,17 @@
     "zd3"
    ],
    "dir": [
-    1,
+    -1,
     0,
     0
    ],
-   "suit": "coteG",
-   "ancre": "coteG",
+   "suit": "bas",
+   "ancre": "bas",
    "demontage": {
     "etape": 17,
     "sortie": 1.6,
     "depl": [
-     5,
+     -5,
      0,
      0
     ],
@@ -1047,17 +1045,17 @@
     "zd1"
    ],
    "dir": [
-    -1,
+    1,
     0,
     0
    ],
-   "suit": "coteD",
-   "ancre": "coteD",
+   "suit": "bas",
+   "ancre": "bas",
    "demontage": {
-    "etape": 17,
+    "etape": 14,
     "sortie": 1.6,
     "depl": [
-     -5,
+     5,
      0,
      0
     ],
@@ -1076,17 +1074,17 @@
     "zd2"
    ],
    "dir": [
-    -1,
+    1,
     0,
     0
    ],
-   "suit": "coteD",
-   "ancre": "coteD",
+   "suit": "bas",
+   "ancre": "bas",
    "demontage": {
-    "etape": 17,
+    "etape": 14,
     "sortie": 1.6,
     "depl": [
-     -5,
+     5,
      0,
      0
     ],
@@ -1104,17 +1102,17 @@
     "zd3"
    ],
    "dir": [
-    -1,
+    1,
     0,
     0
    ],
-   "suit": "coteD",
-   "ancre": "coteD",
+   "suit": "bas",
+   "ancre": "bas",
    "demontage": {
-    "etape": 17,
+    "etape": 14,
     "sortie": 1.6,
     "depl": [
-     -5,
+     5,
      0,
      0
     ],
@@ -1128,12 +1126,12 @@
    "h": 1.4,
    "pos": [
     "-1*(xi-3.4)",
-    "yb+0.9",
+    "yb-0.9",
     "zg1-0.125"
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "bas",
@@ -1142,8 +1140,8 @@
     "etape": 16,
     "sortie": 1.8,
     "depl": [
+     -12,
      0,
-     7,
      0
     ],
     "tours": 1,
@@ -1157,12 +1155,12 @@
    "h": 1.4,
    "pos": [
     "-1*(xi-3.4)",
-    "yb+0.9",
+    "yb-0.9",
     "zg2-0.125"
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "bas",
@@ -1171,8 +1169,8 @@
     "etape": 16,
     "sortie": 1.8,
     "depl": [
+     -12,
      0,
-     7,
      0
     ],
     "tours": 1,
@@ -1186,12 +1184,12 @@
    "h": 1.4,
    "pos": [
     "-1*(xi-3.4)",
-    "yb+0.9",
+    "yb-0.9",
     "zg3-0.125"
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "bas",
@@ -1200,8 +1198,8 @@
     "etape": 16,
     "sortie": 1.8,
     "depl": [
+     -12,
      0,
-     7,
      0
     ],
     "tours": 1,
@@ -1215,22 +1213,22 @@
    "h": 1.4,
    "pos": [
     "1*(xi-3.4)",
-    "yb+0.9",
+    "yb-0.9",
     "zg1-0.125"
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "bas",
    "ancre": "bas",
    "demontage": {
-    "etape": 16,
+    "etape": 13,
     "sortie": 1.8,
     "depl": [
+     12,
      0,
-     7,
      0
     ],
     "tours": 1,
@@ -1245,22 +1243,22 @@
    "h": 1.4,
    "pos": [
     "1*(xi-3.4)",
-    "yb+0.9",
+    "yb-0.9",
     "zg2-0.125"
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "bas",
    "ancre": "bas",
    "demontage": {
-    "etape": 16,
+    "etape": 13,
     "sortie": 1.8,
     "depl": [
+     12,
      0,
-     7,
      0
     ],
     "tours": 1,
@@ -1274,22 +1272,22 @@
    "h": 1.4,
    "pos": [
     "1*(xi-3.4)",
-    "yb+0.9",
+    "yb-0.9",
     "zg3-0.125"
    ],
    "dir": [
     0,
-    1,
+    -1,
     0
    ],
    "suit": "bas",
    "ancre": "bas",
    "demontage": {
-    "etape": 16,
+    "etape": 13,
     "sortie": 1.8,
     "depl": [
+     12,
      0,
-     7,
      0
     ],
     "tours": 1,
@@ -1394,17 +1392,17 @@
     "zd1"
    ],
    "dir": [
-    1,
+    -1,
     0,
     0
    ],
-   "suit": "coteG",
-   "ancre": "coteG",
+   "suit": "haut",
+   "ancre": "haut",
    "demontage": {
-    "etape": 14,
+    "etape": 17,
     "sortie": 1.6,
     "depl": [
-     5,
+     -5,
      0,
      0
     ],
@@ -1422,17 +1420,17 @@
     "zd2"
    ],
    "dir": [
-    1,
+    -1,
     0,
     0
    ],
-   "suit": "coteG",
-   "ancre": "coteG",
+   "suit": "haut",
+   "ancre": "haut",
    "demontage": {
-    "etape": 14,
+    "etape": 17,
     "sortie": 1.6,
     "depl": [
-     5,
+     -5,
      0,
      0
     ],
@@ -1450,17 +1448,17 @@
     "zd3"
    ],
    "dir": [
-    1,
+    -1,
     0,
     0
    ],
-   "suit": "coteG",
-   "ancre": "coteG",
+   "suit": "haut",
+   "ancre": "haut",
    "demontage": {
-    "etape": 14,
+    "etape": 17,
     "sortie": 1.6,
     "depl": [
-     5,
+     -5,
      0,
      0
     ],
@@ -1565,17 +1563,17 @@
     "zd1"
    ],
    "dir": [
-    -1,
+    1,
     0,
     0
    ],
-   "suit": "coteD",
-   "ancre": "coteD",
+   "suit": "haut",
+   "ancre": "haut",
    "demontage": {
     "etape": 14,
     "sortie": 1.6,
     "depl": [
-     -5,
+     5,
      0,
      0
     ],
@@ -1593,17 +1591,17 @@
     "zd2"
    ],
    "dir": [
-    -1,
+    1,
     0,
     0
    ],
-   "suit": "coteD",
-   "ancre": "coteD",
+   "suit": "haut",
+   "ancre": "haut",
    "demontage": {
     "etape": 14,
     "sortie": 1.6,
     "depl": [
-     -5,
+     5,
      0,
      0
     ],
@@ -1621,17 +1619,17 @@
     "zd3"
    ],
    "dir": [
-    -1,
+    1,
     0,
     0
    ],
-   "suit": "coteD",
-   "ancre": "coteD",
+   "suit": "haut",
+   "ancre": "haut",
    "demontage": {
     "etape": 14,
     "sortie": 1.6,
     "depl": [
-     -5,
+     5,
      0,
      0
     ],
@@ -1645,22 +1643,22 @@
    "h": 1.4,
    "pos": [
     "-1*(xi-3.4)",
-    "yt-0.9",
+    "yt+0.9",
     "zg1-0.125"
    ],
    "dir": [
     0,
-    -1,
+    1,
     0
    ],
    "suit": "haut",
    "ancre": "haut",
    "demontage": {
-    "etape": 13,
+    "etape": 16,
     "sortie": 1.8,
     "depl": [
      0,
-     -7,
+     7,
      0
     ],
     "tours": 1,
@@ -1674,22 +1672,22 @@
    "h": 1.4,
    "pos": [
     "-1*(xi-3.4)",
-    "yt-0.9",
+    "yt+0.9",
     "zg2-0.125"
    ],
    "dir": [
     0,
-    -1,
+    1,
     0
    ],
    "suit": "haut",
    "ancre": "haut",
    "demontage": {
-    "etape": 13,
+    "etape": 16,
     "sortie": 1.8,
     "depl": [
      0,
-     -7,
+     7,
      0
     ],
     "tours": 1,
@@ -1703,22 +1701,22 @@
    "h": 1.4,
    "pos": [
     "-1*(xi-3.4)",
-    "yt-0.9",
+    "yt+0.9",
     "zg3-0.125"
    ],
    "dir": [
     0,
-    -1,
+    1,
     0
    ],
    "suit": "haut",
    "ancre": "haut",
    "demontage": {
-    "etape": 13,
+    "etape": 16,
     "sortie": 1.8,
     "depl": [
      0,
-     -7,
+     7,
      0
     ],
     "tours": 1,
@@ -1732,12 +1730,12 @@
    "h": 1.4,
    "pos": [
     "1*(xi-3.4)",
-    "yt-0.9",
+    "yt+0.9",
     "zg1-0.125"
    ],
    "dir": [
     0,
-    -1,
+    1,
     0
    ],
    "suit": "haut",
@@ -1747,7 +1745,7 @@
     "sortie": 1.8,
     "depl": [
      0,
-     -7,
+     7,
      0
     ],
     "tours": 1,
@@ -1761,12 +1759,12 @@
    "h": 1.4,
    "pos": [
     "1*(xi-3.4)",
-    "yt-0.9",
+    "yt+0.9",
     "zg2-0.125"
    ],
    "dir": [
     0,
-    -1,
+    1,
     0
    ],
    "suit": "haut",
@@ -1776,7 +1774,7 @@
     "sortie": 1.8,
     "depl": [
      0,
-     -7,
+     7,
      0
     ],
     "tours": 1,
@@ -1790,12 +1788,12 @@
    "h": 1.4,
    "pos": [
     "1*(xi-3.4)",
-    "yt-0.9",
+    "yt+0.9",
     "zg3-0.125"
    ],
    "dir": [
     0,
-    -1,
+    1,
     0
    ],
    "suit": "haut",
@@ -1805,7 +1803,7 @@
     "sortie": 1.8,
     "depl": [
      0,
-     -7,
+     7,
      0
     ],
     "tours": 1,
