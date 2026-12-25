@@ -1,0 +1,12989 @@
+{
+ "notice": "AA-2662542-3",
+ "titre": "LANDSKRONA méridienne",
+ "params": {},
+ "vue": {
+  "demonte": [
+   0.3,
+   0.55,
+   0.75
+  ]
+ },
+ "sources": {
+  "cotes": "PDoc AA-2668987, 2669026, 2669033, 2669016, 2669007, 2669006, 2669018, 2669017, 2669019, 2669023, 2670608, 2670616, 2669034, 2668976",
+  "montage": "notice AA-2662542, pages 5 à 15 (méridienne à droite)"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer le coussin de dossier",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Retirer le coussin d'assise",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Écarter le canapé de la méridienne",
+   "notice": "étape 13"
+  },
+  {
+   "titre": "Côté canapé : retirer l'écrou et la rondelle de la tige guide",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Dévisser la tige guide et retirer sa rondelle",
+   "notice": "étape 12"
+  },
+  {
+   "titre": "Dévisser les 4 écrous papillon de l'accoudoir",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Retirer les 4 rondelles de l'accoudoir",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Écarter l'accoudoir",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser les tiges filetées de l'accoudoir",
+   "notice": "étape 9 (les 2 longues ; les 2 courtes : étape 2)"
+  },
+  {
+   "titre": "Dévisser les 4 pieds",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer les 4 plaques filetées des pieds",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Avec la clé : retirer les 2 crochets sur le côté gauche",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer les 2 écrous papillon et rondelles sous l'assise",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Séparer l'assise du dossier",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Dévisser les 2 tiges filetées du dossier",
+   "notice": "étape 4"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-dossier",
+   "cle": "dos arriere",
+   "nom": "dos arriere",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -76.6
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.3,
+    "points": [
+     [
+      -45.0,
+      17
+     ],
+     [
+      35.0,
+      17
+     ],
+     [
+      35.0,
+      67
+     ],
+     [
+      -45.0,
+      67
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   }
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "cote dossier -1",
+   "nom": "cote dossier -1",
+   "forme": "profil",
+   "pos": [
+    -44.25,
+    0,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -76.45,
+      18.5
+     ],
+     [
+      -55.95,
+      18.5
+     ],
+     [
+      -55.95,
+      25.5
+     ],
+     [
+      -71.85,
+      64.9
+     ],
+     [
+      -76.45,
+      64.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.5,
+     "pts": [
+      [
+       0.75,
+       25.9,
+       -72.45
+      ],
+      [
+       0.75,
+       55.9,
+       -72.45
+      ],
+      [
+       0.75,
+       56.8,
+       -72.45
+      ],
+      [
+       0.75,
+       57.7,
+       -72.45
+      ],
+      [
+       0.75,
+       58.6,
+       -72.45
+      ],
+      [
+       0.75,
+       59.5,
+       -72.45
+      ],
+      [
+       0.75,
+       60.4,
+       -72.45
+      ]
+     ]
+    }
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "support pied -1",
+   "nom": "support pied -1",
+   "forme": "profil",
+   "pos": [
+    0,
+    17.75,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      -45.0,
+      -76.45
+     ],
+     [
+      -30.7,
+      -76.45
+     ],
+     [
+      -30.7,
+      -55.95
+     ],
+     [
+      -45.0,
+      -55.95
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1"
+   ],
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.5,
+     "pts": [
+      [
+       -37.85,
+       0.75,
+       -71.0
+      ],
+      [
+       -37.85,
+       0.75,
+       -61.4
+      ]
+     ]
+    }
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "cote dossier 1",
+   "nom": "cote dossier 1",
+   "forme": "profil",
+   "pos": [
+    34.25,
+    0,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -76.45,
+      18.5
+     ],
+     [
+      -55.95,
+      18.5
+     ],
+     [
+      -55.95,
+      25.5
+     ],
+     [
+      -71.85,
+      64.9
+     ],
+     [
+      -76.45,
+      64.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.5,
+     "pts": [
+      [
+       -0.75,
+       25.9,
+       -72.45
+      ],
+      [
+       -0.75,
+       55.9,
+       -72.45
+      ],
+      [
+       -0.75,
+       56.8,
+       -72.45
+      ],
+      [
+       -0.75,
+       57.7,
+       -72.45
+      ],
+      [
+       -0.75,
+       58.6,
+       -72.45
+      ],
+      [
+       -0.75,
+       59.5,
+       -72.45
+      ],
+      [
+       -0.75,
+       60.4,
+       -72.45
+      ]
+     ]
+    }
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "support pied 1",
+   "nom": "support pied 1",
+   "forme": "profil",
+   "pos": [
+    0,
+    17.75,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      20.7,
+      -76.45
+     ],
+     [
+      35.0,
+      -76.45
+     ],
+     [
+      35.0,
+      -55.95
+     ],
+     [
+      20.7,
+      -55.95
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1"
+   ],
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.5,
+     "pts": [
+      [
+       27.85,
+       0.75,
+       -71.0
+      ],
+      [
+       27.85,
+       0.75,
+       -61.4
+      ]
+     ]
+    }
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "cloison",
+   "nom": "cloison",
+   "forme": "profil",
+   "pos": [
+    -5.0,
+    0,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -74.35,
+      17
+     ],
+     [
+      -57.45,
+      17
+     ],
+     [
+      -57.45,
+      29
+     ],
+     [
+      -71.85,
+      64.9
+     ],
+     [
+      -76.45,
+      64.9
+     ],
+     [
+      -76.45,
+      21.6
+     ],
+     [
+      -74.35,
+      21.6
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1"
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "traverse avant dossier",
+   "nom": "traverse avant dossier",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -56.7
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      -43.5,
+      18.5
+     ],
+     [
+      -30.7,
+      18.5
+     ],
+     [
+      -30.7,
+      17
+     ],
+     [
+      20.7,
+      17
+     ],
+     [
+      20.7,
+      18.5
+     ],
+     [
+      33.5,
+      18.5
+     ],
+     [
+      33.5,
+      26.5
+     ],
+     [
+      -43.5,
+      26.5
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison"
+   ],
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.55,
+     "pts": [
+      [
+       -25.8,
+       21.75,
+       0.75
+      ],
+      [
+       15.8,
+       21.75,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "traverse basse arriere",
+   "nom": "traverse basse arriere",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -75.4
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.1,
+    "points": [
+     [
+      -43.5,
+      18.5
+     ],
+     [
+      33.5,
+      18.5
+     ],
+     [
+      33.5,
+      21.6
+     ],
+     [
+      -43.5,
+      21.6
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier"
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "traverse haute",
+   "nom": "traverse haute",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -74.15
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 4.6,
+    "points": [
+     [
+      -45.0,
+      64.9
+     ],
+     [
+      35.0,
+      64.9
+     ],
+     [
+      35.0,
+      67
+     ],
+     [
+      -45.0,
+      67
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere"
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-dossier",
+   "cle": "face inclinee",
+   "nom": "face inclinee",
+   "forme": "profil",
+   "pos": [
+    -5.0,
+    0,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "zy",
+    "ep": 80.0,
+    "points": [
+     [
+      -55.95,
+      25.5
+     ],
+     [
+      -55.65,
+      25.7
+     ],
+     [
+      -71.55,
+      65.1
+     ],
+     [
+      -71.85,
+      64.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 15
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute"
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-assise",
+   "cle": "panneau avant",
+   "nom": "panneau avant",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    76.0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      -45.0,
+      18.5
+     ],
+     [
+      35.0,
+      18.5
+     ],
+     [
+      35.0,
+      29.5
+     ],
+     [
+      -45.0,
+      29.5
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "bas panneau avant",
+   "nom": "bas panneau avant",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    76.0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      -33.0,
+      17
+     ],
+     [
+      23.0,
+      17
+     ],
+     [
+      23.0,
+      18.5
+     ],
+     [
+      -33.0,
+      18.5
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant"
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "cote assise -1",
+   "nom": "cote assise -1",
+   "forme": "profil",
+   "pos": [
+    -44.25,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -55.95,
+      17
+     ],
+     [
+      64.75,
+      17
+     ],
+     [
+      64.75,
+      18.5
+     ],
+     [
+      75.25,
+      18.5
+     ],
+     [
+      75.25,
+      29.5
+     ],
+     [
+      9.05,
+      29.5
+     ],
+     [
+      -55.95,
+      25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.5,
+     "pts": [
+      [
+       -0.75,
+       22.2,
+       -47.25
+      ],
+      [
+       -0.75,
+       25.3,
+       0.3499999999999943
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.5,
+     "pts": [
+      [
+       0.75,
+       22.2,
+       -47.25
+      ],
+      [
+       0.75,
+       25.3,
+       0.3499999999999943
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.5,
+     "pts": [
+      [
+       -0.75,
+       22.1,
+       -43.95
+      ],
+      [
+       -0.75,
+       22.1,
+       -6.950000000000003
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.5,
+     "pts": [
+      [
+       0.75,
+       22.1,
+       -43.95
+      ],
+      [
+       0.75,
+       22.1,
+       -6.950000000000003
+      ]
+     ]
+    }
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "tissu cote -1",
+   "nom": "tissu cote -1",
+   "forme": "profil",
+   "pos": [
+    -45.05,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.1,
+    "points": [
+     [
+      -55.95,
+      17
+     ],
+     [
+      64.75,
+      17
+     ],
+     [
+      64.75,
+      18.5
+     ],
+     [
+      75.25,
+      18.5
+     ],
+     [
+      75.25,
+      29.5
+     ],
+     [
+      9.05,
+      29.5
+     ],
+     [
+      -55.95,
+      25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1"
+   ],
+   "estime": true,
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "tasseau arriere -1",
+   "nom": "tasseau arriere -1",
+   "forme": "profil",
+   "pos": [
+    -42.15,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.7,
+    "points": [
+     [
+      -53.25,
+      18.5
+     ],
+     [
+      8.75,
+      22
+     ],
+     [
+      8.75,
+      28.5
+     ],
+     [
+      -53.25,
+      25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1"
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "tasseau avant -1",
+   "nom": "tasseau avant -1",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    42.0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 66.5,
+    "points": [
+     [
+      -43.5,
+      23
+     ],
+     [
+      -40.8,
+      23
+     ],
+     [
+      -40.8,
+      29.5
+     ],
+     [
+      -43.5,
+      29.5
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1"
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "plaque angle -1",
+   "nom": "plaque angle -1",
+   "forme": "profil",
+   "pos": [
+    0,
+    17.75,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      -45.0,
+      75.25
+     ],
+     [
+      -45.0,
+      63.25
+     ],
+     [
+      -41.5,
+      63.25
+     ],
+     [
+      -33.0,
+      71.75
+     ],
+     [
+      -33.0,
+      75.25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1"
+   ],
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.5,
+     "pts": [
+      [
+       -37.8,
+       0.75,
+       70.75
+      ],
+      [
+       -40.5,
+       0.75,
+       68.05
+      ]
+     ]
+    }
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "cote assise 1",
+   "nom": "cote assise 1",
+   "forme": "profil",
+   "pos": [
+    34.25,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -55.95,
+      17
+     ],
+     [
+      64.75,
+      17
+     ],
+     [
+      64.75,
+      18.5
+     ],
+     [
+      75.25,
+      18.5
+     ],
+     [
+      75.25,
+      29.5
+     ],
+     [
+      9.05,
+      29.5
+     ],
+     [
+      -55.95,
+      25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.5,
+     "pts": [
+      [
+       -0.75,
+       22.2,
+       -47.25
+      ],
+      [
+       -0.75,
+       25.3,
+       0.3499999999999943
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.5,
+     "pts": [
+      [
+       0.75,
+       22.2,
+       -47.25
+      ],
+      [
+       0.75,
+       25.3,
+       0.3499999999999943
+      ]
+     ]
+    }
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "tissu cote 1",
+   "nom": "tissu cote 1",
+   "forme": "profil",
+   "pos": [
+    35.05,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.1,
+    "points": [
+     [
+      -55.95,
+      17
+     ],
+     [
+      64.75,
+      17
+     ],
+     [
+      64.75,
+      18.5
+     ],
+     [
+      75.25,
+      18.5
+     ],
+     [
+      75.25,
+      29.5
+     ],
+     [
+      9.05,
+      29.5
+     ],
+     [
+      -55.95,
+      25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1"
+   ],
+   "estime": true,
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "tasseau arriere 1",
+   "nom": "tasseau arriere 1",
+   "forme": "profil",
+   "pos": [
+    32.15,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.7,
+    "points": [
+     [
+      -53.25,
+      18.5
+     ],
+     [
+      8.75,
+      22
+     ],
+     [
+      8.75,
+      28.5
+     ],
+     [
+      -53.25,
+      25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1"
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "tasseau avant 1",
+   "nom": "tasseau avant 1",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    42.0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "xy",
+    "ep": 66.5,
+    "points": [
+     [
+      30.8,
+      23
+     ],
+     [
+      33.5,
+      23
+     ],
+     [
+      33.5,
+      29.5
+     ],
+     [
+      30.8,
+      29.5
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1"
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "plaque angle 1",
+   "nom": "plaque angle 1",
+   "forme": "profil",
+   "pos": [
+    0,
+    17.75,
+    0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.5,
+    "points": [
+     [
+      35.0,
+      75.25
+     ],
+     [
+      35.0,
+      63.25
+     ],
+     [
+      31.5,
+      63.25
+     ],
+     [
+      23.0,
+      71.75
+     ],
+     [
+      23.0,
+      75.25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1"
+   ],
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.5,
+     "pts": [
+      [
+       27.799999999999997,
+       0.75,
+       70.75
+      ],
+      [
+       30.5,
+       0.75,
+       68.05
+      ]
+     ]
+    }
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "traverse arriere assise",
+   "nom": "traverse arriere assise",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -54.6
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.7,
+    "points": [
+     [
+      -43.5,
+      18.5
+     ],
+     [
+      33.5,
+      18.5
+     ],
+     [
+      33.5,
+      25
+     ],
+     [
+      -43.5,
+      25
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1"
+   ],
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.5,
+     "pts": [
+      [
+       -25.8,
+       21.75,
+       1.35
+      ],
+      [
+       15.8,
+       21.75,
+       1.35
+      ]
+     ]
+    }
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "cle": "traverse milieu",
+   "nom": "traverse milieu",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    8.0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.1,
+    "points": [
+     [
+      -40.8,
+      23.5
+     ],
+     [
+      30.8,
+      23.5
+     ],
+     [
+      30.8,
+      26
+     ],
+     [
+      -40.8,
+      26
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise"
+   ],
+   "partie": true,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pd-assise",
+   "type": "assemblage",
+   "cle": "ressorts",
+   "nom": "ressorts",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.2,
+       69.6
+      ],
+      [
+       -37.817,
+       28.2,
+       71.6
+      ],
+      [
+       -34.833,
+       28.2,
+       67.6
+      ],
+      [
+       -31.85,
+       28.2,
+       71.6
+      ],
+      [
+       -28.867,
+       28.2,
+       67.6
+      ],
+      [
+       -25.883,
+       28.2,
+       71.6
+      ],
+      [
+       -22.9,
+       28.2,
+       67.6
+      ],
+      [
+       -19.917,
+       28.2,
+       71.6
+      ],
+      [
+       -16.933,
+       28.2,
+       67.6
+      ],
+      [
+       -13.95,
+       28.2,
+       71.6
+      ],
+      [
+       -10.967,
+       28.2,
+       67.6
+      ],
+      [
+       -7.983,
+       28.2,
+       71.6
+      ],
+      [
+       -5.0,
+       28.2,
+       67.6
+      ],
+      [
+       -2.017,
+       28.2,
+       71.6
+      ],
+      [
+       0.967,
+       28.2,
+       67.6
+      ],
+      [
+       3.95,
+       28.2,
+       71.6
+      ],
+      [
+       6.933,
+       28.2,
+       67.6
+      ],
+      [
+       9.917,
+       28.2,
+       71.6
+      ],
+      [
+       12.9,
+       28.2,
+       67.6
+      ],
+      [
+       15.883,
+       28.2,
+       71.6
+      ],
+      [
+       18.867,
+       28.2,
+       67.6
+      ],
+      [
+       21.85,
+       28.2,
+       71.6
+      ],
+      [
+       24.833,
+       28.2,
+       67.6
+      ],
+      [
+       27.817,
+       28.2,
+       71.6
+      ],
+      [
+       30.8,
+       28.2,
+       69.6
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.2,
+      69.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.2,
+      69.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.2,
+       60.1
+      ],
+      [
+       -37.817,
+       28.2,
+       62.1
+      ],
+      [
+       -34.833,
+       28.2,
+       58.1
+      ],
+      [
+       -31.85,
+       28.2,
+       62.1
+      ],
+      [
+       -28.867,
+       28.2,
+       58.1
+      ],
+      [
+       -25.883,
+       28.2,
+       62.1
+      ],
+      [
+       -22.9,
+       28.2,
+       58.1
+      ],
+      [
+       -19.917,
+       28.2,
+       62.1
+      ],
+      [
+       -16.933,
+       28.2,
+       58.1
+      ],
+      [
+       -13.95,
+       28.2,
+       62.1
+      ],
+      [
+       -10.967,
+       28.2,
+       58.1
+      ],
+      [
+       -7.983,
+       28.2,
+       62.1
+      ],
+      [
+       -5.0,
+       28.2,
+       58.1
+      ],
+      [
+       -2.017,
+       28.2,
+       62.1
+      ],
+      [
+       0.967,
+       28.2,
+       58.1
+      ],
+      [
+       3.95,
+       28.2,
+       62.1
+      ],
+      [
+       6.933,
+       28.2,
+       58.1
+      ],
+      [
+       9.917,
+       28.2,
+       62.1
+      ],
+      [
+       12.9,
+       28.2,
+       58.1
+      ],
+      [
+       15.883,
+       28.2,
+       62.1
+      ],
+      [
+       18.867,
+       28.2,
+       58.1
+      ],
+      [
+       21.85,
+       28.2,
+       62.1
+      ],
+      [
+       24.833,
+       28.2,
+       58.1
+      ],
+      [
+       27.817,
+       28.2,
+       62.1
+      ],
+      [
+       30.8,
+       28.2,
+       60.1
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.2,
+      60.1
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.2,
+      60.1
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.2,
+       50.6
+      ],
+      [
+       -37.817,
+       28.2,
+       52.6
+      ],
+      [
+       -34.833,
+       28.2,
+       48.6
+      ],
+      [
+       -31.85,
+       28.2,
+       52.6
+      ],
+      [
+       -28.867,
+       28.2,
+       48.6
+      ],
+      [
+       -25.883,
+       28.2,
+       52.6
+      ],
+      [
+       -22.9,
+       28.2,
+       48.6
+      ],
+      [
+       -19.917,
+       28.2,
+       52.6
+      ],
+      [
+       -16.933,
+       28.2,
+       48.6
+      ],
+      [
+       -13.95,
+       28.2,
+       52.6
+      ],
+      [
+       -10.967,
+       28.2,
+       48.6
+      ],
+      [
+       -7.983,
+       28.2,
+       52.6
+      ],
+      [
+       -5.0,
+       28.2,
+       48.6
+      ],
+      [
+       -2.017,
+       28.2,
+       52.6
+      ],
+      [
+       0.967,
+       28.2,
+       48.6
+      ],
+      [
+       3.95,
+       28.2,
+       52.6
+      ],
+      [
+       6.933,
+       28.2,
+       48.6
+      ],
+      [
+       9.917,
+       28.2,
+       52.6
+      ],
+      [
+       12.9,
+       28.2,
+       48.6
+      ],
+      [
+       15.883,
+       28.2,
+       52.6
+      ],
+      [
+       18.867,
+       28.2,
+       48.6
+      ],
+      [
+       21.85,
+       28.2,
+       52.6
+      ],
+      [
+       24.833,
+       28.2,
+       48.6
+      ],
+      [
+       27.817,
+       28.2,
+       52.6
+      ],
+      [
+       30.8,
+       28.2,
+       50.6
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.2,
+      50.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.2,
+      50.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.2,
+       41.1
+      ],
+      [
+       -37.817,
+       28.2,
+       43.1
+      ],
+      [
+       -34.833,
+       28.2,
+       39.1
+      ],
+      [
+       -31.85,
+       28.2,
+       43.1
+      ],
+      [
+       -28.867,
+       28.2,
+       39.1
+      ],
+      [
+       -25.883,
+       28.2,
+       43.1
+      ],
+      [
+       -22.9,
+       28.2,
+       39.1
+      ],
+      [
+       -19.917,
+       28.2,
+       43.1
+      ],
+      [
+       -16.933,
+       28.2,
+       39.1
+      ],
+      [
+       -13.95,
+       28.2,
+       43.1
+      ],
+      [
+       -10.967,
+       28.2,
+       39.1
+      ],
+      [
+       -7.983,
+       28.2,
+       43.1
+      ],
+      [
+       -5.0,
+       28.2,
+       39.1
+      ],
+      [
+       -2.017,
+       28.2,
+       43.1
+      ],
+      [
+       0.967,
+       28.2,
+       39.1
+      ],
+      [
+       3.95,
+       28.2,
+       43.1
+      ],
+      [
+       6.933,
+       28.2,
+       39.1
+      ],
+      [
+       9.917,
+       28.2,
+       43.1
+      ],
+      [
+       12.9,
+       28.2,
+       39.1
+      ],
+      [
+       15.883,
+       28.2,
+       43.1
+      ],
+      [
+       18.867,
+       28.2,
+       39.1
+      ],
+      [
+       21.85,
+       28.2,
+       43.1
+      ],
+      [
+       24.833,
+       28.2,
+       39.1
+      ],
+      [
+       27.817,
+       28.2,
+       43.1
+      ],
+      [
+       30.8,
+       28.2,
+       41.1
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.2,
+      41.1
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.2,
+      41.1
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.2,
+       31.6
+      ],
+      [
+       -37.817,
+       28.2,
+       33.6
+      ],
+      [
+       -34.833,
+       28.2,
+       29.6
+      ],
+      [
+       -31.85,
+       28.2,
+       33.6
+      ],
+      [
+       -28.867,
+       28.2,
+       29.6
+      ],
+      [
+       -25.883,
+       28.2,
+       33.6
+      ],
+      [
+       -22.9,
+       28.2,
+       29.6
+      ],
+      [
+       -19.917,
+       28.2,
+       33.6
+      ],
+      [
+       -16.933,
+       28.2,
+       29.6
+      ],
+      [
+       -13.95,
+       28.2,
+       33.6
+      ],
+      [
+       -10.967,
+       28.2,
+       29.6
+      ],
+      [
+       -7.983,
+       28.2,
+       33.6
+      ],
+      [
+       -5.0,
+       28.2,
+       29.6
+      ],
+      [
+       -2.017,
+       28.2,
+       33.6
+      ],
+      [
+       0.967,
+       28.2,
+       29.6
+      ],
+      [
+       3.95,
+       28.2,
+       33.6
+      ],
+      [
+       6.933,
+       28.2,
+       29.6
+      ],
+      [
+       9.917,
+       28.2,
+       33.6
+      ],
+      [
+       12.9,
+       28.2,
+       29.6
+      ],
+      [
+       15.883,
+       28.2,
+       33.6
+      ],
+      [
+       18.867,
+       28.2,
+       29.6
+      ],
+      [
+       21.85,
+       28.2,
+       33.6
+      ],
+      [
+       24.833,
+       28.2,
+       29.6
+      ],
+      [
+       27.817,
+       28.2,
+       33.6
+      ],
+      [
+       30.8,
+       28.2,
+       31.6
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.2,
+      31.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.2,
+      31.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.2,
+       22.1
+      ],
+      [
+       -37.817,
+       28.2,
+       24.1
+      ],
+      [
+       -34.833,
+       28.2,
+       20.1
+      ],
+      [
+       -31.85,
+       28.2,
+       24.1
+      ],
+      [
+       -28.867,
+       28.2,
+       20.1
+      ],
+      [
+       -25.883,
+       28.2,
+       24.1
+      ],
+      [
+       -22.9,
+       28.2,
+       20.1
+      ],
+      [
+       -19.917,
+       28.2,
+       24.1
+      ],
+      [
+       -16.933,
+       28.2,
+       20.1
+      ],
+      [
+       -13.95,
+       28.2,
+       24.1
+      ],
+      [
+       -10.967,
+       28.2,
+       20.1
+      ],
+      [
+       -7.983,
+       28.2,
+       24.1
+      ],
+      [
+       -5.0,
+       28.2,
+       20.1
+      ],
+      [
+       -2.017,
+       28.2,
+       24.1
+      ],
+      [
+       0.967,
+       28.2,
+       20.1
+      ],
+      [
+       3.95,
+       28.2,
+       24.1
+      ],
+      [
+       6.933,
+       28.2,
+       20.1
+      ],
+      [
+       9.917,
+       28.2,
+       24.1
+      ],
+      [
+       12.9,
+       28.2,
+       20.1
+      ],
+      [
+       15.883,
+       28.2,
+       24.1
+      ],
+      [
+       18.867,
+       28.2,
+       20.1
+      ],
+      [
+       21.85,
+       28.2,
+       24.1
+      ],
+      [
+       24.833,
+       28.2,
+       20.1
+      ],
+      [
+       27.817,
+       28.2,
+       24.1
+      ],
+      [
+       30.8,
+       28.2,
+       22.1
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.2,
+      22.1
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.2,
+      22.1
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.2,
+       12.6
+      ],
+      [
+       -37.817,
+       28.2,
+       14.6
+      ],
+      [
+       -34.833,
+       28.2,
+       10.6
+      ],
+      [
+       -31.85,
+       28.2,
+       14.6
+      ],
+      [
+       -28.867,
+       28.2,
+       10.6
+      ],
+      [
+       -25.883,
+       28.2,
+       14.6
+      ],
+      [
+       -22.9,
+       28.2,
+       10.6
+      ],
+      [
+       -19.917,
+       28.2,
+       14.6
+      ],
+      [
+       -16.933,
+       28.2,
+       10.6
+      ],
+      [
+       -13.95,
+       28.2,
+       14.6
+      ],
+      [
+       -10.967,
+       28.2,
+       10.6
+      ],
+      [
+       -7.983,
+       28.2,
+       14.6
+      ],
+      [
+       -5.0,
+       28.2,
+       10.6
+      ],
+      [
+       -2.017,
+       28.2,
+       14.6
+      ],
+      [
+       0.967,
+       28.2,
+       10.6
+      ],
+      [
+       3.95,
+       28.2,
+       14.6
+      ],
+      [
+       6.933,
+       28.2,
+       10.6
+      ],
+      [
+       9.917,
+       28.2,
+       14.6
+      ],
+      [
+       12.9,
+       28.2,
+       10.6
+      ],
+      [
+       15.883,
+       28.2,
+       14.6
+      ],
+      [
+       18.867,
+       28.2,
+       10.6
+      ],
+      [
+       21.85,
+       28.2,
+       14.6
+      ],
+      [
+       24.833,
+       28.2,
+       10.6
+      ],
+      [
+       27.817,
+       28.2,
+       14.6
+      ],
+      [
+       30.8,
+       28.2,
+       12.6
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.2,
+      12.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.2,
+      12.6
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       25.46,
+       -47.45
+      ],
+      [
+       -37.817,
+       25.46,
+       -45.45
+      ],
+      [
+       -34.833,
+       25.46,
+       -49.45
+      ],
+      [
+       -31.85,
+       25.46,
+       -45.45
+      ],
+      [
+       -28.867,
+       25.46,
+       -49.45
+      ],
+      [
+       -25.883,
+       25.46,
+       -45.45
+      ],
+      [
+       -22.9,
+       25.46,
+       -49.45
+      ],
+      [
+       -19.917,
+       25.46,
+       -45.45
+      ],
+      [
+       -16.933,
+       25.46,
+       -49.45
+      ],
+      [
+       -13.95,
+       25.46,
+       -45.45
+      ],
+      [
+       -10.967,
+       25.46,
+       -49.45
+      ],
+      [
+       -7.983,
+       25.46,
+       -45.45
+      ],
+      [
+       -5.0,
+       25.46,
+       -49.45
+      ],
+      [
+       -2.017,
+       25.46,
+       -45.45
+      ],
+      [
+       0.967,
+       25.46,
+       -49.45
+      ],
+      [
+       3.95,
+       25.46,
+       -45.45
+      ],
+      [
+       6.933,
+       25.46,
+       -49.45
+      ],
+      [
+       9.917,
+       25.46,
+       -45.45
+      ],
+      [
+       12.9,
+       25.46,
+       -49.45
+      ],
+      [
+       15.883,
+       25.46,
+       -45.45
+      ],
+      [
+       18.867,
+       25.46,
+       -49.45
+      ],
+      [
+       21.85,
+       25.46,
+       -45.45
+      ],
+      [
+       24.833,
+       25.46,
+       -49.45
+      ],
+      [
+       27.817,
+       25.46,
+       -45.45
+      ],
+      [
+       30.8,
+       25.46,
+       -47.45
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      25.46,
+      -47.45
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      25.46,
+      -47.45
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       25.974,
+       -37.95
+      ],
+      [
+       -37.817,
+       25.974,
+       -35.95
+      ],
+      [
+       -34.833,
+       25.974,
+       -39.95
+      ],
+      [
+       -31.85,
+       25.974,
+       -35.95
+      ],
+      [
+       -28.867,
+       25.974,
+       -39.95
+      ],
+      [
+       -25.883,
+       25.974,
+       -35.95
+      ],
+      [
+       -22.9,
+       25.974,
+       -39.95
+      ],
+      [
+       -19.917,
+       25.974,
+       -35.95
+      ],
+      [
+       -16.933,
+       25.974,
+       -39.95
+      ],
+      [
+       -13.95,
+       25.974,
+       -35.95
+      ],
+      [
+       -10.967,
+       25.974,
+       -39.95
+      ],
+      [
+       -7.983,
+       25.974,
+       -35.95
+      ],
+      [
+       -5.0,
+       25.974,
+       -39.95
+      ],
+      [
+       -2.017,
+       25.974,
+       -35.95
+      ],
+      [
+       0.967,
+       25.974,
+       -39.95
+      ],
+      [
+       3.95,
+       25.974,
+       -35.95
+      ],
+      [
+       6.933,
+       25.974,
+       -39.95
+      ],
+      [
+       9.917,
+       25.974,
+       -35.95
+      ],
+      [
+       12.9,
+       25.974,
+       -39.95
+      ],
+      [
+       15.883,
+       25.974,
+       -35.95
+      ],
+      [
+       18.867,
+       25.974,
+       -39.95
+      ],
+      [
+       21.85,
+       25.974,
+       -35.95
+      ],
+      [
+       24.833,
+       25.974,
+       -39.95
+      ],
+      [
+       27.817,
+       25.974,
+       -35.95
+      ],
+      [
+       30.8,
+       25.974,
+       -37.95
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      25.974,
+      -37.95
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      25.974,
+      -37.95
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       26.488,
+       -28.45
+      ],
+      [
+       -37.817,
+       26.488,
+       -26.45
+      ],
+      [
+       -34.833,
+       26.488,
+       -30.45
+      ],
+      [
+       -31.85,
+       26.488,
+       -26.45
+      ],
+      [
+       -28.867,
+       26.488,
+       -30.45
+      ],
+      [
+       -25.883,
+       26.488,
+       -26.45
+      ],
+      [
+       -22.9,
+       26.488,
+       -30.45
+      ],
+      [
+       -19.917,
+       26.488,
+       -26.45
+      ],
+      [
+       -16.933,
+       26.488,
+       -30.45
+      ],
+      [
+       -13.95,
+       26.488,
+       -26.45
+      ],
+      [
+       -10.967,
+       26.488,
+       -30.45
+      ],
+      [
+       -7.983,
+       26.488,
+       -26.45
+      ],
+      [
+       -5.0,
+       26.488,
+       -30.45
+      ],
+      [
+       -2.017,
+       26.488,
+       -26.45
+      ],
+      [
+       0.967,
+       26.488,
+       -30.45
+      ],
+      [
+       3.95,
+       26.488,
+       -26.45
+      ],
+      [
+       6.933,
+       26.488,
+       -30.45
+      ],
+      [
+       9.917,
+       26.488,
+       -26.45
+      ],
+      [
+       12.9,
+       26.488,
+       -30.45
+      ],
+      [
+       15.883,
+       26.488,
+       -26.45
+      ],
+      [
+       18.867,
+       26.488,
+       -30.45
+      ],
+      [
+       21.85,
+       26.488,
+       -26.45
+      ],
+      [
+       24.833,
+       26.488,
+       -30.45
+      ],
+      [
+       27.817,
+       26.488,
+       -26.45
+      ],
+      [
+       30.8,
+       26.488,
+       -28.45
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      26.488,
+      -28.45
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      26.488,
+      -28.45
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       27.002,
+       -18.95
+      ],
+      [
+       -37.817,
+       27.002,
+       -16.95
+      ],
+      [
+       -34.833,
+       27.002,
+       -20.95
+      ],
+      [
+       -31.85,
+       27.002,
+       -16.95
+      ],
+      [
+       -28.867,
+       27.002,
+       -20.95
+      ],
+      [
+       -25.883,
+       27.002,
+       -16.95
+      ],
+      [
+       -22.9,
+       27.002,
+       -20.95
+      ],
+      [
+       -19.917,
+       27.002,
+       -16.95
+      ],
+      [
+       -16.933,
+       27.002,
+       -20.95
+      ],
+      [
+       -13.95,
+       27.002,
+       -16.95
+      ],
+      [
+       -10.967,
+       27.002,
+       -20.95
+      ],
+      [
+       -7.983,
+       27.002,
+       -16.95
+      ],
+      [
+       -5.0,
+       27.002,
+       -20.95
+      ],
+      [
+       -2.017,
+       27.002,
+       -16.95
+      ],
+      [
+       0.967,
+       27.002,
+       -20.95
+      ],
+      [
+       3.95,
+       27.002,
+       -16.95
+      ],
+      [
+       6.933,
+       27.002,
+       -20.95
+      ],
+      [
+       9.917,
+       27.002,
+       -16.95
+      ],
+      [
+       12.9,
+       27.002,
+       -20.95
+      ],
+      [
+       15.883,
+       27.002,
+       -16.95
+      ],
+      [
+       18.867,
+       27.002,
+       -20.95
+      ],
+      [
+       21.85,
+       27.002,
+       -16.95
+      ],
+      [
+       24.833,
+       27.002,
+       -20.95
+      ],
+      [
+       27.817,
+       27.002,
+       -16.95
+      ],
+      [
+       30.8,
+       27.002,
+       -18.95
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      27.002,
+      -18.95
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      27.002,
+      -18.95
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       27.515,
+       -9.45
+      ],
+      [
+       -37.817,
+       27.515,
+       -7.45
+      ],
+      [
+       -34.833,
+       27.515,
+       -11.45
+      ],
+      [
+       -31.85,
+       27.515,
+       -7.45
+      ],
+      [
+       -28.867,
+       27.515,
+       -11.45
+      ],
+      [
+       -25.883,
+       27.515,
+       -7.45
+      ],
+      [
+       -22.9,
+       27.515,
+       -11.45
+      ],
+      [
+       -19.917,
+       27.515,
+       -7.45
+      ],
+      [
+       -16.933,
+       27.515,
+       -11.45
+      ],
+      [
+       -13.95,
+       27.515,
+       -7.45
+      ],
+      [
+       -10.967,
+       27.515,
+       -11.45
+      ],
+      [
+       -7.983,
+       27.515,
+       -7.45
+      ],
+      [
+       -5.0,
+       27.515,
+       -11.45
+      ],
+      [
+       -2.017,
+       27.515,
+       -7.45
+      ],
+      [
+       0.967,
+       27.515,
+       -11.45
+      ],
+      [
+       3.95,
+       27.515,
+       -7.45
+      ],
+      [
+       6.933,
+       27.515,
+       -11.45
+      ],
+      [
+       9.917,
+       27.515,
+       -7.45
+      ],
+      [
+       12.9,
+       27.515,
+       -11.45
+      ],
+      [
+       15.883,
+       27.515,
+       -7.45
+      ],
+      [
+       18.867,
+       27.515,
+       -11.45
+      ],
+      [
+       21.85,
+       27.515,
+       -7.45
+      ],
+      [
+       24.833,
+       27.515,
+       -11.45
+      ],
+      [
+       27.817,
+       27.515,
+       -7.45
+      ],
+      [
+       30.8,
+       27.515,
+       -9.45
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      27.515,
+      -9.45
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      27.515,
+      -9.45
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.38,
+     "points": [
+      [
+       -40.8,
+       28.029,
+       0.05
+      ],
+      [
+       -37.817,
+       28.029,
+       2.05
+      ],
+      [
+       -34.833,
+       28.029,
+       -1.95
+      ],
+      [
+       -31.85,
+       28.029,
+       2.05
+      ],
+      [
+       -28.867,
+       28.029,
+       -1.95
+      ],
+      [
+       -25.883,
+       28.029,
+       2.05
+      ],
+      [
+       -22.9,
+       28.029,
+       -1.95
+      ],
+      [
+       -19.917,
+       28.029,
+       2.05
+      ],
+      [
+       -16.933,
+       28.029,
+       -1.95
+      ],
+      [
+       -13.95,
+       28.029,
+       2.05
+      ],
+      [
+       -10.967,
+       28.029,
+       -1.95
+      ],
+      [
+       -7.983,
+       28.029,
+       2.05
+      ],
+      [
+       -5.0,
+       28.029,
+       -1.95
+      ],
+      [
+       -2.017,
+       28.029,
+       2.05
+      ],
+      [
+       0.967,
+       28.029,
+       -1.95
+      ],
+      [
+       3.95,
+       28.029,
+       2.05
+      ],
+      [
+       6.933,
+       28.029,
+       -1.95
+      ],
+      [
+       9.917,
+       28.029,
+       2.05
+      ],
+      [
+       12.9,
+       28.029,
+       -1.95
+      ],
+      [
+       15.883,
+       28.029,
+       2.05
+      ],
+      [
+       18.867,
+       28.029,
+       -1.95
+      ],
+      [
+       21.85,
+       28.029,
+       2.05
+      ],
+      [
+       24.833,
+       28.029,
+       -1.95
+      ],
+      [
+       27.817,
+       28.029,
+       2.05
+      ],
+      [
+       30.8,
+       28.029,
+       0.05
+      ]
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      -40.8,
+      28.029,
+      0.05
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.9,
+      0.7,
+      2.0
+     ],
+     "pos": [
+      30.8,
+      28.029,
+      0.05
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      71.6,
+      0.5,
+      1.2
+     ],
+     "pos": [
+      -5.0,
+      27.6,
+      11.05
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 34,
+    "echelle": 1
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu"
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true
+  },
+  {
+   "id": "pd-accoudoir",
+   "cle": "accoudoir",
+   "nom": "accoudoir",
+   "forme": "profil",
+   "pos": [
+    40.0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 10,
+    "points": [
+     [
+      -76.75,
+      17
+     ],
+     [
+      10.55,
+      17
+     ],
+     [
+      10.55,
+      62.5
+     ],
+     {
+      "q": [
+       10.549999999999997,
+       64,
+       9.049999999999997,
+       64
+      ]
+     },
+     [
+      -75.25,
+      64
+     ],
+     {
+      "q": [
+       -76.75,
+       64,
+       -76.75,
+       62.5
+      ]
+     }
+    ]
+   },
+   "demontage": {
+    "etape": 8,
+    "sortie": 30
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.5,
+     "pts": [
+      [
+       -5,
+       55.9,
+       -72.45
+      ],
+      [
+       -5,
+       25.9,
+       -72.45
+      ],
+      [
+       -5,
+       22.2,
+       -47.25
+      ],
+      [
+       -5,
+       25.3,
+       0.3499999999999943
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-accoudoir",
+   "type": "assemblage",
+   "cle": "coutures",
+   "nom": "coutures",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.2,
+     "droit": true,
+     "points": [
+      [
+       45.05,
+       17.5,
+       -55
+      ],
+      [
+       45.05,
+       63,
+       -55
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.2,
+     "droit": true,
+     "points": [
+      [
+       45.05,
+       17.5,
+       -33
+      ],
+      [
+       45.05,
+       63,
+       -33
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.2,
+     "droit": true,
+     "points": [
+      [
+       45.05,
+       17.5,
+       -11
+      ],
+      [
+       45.05,
+       63,
+       -11
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "echelle": 1,
+    "sortie": 0
+   },
+   "suit": "accoudoir",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir"
+   ],
+   "partie": true,
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-coussin-assise",
+   "cle": "coussin assise",
+   "nom": "coussin assise",
+   "forme": "profil",
+   "pos": [
+    -5.0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 79.6,
+    "points": [
+     [
+      -55.35,
+      29.5
+     ],
+     [
+      76.25,
+      29.5
+     ],
+     {
+      "q": [
+       77.05,
+       29.5,
+       77.05,
+       31.5
+      ]
+     },
+     [
+      77.05,
+      40.5
+     ],
+     {
+      "q": [
+       77.05,
+       43.0,
+       73.75,
+       43.0
+      ]
+     },
+     [
+      -60.75,
+      43.0
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 2,
+    "sortie": 36,
+    "depl": [
+     0,
+     0,
+     16
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-coussin-assise",
+   "type": "assemblage",
+   "cle": "capiton assise",
+   "nom": "capiton assise",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       43.1,
+       -42.95
+      ],
+      [
+       -29.121,
+       43.15,
+       -38.45
+      ],
+      [
+       -22.121,
+       43.1,
+       -42.95
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       43.1,
+       -42.95
+      ],
+      [
+       -5.0,
+       43.15,
+       -38.45
+      ],
+      [
+       2.0,
+       43.1,
+       -42.95
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       43.1,
+       -42.95
+      ],
+      [
+       19.121,
+       43.15,
+       -38.45
+      ],
+      [
+       26.121,
+       43.1,
+       -42.95
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       43.1,
+       -20.95
+      ],
+      [
+       -29.121,
+       43.15,
+       -16.45
+      ],
+      [
+       -22.121,
+       43.1,
+       -20.95
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       43.1,
+       -20.95
+      ],
+      [
+       -5.0,
+       43.15,
+       -16.45
+      ],
+      [
+       2.0,
+       43.1,
+       -20.95
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       43.1,
+       -20.95
+      ],
+      [
+       19.121,
+       43.15,
+       -16.45
+      ],
+      [
+       26.121,
+       43.1,
+       -20.95
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       43.1,
+       1.05
+      ],
+      [
+       -29.121,
+       43.15,
+       5.55
+      ],
+      [
+       -22.121,
+       43.1,
+       1.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       43.1,
+       1.05
+      ],
+      [
+       -5.0,
+       43.15,
+       5.55
+      ],
+      [
+       2.0,
+       43.1,
+       1.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       43.1,
+       1.05
+      ],
+      [
+       19.121,
+       43.15,
+       5.55
+      ],
+      [
+       26.121,
+       43.1,
+       1.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       43.1,
+       23.05
+      ],
+      [
+       -29.121,
+       43.15,
+       27.55
+      ],
+      [
+       -22.121,
+       43.1,
+       23.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       43.1,
+       23.05
+      ],
+      [
+       -5.0,
+       43.15,
+       27.55
+      ],
+      [
+       2.0,
+       43.1,
+       23.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       43.1,
+       23.05
+      ],
+      [
+       19.121,
+       43.15,
+       27.55
+      ],
+      [
+       26.121,
+       43.1,
+       23.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       43.1,
+       45.05
+      ],
+      [
+       -29.121,
+       43.15,
+       49.55
+      ],
+      [
+       -22.121,
+       43.1,
+       45.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       43.1,
+       45.05
+      ],
+      [
+       -5.0,
+       43.15,
+       49.55
+      ],
+      [
+       2.0,
+       43.1,
+       45.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       43.1,
+       45.05
+      ],
+      [
+       19.121,
+       43.15,
+       49.55
+      ],
+      [
+       26.121,
+       43.1,
+       45.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       43.1,
+       67.05
+      ],
+      [
+       -29.121,
+       43.15,
+       71.55
+      ],
+      [
+       -22.121,
+       43.1,
+       67.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       43.1,
+       67.05
+      ],
+      [
+       -5.0,
+       43.15,
+       71.55
+      ],
+      [
+       2.0,
+       43.1,
+       67.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       43.1,
+       67.05
+      ],
+      [
+       19.121,
+       43.15,
+       71.55
+      ],
+      [
+       26.121,
+       43.1,
+       67.05
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "echelle": 1,
+    "sortie": 0
+   },
+   "suit": "coussin assise",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise"
+   ],
+   "estime": true,
+   "partie": true
+  },
+  {
+   "id": "pd-coussin-dos",
+   "cle": "coussin dos",
+   "nom": "coussin dos",
+   "forme": "profil",
+   "pos": [
+    -5.0,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 79.2,
+    "points": [
+     [
+      -62.659,
+      44.667
+     ],
+     [
+      -73.662,
+      72.043
+     ],
+     {
+      "q": [
+       -74.40840000000001,
+       73.89860000000002,
+       -72.73800000000001,
+       74.57000000000001
+      ]
+     },
+     [
+      -64.386,
+      77.927
+     ],
+     {
+      "q": [
+       -62.53000000000001,
+       78.67300000000002,
+       -61.78400000000001,
+       76.81700000000001
+      ]
+     },
+     [
+      -50.967,
+      49.905
+     ],
+     {
+      "q": [
+       -50.22100000000001,
+       48.04900000000001,
+       -52.07700000000001,
+       47.303000000000004
+      ]
+     },
+     [
+      -60.429,
+      43.946
+     ],
+     {
+      "q": [
+       -62.09940000000001,
+       43.2746,
+       -62.65890000000001,
+       44.6666
+      ]
+     }
+    ]
+   },
+   "demontage": {
+    "etape": 1,
+    "sortie": 44,
+    "depl": [
+     0,
+     0,
+     6
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise"
+   ],
+   "estime": true
+  },
+  {
+   "id": "pd-coussin-dos",
+   "type": "assemblage",
+   "cle": "capiton dos",
+   "nom": "capiton dos",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       58.294,
+       -54.231
+      ],
+      [
+       -29.121,
+       59.965,
+       -54.853
+      ],
+      [
+       -22.121,
+       58.294,
+       -54.231
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       58.294,
+       -54.231
+      ],
+      [
+       -5.0,
+       59.965,
+       -54.853
+      ],
+      [
+       2.0,
+       58.294,
+       -54.231
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       58.294,
+       -54.231
+      ],
+      [
+       19.121,
+       59.965,
+       -54.853
+      ],
+      [
+       26.121,
+       58.294,
+       -54.231
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -36.121,
+       68.502,
+       -58.334
+      ],
+      [
+       -29.121,
+       70.173,
+       -58.956
+      ],
+      [
+       -22.121,
+       68.502,
+       -58.334
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       -12.0,
+       68.502,
+       -58.334
+      ],
+      [
+       -5.0,
+       70.173,
+       -58.956
+      ],
+      [
+       2.0,
+       68.502,
+       -58.334
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "points": [
+      [
+       12.121,
+       68.502,
+       -58.334
+      ],
+      [
+       19.121,
+       70.173,
+       -58.956
+      ],
+      [
+       26.121,
+       68.502,
+       -58.334
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222326"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1,
+    "sortie": 0
+   },
+   "suit": "coussin dos",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos"
+   ],
+   "estime": true,
+   "partie": true
+  },
+  {
+   "id": "10164726",
+   "type": "assemblage",
+   "cle": "pied-11",
+   "nom": "pied-11",
+   "pos": [
+    -37.8,
+    8.5,
+    70.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.8,
+     "len": 16.2,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b9bcc0",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 5.5,
+     "len": 0.8,
+     "pos": [
+      0,
+      -8.1,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#9a9ea3",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.3,
+     "pos": [
+      0,
+      9.65,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      8.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.100000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.700000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.600000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "echelle": 1,
+    "sortie": 9,
+    "depl": [
+     -9,
+     0,
+     7
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos"
+   ]
+  },
+  {
+   "id": "10164726",
+   "cle": "ame pied-11",
+   "nom": "ame pied-11",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    70.75
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.0,
+    "points": [
+     [
+      -39.3,
+      0
+     ],
+     [
+      -36.3,
+      0
+     ],
+     [
+      -36.3,
+      17
+     ],
+     [
+      -39.3,
+      17
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "matiere": "plastique_gris",
+   "couleur": "#b9bcc0",
+   "teinte": false,
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11"
+   ],
+   "suit": "pied-11",
+   "partie": true
+  },
+  {
+   "id": "10128205",
+   "type": "assemblage",
+   "cle": "plaque-11",
+   "nom": "plaque-11",
+   "pos": [
+    -37.8,
+    18.5,
+    70.75
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.8,
+      0.3,
+      4.8
+     ],
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.15,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 2.2,
+    "sortie": 18,
+    "depl": [
+     -14,
+     0,
+     12
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11"
+   ]
+  },
+  {
+   "id": "10164726",
+   "type": "assemblage",
+   "cle": "pied-1-1",
+   "nom": "pied-1-1",
+   "pos": [
+    -37.85,
+    8.5,
+    -71.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.8,
+     "len": 16.2,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b9bcc0",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 5.5,
+     "len": 0.8,
+     "pos": [
+      0,
+      -8.1,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#9a9ea3",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.3,
+     "pos": [
+      0,
+      9.65,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      8.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.100000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.700000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.600000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "echelle": 1,
+    "sortie": 9,
+    "depl": [
+     -9,
+     0,
+     -7
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11"
+   ]
+  },
+  {
+   "id": "10164726",
+   "cle": "ame pied-1-1",
+   "nom": "ame pied-1-1",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -71.0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.0,
+    "points": [
+     [
+      -39.35,
+      0
+     ],
+     [
+      -36.35,
+      0
+     ],
+     [
+      -36.35,
+      17
+     ],
+     [
+      -39.35,
+      17
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "matiere": "plastique_gris",
+   "couleur": "#b9bcc0",
+   "teinte": false,
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1"
+   ],
+   "suit": "pied-1-1",
+   "partie": true
+  },
+  {
+   "id": "10128205",
+   "type": "assemblage",
+   "cle": "plaque-1-1",
+   "nom": "plaque-1-1",
+   "pos": [
+    -37.85,
+    18.5,
+    -71.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.8,
+      0.3,
+      4.8
+     ],
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.15,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 2.2,
+    "sortie": 12,
+    "depl": [
+     -14,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1"
+   ]
+  },
+  {
+   "id": "10164726",
+   "type": "assemblage",
+   "cle": "pied11",
+   "nom": "pied11",
+   "pos": [
+    27.8,
+    8.5,
+    70.75
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.8,
+     "len": 16.2,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b9bcc0",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 5.5,
+     "len": 0.8,
+     "pos": [
+      0,
+      -8.1,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#9a9ea3",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.3,
+     "pos": [
+      0,
+      9.65,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      8.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.100000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.700000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.600000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "echelle": 1,
+    "sortie": 9,
+    "depl": [
+     9,
+     0,
+     7
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1"
+   ]
+  },
+  {
+   "id": "10164726",
+   "cle": "ame pied11",
+   "nom": "ame pied11",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    70.75
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.0,
+    "points": [
+     [
+      26.3,
+      0
+     ],
+     [
+      29.3,
+      0
+     ],
+     [
+      29.3,
+      17
+     ],
+     [
+      26.3,
+      17
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "matiere": "plastique_gris",
+   "couleur": "#b9bcc0",
+   "teinte": false,
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11"
+   ],
+   "suit": "pied11",
+   "partie": true
+  },
+  {
+   "id": "10128205",
+   "type": "assemblage",
+   "cle": "plaque11",
+   "nom": "plaque11",
+   "pos": [
+    27.8,
+    18.5,
+    70.75
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.8,
+      0.3,
+      4.8
+     ],
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.15,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 2.2,
+    "sortie": 18,
+    "depl": [
+     14,
+     0,
+     12
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11"
+   ]
+  },
+  {
+   "id": "10164726",
+   "type": "assemblage",
+   "cle": "pied1-1",
+   "nom": "pied1-1",
+   "pos": [
+    27.85,
+    8.5,
+    -71.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.8,
+     "len": 16.2,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#b9bcc0",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 5.5,
+     "len": 0.8,
+     "pos": [
+      0,
+      -8.1,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#9a9ea3",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 2.3,
+     "pos": [
+      0,
+      9.65,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      8.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.100000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      9.700000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.3,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.09,
+     "pos": [
+      0,
+      10.600000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "echelle": 1,
+    "sortie": 9,
+    "depl": [
+     9,
+     0,
+     -7
+    ]
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11"
+   ]
+  },
+  {
+   "id": "10164726",
+   "cle": "ame pied1-1",
+   "nom": "ame pied1-1",
+   "forme": "profil",
+   "pos": [
+    0,
+    0,
+    -71.0
+   ],
+   "fil": "x",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.0,
+    "points": [
+     [
+      26.35,
+      0
+     ],
+     [
+      29.35,
+      0
+     ],
+     [
+      29.35,
+      17
+     ],
+     [
+      26.35,
+      17
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 10
+   },
+   "matiere": "plastique_gris",
+   "couleur": "#b9bcc0",
+   "teinte": false,
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1"
+   ],
+   "suit": "pied1-1",
+   "partie": true
+  },
+  {
+   "id": "10128205",
+   "type": "assemblage",
+   "cle": "plaque1-1",
+   "nom": "plaque1-1",
+   "pos": [
+    27.85,
+    18.5,
+    -71.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.8,
+      0.3,
+      4.8
+     ],
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.5,
+     "pos": [
+      0,
+      -0.25,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 1.2,
+     "e": 0.15,
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 2.2,
+    "sortie": 12,
+    "depl": [
+     14,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1"
+   ]
+  },
+  {
+   "id": "10047226",
+   "type": "assemblage",
+   "cle": "tige acc 0",
+   "nom": "tige acc 0",
+   "pos": [
+    32.25,
+    55.9,
+    -72.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 7.5,
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.95,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.8799999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.6099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.33999999999999986,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.20000000000000018,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.4700000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.7400000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.0100000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.2800000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.5500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.8200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.0900000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.3600000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.6300000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.1700000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.44,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "echelle": 1.6,
+    "sortie": 13
+   },
+   "suit": "accoudoir",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond acc 0",
+   "nom": "rond acc 0",
+   "pos": [
+    33.425,
+    55.9,
+    -72.45
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou acc 0",
+   "nom": "ecrou acc 0",
+   "pos": [
+    32.65,
+    55.9,
+    -72.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.7,
+     "d2": 1.2,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      -1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "echelle": 2.0,
+    "sortie": 12,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0"
+   ]
+  },
+  {
+   "id": "10047226",
+   "type": "assemblage",
+   "cle": "tige acc 1",
+   "nom": "tige acc 1",
+   "pos": [
+    32.25,
+    25.9,
+    -72.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 7.5,
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.95,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.8799999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.6099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.33999999999999986,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.20000000000000018,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.4700000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.7400000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.0100000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.2800000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.5500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.8200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.0900000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.3600000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.6300000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.1700000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.44,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "echelle": 1.6,
+    "sortie": 13
+   },
+   "suit": "accoudoir",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond acc 1",
+   "nom": "rond acc 1",
+   "pos": [
+    33.425,
+    25.9,
+    -72.45
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou acc 1",
+   "nom": "ecrou acc 1",
+   "pos": [
+    32.65,
+    25.9,
+    -72.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.7,
+     "d2": 1.2,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      -1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "echelle": 2.0,
+    "sortie": 12,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1"
+   ]
+  },
+  {
+   "id": "115302",
+   "type": "assemblage",
+   "cle": "tige acc 2",
+   "nom": "tige acc 2",
+   "pos": [
+    30.75,
+    22.2,
+    -47.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 10.5,
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      -3.45,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -5.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.38,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.11,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.8399999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.5699999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.2999999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.0299999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.7599999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.48999999999999977,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.21999999999999975,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.050000000000000266,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.3200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.5900000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.8600000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.1300000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.4000000000000008,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.6700000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.94,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.2100000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.480000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.7500000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.2900000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.560000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.8300000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.370000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.640000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.91,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "echelle": 1.6,
+    "sortie": 13
+   },
+   "suit": "accoudoir",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond acc 2",
+   "nom": "rond acc 2",
+   "pos": [
+    30.725,
+    22.2,
+    -47.25
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou acc 2",
+   "nom": "ecrou acc 2",
+   "pos": [
+    29.95,
+    22.2,
+    -47.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.7,
+     "d2": 1.2,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      -1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "echelle": 2.0,
+    "sortie": 12,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2"
+   ]
+  },
+  {
+   "id": "115302",
+   "type": "assemblage",
+   "cle": "tige acc 3",
+   "nom": "tige acc 3",
+   "pos": [
+    30.75,
+    25.3,
+    0.35
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 10.5,
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      -3.45,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -5.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -4.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.38,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.11,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.8399999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.5699999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.2999999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.0299999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.7599999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.48999999999999977,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.21999999999999975,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.050000000000000266,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.3200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.5900000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.8600000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.1300000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.4000000000000008,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.6700000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.94,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.2100000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.480000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.7500000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.2900000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.560000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.8300000000000005,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.370000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.640000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      4.91,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "echelle": 1.6,
+    "sortie": 13
+   },
+   "suit": "accoudoir",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond acc 3",
+   "nom": "rond acc 3",
+   "pos": [
+    30.725,
+    25.3,
+    0.35
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 9,
+    "depl": [
+     0,
+     9,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou acc 3",
+   "nom": "ecrou acc 3",
+   "pos": [
+    29.95,
+    25.3,
+    0.35
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.7,
+     "d2": 1.2,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      -1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "echelle": 2.0,
+    "sortie": 12,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3"
+   ]
+  },
+  {
+   "id": "10047226",
+   "type": "assemblage",
+   "cle": "tige dos 0",
+   "nom": "tige dos 0",
+   "pos": [
+    -25.8,
+    21.75,
+    -53.2
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 7.5,
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.95,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.8799999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.6099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.33999999999999986,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.20000000000000018,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.4700000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.7400000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.0100000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.2800000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.5500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.8200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.0900000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.3600000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.6300000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.1700000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.44,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "echelle": 1.6,
+    "sortie": 13
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond dos 0",
+   "nom": "rond dos 0",
+   "pos": [
+    -25.8,
+    21.75,
+    -53.175
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "depl": [
+     0,
+     18,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou dos 0",
+   "nom": "ecrou dos 0",
+   "pos": [
+    -25.8,
+    21.75,
+    -52.4
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.7,
+     "d2": 1.2,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      -1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "echelle": 2.0,
+    "sortie": 8,
+    "depl": [
+     0,
+     24,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0"
+   ]
+  },
+  {
+   "id": "10047226",
+   "type": "assemblage",
+   "cle": "tige dos 1",
+   "nom": "tige dos 1",
+   "pos": [
+    15.8,
+    21.75,
+    -53.2
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 7.5,
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.5,
+     "pos": [
+      0,
+      -1.95,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -3.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -2.65,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -1.15,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.8799999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.6099999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.33999999999999986,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      -0.06999999999999984,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.20000000000000018,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.4700000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      0.7400000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.0100000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.2800000000000002,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.5500000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      1.8200000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.0900000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.3600000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.6300000000000003,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      2.900000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.1700000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.74,
+     "e": 0.09,
+     "pos": [
+      0,
+      3.44,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "echelle": 1.6,
+    "sortie": 13
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond dos 1",
+   "nom": "rond dos 1",
+   "pos": [
+    15.8,
+    21.75,
+    -53.175
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1"
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "depl": [
+     0,
+     18,
+     0
+    ],
+    "echelle": 2.2
+   }
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou dos 1",
+   "nom": "ecrou dos 1",
+   "pos": [
+    15.8,
+    21.75,
+    -52.4
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.7,
+     "d2": 1.2,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      -1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "echelle": 2.0,
+    "sortie": 8,
+    "depl": [
+     0,
+     24,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1"
+   ]
+  },
+  {
+   "id": "10050101",
+   "type": "assemblage",
+   "cle": "crochet 0",
+   "nom": "crochet 0",
+   "pos": [
+    -45.0,
+    22.1,
+    -43.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.4,
+      6.0
+     ],
+     "pos": [
+      0,
+      0.2,
+      -1.5
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      3.0,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.5,
+      -4.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.4,
+      2.2
+     ],
+     "pos": [
+      0,
+      2.8,
+      -3.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.4,
+      1.8
+     ],
+     "pos": [
+      0.9,
+      2.8,
+      -1.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.4,
+      1.8
+     ],
+     "pos": [
+      -0.9,
+      2.8,
+      -1.3
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "echelle": 1.6,
+    "sortie": 8,
+    "depl": [
+     0,
+     -12,
+     0
+    ]
+   },
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1"
+   ]
+  },
+  {
+   "id": "122577",
+   "type": "assemblage",
+   "cle": "vis crochet 0",
+   "nom": "vis crochet 0",
+   "pos": [
+    -45.05,
+    22.1,
+    -43.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.8,
+     "d2": 1.6,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.73,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.8300000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.6100000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.39,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.17000000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.050000000000000044,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "echelle": 2.4,
+    "sortie": 14,
+    "depl": [
+     0,
+     10,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1",
+    "crochet 0"
+   ]
+  },
+  {
+   "id": "10050101",
+   "type": "assemblage",
+   "cle": "crochet 1",
+   "nom": "crochet 1",
+   "pos": [
+    -45.0,
+    22.1,
+    -6.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.4,
+      6.0
+     ],
+     "pos": [
+      0,
+      0.2,
+      -1.5
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      3.0,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.5,
+      -4.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.4,
+      2.2
+     ],
+     "pos": [
+      0,
+      2.8,
+      -3.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.4,
+      1.8
+     ],
+     "pos": [
+      0.9,
+      2.8,
+      -1.3
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.4,
+      1.8
+     ],
+     "pos": [
+      -0.9,
+      2.8,
+      -1.3
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "echelle": 1.6,
+    "sortie": 8,
+    "depl": [
+     0,
+     -12,
+     0
+    ]
+   },
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1",
+    "crochet 0",
+    "vis crochet 0"
+   ]
+  },
+  {
+   "id": "122577",
+   "type": "assemblage",
+   "cle": "vis crochet 1",
+   "nom": "vis crochet 1",
+   "pos": [
+    -45.05,
+    22.1,
+    -6.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.8,
+     "d2": 1.6,
+     "len": 0.45,
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 1.5,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.73,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.8300000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.6100000000000001,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.39,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.17000000000000004,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.050000000000000044,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "echelle": 2.4,
+    "sortie": 14,
+    "depl": [
+     0,
+     10,
+     0
+    ]
+   },
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1",
+    "crochet 0",
+    "vis crochet 0",
+    "crochet 1"
+   ]
+  },
+  {
+   "id": "124345",
+   "type": "assemblage",
+   "cle": "cle",
+   "nom": "cle",
+   "pos": [
+    -53.0,
+    22.1,
+    -25.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 8.0,
+     "pos": [
+      0,
+      4.0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 3.2,
+     "pos": [
+      0,
+      8.0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "echelle": 1,
+    "sortie": 6
+   },
+   "outil": true
+  },
+  {
+   "id": "pd-cote-canape",
+   "cle": "cote du canape",
+   "nom": "cote du canape",
+   "forme": "profil",
+   "pos": [
+    -46.05,
+    0,
+    0
+   ],
+   "fil": "z",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.5,
+    "points": [
+     [
+      -76.45,
+      18.5
+     ],
+     [
+      -55.95,
+      18.5
+     ],
+     [
+      -55.95,
+      25.5
+     ],
+     [
+      -71.85,
+      64.9
+     ],
+     [
+      -76.45,
+      64.9
+     ]
+    ]
+   },
+   "demontage": {
+    "etape": 3,
+    "sortie": 22
+   },
+   "matiere": "bois_clair",
+   "teinte": false,
+   "couleur": "#c9a46c",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.5,
+     "pts": [
+      [
+       -0.75,
+       55.9,
+       -72.45
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.5,
+     "pts": [
+      [
+       0.75,
+       55.9,
+       -72.45
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "194077",
+   "type": "assemblage",
+   "cle": "tige guide",
+   "nom": "tige guide",
+   "pos": [
+    -45.15,
+    55.9,
+    -72.45
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 4.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.12,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 4.0,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -3.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -3.63,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -3.36,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -3.09,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.82,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.55,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.28,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -2.01,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.7399999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.4699999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -1.1999999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.9299999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.6599999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.76,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.3899999999999997,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "echelle": 1.6,
+    "sortie": 10
+   },
+   "suit": "cote du canape",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1",
+    "crochet 0",
+    "vis crochet 0",
+    "crochet 1",
+    "vis crochet 1",
+    "cle",
+    "cote du canape"
+   ]
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond guide ext",
+   "nom": "rond guide ext",
+   "pos": [
+    -45.22,
+    55.9,
+    -72.45
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1",
+    "crochet 0",
+    "vis crochet 0",
+    "crochet 1",
+    "vis crochet 1",
+    "cle",
+    "cote du canape",
+    "tige guide"
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cote du canape"
+  },
+  {
+   "id": "100854",
+   "type": "rondelle",
+   "cle": "rond guide int",
+   "nom": "rond guide int",
+   "pos": [
+    -46.875,
+    55.9,
+    -72.45
+   ],
+   "d": 2.2,
+   "e": 0.15,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1",
+    "crochet 0",
+    "vis crochet 0",
+    "crochet 1",
+    "vis crochet 1",
+    "cle",
+    "cote du canape",
+    "tige guide",
+    "rond guide ext"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cote du canape"
+  },
+  {
+   "id": "158457",
+   "type": "assemblage",
+   "cle": "ecrou guide",
+   "nom": "ecrou guide",
+   "pos": [
+    -47.65,
+    55.9,
+    -72.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 1.7,
+     "d2": 1.2,
+     "len": 0.8,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      1.2,
+      0.3
+     ],
+     "pos": [
+      -1.1,
+      0.25,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ],
+     "matiere": "zinc",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 2.0,
+    "sortie": 8,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   },
+   "suit": "cote du canape",
+   "dans": [
+    "dos arriere",
+    "cote dossier -1",
+    "support pied -1",
+    "cote dossier 1",
+    "support pied 1",
+    "cloison",
+    "traverse avant dossier",
+    "traverse basse arriere",
+    "traverse haute",
+    "face inclinee",
+    "panneau avant",
+    "bas panneau avant",
+    "cote assise -1",
+    "tissu cote -1",
+    "tasseau arriere -1",
+    "tasseau avant -1",
+    "plaque angle -1",
+    "cote assise 1",
+    "tissu cote 1",
+    "tasseau arriere 1",
+    "tasseau avant 1",
+    "plaque angle 1",
+    "traverse arriere assise",
+    "traverse milieu",
+    "ressorts",
+    "accoudoir",
+    "coutures",
+    "coussin assise",
+    "capiton assise",
+    "coussin dos",
+    "capiton dos",
+    "pied-11",
+    "ame pied-11",
+    "plaque-11",
+    "pied-1-1",
+    "ame pied-1-1",
+    "plaque-1-1",
+    "pied11",
+    "ame pied11",
+    "plaque11",
+    "pied1-1",
+    "ame pied1-1",
+    "plaque1-1",
+    "tige acc 0",
+    "rond acc 0",
+    "ecrou acc 0",
+    "tige acc 1",
+    "rond acc 1",
+    "ecrou acc 1",
+    "tige acc 2",
+    "rond acc 2",
+    "ecrou acc 2",
+    "tige acc 3",
+    "rond acc 3",
+    "ecrou acc 3",
+    "tige dos 0",
+    "rond dos 0",
+    "ecrou dos 0",
+    "tige dos 1",
+    "rond dos 1",
+    "ecrou dos 1",
+    "crochet 0",
+    "vis crochet 0",
+    "crochet 1",
+    "vis crochet 1",
+    "cle",
+    "cote du canape",
+    "tige guide",
+    "rond guide ext",
+    "rond guide int"
+   ]
+  }
+ ]
+}

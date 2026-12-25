@@ -1,0 +1,377 @@
+{
+ "notice": "AA-2127621-1",
+ "titre": "MÅLERÅS tablette pour photos 75 cm",
+ "sources": {
+  "cotes": "dessins PDoc AA-2122250-3, AA-2122249-3, AA-2120718-5",
+  "montage": "notice AA-2127621-1, étapes 1 à 4"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Décrochée du mur, retirer les 3 vis à l’arrière",
+   "notice": "étape 3 (étape 4 : vis murales non fournies)"
+  },
+  {
+   "titre": "Tirer la tablette vers l’avant",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer les 2 tourillons du fond",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-dos",
+   "cle": "dos",
+   "nom": "Fond (contre le mur)",
+   "dims": [
+    75,
+    7,
+    1.2
+   ],
+   "pos": [
+    0,
+    3.5,
+    -5.925000000000001
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 0.3,
+     "pts": [
+      [
+       -28.8,
+       -2.9,
+       0.6
+      ],
+      [
+       28.8,
+       -2.9,
+       0.6
+      ]
+     ]
+    },
+    {
+     "normale": "+z",
+     "r": 0.5,
+     "pts": [
+      [
+       -32,
+       2.4,
+       0.6
+      ],
+      [
+       32,
+       2.4,
+       0.6
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.375,
+     "pts": [
+      [
+       -32,
+       -2.9,
+       -0.6
+      ],
+      [
+       0,
+       -2.9,
+       -0.6
+      ],
+      [
+       32,
+       -2.9,
+       -0.6
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -32,
+       2.4,
+       -0.6
+      ],
+      [
+       32,
+       2.4,
+       -0.6
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "cle": "tab",
+   "nom": "Tablette avec rebord",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 75,
+    "points": [
+     [
+      -5.325,
+      0
+     ],
+     [
+      6.525,
+      0
+     ],
+     [
+      6.525,
+      3
+     ],
+     [
+      5.325,
+      3
+     ],
+     [
+      5.325,
+      1.2
+     ],
+     [
+      2.225,
+      1.2
+     ],
+     [
+      1.825,
+      0.8
+     ],
+     [
+      1.425,
+      1.2
+     ],
+     [
+      -5.325,
+      1.2
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.31,
+     "pts": [
+      [
+       -28.8,
+       0.6,
+       -5.325
+      ],
+      [
+       28.8,
+       0.6,
+       -5.325
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.21,
+     "pts": [
+      [
+       -32,
+       0.6,
+       -5.325
+      ],
+      [
+       0,
+       0.6,
+       -5.325
+      ],
+      [
+       32,
+       0.6,
+       -5.325
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 13
+   }
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 3,
+    "sortie": 4.5,
+    "echelle": 2.2
+   },
+   "pos": [
+    -28.8,
+    0.6,
+    -4.725
+   ]
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "dos",
+   "demontage": {
+    "etape": 3,
+    "sortie": 4.5,
+    "echelle": 2.2
+   },
+   "pos": [
+    28.8,
+    0.6,
+    -4.725
+   ]
+  },
+  {
+   "id": "100295",
+   "nom": "Vis d assemblage",
+   "type": "vis",
+   "len": 3,
+   "d": 0.5,
+   "tete": "euro",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "pos": [
+    -32,
+    0.6,
+    -4.86
+   ]
+  },
+  {
+   "id": "100295",
+   "nom": "Vis d assemblage",
+   "type": "vis",
+   "len": 3,
+   "d": 0.5,
+   "tete": "euro",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "pos": [
+    0,
+    0.6,
+    -4.86
+   ]
+  },
+  {
+   "id": "100295",
+   "nom": "Vis d assemblage",
+   "type": "vis",
+   "len": 3,
+   "d": 0.5,
+   "tete": "euro",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.2
+   },
+   "pos": [
+    32,
+    0.6,
+    -4.86
+   ]
+  },
+  {
+   "id": "100006",
+   "nom": "Cle 3 mm",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    42.5,
+    0.2,
+    -6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "droit": true,
+     "d": 0.34,
+     "points": [
+      [
+       -3,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       2.2
+      ]
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1.6
+   }
+  }
+ ]
+}
