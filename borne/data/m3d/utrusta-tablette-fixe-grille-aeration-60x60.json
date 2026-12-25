@@ -1,0 +1,1849 @@
+{
+ "notice": "AA-2265023-2",
+ "titre": "UTRUSTA tablette fixe avec grille d'aération 60x60",
+ "sources": {
+  "cotes": "PDoc AA-2185811-5, AA-2261221-3",
+  "montage": "notice AA-2265023-2, étapes 1 à 3"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Soulever la tablette et sa grille hors des 6 goujons",
+   "notice": "étape 3 (p. 4)"
+  },
+  {
+   "titre": "Retirer les 6 goujons des côtés du caisson",
+   "notice": "étape 2 (p. 4)"
+  },
+  {
+   "titre": "Dévisser les 2 vis de la grille d'aération",
+   "notice": "étape 1 (p. 3)"
+  },
+  {
+   "titre": "Retirer la grille d'aération",
+   "notice": "étape 1 (p. 3)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-tablette",
+   "cle": "tab",
+   "nom": "Tablette",
+   "dims": [
+    56.4,
+    1.8,
+    53.85
+   ],
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.25,
+     "pts": [
+      [
+       -22.4,
+       0.9,
+       -26.025
+      ],
+      [
+       22.4,
+       0.9,
+       -26.025
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 1.0,
+     "pts": [
+      [
+       -27.25,
+       -0.9,
+       -22.875
+      ],
+      [
+       -27.25,
+       -0.9,
+       -0.475
+      ],
+      [
+       -27.25,
+       -0.9,
+       21.925
+      ],
+      [
+       27.25,
+       -0.9,
+       -22.875
+      ],
+      [
+       27.25,
+       -0.9,
+       -0.475
+      ],
+      [
+       27.25,
+       -0.9,
+       21.925
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     13,
+     0
+    ],
+    "ligne": false
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "cle": "chant-1",
+   "partie": true,
+   "nom": "Chant brut",
+   "dims": [
+    0.04,
+    1.76,
+    53.75
+   ],
+   "pos": [
+    -28.22,
+    0.9,
+    0
+   ],
+   "matiere": "bois_brut",
+   "teinte": false,
+   "suit": "tab",
+   "dans": [
+    "tab"
+   ],
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "pd-tablette",
+   "cle": "chant1",
+   "partie": true,
+   "nom": "Chant brut",
+   "dims": [
+    0.04,
+    1.76,
+    53.75
+   ],
+   "pos": [
+    28.22,
+    0.9,
+    0
+   ],
+   "matiere": "bois_brut",
+   "teinte": false,
+   "suit": "tab",
+   "dans": [
+    "tab"
+   ],
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "id": "10116456",
+   "cle": "grille",
+   "type": "assemblage",
+   "nom": "Grille d'aération",
+   "pos": [
+    0,
+    1.8,
+    -26.925
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "matiere": "plastique_blanc",
+   "teinte": true,
+   "suit": "tab",
+   "dans": [
+    "tab"
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      56.3,
+      0.22,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.11,
+      0.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      56.3,
+      0.22,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.11,
+      2.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      13.35,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      -21.475,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      13.35,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      21.475,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      -14.8,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      -9.867,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      -4.933,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      0.0,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      4.933,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      9.867,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.22,
+      1.4
+     ],
+     "pos": [
+      14.8,
+      0.11,
+      1.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -27.8,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -25.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -22.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -20.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -17.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -15.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -12.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -10.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -7.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -5.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      -2.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      0.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      2.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      5.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      7.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      10.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      12.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      15.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      17.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      20.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      22.5,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      25.0,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.7,
+      0.2,
+      4.391
+     ],
+     "pos": [
+      27.8,
+      1.22,
+      -1.6
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      56.3,
+      0.2,
+      0.4
+     ],
+     "pos": [
+      0,
+      2.232,
+      -3.348
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      56.3,
+      0.2,
+      0.4
+     ],
+     "pos": [
+      0,
+      0.208,
+      0.148
+     ],
+     "rot": [
+      30.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      -25.014,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      -20.0,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      -14.986,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      -9.972,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      -5.07,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      0.0,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      5.014,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      9.972,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      14.93,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      19.831,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      0.8,
+      1.5
+     ],
+     "pos": [
+      24.732,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.24,
+     "pos": [
+      -22.4,
+      0.11,
+      0.9
+     ],
+     "matiere": "noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.24,
+     "pos": [
+      22.4,
+      0.11,
+      0.9
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "etiquette": true,
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     6,
+     -9
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -22.4,
+    1.37,
+    -26.025
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "tab",
+   "ancre": "tab",
+   "dans": [
+    "tab",
+    "grille"
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 3,
+    "sortie": 12,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10046940",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    22.4,
+    1.37,
+    -26.025
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "tab",
+   "ancre": "tab",
+   "dans": [
+    "tab",
+    "grille"
+   ],
+   "etiquette": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 12,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "nom": "Goujon de tablette",
+   "matiere": "zinc",
+   "pos": [
+    -28.2,
+    0.95,
+    -22.875
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "tab",
+    "chant-1",
+    "paroi-1"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.14,
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.41,
+     "pos": [
+      0,
+      0.21,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.78,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.51,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.24,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     2,
+     0
+    ],
+    "echelle": 2.3
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "nom": "Goujon de tablette",
+   "matiere": "zinc",
+   "pos": [
+    -28.2,
+    0.95,
+    -0.475
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "tab",
+    "chant-1",
+    "paroi-1"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.14,
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.41,
+     "pos": [
+      0,
+      0.21,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.78,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.51,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.24,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     2,
+     0
+    ],
+    "echelle": 2.3
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "nom": "Goujon de tablette",
+   "matiere": "zinc",
+   "pos": [
+    -28.2,
+    0.95,
+    21.925
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "tab",
+    "chant-1",
+    "paroi-1"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.14,
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.41,
+     "pos": [
+      0,
+      0.21,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.78,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.51,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.24,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     2,
+     0
+    ],
+    "echelle": 2.3
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "nom": "Goujon de tablette",
+   "matiere": "zinc",
+   "pos": [
+    28.2,
+    0.95,
+    -22.875
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "tab",
+    "chant1",
+    "paroi1"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.14,
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.41,
+     "pos": [
+      0,
+      0.21,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.78,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.51,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.24,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     2,
+     0
+    ],
+    "echelle": 2.3
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "nom": "Goujon de tablette",
+   "matiere": "zinc",
+   "pos": [
+    28.2,
+    0.95,
+    -0.475
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "tab",
+    "chant1",
+    "paroi1"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.14,
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.41,
+     "pos": [
+      0,
+      0.21,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.78,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.51,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.24,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     2,
+     0
+    ],
+    "echelle": 2.3
+   }
+  },
+  {
+   "id": "10055570",
+   "type": "assemblage",
+   "nom": "Goujon de tablette",
+   "matiere": "zinc",
+   "pos": [
+    28.2,
+    0.95,
+    21.925
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dans": [
+    "tab",
+    "chant1",
+    "paroi1"
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.14,
+     "pos": [
+      0,
+      -0.57,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.41,
+     "pos": [
+      0,
+      0.21,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.58,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.4,
+     "pos": [
+      0,
+      0.95,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.78,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.51,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.62,
+     "len": 0.06,
+     "pos": [
+      0,
+      -0.24,
+      0
+     ],
+     "tourne": true
+    }
+   ],
+   "etiquette": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     2,
+     0
+    ],
+    "echelle": 2.3
+   }
+  },
+  {
+   "id": "voisin-caisson",
+   "cle": "paroi-1",
+   "nom": "Côté du caisson (non fourni)",
+   "dims": [
+    1.8,
+    3.6,
+    53.85
+   ],
+   "pos": [
+    -29.15,
+    0.95,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B9BBBE",
+   "outil": true,
+   "partie": false,
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.9,
+       0,
+       -22.875
+      ],
+      [
+       0.9,
+       0,
+       -0.475
+      ],
+      [
+       0.9,
+       0,
+       21.925
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "voisin-caisson",
+   "cle": "paroi1",
+   "nom": "Côté du caisson (non fourni)",
+   "dims": [
+    1.8,
+    3.6,
+    53.85
+   ],
+   "pos": [
+    29.15,
+    0.95,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B9BBBE",
+   "outil": true,
+   "partie": true,
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.9,
+       0,
+       -22.875
+      ],
+      [
+       -0.9,
+       0,
+       -0.475
+      ],
+      [
+       -0.9,
+       0,
+       21.925
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "ligne": false
+   }
+  }
+ ]
+}
