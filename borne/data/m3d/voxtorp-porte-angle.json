@@ -1,0 +1,515 @@
+{
+ "notice": "AA-1521580-5",
+ "titre": "VOXTORP porte d'élément bas d'angle, 2 pièces",
+ "sources": {
+  "cotes": "dessin PDoc 2169621-11 p.3 (portes d'angle) et p.2 (profil des portes basses)",
+  "montage": "notice AA-1521580-5, étapes 1 et 2 (protection d'angle)"
+ },
+ "params": {
+  "L": 25.3,
+  "H": 79.7,
+  "P": 2.1,
+  "S": -1
+ },
+ "etapes": [
+  {
+   "titre": "Retirer la protection d'angle du haut du meuble",
+   "notice": "étape 2 (p.3)"
+  },
+  {
+   "titre": "Décoller les 2 pastilles adhésives de la protection",
+   "notice": "étape 1 (p.3)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "porteA",
+   "id": "pd-porte-charniere",
+   "nom": "Porte à charnières",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    "-S*1.05",
+    0,
+    "-11.6"
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": "L",
+    "points": [
+     [
+      -1.05,
+      0
+     ],
+     [
+      1.05,
+      0
+     ],
+     [
+      1.05,
+      "H-2.7"
+     ],
+     {
+      "q": [
+       1.05,
+       "H-2.5",
+       0.85,
+       "H-2.5"
+      ]
+     },
+     {
+      "q": [
+       0.71,
+       "H-2.5",
+       0.65,
+       "H-2.7"
+      ]
+     },
+     {
+      "q": [
+       0.45,
+       "H-3.31",
+       0.05,
+       "H-3.31"
+      ]
+     },
+     {
+      "q": [
+       -0.54,
+       "H-3.31",
+       -0.54,
+       "H-2.71"
+      ]
+     },
+     [
+      -0.54,
+      "H-0.25"
+     ],
+     {
+      "q": [
+       -0.54,
+       "H",
+       -0.79,
+       "H"
+      ]
+     },
+     [
+      -1.05,
+      "H"
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "(S)*(L/2-2.25)",
+       "4.85",
+       -1.05
+      ],
+      [
+       "(S)*(L/2-2.25)",
+       "H-9.85",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       "(S)*(L/2-2.25)-(S)*0.95",
+       "4.85-2.25",
+       -1.05
+      ],
+      [
+       "(S)*(L/2-2.25)-(S)*0.95",
+       "4.85+2.25",
+       -1.05
+      ],
+      [
+       "(S)*(L/2-2.25)-(S)*0.95",
+       "H-9.85-2.25",
+       -1.05
+      ],
+      [
+       "(S)*(L/2-2.25)-(S)*0.95",
+       "H-9.85+2.25",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "(-S)*(L/2-2.25)",
+       "4.85",
+       -1.05
+      ],
+      [
+       "(-S)*(L/2-2.25)",
+       "H-9.85",
+       -1.05
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "(-S)*(L/2-2.25)-(-S)*0.95",
+       "4.85-2.25",
+       -1.05
+      ],
+      [
+       "(-S)*(L/2-2.25)-(-S)*0.95",
+       "4.85+2.25",
+       -1.05
+      ],
+      [
+       "(-S)*(L/2-2.25)-(-S)*0.95",
+       "H-9.85-2.25",
+       -1.05
+      ],
+      [
+       "(-S)*(L/2-2.25)-(-S)*0.95",
+       "H-9.85+2.25",
+       -1.05
+      ]
+     ]
+    }
+   ],
+   "note": "Découpe identique aux portes basses (dessin 2169621-11 p.2-3). ø35 à 48,5 et 98,5 mm, 22,5 du bord ; ø5 côté 2e porte, ø8 côté extérieur (détails W et X p.3).",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     "-S*7",
+     0,
+     10
+    ]
+   }
+  },
+  {
+   "cle": "porteB",
+   "id": "pd-porte-2",
+   "nom": "2e porte",
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    "S*12.65",
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    "-S*90",
+    0
+   ],
+   "profil": {
+    "plan": "zy",
+    "ep": "L",
+    "points": [
+     [
+      -1.05,
+      0
+     ],
+     [
+      1.05,
+      0
+     ],
+     [
+      1.05,
+      "H-2.7"
+     ],
+     {
+      "q": [
+       1.05,
+       "H-2.5",
+       0.85,
+       "H-2.5"
+      ]
+     },
+     {
+      "q": [
+       0.71,
+       "H-2.5",
+       0.65,
+       "H-2.7"
+      ]
+     },
+     {
+      "q": [
+       0.45,
+       "H-3.31",
+       0.05,
+       "H-3.31"
+      ]
+     },
+     {
+      "q": [
+       -0.54,
+       "H-3.31",
+       -0.54,
+       "H-2.71"
+      ]
+     },
+     [
+      -0.54,
+      "H-0.25"
+     ],
+     {
+      "q": [
+       -0.54,
+       "H",
+       -0.79,
+       "H"
+      ]
+     },
+     [
+      -1.05,
+      "H"
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       "(1)*(L/2-2.75)",
+       "4.85-1.6",
+       -1.05
+      ],
+      [
+       "(1)*(L/2-2.75)",
+       "4.85+1.6",
+       -1.05
+      ],
+      [
+       "(1)*(L/2-2.75)",
+       "H-9.85-1.6",
+       -1.05
+      ],
+      [
+       "(1)*(L/2-2.75)",
+       "H-9.85+1.6",
+       -1.05
+      ],
+      [
+       "(-1)*(L/2-2.75)",
+       "4.85-1.6",
+       -1.05
+      ],
+      [
+       "(-1)*(L/2-2.75)",
+       "4.85+1.6",
+       -1.05
+      ],
+      [
+       "(-1)*(L/2-2.75)",
+       "H-9.85-1.6",
+       -1.05
+      ],
+      [
+       "(-1)*(L/2-2.75)",
+       "H-9.85+1.6",
+       -1.05
+      ]
+     ]
+    }
+   ],
+   "note": "2e porte à angle droit de la porte à charnières. Trous ø5 x 12,8 à 27,5 mm des deux bords (détail I p.3 du dessin 2169621-11).",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     "S*7",
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "prot",
+   "id": "2233264",
+   "estime": true,
+   "nom": "Protection d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    "S*13.7",
+    "H-5.6",
+    -12.65
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.3,
+      5.6,
+      0.2
+     ],
+     "pos": [
+      "(-S)*2.15",
+      2.8,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      5.6,
+      4.3
+     ],
+     "pos": [
+      "(-S)*-0.2",
+      2.8,
+      2.15
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      2.2,
+      0.5
+     ],
+     "pos": [
+      "(-S)*4.4",
+      3.6,
+      -0.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      2.2,
+      0.5
+     ],
+     "pos": [
+      "(-S)*-0.25",
+      3.6,
+      4.4
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      0.3,
+      1.5
+     ],
+     "pos": [
+      "(-S)*1.0",
+      0.15,
+      1.0
+     ]
+    }
+   ],
+   "etiquette": true,
+   "note": "Forme d'après l'image notice p.2-3 (V à 90°, oreilles, plateau en bas). Cotes non données pour 2233264 : ordre de grandeur 43 x 43 x 56 mm de la famille Spartacus PROT CORNER ; position approximative, la notice ne montre qu'un zoom.",
+   "demontage": {
+    "etape": 1,
+    "sortie": 7,
+    "echelle": 2,
+    "depl": [
+     "S*24",
+     -8,
+     16
+    ]
+   }
+  },
+  {
+   "id": "10142567",
+   "estime": true,
+   "nom": "Pastilles adhésives",
+   "type": "assemblage",
+   "matiere": "mousse",
+   "couleur": "#7A7E84",
+   "suit": "prot",
+   "pos": [
+    "S*13.7",
+    "H-5.6",
+    -12.65
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    "-S",
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      2.0,
+      0.1
+     ],
+     "pos": [
+      "(-S)*2.15",
+      2.8,
+      -0.05
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      2.0,
+      3.0
+     ],
+     "pos": [
+      "(-S)*-0.05",
+      2.8,
+      2.15
+     ]
+    }
+   ],
+   "note": "Bande de 2 pastilles (liste notice : 1x). Dimensions non cotées : proportions de l'image p.3.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 12,
+    "echelle": 2,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

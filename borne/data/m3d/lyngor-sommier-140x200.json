@@ -1,0 +1,6902 @@
+{
+ "notice": "AA-2373124-2",
+ "titre": "LYNGÖR sommier à lattes",
+ "sources": {
+  "cotes": "dessins PDoc AA-2355456 (ensemble), AA-2355633 (côté), AA-2355735 (tête et pied), AA-2355575 (longeron), AA-2508315 (lattes), AA-2355674 et AA-2355691 (prémontés)",
+  "montage": "notice AA-2373124-2, étapes 1 à 13"
+ },
+ "params": {
+  "W": 139
+ },
+ "calc": {
+  "Win": "W-4.4",
+  "A": "66.7+(W-139)/2",
+  "xi": "Win/2"
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 2 jeux de lattes",
+   "notice": "étape 13 (p. 19)"
+  },
+  {
+   "titre": "Retirer les 2 supports de lattes du longeron central",
+   "notice": "étape 12 (p. 19)"
+  },
+  {
+   "titre": "Retirer les 4 butées de lattes des rails",
+   "notice": "étape 12 (p. 19)"
+  },
+  {
+   "titre": "Retirer le longeron central",
+   "notice": "étape 11 (p. 18)"
+  },
+  {
+   "titre": "Dévisser les 4 vis des coins avec la clé (par le dessous)",
+   "notice": "étape 10 (p. 16 et 17)"
+  },
+  {
+   "titre": "Retirer les 2 renforts et les 2 plaques d'angle du pied de lit",
+   "notice": "étape 9 (p. 15)"
+  },
+  {
+   "titre": "Retirer le petit côté du pied de lit",
+   "notice": "étape 9 (p. 15)"
+  },
+  {
+   "titre": "Retirer le renfort et la plaque du 3e angle",
+   "notice": "étape 8 (p. 15)"
+  },
+  {
+   "titre": "Retirer le 2e grand côté",
+   "notice": "étape 8 (p. 15)"
+  },
+  {
+   "titre": "Retirer le renfort et la plaque du dernier angle",
+   "notice": "étape 7 (p. 14)"
+  },
+  {
+   "titre": "Séparer le petit côté de la tête de lit et le dernier grand côté",
+   "notice": "étape 7 (p. 14)"
+  },
+  {
+   "titre": "Dévisser les 4 vis des supports de longeron",
+   "notice": "étape 6 (p. 9 et 13)"
+  },
+  {
+   "titre": "Retirer les 4 chevilles à clipser des supports",
+   "notice": "étape 5 (p. 8 et 12)"
+  },
+  {
+   "titre": "Retirer les 2 supports de longeron",
+   "notice": "étape 4 (p. 8 et 12)"
+  },
+  {
+   "titre": "Dévisser les 16 vis des rails",
+   "notice": "étape 3 (p. 7 et 11)"
+  },
+  {
+   "titre": "Retirer les 6 chevilles à clipser des rails",
+   "notice": "étape 2 (p. 7 et 11)"
+  },
+  {
+   "titre": "Retirer les 2 rails des grands côtés",
+   "notice": "étape 1 (p. 6 et 10)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "sR",
+   "id": "pd-grand-cote",
+   "nom": "Grand côté",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 20.0,
+    "points": [
+     [
+      -1.1,
+      -99.5
+     ],
+     [
+      -0.8999999999999999,
+      -99.5
+     ],
+     {
+      "q": [
+       1.1,
+       -99.5,
+       1.1,
+       -97.5
+      ]
+     },
+     [
+      1.1,
+      97.5
+     ],
+     {
+      "q": [
+       1.1,
+       99.5,
+       -0.8999999999999999,
+       99.5
+      ]
+     },
+     [
+      -1.1,
+      99.5
+     ]
+    ]
+   },
+   "pos": [
+    "1*(Win/2+1.1)",
+    10.65,
+    0
+   ],
+   "fil": "z",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 0,
+    "depl": [
+     16,
+     0,
+     0
+    ]
+   },
+   "note": "Côté 1990 x 200 x 22, coins extérieurs R20 (dessin AA-2355633)"
+  },
+  {
+   "cle": "sL",
+   "id": "pd-grand-cote",
+   "nom": "Grand côté",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 20.0,
+    "points": [
+     [
+      1.1,
+      -99.5
+     ],
+     [
+      0.8999999999999999,
+      -99.5
+     ],
+     {
+      "q": [
+       -1.1,
+       -99.5,
+       -1.1,
+       -97.5
+      ]
+     },
+     [
+      -1.1,
+      97.5
+     ],
+     {
+      "q": [
+       -1.1,
+       99.5,
+       0.8999999999999999,
+       99.5
+      ]
+     },
+     [
+      1.1,
+      99.5
+     ]
+    ]
+   },
+   "pos": [
+    "-1*(Win/2+1.1)",
+    10.65,
+    0
+   ],
+   "fil": "z",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 0,
+    "depl": [
+     -16,
+     0,
+     0
+    ]
+   },
+   "note": "Côté 1990 x 200 x 22, coins extérieurs R20 (dessin AA-2355633)"
+  },
+  {
+   "cle": "hB",
+   "id": "pd-petit-cote",
+   "nom": "Petit côté (tête ou pied)",
+   "dims": [
+    "Win",
+    20.0,
+    2.2
+   ],
+   "pos": [
+    0,
+    10.65,
+    -98.39999999999999
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     -16
+    ]
+   },
+   "note": "Tête / pied 1346 / 1546 / 1746 x 200 x 22 (dessin AA-2355735, tableau des longueurs) posé entre les grands côtés"
+  },
+  {
+   "cle": "fB",
+   "id": "pd-petit-cote",
+   "nom": "Petit côté (tête ou pied)",
+   "dims": [
+    "Win",
+    20.0,
+    2.2
+   ],
+   "pos": [
+    0,
+    10.65,
+    98.39999999999999
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     16
+    ]
+   },
+   "note": "Tête / pied 1346 / 1546 / 1746 x 200 x 22 (dessin AA-2355735, tableau des longueurs) posé entre les grands côtés"
+  },
+  {
+   "cle": "rR",
+   "id": "pd-rail",
+   "nom": "Rail d'appui des lattes",
+   "dims": [
+    0.2,
+    4.4,
+    187.0
+   ],
+   "pos": [
+    "1*(Win/2-0.1)",
+    16.25,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#C4C8CC",
+   "suit": "sR",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 5,
+    "depl": [
+     -3,
+     14,
+     0
+    ]
+   },
+   "note": "Profil en L 44 x 34, L = 1870 (nomenclature AA-2355456 pos. 12) ; branche de 44 contre le côté, centrée sur la rangée de vis à 44 du haut (dessin AA-2355633, détail A). Hauteur de la branche d'appui (22 sous le haut) estimée",
+   "estime": true
+  },
+  {
+   "cle": "rRf",
+   "id": "pd-rail",
+   "partie": true,
+   "nom": "Rail d'appui des lattes",
+   "dims": [
+    3.4,
+    0.2,
+    187.0
+   ],
+   "pos": [
+    "1*(Win/2-0.2-1.7)",
+    18.349999999999998,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#C4C8CC",
+   "suit": "rR",
+   "demontage": {
+    "etape": 17
+   },
+   "note": "Branche de 34 en dessus (appui des lattes), estimée",
+   "estime": true
+  },
+  {
+   "cle": "rL",
+   "id": "pd-rail",
+   "nom": "Rail d'appui des lattes",
+   "dims": [
+    0.2,
+    4.4,
+    187.0
+   ],
+   "pos": [
+    "-1*(Win/2-0.1)",
+    16.25,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#C4C8CC",
+   "suit": "sL",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 5,
+    "depl": [
+     3,
+     14,
+     0
+    ]
+   },
+   "note": "Profil en L 44 x 34, L = 1870 (nomenclature AA-2355456 pos. 12) ; branche de 44 contre le côté, centrée sur la rangée de vis à 44 du haut (dessin AA-2355633, détail A). Hauteur de la branche d'appui (22 sous le haut) estimée",
+   "estime": true
+  },
+  {
+   "cle": "rLf",
+   "id": "pd-rail",
+   "partie": true,
+   "nom": "Rail d'appui des lattes",
+   "dims": [
+    3.4,
+    0.2,
+    187.0
+   ],
+   "pos": [
+    "-1*(Win/2-0.2-1.7)",
+    18.349999999999998,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#C4C8CC",
+   "suit": "rL",
+   "demontage": {
+    "etape": 17
+   },
+   "note": "Branche de 34 en dessus (appui des lattes), estimée",
+   "estime": true
+  },
+  {
+   "cle": "mb",
+   "id": "pd-longeron",
+   "nom": "Longeron central",
+   "dims": [
+    4.2,
+    7.5,
+    194.4
+   ],
+   "pos": [
+    0,
+    14.7,
+    0
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     18,
+     0
+    ]
+   },
+   "note": "Longeron 42 x 75 x 1944 (dessin AA-2355575). Hauteur de pose estimée : le dessus du longeron est au niveau du dessous des lattes, et le fond du support (nomenclature 10040438) tombe à 95,6 sous le haut",
+   "estime": true
+  },
+  {
+   "cle": "latL0",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -91.5
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée"
+  },
+  {
+   "cle": "latL1",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -78.43
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL2",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -65.36
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL3",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -52.29
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL4",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -39.22
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL5",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -26.150000000000006
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL6",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -13.079999999999998
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL7",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    -0.009999999999990905
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL8",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    13.060000000000002
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL9",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    26.129999999999995
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL10",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    39.19999999999999
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL11",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    52.27000000000001
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL12",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    65.34
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL13",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    78.41
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latL14",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "-1*A/2",
+    19.349999999999998,
+    91.48000000000002
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latLb-1",
+   "id": "pd-jeu-lattes",
+   "partie": true,
+   "nom": "Bande textile des lattes",
+   "dims": [
+    1.5,
+    0.12,
+    190.0
+   ],
+   "pos": [
+    "-1*A/2+(-1*(A/2-5))",
+    18.39,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#E6E2D8",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true
+  },
+  {
+   "cle": "latLb1",
+   "id": "pd-jeu-lattes",
+   "partie": true,
+   "nom": "Bande textile des lattes",
+   "dims": [
+    1.5,
+    0.12,
+    190.0
+   ],
+   "pos": [
+    "-1*A/2+(1*(A/2-5))",
+    18.39,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#E6E2D8",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -12,
+     34,
+     0
+    ]
+   },
+   "estime": true
+  },
+  {
+   "cle": "latR0",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -91.5
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée"
+  },
+  {
+   "cle": "latR1",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -78.43
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR2",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -65.36
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR3",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -52.29
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR4",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -39.22
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR5",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -26.150000000000006
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR6",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -13.079999999999998
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR7",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    -0.009999999999990905
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR8",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    13.060000000000002
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR9",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    26.129999999999995
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR10",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    39.19999999999999
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR11",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    52.27000000000001
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR12",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    65.34
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR13",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    78.41
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latR14",
+   "id": "pd-jeu-lattes",
+   "nom": "Jeu de 15 lattes",
+   "dims": [
+    "A",
+    1.8,
+    7.0
+   ],
+   "pos": [
+    "1*A/2",
+    19.349999999999998,
+    91.48000000000002
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true,
+   "note": "Jeu de 15 lattes 70 x 18 x A (A = 667 / 767 / 867), pas 130,7 (dessin AA-2508315, lignes 140 / 160 / 180) ; 2 jeux côte à côte ; hauteur estimée",
+   "partie": true
+  },
+  {
+   "cle": "latRb-1",
+   "id": "pd-jeu-lattes",
+   "partie": true,
+   "nom": "Bande textile des lattes",
+   "dims": [
+    1.5,
+    0.12,
+    190.0
+   ],
+   "pos": [
+    "1*A/2+(-1*(A/2-5))",
+    18.39,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#E6E2D8",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true
+  },
+  {
+   "cle": "latRb1",
+   "id": "pd-jeu-lattes",
+   "partie": true,
+   "nom": "Bande textile des lattes",
+   "dims": [
+    1.5,
+    0.12,
+    190.0
+   ],
+   "pos": [
+    "1*A/2+(1*(A/2-5))",
+    18.39,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#E6E2D8",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     12,
+     34,
+     0
+    ]
+   },
+   "estime": true
+  },
+  {
+   "id": "10096501",
+   "nom": "Support de lattes du longeron",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    0,
+    18.45,
+    -87.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "dims": [
+      4.25,
+      0.45,
+      1.0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.8,
+      0.3
+     ],
+     "dims": [
+      4.25,
+      1.2,
+      0.35
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.25,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.25,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     0,
+     12,
+     -14
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support à 2 broches ø8 dans les trous du dessus du longeron : à 97 du bout, entraxe 25 (dessin AA-2355575) ; forme d'après la notice p. 3 et 19",
+   "suit": "mb",
+   "estime": true
+  },
+  {
+   "id": "10096501",
+   "nom": "Support de lattes du longeron",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    0,
+    18.45,
+    87.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.22,
+      0
+     ],
+     "dims": [
+      4.25,
+      0.45,
+      1.0
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.8,
+      -0.3
+     ],
+     "dims": [
+      4.25,
+      1.2,
+      0.35
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.25,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.25,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     0,
+     12,
+     14
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support à 2 broches ø8 dans les trous du dessus du longeron : à 97 du bout, entraxe 25 (dessin AA-2355575) ; forme d'après la notice p. 3 et 19",
+   "suit": "mb",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10096290",
+   "nom": "Butée de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*(Win/2-2.0)",
+    18.45,
+    -87.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "dims": [
+      1.4,
+      0.4,
+      1.4
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.2,
+      0.55
+     ],
+     "dims": [
+      1.4,
+      1.95,
+      0.3
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.8,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -7,
+     12,
+     -10
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Butée clipsée dans un trou du rail près de chaque coin (notice p. 19) ; le trou n'est pas coté (pas de dessin du rail) : place estimée",
+   "suit": "rL",
+   "estime": true
+  },
+  {
+   "id": "10096290",
+   "nom": "Butée de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "-1*(Win/2-2.0)",
+    18.45,
+    87.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "dims": [
+      1.4,
+      0.4,
+      1.4
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.2,
+      -0.55
+     ],
+     "dims": [
+      1.4,
+      1.95,
+      0.3
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.8,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -7,
+     12,
+     10
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Butée clipsée dans un trou du rail près de chaque coin (notice p. 19) ; le trou n'est pas coté (pas de dessin du rail) : place estimée",
+   "suit": "rL",
+   "estime": true
+  },
+  {
+   "id": "10096290",
+   "nom": "Butée de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*(Win/2-2.0)",
+    18.45,
+    -87.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "dims": [
+      1.4,
+      0.4,
+      1.4
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.2,
+      0.55
+     ],
+     "dims": [
+      1.4,
+      1.95,
+      0.3
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.8,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     7,
+     12,
+     -10
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Butée clipsée dans un trou du rail près de chaque coin (notice p. 19) ; le trou n'est pas coté (pas de dessin du rail) : place estimée",
+   "suit": "rR",
+   "estime": true
+  },
+  {
+   "id": "10096290",
+   "nom": "Butée de lattes",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    "1*(Win/2-2.0)",
+    18.45,
+    87.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "dims": [
+      1.4,
+      0.4,
+      1.4
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      1.2,
+      -0.55
+     ],
+     "dims": [
+      1.4,
+      1.95,
+      0.3
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.8,
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     7,
+     12,
+     10
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Butée clipsée dans un trou du rail près de chaque coin (notice p. 19) ; le trou n'est pas coté (pas de dessin du rail) : place estimée",
+   "suit": "rR",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10040405",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2+2.2)+(-5.65)",
+    0.86,
+    "1*99.5+(-6.4)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      3.35,
+      -0.39,
+      -0.3
+     ],
+     "dims": [
+      4.2,
+      0.35,
+      12.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.95,
+      -0.39,
+      4.1
+     ],
+     "dims": [
+      8.4,
+      0.35,
+      4.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.15,
+      -0.39,
+      0.6
+     ],
+     "dims": [
+      2.8,
+      0.35,
+      2.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      4.55,
+      0.39,
+      2.7
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      4.55,
+      0.39,
+      -5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.95,
+      0.39,
+      5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -4.55,
+      0.39,
+      5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     5,
+     -4,
+     5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 128 x 128 x 12 : 4 plots dans les trous du dessous (côté à 37 et 117 du bout, dessin AA-2355633 ; tête / pied à 15 et 80, dessin AA-2355735) ; contour d'après la notice p. 4",
+   "suit": "fB",
+   "couleur": "#AEB3B8"
+  },
+  {
+   "id": "10040409",
+   "nom": "Renfort d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2+2.2)+(-3.65)",
+    10.795,
+    "1*99.5+(-4.4)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      1.35,
+      -0.145,
+      0.6
+     ],
+     "dims": [
+      0.2,
+      20.0,
+      2.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.15,
+      -0.145,
+      2.1
+     ],
+     "dims": [
+      2.8,
+      20.0,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.25,
+      -9.975,
+      0.5
+     ],
+     "dims": [
+      3.0,
+      0.35,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.25,
+      9.975,
+      -0.9
+     ],
+     "dims": [
+      2.4,
+      0.25,
+      6.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.65,
+      9.975,
+      3.0
+     ],
+     "dims": [
+      6.2,
+      0.25,
+      2.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.55,
+      9.005,
+      0.7
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.55,
+      9.005,
+      -3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      9.005,
+      3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.55,
+      9.005,
+      3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     5,
+     8,
+     5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Renfort 84 x 84 x 197 : 4 broches dans les trous du dessus (côté à 37 et 77 du bout, dessin AA-2355633 ; tête / pied à 15 et 40, dessin AA-2355735) ; forme d'après la notice p. 4 et 14",
+   "suit": "fB",
+   "couleur": "#AEB3B8"
+  },
+  {
+   "id": "192494",
+   "nom": "Vis M8 du coin",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2+2.2-3.9)",
+    0.3,
+    "1*(99.5-3.9)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     6,
+     -7,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M8 x 20 par le dessous, dans le pied du renfort (notice p. 17) ; place du trou non cotée",
+   "suit": "fB",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10040405",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2+2.2)+(5.65)",
+    0.86,
+    "1*99.5+(-6.4)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -3.35,
+      -0.39,
+      -0.3
+     ],
+     "dims": [
+      4.2,
+      0.35,
+      12.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.95,
+      -0.39,
+      4.1
+     ],
+     "dims": [
+      8.4,
+      0.35,
+      4.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.15,
+      -0.39,
+      0.6
+     ],
+     "dims": [
+      2.8,
+      0.35,
+      2.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -4.55,
+      0.39,
+      2.7
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -4.55,
+      0.39,
+      -5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.95,
+      0.39,
+      5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      4.55,
+      0.39,
+      5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -5,
+     -4,
+     5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 128 x 128 x 12 : 4 plots dans les trous du dessous (côté à 37 et 117 du bout, dessin AA-2355633 ; tête / pied à 15 et 80, dessin AA-2355735) ; contour d'après la notice p. 4",
+   "suit": "fB",
+   "couleur": "#AEB3B8"
+  },
+  {
+   "id": "10040409",
+   "nom": "Renfort d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2+2.2)+(3.65)",
+    10.795,
+    "1*99.5+(-4.4)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -1.35,
+      -0.145,
+      0.6
+     ],
+     "dims": [
+      0.2,
+      20.0,
+      2.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.15,
+      -0.145,
+      2.1
+     ],
+     "dims": [
+      2.8,
+      20.0,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.25,
+      -9.975,
+      0.5
+     ],
+     "dims": [
+      3.0,
+      0.35,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.25,
+      9.975,
+      -0.9
+     ],
+     "dims": [
+      2.4,
+      0.25,
+      6.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.65,
+      9.975,
+      3.0
+     ],
+     "dims": [
+      6.2,
+      0.25,
+      2.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.55,
+      9.005,
+      0.7
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.55,
+      9.005,
+      -3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      9.005,
+      3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.55,
+      9.005,
+      3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -5,
+     8,
+     5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Renfort 84 x 84 x 197 : 4 broches dans les trous du dessus (côté à 37 et 77 du bout, dessin AA-2355633 ; tête / pied à 15 et 40, dessin AA-2355735) ; forme d'après la notice p. 4 et 14",
+   "suit": "fB",
+   "couleur": "#AEB3B8"
+  },
+  {
+   "id": "192494",
+   "nom": "Vis M8 du coin",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2+2.2-3.9)",
+    0.3,
+    "1*(99.5-3.9)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -6,
+     -7,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M8 x 20 par le dessous, dans le pied du renfort (notice p. 17) ; place du trou non cotée",
+   "suit": "fB",
+   "estime": true,
+   "etiquette": false
+  },
+  {
+   "id": "10040405",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2+2.2)+(5.65)",
+    0.86,
+    "-1*99.5+(6.4)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -3.35,
+      -0.39,
+      0.3
+     ],
+     "dims": [
+      4.2,
+      0.35,
+      12.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.95,
+      -0.39,
+      -4.1
+     ],
+     "dims": [
+      8.4,
+      0.35,
+      4.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.15,
+      -0.39,
+      -0.6
+     ],
+     "dims": [
+      2.8,
+      0.35,
+      2.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -4.55,
+      0.39,
+      -2.7
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -4.55,
+      0.39,
+      5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -1.95,
+      0.39,
+      -5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      4.55,
+      0.39,
+      -5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -5,
+     -4,
+     -5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 128 x 128 x 12 : 4 plots dans les trous du dessous (côté à 37 et 117 du bout, dessin AA-2355633 ; tête / pied à 15 et 80, dessin AA-2355735) ; contour d'après la notice p. 4",
+   "suit": "hB",
+   "couleur": "#AEB3B8"
+  },
+  {
+   "id": "10040409",
+   "nom": "Renfort d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2+2.2)+(3.65)",
+    10.795,
+    "-1*99.5+(4.4)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -1.35,
+      -0.145,
+      -0.6
+     ],
+     "dims": [
+      0.2,
+      20.0,
+      2.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.15,
+      -0.145,
+      -2.1
+     ],
+     "dims": [
+      2.8,
+      20.0,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.25,
+      -9.975,
+      -0.5
+     ],
+     "dims": [
+      3.0,
+      0.35,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.25,
+      9.975,
+      0.9
+     ],
+     "dims": [
+      2.4,
+      0.25,
+      6.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.65,
+      9.975,
+      -3.0
+     ],
+     "dims": [
+      6.2,
+      0.25,
+      2.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.55,
+      9.005,
+      -0.7
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.55,
+      9.005,
+      3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      9.005,
+      -3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.55,
+      9.005,
+      -3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     -5,
+     8,
+     -5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Renfort 84 x 84 x 197 : 4 broches dans les trous du dessus (côté à 37 et 77 du bout, dessin AA-2355633 ; tête / pied à 15 et 40, dessin AA-2355735) ; forme d'après la notice p. 4 et 14",
+   "suit": "hB",
+   "couleur": "#AEB3B8"
+  },
+  {
+   "id": "192494",
+   "nom": "Vis M8 du coin",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2+2.2-3.9)",
+    0.3,
+    "-1*(99.5-3.9)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -6,
+     -7,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M8 x 20 par le dessous, dans le pied du renfort (notice p. 17) ; place du trou non cotée",
+   "suit": "hB",
+   "estime": true,
+   "etiquette": false
+  },
+  {
+   "id": "10040405",
+   "nom": "Plaque d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2+2.2)+(-5.65)",
+    0.86,
+    "-1*99.5+(6.4)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      3.35,
+      -0.39,
+      0.3
+     ],
+     "dims": [
+      4.2,
+      0.35,
+      12.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.95,
+      -0.39,
+      -4.1
+     ],
+     "dims": [
+      8.4,
+      0.35,
+      4.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.15,
+      -0.39,
+      -0.6
+     ],
+     "dims": [
+      2.8,
+      0.35,
+      2.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      4.55,
+      0.39,
+      -2.7
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      4.55,
+      0.39,
+      5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.95,
+      0.39,
+      -5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -4.55,
+      0.39,
+      -5.3
+     ],
+     "d": 0.8,
+     "len": 1.2
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     5,
+     -4,
+     -5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Plaque 128 x 128 x 12 : 4 plots dans les trous du dessous (côté à 37 et 117 du bout, dessin AA-2355633 ; tête / pied à 15 et 80, dessin AA-2355735) ; contour d'après la notice p. 4",
+   "suit": "hB",
+   "couleur": "#AEB3B8",
+   "etiquette": true
+  },
+  {
+   "id": "10040409",
+   "nom": "Renfort d'angle",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2+2.2)+(-3.65)",
+    10.795,
+    "-1*99.5+(4.4)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      1.35,
+      -0.145,
+      -0.6
+     ],
+     "dims": [
+      0.2,
+      20.0,
+      2.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.15,
+      -0.145,
+      -2.1
+     ],
+     "dims": [
+      2.8,
+      20.0,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.25,
+      -9.975,
+      -0.5
+     ],
+     "dims": [
+      3.0,
+      0.35,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.25,
+      9.975,
+      0.9
+     ],
+     "dims": [
+      2.4,
+      0.25,
+      6.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.65,
+      9.975,
+      -3.0
+     ],
+     "dims": [
+      6.2,
+      0.25,
+      2.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.55,
+      9.005,
+      -0.7
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.55,
+      9.005,
+      3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      9.005,
+      -3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.55,
+      9.005,
+      -3.3
+     ],
+     "d": 0.85,
+     "len": 1.7
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 4,
+    "depl": [
+     5,
+     8,
+     -5
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Renfort 84 x 84 x 197 : 4 broches dans les trous du dessus (côté à 37 et 77 du bout, dessin AA-2355633 ; tête / pied à 15 et 40, dessin AA-2355735) ; forme d'après la notice p. 4 et 14",
+   "suit": "hB",
+   "couleur": "#AEB3B8",
+   "etiquette": true
+  },
+  {
+   "id": "192494",
+   "nom": "Vis M8 du coin",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2+2.2-3.9)",
+    0.3,
+    "-1*(99.5-3.9)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.6,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "d": 0.8,
+     "len": 2.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.7200000000000001,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     6,
+     -7,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M8 x 20 par le dessous, dans le pied du renfort (notice p. 17) ; place du trou non cotée",
+   "suit": "hB",
+   "estime": true,
+   "etiquette": true
+  },
+  {
+   "id": "10040438",
+   "nom": "Support de longeron",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    0,
+    13.379999999999999,
+    -97.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -3.5,
+      0,
+      0.07
+     ],
+     "dims": [
+      2.65,
+      5.06,
+      0.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.5,
+      0,
+      0.07
+     ],
+     "dims": [
+      2.65,
+      5.06,
+      0.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.5,
+      1.5
+     ],
+     "dims": [
+      4.3,
+      0.14,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.15,
+      0,
+      1.5
+     ],
+     "dims": [
+      0.14,
+      5.06,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.15,
+      0,
+      1.5
+     ],
+     "dims": [
+      0.14,
+      5.06,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 4,
+    "depl": [
+     0,
+     12,
+     8
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 43 : 96 x 50,6, 2 ailes à ±35 (dessin AA-2355735, détail A : colonnes à 70) ; hauteur : trous ø5 à 59 du haut, ø10 à 81,5 (jeu du haut) ; forme d'après la notice p. 4 et 8",
+   "suit": "hB",
+   "couleur": "#AEB3B8",
+   "cle": "sup-1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du support",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -3.5,
+    14.749999999999998,
+    -97.14999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 1.5,
+    "depl": [
+     -5.25,
+     8,
+     7
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 dans le trou ø5 x 19 à 59 du haut (dessin AA-2355735, détail A) ; notice p. 9 : 4 vis",
+   "suit": "hB"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro de la tête ou du pied (restée en place)",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -3.5,
+    6.749999999999998,
+    -97.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 2.0,
+    "ligne": false
+   },
+   "note": "Vis posée en usine dans le trou ø5 à 139 du haut (dessins AA-2355691 : 4 vis par planche, AA-2355735 détail A) ; non desserrée par la notice",
+   "suit": "hB"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -3.5,
+    12.499999999999998,
+    -97.16
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4.55,
+     6,
+     6
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 x 13,5 dans le trou ø10 x 16 à 81,5 du haut (dessin AA-2355735, détail A)",
+   "suit": "hB"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -3.5,
+    12.499999999999998,
+    -97.16
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 3.2,
+    "depl": [
+     -4.55,
+     11,
+     9
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "hB"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du support",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    3.5,
+    14.749999999999998,
+    -97.14999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 1.5,
+    "depl": [
+     5.25,
+     8,
+     7
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 dans le trou ø5 x 19 à 59 du haut (dessin AA-2355735, détail A) ; notice p. 9 : 4 vis",
+   "suit": "hB"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro de la tête ou du pied (restée en place)",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    3.5,
+    6.749999999999998,
+    -97.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "echelle": 2.0,
+    "ligne": false
+   },
+   "note": "Vis posée en usine dans le trou ø5 à 139 du haut (dessins AA-2355691 : 4 vis par planche, AA-2355735 détail A) ; non desserrée par la notice",
+   "suit": "hB"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    3.5,
+    12.499999999999998,
+    -97.16
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4.55,
+     6,
+     6
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 x 13,5 dans le trou ø10 x 16 à 81,5 du haut (dessin AA-2355735, détail A)",
+   "suit": "hB"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    3.5,
+    12.499999999999998,
+    -97.16
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 3.2,
+    "depl": [
+     4.55,
+     11,
+     9
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "hB"
+  },
+  {
+   "id": "10040438",
+   "nom": "Support de longeron",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    0,
+    13.379999999999999,
+    97.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -3.5,
+      0,
+      -0.07
+     ],
+     "dims": [
+      2.65,
+      5.06,
+      0.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      3.5,
+      0,
+      -0.07
+     ],
+     "dims": [
+      2.65,
+      5.06,
+      0.14
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -2.5,
+      -1.5
+     ],
+     "dims": [
+      4.3,
+      0.14,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -2.15,
+      0,
+      -1.5
+     ],
+     "dims": [
+      0.14,
+      5.06,
+      3.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      2.15,
+      0,
+      -1.5
+     ],
+     "dims": [
+      0.14,
+      5.06,
+      3.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 4,
+    "depl": [
+     0,
+     12,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support 43 : 96 x 50,6, 2 ailes à ±35 (dessin AA-2355735, détail A : colonnes à 70) ; hauteur : trous ø5 à 59 du haut, ø10 à 81,5 (jeu du haut) ; forme d'après la notice p. 4 et 8",
+   "suit": "fB",
+   "couleur": "#AEB3B8",
+   "cle": "sup1",
+   "etiquette": true
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du support",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -3.5,
+    14.749999999999998,
+    97.14999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 1.5,
+    "depl": [
+     -5.25,
+     8,
+     -7
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 dans le trou ø5 x 19 à 59 du haut (dessin AA-2355735, détail A) ; notice p. 9 : 4 vis",
+   "suit": "fB"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro de la tête ou du pied (restée en place)",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -3.5,
+    6.749999999999998,
+    97.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "echelle": 2.0,
+    "ligne": false
+   },
+   "note": "Vis posée en usine dans le trou ø5 à 139 du haut (dessins AA-2355691 : 4 vis par planche, AA-2355735 détail A) ; non desserrée par la notice",
+   "suit": "fB"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -3.5,
+    12.499999999999998,
+    97.16
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4.55,
+     6,
+     -6
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 x 13,5 dans le trou ø10 x 16 à 81,5 du haut (dessin AA-2355735, détail A)",
+   "suit": "fB"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -3.5,
+    12.499999999999998,
+    97.16
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 3.2,
+    "depl": [
+     -4.55,
+     11,
+     -9
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "fB"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du support",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    3.5,
+    14.749999999999998,
+    97.14999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 1.5,
+    "depl": [
+     5.25,
+     8,
+     -7
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 dans le trou ø5 x 19 à 59 du haut (dessin AA-2355735, détail A) ; notice p. 9 : 4 vis",
+   "suit": "fB"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro de la tête ou du pied (restée en place)",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    3.5,
+    6.749999999999998,
+    97.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.125,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.25,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "echelle": 2.0,
+    "ligne": false
+   },
+   "note": "Vis posée en usine dans le trou ø5 à 139 du haut (dessins AA-2355691 : 4 vis par planche, AA-2355735 détail A) ; non desserrée par la notice",
+   "suit": "fB"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    3.5,
+    12.499999999999998,
+    97.16
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4.55,
+     6,
+     -6
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 x 13,5 dans le trou ø10 x 16 à 81,5 du haut (dessin AA-2355735, détail A)",
+   "suit": "fB"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    3.5,
+    12.499999999999998,
+    97.16
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 3.2,
+    "depl": [
+     4.55,
+     11,
+     -9
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "fB"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    -86.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     -8.64
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    -76.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     -7.68
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    -54.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     -5.44
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    -19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     -1.92
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    19.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     1.92
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    54.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     5.44
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    76.8
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     7.68
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "1*(Win/2-0.22)",
+    16.25,
+    86.4
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -4,
+     10,
+     8.64
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rR"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2-0.2)",
+    15.749999999999998,
+    -81.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -5,
+     8,
+     -8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 dans un des 3 trous ø10 x 16 de la rangée à 49 du haut, à 0 et ±816 du milieu (dessin AA-2355633, détail A ; notice p. 7 : 6 manchons)",
+   "suit": "rR"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2-0.2)",
+    15.749999999999998,
+    -81.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3.2,
+    "depl": [
+     -5,
+     13,
+     -8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "rR"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2-0.2)",
+    15.749999999999998,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -5,
+     8,
+     0.0
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 dans un des 3 trous ø10 x 16 de la rangée à 49 du haut, à 0 et ±816 du milieu (dessin AA-2355633, détail A ; notice p. 7 : 6 manchons)",
+   "suit": "rR"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2-0.2)",
+    15.749999999999998,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3.2,
+    "depl": [
+     -5,
+     13,
+     0.0
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "rR"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2-0.2)",
+    15.749999999999998,
+    81.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     -5,
+     8,
+     8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 dans un des 3 trous ø10 x 16 de la rangée à 49 du haut, à 0 et ±816 du milieu (dessin AA-2355633, détail A ; notice p. 7 : 6 manchons)",
+   "suit": "rR"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "1*(Win/2-0.2)",
+    15.749999999999998,
+    81.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3.2,
+    "depl": [
+     -5,
+     13,
+     8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "rR"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    -86.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     -8.64
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    -76.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     -7.68
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    -54.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     -5.44
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    -19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     -1.92
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    19.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     1.92
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    54.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     5.44
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    76.8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     7.68
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis Euro du rail",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    "-1*(Win/2-0.22)",
+    16.25,
+    86.4
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.115,
+      0
+     ],
+     "d": 1.15,
+     "len": 0.23,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.95,
+      0
+     ],
+     "d": 0.66,
+     "len": 1.9,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.24000000000000002,
+      0
+     ],
+     "d": 0.5175,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     4,
+     10,
+     8.64
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis Euro ø6,6 x 19 prémontée, 8 par côté, dans les trous ø5 x 19 de la rangée à 44 du haut (dessin AA-2355633, détail A ; prémonté AA-2355674) ; notice p. 7 : 16 vis",
+   "suit": "rL",
+   "etiquette": true
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2-0.2)",
+    15.749999999999998,
+    -81.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     5,
+     8,
+     -8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 dans un des 3 trous ø10 x 16 de la rangée à 49 du haut, à 0 et ±816 du milieu (dessin AA-2355633, détail A ; notice p. 7 : 6 manchons)",
+   "suit": "rL"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2-0.2)",
+    15.749999999999998,
+    -81.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3.2,
+    "depl": [
+     5,
+     13,
+     -8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "rL"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2-0.2)",
+    15.749999999999998,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     5,
+     8,
+     0.0
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 dans un des 3 trous ø10 x 16 de la rangée à 49 du haut, à 0 et ±816 du milieu (dessin AA-2355633, détail A ; notice p. 7 : 6 manchons)",
+   "suit": "rL"
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2-0.2)",
+    15.749999999999998,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3.2,
+    "depl": [
+     5,
+     13,
+     0.0
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "rL"
+  },
+  {
+   "id": "130884",
+   "nom": "Cheville à clipser (manchon)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2-0.2)",
+    15.749999999999998,
+    81.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.675,
+      0
+     ],
+     "d": 1.0,
+     "len": 1.35,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 1.4,
+     "len": 0.2,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 2.0,
+    "depl": [
+     5,
+     8,
+     8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Manchon ø10 dans un des 3 trous ø10 x 16 de la rangée à 49 du haut, à 0 et ±816 du milieu (dessin AA-2355633, détail A ; notice p. 7 : 6 manchons)",
+   "suit": "rL",
+   "etiquette": true
+  },
+  {
+   "id": "130886",
+   "nom": "Cheville à clipser (goupille)",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    "-1*(Win/2-0.2)",
+    15.749999999999998,
+    81.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.55,
+      0
+     ],
+     "d": 0.45,
+     "len": 1.5,
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.15,
+     "matiere": "plastique_gris"
+    }
+   ],
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3.2,
+    "depl": [
+     5,
+     13,
+     8.16
+    ],
+    "echelle": 3.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Goupille ø4,5 x 15 dans le manchon",
+   "suit": "rL",
+   "etiquette": true
+  },
+  {
+   "id": "100002",
+   "nom": "Clé à six pans 5 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    "Win/2+14",
+    0.3,
+    70
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.0,
+      0
+     ],
+     "d": 0.5,
+     "len": 8.0
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      1.25,
+      8.0,
+      0
+     ],
+     "d": 0.5,
+     "len": 2.5,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "echelle": 2.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Clé 5 mm, longueur 48, notice p. 3 et 17",
+   "outil": true
+  }
+ ],
+ "vue": {
+  "demonte": [
+   0.45,
+   0.55,
+   0.75
+  ]
+ }
+}

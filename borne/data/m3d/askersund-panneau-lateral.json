@@ -1,0 +1,228 @@
+{
+ "notice": "AA-716089-2",
+ "titre": "ASKERSUND / RINGHULT panneau latéral de finition",
+ "sources": {
+  "cotes": "dessins PDoc AA-1905793-5 et AA-919126-10 (Cover panels : 390x1060x12 et 615x800x12)",
+  "montage": "notice AA-716089-2, p.4 (étapes 1 et 2)"
+ },
+ "params": {
+  "L": 39,
+  "H": 106,
+  "ep": 1.2
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 4 vis depuis l'intérieur du caisson",
+   "notice": "étape 2 (p.4) : 4 vis 117494, panneau serré par 2 serre-joints"
+  },
+  {
+   "titre": "Retirer le panneau latéral",
+   "notice": "étape 1 (p.4) : panneau posé au ras de l'avant du caisson, chant décor vers l'avant"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "panneau",
+   "id": "pd-panneau",
+   "nom": "Panneau latéral de finition",
+   "dims": [
+    "L",
+    "H",
+    "ep"
+   ],
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 14.0
+   },
+   "note": "Panneau 12 mm d'épaisseur (EU) : 390 x 1060 ou 615 x 800 (dessins Cover panels). Se pose contre le côté du caisson, au ras de l'avant."
+  },
+  {
+   "id": "117494",
+   "nom": "Vis",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "matiere": "zinc",
+   "estime": true,
+   "pos": [
+    "-L/2+3.0",
+    6.0,
+    1.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 3.0
+   },
+   "note": "Vis ø4 x 27 : traverse le côté du caisson (18) et entre de 9 mm dans le dos du panneau (notice p.4 étape 2, 4x). Positions non cotées : 2 en haut et 2 en bas, vers l'avant et vers l'arrière."
+  },
+  {
+   "id": "117494",
+   "nom": "Vis",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "matiere": "zinc",
+   "estime": true,
+   "pos": [
+    "-L/2+3.0",
+    "H-6.0",
+    1.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 3.0
+   },
+   "note": "Vis ø4 x 27 : traverse le côté du caisson (18) et entre de 9 mm dans le dos du panneau (notice p.4 étape 2, 4x). Positions non cotées : 2 en haut et 2 en bas, vers l'avant et vers l'arrière."
+  },
+  {
+   "id": "117494",
+   "nom": "Vis",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "matiere": "zinc",
+   "estime": true,
+   "pos": [
+    "L/2-3.0",
+    6.0,
+    1.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 3.0
+   },
+   "note": "Vis ø4 x 27 : traverse le côté du caisson (18) et entre de 9 mm dans le dos du panneau (notice p.4 étape 2, 4x). Positions non cotées : 2 en haut et 2 en bas, vers l'avant et vers l'arrière."
+  },
+  {
+   "id": "117494",
+   "nom": "Vis",
+   "type": "vis",
+   "len": 2.7,
+   "d": 0.4,
+   "tete": "euro",
+   "matiere": "zinc",
+   "estime": true,
+   "pos": [
+    "L/2-3.0",
+    "H-6.0",
+    1.05
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "etiquette": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 3.0
+   },
+   "note": "Vis ø4 x 27 : traverse le côté du caisson (18) et entre de 9 mm dans le dos du panneau (notice p.4 étape 2, 4x). Positions non cotées : 2 en haut et 2 en bas, vers l'avant et vers l'arrière."
+  },
+  {
+   "id": "cote-caisson-0",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BCBE",
+   "pos": [
+    0,
+    6.0,
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "L-2",
+      5.0,
+      1.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "cote-caisson-1",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BCBE",
+   "pos": [
+    0,
+    "H-6.0",
+    1.5
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      "L-2",
+      5.0,
+      1.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

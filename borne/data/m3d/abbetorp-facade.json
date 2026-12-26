@@ -1,0 +1,620 @@
+{
+ "notice": "AA-2102178-2",
+ "titre": "ABBETORP façade de tiroir sous four 60 x 9,4",
+ "sources": {
+  "cotes": "dessins PDoc 2102823, 2102960, 2103239",
+  "montage": "notice AA-2102178-2, étapes 1 et 2 (p. 7 et 8)"
+ },
+ "params": {
+  "L": 59.55,
+  "H": 9.4,
+  "P": 1.8
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Décoller les 2 butoirs du meuble",
+   "notice": "étape 3 (p. 9)"
+  },
+  {
+   "titre": "Retirer les 2 caches des côtés du tiroir",
+   "notice": "p. 5, remis à l'étape 2 (p. 8)"
+  },
+  {
+   "titre": "Décliqueter la façade du tiroir",
+   "notice": "étape 2 (p. 8)"
+  },
+  {
+   "titre": "Dévisser les 4 vis et retirer les 2 fixations",
+   "notice": "étape 1 (p. 7)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "fa",
+   "id": "pd-facade",
+   "nom": "Façade",
+   "dims": [
+    "L",
+    "H",
+    "P"
+   ],
+   "pos": [
+    0,
+    4.7,
+    0
+   ],
+   "fil": "x",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 25
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -26.525,
+       -3.2,
+       0
+      ],
+      [
+       -26.525,
+       0.0,
+       0
+      ],
+      [
+       26.525,
+       -3.2,
+       0
+      ],
+      [
+       26.525,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "note": "595,5 x 94 ; épaisseur 18 / 16 / 19 selon l'article. Trous ø5 prof. 13 : 32,5 du bout, 15 et 47 du bas (dessins 2102823, 2103239). Sens de sortie (vers l'avant) estimé : la notice p. 8 montre la façade qui se clipse sur le tiroir."
+  },
+  {
+   "id": "fixation-tiroir",
+   "nom": "Fixation de tiroir",
+   "type": "assemblage",
+   "pos": [
+    -26.525,
+    3.1,
+    "-P/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.2,
+      5.6
+     ],
+     "pos": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      1.4,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.65,
+      0
+     ]
+    }
+   ],
+   "matiere": "acier",
+   "suit": "fa",
+   "estime": true,
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.0,
+    "echelle": 1.0
+   },
+   "note": "Fixation du tiroir, 2 par façade (notice p. 7 et 8) : elle n'est pas dans la liste de quincaillerie de la notice. Forme simplifiée d'après le dessin de la p. 7."
+  },
+  {
+   "id": "100325",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -26.525,
+    1.5,
+    "-P/2-0.2+0.8"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fa",
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 3
+   },
+   "note": "EUROSCREW CX 6.2x16 : traverse le pied de la fixation et entre de 13 mm dans la façade (trou ø5 prof. 13)."
+  },
+  {
+   "id": "100325",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    -26.525,
+    4.7,
+    "-P/2-0.2+0.8"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fa",
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 3
+   },
+   "note": "EUROSCREW CX 6.2x16 : traverse le pied de la fixation et entre de 13 mm dans la façade (trou ø5 prof. 13)."
+  },
+  {
+   "id": "fixation-tiroir",
+   "nom": "Fixation de tiroir",
+   "type": "assemblage",
+   "pos": [
+    26.525,
+    3.1,
+    "-P/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.2,
+      5.6
+     ],
+     "pos": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      1.4,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      1.65,
+      0
+     ]
+    }
+   ],
+   "matiere": "acier",
+   "suit": "fa",
+   "estime": true,
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "sortie": 4.0,
+    "echelle": 1.0
+   },
+   "note": "Fixation du tiroir, 2 par façade (notice p. 7 et 8) : elle n'est pas dans la liste de quincaillerie de la notice. Forme simplifiée d'après le dessin de la p. 7."
+  },
+  {
+   "id": "100325",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    26.525,
+    1.5,
+    "-P/2-0.2+0.8"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fa",
+   "etiquette": false,
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 3
+   },
+   "note": "EUROSCREW CX 6.2x16 : traverse le pied de la fixation et entre de 13 mm dans la façade (trou ø5 prof. 13)."
+  },
+  {
+   "id": "100325",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "pos": [
+    26.525,
+    4.7,
+    "-P/2-0.2+0.8"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fa",
+   "etiquette": true,
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 3
+   },
+   "note": "EUROSCREW CX 6.2x16 : traverse le pied de la fixation et entre de 13 mm dans la façade (trou ø5 prof. 13)."
+  },
+  {
+   "id": "cote-tiroir-g",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BCBE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      5.4,
+      9.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "pos": [
+    -28.2,
+    3.4,
+    "-P/2-4.6"
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "montant-meuble-g",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BCBE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      2.6,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "pos": [
+    -28.9,
+    11.0,
+    "-P/2-1.2"
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -28.9,
+    11.0,
+    "-P/2+0.09"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.18,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 1,
+    "sortie": 5.0,
+    "echelle": 4
+   },
+   "note": "Butoir ø 8 x 1,8 collé sur le meuble (p. 9) ; emplacement lu sur le dessin, sans cote."
+  },
+  {
+   "id": "114971",
+   "nom": "Cache de côté de tiroir",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -27.65,
+    3.4,
+    "-P/2-5.0"
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      2.6,
+      5.5
+     ],
+     "arrondi": 0.1,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "etiquette": false,
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.01,
+    "depl": [
+     6,
+     4,
+     -3
+    ],
+    "echelle": 1.8
+   },
+   "note": "Cache du côté du tiroir (p. 5 et 8) : forme d'après le dessin, taille et position non cotées."
+  },
+  {
+   "id": "cote-tiroir-d",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BCBE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      5.4,
+      9.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "pos": [
+    28.2,
+    3.4,
+    "-P/2-4.6"
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "montant-meuble-d",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BCBE",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      2.6,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "pos": [
+    28.9,
+    11.0,
+    "-P/2-1.2"
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    28.9,
+    11.0,
+    "-P/2+0.09"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.18,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "etiquette": true,
+   "demontage": {
+    "etape": 1,
+    "sortie": 5.0,
+    "echelle": 4
+   },
+   "note": "Butoir ø 8 x 1,8 collé sur le meuble (p. 9) ; emplacement lu sur le dessin, sans cote."
+  },
+  {
+   "id": "114971",
+   "nom": "Cache de côté de tiroir",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    27.65,
+    3.4,
+    "-P/2-5.0"
+   ],
+   "estime": true,
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      2.6,
+      5.5
+     ],
+     "arrondi": 0.1,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "etiquette": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 0.01,
+    "depl": [
+     -6,
+     4,
+     -3
+    ],
+    "echelle": 1.8
+   },
+   "note": "Cache du côté du tiroir (p. 5 et 8) : forme d'après le dessin, taille et position non cotées."
+  }
+ ]
+}
