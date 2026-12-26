@@ -1,0 +1,246 @@
+{
+ "notice": "AA-10128-15",
+ "titre": "LACK étagère murale 190x26",
+ "sources": {
+  "cotes": "dessin PDoc AA-578693-7 (étagère 1900 x 260 x 47)",
+  "montage": "notice AA-10128-15, p.8 (étapes 1-2) et p.9 (étapes 3-4)"
+ },
+ "params": {
+  "L": 190,
+  "ep": 4.7,
+  "P": 26
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 2 vis sous l'étagère",
+   "notice": "étape 4 (p.9) : 2 vis 109053 / 109054"
+  },
+  {
+   "titre": "Faire glisser l'étagère hors des tiges",
+   "notice": "étape 3 (p.9)"
+  },
+  {
+   "titre": "Décrocher le support du mur",
+   "notice": "étape 2 (p.8) : 8 vis dans le mur, non fournies"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "etagere",
+   "id": "pd-etagere",
+   "nom": "Étagère 190 x 26",
+   "dims": [
+    "L",
+    "ep",
+    "P"
+   ],
+   "pos": [
+    0,
+    60.0,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     45.0
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.0,
+     "pts": [
+      [
+       -57.6,
+       0,
+       -13.0
+      ],
+      [
+       0,
+       0,
+       -13.0
+      ],
+      [
+       57.6,
+       0,
+       -13.0
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.15,
+     "pts": [
+      [
+       -57.6,
+       -2.35,
+       -7.9
+      ],
+      [
+       57.6,
+       -2.35,
+       -7.9
+      ]
+     ]
+    }
+   ],
+   "note": "1900 x 260 x 47 (dessin 578693), 3 trous ø20 profonds de 232 dans le chant arrière, à 374 / 950 / 1526 du bout."
+  },
+  {
+   "cle": "support",
+   "id": "139395",
+   "nom": "Support mural 3 tiges",
+   "type": "assemblage",
+   "matiere": "noir",
+   "estime": true,
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    0,
+    60.0,
+    -13.15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      126.0,
+      3.0,
+      0.3
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 22.5,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      -57.6,
+      0,
+      11.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 22.5,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      11.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 22.5,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      57.6,
+      0,
+      11.4
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     15.0
+    ],
+    "echelle": 1.0
+   },
+   "note": "Support L=1260, 3 tiges au pas de 576 mm (= trous de l'étagère). Largeur et épaisseur de la plaque, longueur et diamètre des tiges non cotés : estimés (les tiges entrent dans les trous ø20 x 232)."
+  },
+  {
+   "id": "109053",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.35,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "estime": true,
+   "pos": [
+    -57.6,
+    58.9,
+    -7.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 3.5
+   },
+   "note": "Vis ø3,5 x 25 posée par dessous dans le trou ø3 x 15, à 374 mm de chaque bout (dessin 578693). Distance au chant arrière non cotée : environ 51 mm, lus à l'échelle sur la vue de dessus du dessin 578693 (estimée)."
+  },
+  {
+   "id": "109053",
+   "nom": "Petite vis",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.35,
+   "tete": "fraisee",
+   "matiere": "zinc",
+   "estime": true,
+   "pos": [
+    57.6,
+    58.9,
+    -7.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 3.5
+   },
+   "note": "Vis ø3,5 x 25 posée par dessous dans le trou ø3 x 15, à 374 mm de chaque bout (dessin 578693). Distance au chant arrière non cotée : environ 51 mm, lus à l'échelle sur la vue de dessus du dessin 578693 (estimée)."
+  }
+ ]
+}

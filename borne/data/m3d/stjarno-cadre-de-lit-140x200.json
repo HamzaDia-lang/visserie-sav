@@ -5,7 +5,9 @@
   "cotes": "dessins PDoc 2409159, 2409221, 2410043, 2409239, 2410051, 2409265, 2410052, 2410050, 2409298",
   "montage": "notice AA-2425829-2, étapes 1 à 11"
  },
- "params": {},
+ "params": {
+  "W": 0
+ },
  "etapes": [
   {
    "titre": "Décoller les bandes de feutre",
@@ -63,7 +65,8 @@
    "couleur": "#333437",
    "demontage": {
     "etape": 9
-   }
+   },
+   "si": "W!=1"
   },
   {
    "cle": "tb2",
@@ -85,7 +88,8 @@
     "etape": 9
    },
    "suit": "tb",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "id": "pd-tete-bas",
@@ -386,7 +390,354 @@
     "etape": 9
    },
    "suit": "tb",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
+  },
+  {
+   "cle": "tb",
+   "id": "pd-tete-bas",
+   "nom": "Bas de la tête de lit",
+   "dims": [
+    2.2,
+    40,
+    2.9
+   ],
+   "pos": [
+    -81.3,
+    20.0,
+    -101.6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 9
+   },
+   "si": "W==1"
+  },
+  {
+   "cle": "tb2",
+   "id": "pd-tete-bas",
+   "nom": "Bas de la tête de lit",
+   "dims": [
+    2.2,
+    40,
+    2.9
+   ],
+   "pos": [
+    81.3,
+    20.0,
+    -101.6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 9
+   },
+   "suit": "tb",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "id": "pd-tete-bas",
+   "nom": "pd-tete-bas",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 3.0,
+     "points": [
+      [
+       -81.3,
+       0.5,
+       -101.6
+      ],
+      [
+       -81.3,
+       53.75,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 2.5,
+     "points": [
+      [
+       -81.3,
+       53.6,
+       -101.6
+      ],
+      [
+       -81.3,
+       61.15,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 3.0,
+     "points": [
+      [
+       81.3,
+       0.5,
+       -101.6
+      ],
+      [
+       81.3,
+       53.75,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 2.5,
+     "points": [
+      [
+       81.3,
+       53.6,
+       -101.6
+      ],
+      [
+       81.3,
+       61.15,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      159.6,
+      3.0,
+      2.2
+     ],
+     "pos": [
+      0,
+      27.5,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      159.6,
+      3.0,
+      2.2
+     ],
+     "pos": [
+      0,
+      40.9,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      159.6,
+      10.4,
+      0.09
+     ],
+     "pos": [
+      0,
+      34.2,
+      -101.7
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      8.4,
+      10.4,
+      0.25
+     ],
+     "pos": [
+      0,
+      34.2,
+      -101.56
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      1.4,
+      0.5
+     ],
+     "pos": [
+      -2.1,
+      29.9,
+      -101.22
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      1.4,
+      0.5
+     ],
+     "pos": [
+      2.1,
+      29.9,
+      -101.22
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.7,
+      0.5,
+      0.5
+     ],
+     "pos": [
+      0,
+      30.55,
+      -101.22
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       0.3
+      ],
+      [
+       2.6,
+       0.3
+      ],
+      [
+       2.6,
+       0.9
+      ],
+      [
+       1.93,
+       2.0
+      ],
+      [
+       1.93,
+       2.8
+      ],
+      [
+       1.51,
+       2.8
+      ]
+     ],
+     "pos": [
+      -81.3,
+      0,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.1,
+     "len": 0.5,
+     "pos": [
+      -81.3,
+      0.25,
+      -101.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1E1E1F"
+    },
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       0.3
+      ],
+      [
+       2.6,
+       0.3
+      ],
+      [
+       2.6,
+       0.9
+      ],
+      [
+       1.93,
+       2.0
+      ],
+      [
+       1.93,
+       2.8
+      ],
+      [
+       1.51,
+       2.8
+      ]
+     ],
+     "pos": [
+      81.3,
+      0,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.1,
+     "len": 0.5,
+     "pos": [
+      81.3,
+      0.25,
+      -101.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1E1E1F"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 9
+   },
+   "suit": "tb",
+   "partie": true,
+   "si": "W==1"
   },
   {
    "cle": "th",
@@ -912,7 +1263,580 @@
     "etape": 9
    },
    "suit": "th",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
+  },
+  {
+   "id": "pd-tete-haut",
+   "nom": "pd-tete-haut",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 3.0,
+     "points": [
+      [
+       -81.3,
+       53.75,
+       -101.6
+      ],
+      [
+       -81.3,
+       122.8,
+       -101.6
+      ],
+      [
+       -80.959,
+       125.388,
+       -101.6
+      ],
+      [
+       -79.96,
+       127.8,
+       -101.6
+      ],
+      [
+       -78.371,
+       129.871,
+       -101.6
+      ],
+      [
+       -76.3,
+       131.46,
+       -101.6
+      ],
+      [
+       -73.888,
+       132.459,
+       -101.6
+      ],
+      [
+       -71.3,
+       132.8,
+       -101.6
+      ],
+      [
+       71.3,
+       132.8,
+       -101.6
+      ],
+      [
+       73.888,
+       132.459,
+       -101.6
+      ],
+      [
+       76.3,
+       131.46,
+       -101.6
+      ],
+      [
+       78.371,
+       129.871,
+       -101.6
+      ],
+      [
+       79.96,
+       127.8,
+       -101.6
+      ],
+      [
+       80.959,
+       125.388,
+       -101.6
+      ],
+      [
+       81.3,
+       122.8,
+       -101.6
+      ],
+      [
+       81.3,
+       53.75,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 2.5,
+     "points": [
+      [
+       -81.3,
+       114.05,
+       -101.6
+      ],
+      [
+       81.3,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 2.5,
+     "points": [
+      [
+       -81.3,
+       57.45,
+       -101.6
+      ],
+      [
+       81.3,
+       57.45,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       -57.65,
+       57.45,
+       -101.6
+      ],
+      [
+       -57.65,
+       110.2,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      -57.65,
+      111.2,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "points": [
+      [
+       -59.9,
+       114.05,
+       -101.6
+      ],
+      [
+       -55.4,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 3.6,
+     "points": [
+      [
+       -59.0,
+       114.05,
+       -101.6
+      ],
+      [
+       -56.3,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       -34.59,
+       57.45,
+       -101.6
+      ],
+      [
+       -34.59,
+       110.2,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      -34.59,
+      111.2,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "points": [
+      [
+       -36.84,
+       114.05,
+       -101.6
+      ],
+      [
+       -32.34,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 3.6,
+     "points": [
+      [
+       -35.94,
+       114.05,
+       -101.6
+      ],
+      [
+       -33.24,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       -11.53,
+       57.45,
+       -101.6
+      ],
+      [
+       -11.53,
+       110.2,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      -11.53,
+      111.2,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "points": [
+      [
+       -13.78,
+       114.05,
+       -101.6
+      ],
+      [
+       -9.28,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 3.6,
+     "points": [
+      [
+       -12.88,
+       114.05,
+       -101.6
+      ],
+      [
+       -10.18,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       11.53,
+       57.45,
+       -101.6
+      ],
+      [
+       11.53,
+       110.2,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      11.53,
+      111.2,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "points": [
+      [
+       9.28,
+       114.05,
+       -101.6
+      ],
+      [
+       13.78,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 3.6,
+     "points": [
+      [
+       10.18,
+       114.05,
+       -101.6
+      ],
+      [
+       12.88,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       34.59,
+       57.45,
+       -101.6
+      ],
+      [
+       34.59,
+       110.2,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      34.59,
+      111.2,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "points": [
+      [
+       32.34,
+       114.05,
+       -101.6
+      ],
+      [
+       36.84,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 3.6,
+     "points": [
+      [
+       33.24,
+       114.05,
+       -101.6
+      ],
+      [
+       35.94,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       57.65,
+       57.45,
+       -101.6
+      ],
+      [
+       57.65,
+       110.2,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      57.65,
+      111.2,
+      -101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "points": [
+      [
+       55.4,
+       114.05,
+       -101.6
+      ],
+      [
+       59.9,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 3.6,
+     "points": [
+      [
+       56.3,
+       114.05,
+       -101.6
+      ],
+      [
+       59.0,
+       114.05,
+       -101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 9
+   },
+   "suit": "th",
+   "partie": true,
+   "si": "W==1"
   },
   {
    "cle": "pl",
@@ -959,7 +1883,8 @@
     "etape": 6
    },
    "suit": "pl",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "pl3",
@@ -981,7 +1906,8 @@
     "etape": 6
    },
    "suit": "pl",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "id": "pd-pied",
@@ -1645,7 +2571,8 @@
     "etape": 6
    },
    "suit": "pl",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cg",
@@ -1670,7 +2597,8 @@
      5,
      0
     ]
-   }
+   },
+   "si": "W!=1"
   },
   {
    "cle": "cg1",
@@ -1692,7 +2620,8 @@
     "etape": 7
    },
    "suit": "cg",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cg2",
@@ -1714,7 +2643,8 @@
     "etape": 7
    },
    "suit": "cg",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cg3",
@@ -1736,7 +2666,8 @@
     "etape": 7
    },
    "suit": "cg",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cgr",
@@ -1776,7 +2707,8 @@
    "partie": true,
    "demontage": {
     "etape": 7
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "pd-cote-g",
@@ -1830,7 +2762,8 @@
     "etape": 7
    },
    "suit": "cg",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cd",
@@ -1855,7 +2788,8 @@
      5,
      0
     ]
-   }
+   },
+   "si": "W!=1"
   },
   {
    "cle": "cd1",
@@ -1877,7 +2811,8 @@
     "etape": 7
    },
    "suit": "cd",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cd2",
@@ -1899,7 +2834,8 @@
     "etape": 7
    },
    "suit": "cd",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cd3",
@@ -1921,7 +2857,8 @@
     "etape": 7
    },
    "suit": "cd",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
   },
   {
    "cle": "cdr",
@@ -1961,7 +2898,8 @@
    "partie": true,
    "demontage": {
     "etape": 7
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "pd-cote-d",
@@ -2015,7 +2953,1171 @@
     "etape": 7
    },
    "suit": "cd",
-   "partie": true
+   "partie": true,
+   "si": "W!=1"
+  },
+  {
+   "cle": "pl2",
+   "id": "pd-pied",
+   "nom": "Pied de lit",
+   "dims": [
+    2.2,
+    24,
+    2.9
+   ],
+   "pos": [
+    -81.3,
+    12,
+    101.6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "pl",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "pl3",
+   "id": "pd-pied",
+   "nom": "Pied de lit",
+   "dims": [
+    2.2,
+    24,
+    2.9
+   ],
+   "pos": [
+    81.3,
+    12,
+    101.6
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "pl",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "id": "pd-pied",
+   "nom": "pd-pied",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 3.0,
+     "points": [
+      [
+       -81.3,
+       0.5,
+       101.6
+      ],
+      [
+       -81.3,
+       62.0,
+       101.6
+      ],
+      [
+       -80.959,
+       64.588,
+       101.6
+      ],
+      [
+       -79.96,
+       67.0,
+       101.6
+      ],
+      [
+       -78.371,
+       69.071,
+       101.6
+      ],
+      [
+       -76.3,
+       70.66,
+       101.6
+      ],
+      [
+       -73.888,
+       71.659,
+       101.6
+      ],
+      [
+       -71.3,
+       72.0,
+       101.6
+      ],
+      [
+       71.3,
+       72.0,
+       101.6
+      ],
+      [
+       73.888,
+       71.659,
+       101.6
+      ],
+      [
+       76.3,
+       70.66,
+       101.6
+      ],
+      [
+       78.371,
+       69.071,
+       101.6
+      ],
+      [
+       79.96,
+       67.0,
+       101.6
+      ],
+      [
+       80.959,
+       64.588,
+       101.6
+      ],
+      [
+       81.3,
+       62.0,
+       101.6
+      ],
+      [
+       81.3,
+       0.5,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       -57.65,
+       42.4,
+       101.6
+      ],
+      [
+       -57.65,
+       67.9,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      -57.65,
+      68.9,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.8,
+     "points": [
+      [
+       -59.9,
+       72.0,
+       101.6
+      ],
+      [
+       -55.4,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 4.2,
+     "points": [
+      [
+       -59.0,
+       72.0,
+       101.6
+      ],
+      [
+       -56.3,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       -34.59,
+       42.4,
+       101.6
+      ],
+      [
+       -34.59,
+       67.9,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      -34.59,
+      68.9,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.8,
+     "points": [
+      [
+       -36.84,
+       72.0,
+       101.6
+      ],
+      [
+       -32.34,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 4.2,
+     "points": [
+      [
+       -35.94,
+       72.0,
+       101.6
+      ],
+      [
+       -33.24,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       -11.53,
+       42.4,
+       101.6
+      ],
+      [
+       -11.53,
+       67.9,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      -11.53,
+      68.9,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.8,
+     "points": [
+      [
+       -13.78,
+       72.0,
+       101.6
+      ],
+      [
+       -9.28,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 4.2,
+     "points": [
+      [
+       -12.88,
+       72.0,
+       101.6
+      ],
+      [
+       -10.18,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       11.53,
+       42.4,
+       101.6
+      ],
+      [
+       11.53,
+       67.9,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      11.53,
+      68.9,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.8,
+     "points": [
+      [
+       9.28,
+       72.0,
+       101.6
+      ],
+      [
+       13.78,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 4.2,
+     "points": [
+      [
+       10.18,
+       72.0,
+       101.6
+      ],
+      [
+       12.88,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       34.59,
+       42.4,
+       101.6
+      ],
+      [
+       34.59,
+       67.9,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      34.59,
+      68.9,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.8,
+     "points": [
+      [
+       32.34,
+       72.0,
+       101.6
+      ],
+      [
+       36.84,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 4.2,
+     "points": [
+      [
+       33.24,
+       72.0,
+       101.6
+      ],
+      [
+       35.94,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 1.8,
+     "points": [
+      [
+       57.65,
+       42.4,
+       101.6
+      ],
+      [
+       57.65,
+       67.9,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "cone",
+     "d": 1.8,
+     "d2": 2.68,
+     "len": 2.0,
+     "pos": [
+      57.65,
+      68.9,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.8,
+     "points": [
+      [
+       55.4,
+       72.0,
+       101.6
+      ],
+      [
+       59.9,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 4.2,
+     "points": [
+      [
+       56.3,
+       72.0,
+       101.6
+      ],
+      [
+       59.0,
+       72.0,
+       101.6
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437",
+     "droit": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      159.6,
+      3.0,
+      2.2
+     ],
+     "pos": [
+      0,
+      27.5,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      159.6,
+      3.0,
+      2.2
+     ],
+     "pos": [
+      0,
+      40.9,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      159.6,
+      10.4,
+      0.09
+     ],
+     "pos": [
+      0,
+      34.2,
+      101.7
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      8.4,
+      10.4,
+      0.25
+     ],
+     "pos": [
+      0,
+      34.2,
+      101.56
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      1.4,
+      0.5
+     ],
+     "pos": [
+      -2.1,
+      29.9,
+      101.22
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      1.4,
+      0.5
+     ],
+     "pos": [
+      2.1,
+      29.9,
+      101.22
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.7,
+      0.5,
+      0.5
+     ],
+     "pos": [
+      0,
+      30.55,
+      101.22
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       0.3
+      ],
+      [
+       2.6,
+       0.3
+      ],
+      [
+       2.6,
+       0.9
+      ],
+      [
+       1.93,
+       2.0
+      ],
+      [
+       1.93,
+       2.8
+      ],
+      [
+       1.51,
+       2.8
+      ]
+     ],
+     "pos": [
+      -81.3,
+      0,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.1,
+     "len": 0.5,
+     "pos": [
+      -81.3,
+      0.25,
+      101.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1E1E1F"
+    },
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       0.3
+      ],
+      [
+       2.6,
+       0.3
+      ],
+      [
+       2.6,
+       0.9
+      ],
+      [
+       1.93,
+       2.0
+      ],
+      [
+       1.93,
+       2.8
+      ],
+      [
+       1.51,
+       2.8
+      ]
+     ],
+     "pos": [
+      81.3,
+      0,
+      101.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.1,
+     "len": 0.5,
+     "pos": [
+      81.3,
+      0.25,
+      101.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#1E1E1F"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 6
+   },
+   "suit": "pl",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cg",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    2.2,
+    3.0,
+    200.1
+   ],
+   "pos": [
+    -81.3,
+    40.9,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -22,
+     5,
+     0
+    ]
+   },
+   "si": "W==1"
+  },
+  {
+   "cle": "cg1",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    2.2,
+    3.0,
+    200.1
+   ],
+   "pos": [
+    -81.3,
+    27.5,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "cg",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cg2",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    0.09,
+    10.4,
+    200.1
+   ],
+   "pos": [
+    -81.4,
+    34.2,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "cg",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cg3",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    0.1,
+    10.4,
+    194.1
+   ],
+   "pos": [
+    -80.25,
+    34.2,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "cg",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cgr",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 0.2,
+    "points": [
+     [
+      -80.25,
+      -100.1
+     ],
+     [
+      -77.2,
+      -97.1
+     ],
+     [
+      -77.2,
+      97.1
+     ],
+     [
+      -80.25,
+      100.1
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    30.9,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "suit": "cg",
+   "partie": true,
+   "demontage": {
+    "etape": 7
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "pd-cote-g",
+   "nom": "pd-cote-g",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      16.2,
+      0.3
+     ],
+     "pos": [
+      -81.3,
+      34.2,
+      -99.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      16.2,
+      0.3
+     ],
+     "pos": [
+      -81.3,
+      34.2,
+      99.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 7
+   },
+   "suit": "cg",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cd",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    2.2,
+    3.0,
+    200.1
+   ],
+   "pos": [
+    81.3,
+    40.9,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     22,
+     5,
+     0
+    ]
+   },
+   "si": "W==1"
+  },
+  {
+   "cle": "cd1",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    2.2,
+    3.0,
+    200.1
+   ],
+   "pos": [
+    81.3,
+    27.5,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "cd",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cd2",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    0.09,
+    10.4,
+    200.1
+   ],
+   "pos": [
+    81.4,
+    34.2,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "cd",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cd3",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    0.1,
+    10.4,
+    194.1
+   ],
+   "pos": [
+    80.25,
+    34.2,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "cd",
+   "partie": true,
+   "si": "W==1"
+  },
+  {
+   "cle": "cdr",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 0.2,
+    "points": [
+     [
+      80.25,
+      -100.1
+     ],
+     [
+      77.2,
+      -97.1
+     ],
+     [
+      77.2,
+      97.1
+     ],
+     [
+      80.25,
+      100.1
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    30.9,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#333437",
+   "suit": "cd",
+   "partie": true,
+   "demontage": {
+    "etape": 7
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "pd-cote-d",
+   "nom": "pd-cote-d",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      16.2,
+      0.3
+     ],
+     "pos": [
+      81.3,
+      34.2,
+      -99.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      16.2,
+      0.3
+     ],
+     "pos": [
+      81.3,
+      34.2,
+      99.6
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#333437"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 7
+   },
+   "suit": "cd",
+   "partie": true,
+   "si": "W==1"
   },
   {
    "cle": "tc",
@@ -2207,7 +4309,8 @@
    "demontage": {
     "etape": 9,
     "sortie": 6
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "124435",
@@ -2262,7 +4365,8 @@
    "demontage": {
     "etape": 9,
     "sortie": 6
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "124435",
@@ -2317,7 +4421,8 @@
    "demontage": {
     "etape": 9,
     "sortie": 6
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "124435",
@@ -2372,7 +4477,8 @@
    "demontage": {
     "etape": 9,
     "sortie": 6
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2426,7 +4532,8 @@
    "demontage": {
     "etape": 8,
     "sortie": 8
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2480,7 +4587,8 @@
    "demontage": {
     "etape": 8,
     "sortie": 8
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2534,7 +4642,8 @@
    "demontage": {
     "etape": 8,
     "sortie": 8
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2588,7 +4697,8 @@
    "demontage": {
     "etape": 8,
     "sortie": 8
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2643,7 +4753,8 @@
     "etape": 8,
     "sortie": 8
    },
-   "suit": "pl"
+   "suit": "pl",
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2698,7 +4809,8 @@
     "etape": 8,
     "sortie": 8
    },
-   "suit": "pl"
+   "suit": "pl",
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2753,7 +4865,8 @@
     "etape": 8,
     "sortie": 8
    },
-   "suit": "pl"
+   "suit": "pl",
+   "si": "W!=1"
   },
   {
    "id": "117444",
@@ -2808,7 +4921,8 @@
     "etape": 8,
     "sortie": 8
    },
-   "suit": "pl"
+   "suit": "pl",
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -2869,7 +4983,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -2930,7 +5045,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -2991,7 +5107,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -3052,7 +5169,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -3113,7 +5231,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -3174,7 +5293,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -3235,7 +5355,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10114577",
@@ -3296,7 +5417,8 @@
     "etape": 4,
     "sortie": 8,
     "echelle": 1.2
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10096290",
@@ -3379,7 +5501,8 @@
     "sortie": 11,
     "echelle": 1,
     "ligne": false
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10096290",
@@ -3462,7 +5585,8 @@
     "sortie": 11,
     "echelle": 1,
     "ligne": false
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10096290",
@@ -3545,7 +5669,8 @@
     "sortie": 11,
     "echelle": 1,
     "ligne": false
-   }
+   },
+   "si": "W!=1"
   },
   {
    "id": "10096290",
@@ -3628,7 +5753,1508 @@
     "sortie": 11,
     "echelle": 1,
     "ligne": false
-   }
+   },
+   "si": "W!=1"
+  },
+  {
+   "id": "124435",
+   "nom": "124435",
+   "type": "assemblage",
+   "pos": [
+    -81.3,
+    55.15,
+    -103.02
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.15,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.17,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.25,
+     "pos": [
+      0,
+      -0.97,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.02,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 6
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "124435",
+   "nom": "124435",
+   "type": "assemblage",
+   "pos": [
+    -81.3,
+    60.15,
+    -103.02
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.15,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.17,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.25,
+     "pos": [
+      0,
+      -0.97,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.02,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 6
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "124435",
+   "nom": "124435",
+   "type": "assemblage",
+   "pos": [
+    81.3,
+    55.15,
+    -103.02
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.15,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.17,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.25,
+     "pos": [
+      0,
+      -0.97,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.02,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 6
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "124435",
+   "nom": "124435",
+   "type": "assemblage",
+   "pos": [
+    81.3,
+    60.15,
+    -103.02
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.15,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.17,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.25,
+     "pos": [
+      0,
+      -0.97,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.02,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 6
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    -81.3,
+    27.86,
+    -99.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    -81.3,
+    41.26,
+    -99.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    81.3,
+    27.86,
+    -99.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    81.3,
+    41.26,
+    -99.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    -81.3,
+    27.86,
+    99.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "suit": "pl",
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    -81.3,
+    41.26,
+    99.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "suit": "pl",
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    81.3,
+    27.86,
+    99.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "suit": "pl",
+   "si": "W==1"
+  },
+  {
+   "id": "117444",
+   "nom": "117444",
+   "type": "assemblage",
+   "pos": [
+    81.3,
+    41.26,
+    99.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.55,
+     "pos": [
+      0,
+      0.775,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 0.05,
+     "pos": [
+      0,
+      1.56,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8
+   },
+   "suit": "pl",
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    -80.12,
+    27.5,
+    -96.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    -80.12,
+    40.9,
+    -96.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    80.12,
+    27.5,
+    -96.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    80.12,
+    40.9,
+    -96.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    -80.12,
+    27.5,
+    96.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    -80.12,
+    40.9,
+    96.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    80.12,
+    27.5,
+    96.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10114577",
+   "nom": "10114577",
+   "type": "assemblage",
+   "pos": [
+    80.12,
+    40.9,
+    96.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.16,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#46484C"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 8,
+    "echelle": 1.2
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10096290",
+   "nom": "10096290",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      3.6,
+      2.5
+     ],
+     "pos": [
+      -79.6,
+      32.9,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.5,
+      2.5
+     ],
+     "pos": [
+      -78.3,
+      34.6,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      0.3,
+      2.5
+     ],
+     "pos": [
+      -78.55,
+      31.16,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.5,
+      0.9
+     ],
+     "pos": [
+      -78.2,
+      30.55,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 11,
+    "echelle": 1,
+    "ligne": false
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10096290",
+   "nom": "10096290",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      3.6,
+      2.5
+     ],
+     "pos": [
+      79.6,
+      32.9,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.5,
+      2.5
+     ],
+     "pos": [
+      78.3,
+      34.6,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      0.3,
+      2.5
+     ],
+     "pos": [
+      78.55,
+      31.16,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.5,
+      0.9
+     ],
+     "pos": [
+      78.2,
+      30.55,
+      -90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 11,
+    "echelle": 1,
+    "ligne": false
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10096290",
+   "nom": "10096290",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      3.6,
+      2.5
+     ],
+     "pos": [
+      -79.6,
+      32.9,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.5,
+      2.5
+     ],
+     "pos": [
+      -78.3,
+      34.6,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      0.3,
+      2.5
+     ],
+     "pos": [
+      -78.55,
+      31.16,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.5,
+      0.9
+     ],
+     "pos": [
+      -78.2,
+      30.55,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 11,
+    "echelle": 1,
+    "ligne": false
+   },
+   "si": "W==1"
+  },
+  {
+   "id": "10096290",
+   "nom": "10096290",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      3.6,
+      2.5
+     ],
+     "pos": [
+      79.6,
+      32.9,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.5,
+      2.5
+     ],
+     "pos": [
+      78.3,
+      34.6,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.1,
+      0.3,
+      2.5
+     ],
+     "pos": [
+      78.55,
+      31.16,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.5,
+      0.9
+     ],
+     "pos": [
+      78.2,
+      30.55,
+      90.75
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 11,
+    "echelle": 1,
+    "ligne": false
+   },
+   "si": "W==1"
   },
   {
    "id": "10096286",
@@ -4167,7 +7793,8 @@
     "echelle": 1,
     "ligne": false
    },
-   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)"
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W!=1"
   },
   {
    "id": "10075106",
@@ -4210,7 +7837,96 @@
     "echelle": 1,
     "ligne": false
    },
-   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)"
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W!=1"
+  },
+  {
+   "id": "10075106",
+   "nom": "10075106",
+   "type": "assemblage",
+   "pos": [
+    -78.7,
+    31.06,
+    -59.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8B8D90"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "10075106",
+   "type": "assemblage",
+   "pos": [
+    78.7,
+    31.06,
+    -59.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8B8D90"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W==1"
   },
   {
    "id": "10139631",
@@ -4296,7 +8012,8 @@
     "echelle": 1,
     "ligne": false
    },
-   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)"
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W!=1"
   },
   {
    "id": "10075106",
@@ -4339,7 +8056,96 @@
     "echelle": 1,
     "ligne": false
    },
-   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)"
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W!=1"
+  },
+  {
+   "id": "10075106",
+   "nom": "10075106",
+   "type": "assemblage",
+   "pos": [
+    -78.7,
+    31.06,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8B8D90"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "10075106",
+   "type": "assemblage",
+   "pos": [
+    78.7,
+    31.06,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8B8D90"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W==1"
   },
   {
    "id": "10139631",
@@ -4425,7 +8231,8 @@
     "echelle": 1,
     "ligne": false
    },
-   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)"
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W!=1"
   },
   {
    "id": "10075106",
@@ -4468,7 +8275,96 @@
     "echelle": 1,
     "ligne": false
    },
-   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)"
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W!=1"
+  },
+  {
+   "id": "10075106",
+   "nom": "10075106",
+   "type": "assemblage",
+   "pos": [
+    -78.7,
+    31.06,
+    59.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8B8D90"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "10075106",
+   "type": "assemblage",
+   "pos": [
+    78.7,
+    31.06,
+    59.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.1,
+      59.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8B8D90"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     16,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   },
+   "estime": "feutre adhésif : largeur = rebord (30), position le long non cotée (étape 11)",
+   "si": "W==1"
   },
   {
    "id": "10139631",
@@ -4565,7 +8461,8 @@
    "demontage": {
     "etape": 9
    },
-   "outil": true
+   "outil": true,
+   "si": "W!=1"
   },
   {
    "id": "111631",
@@ -4619,7 +8516,8 @@
    "demontage": {
     "etape": 5
    },
-   "outil": true
+   "outil": true,
+   "si": "W!=1"
   },
   {
    "id": "10050800",
@@ -4672,7 +8570,172 @@
    "demontage": {
     "etape": 5
    },
-   "outil": true
+   "outil": true,
+   "si": "W!=1"
+  },
+  {
+   "id": "100092",
+   "nom": "100092",
+   "type": "assemblage",
+   "pos": [
+    96,
+    0.2,
+    -70
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.4,
+     "droit": true,
+     "points": [
+      [
+       -3.3,
+       0,
+       0
+      ],
+      [
+       2.6,
+       0,
+       0
+      ],
+      [
+       3.1,
+       0,
+       0.2
+      ],
+      [
+       3.3,
+       0,
+       0.7
+      ],
+      [
+       3.3,
+       0,
+       2.4
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 9
+   },
+   "outil": true,
+   "si": "W==1"
+  },
+  {
+   "id": "111631",
+   "nom": "111631",
+   "type": "assemblage",
+   "pos": [
+    96,
+    0.25,
+    -40
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.5,
+     "droit": true,
+     "points": [
+      [
+       -7,
+       0,
+       0
+      ],
+      [
+       3.8,
+       0,
+       0
+      ],
+      [
+       4.4,
+       0,
+       0.3
+      ],
+      [
+       4.6,
+       0,
+       0.9
+      ],
+      [
+       4.6,
+       0,
+       2.8
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "outil": true,
+   "si": "W==1"
+  },
+  {
+   "id": "10050800",
+   "nom": "10050800",
+   "type": "assemblage",
+   "pos": [
+    96,
+    0.8,
+    -10
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.5,
+      1.6,
+      2.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      1.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222224"
+    }
+   ],
+   "demontage": {
+    "etape": 5
+   },
+   "outil": true,
+   "si": "W==1"
   }
  ]
 }

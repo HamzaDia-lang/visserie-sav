@@ -8,7 +8,8 @@
  "params": {
   "L": 151.6,
   "H": 100.5,
-  "P": 206.55
+  "P": 206.55,
+  "g160": 0
  },
  "etapes": [
   {
@@ -184,7 +185,8 @@
     "t1": 1.0
    },
    "note": "Montant de tête 80 x 28 x 920 (dessin AA-2585199), dessous à 5 mm du sol (hauteur totale 1005 = 5 + 920 + 80, dessin AA-2586704) ; axe à 71,8 (largeur extérieure 1516)",
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "hLegR",
@@ -217,7 +219,8 @@
     "t1": 1.0
    },
    "note": "Montant de tête 80 x 28 x 920 (dessin AA-2585199), dessous à 5 mm du sol (hauteur totale 1005 = 5 + 920 + 80, dessin AA-2586704) ; axe à 71,8 (largeur extérieure 1516)",
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "hUp",
@@ -248,7 +251,8 @@
     ]
    },
    "note": "Traverse du haut 1516 x 80 x 28 (dessin AA-2585194) posée sur les montants (hauteur 925 à 1005)",
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "hLow",
@@ -281,7 +285,142 @@
     "t1": 1.0
    },
    "note": "Traverse du bas 1354 x 210 x 22 (dessin AA-2585205) ; de 195 à 405 mm : ses goujons du haut tombent à 26 et 122 mm sous le haut, soit 379 et 283 mm, hauteur des trous S9 du montant (dessin AA-2585199)",
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
+  },
+  {
+   "cle": "hLegL",
+   "id": "pd-tete-montant",
+   "nom": "Montant gauche de la tête de lit",
+   "dims": [
+    8.0,
+    92.0,
+    2.8
+   ],
+   "pos": [
+    -81.8,
+    46.5,
+    -101.875
+   ],
+   "demontage": {
+    "etape": 24,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 20,
+    "depl": [
+     -12,
+     0,
+     -12
+    ],
+    "t0": 0.45,
+    "t1": 1.0
+   },
+   "note": "Montant de tête 80 x 28 x 920 (dessin AA-2585199), dessous à 5 mm du sol (hauteur totale 1005 = 5 + 920 + 80, dessin AA-2586704) ; axe à 71,8 (largeur extérieure 1516)",
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "hLegR",
+   "id": "pd-tete-montant",
+   "nom": "Montant droit de la tête de lit",
+   "dims": [
+    8.0,
+    92.0,
+    2.8
+   ],
+   "pos": [
+    81.8,
+    46.5,
+    -101.875
+   ],
+   "demontage": {
+    "etape": 24,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 20,
+    "depl": [
+     12,
+     0,
+     -12
+    ],
+    "t0": 0.45,
+    "t1": 1.0
+   },
+   "note": "Montant de tête 80 x 28 x 920 (dessin AA-2585199), dessous à 5 mm du sol (hauteur totale 1005 = 5 + 920 + 80, dessin AA-2586704) ; axe à 71,8 (largeur extérieure 1516)",
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "hUp",
+   "id": "pd-tete-traverse-haute",
+   "nom": "Traverse du haut de la tête de lit",
+   "dims": [
+    171.6,
+    8.0,
+    2.8
+   ],
+   "pos": [
+    0,
+    96.5,
+    -101.875
+   ],
+   "demontage": {
+    "etape": 19,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     24,
+     -14
+    ]
+   },
+   "note": "Traverse du haut 1516 x 80 x 28 (dessin AA-2585194) posée sur les montants (hauteur 925 à 1005)",
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "hLow",
+   "id": "pd-tete-traverse-basse",
+   "nom": "Traverse du bas de la tête de lit",
+   "dims": [
+    155.4,
+    21.0,
+    2.2
+   ],
+   "pos": [
+    0,
+    30.0,
+    -101.875
+   ],
+   "demontage": {
+    "etape": 27,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 14,
+    "depl": [
+     0,
+     -4,
+     -16
+    ],
+    "t0": 0.4,
+    "t1": 1.0
+   },
+   "note": "Traverse du bas 1354 x 210 x 22 (dessin AA-2585205) ; de 195 à 405 mm : ses goujons du haut tombent à 26 et 122 mm sous le haut, soit 379 et 283 mm, hauteur des trous S9 du montant (dessin AA-2585199)",
+   "fil": "x",
+   "si": "g160==1"
   },
   {
    "cle": "hVert",
@@ -352,7 +491,8 @@
     "hUp",
     "hLow",
     "hVert"
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "cle": "hPanR",
@@ -390,7 +530,8 @@
     "hUp",
     "hLow",
     "hVert"
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -421,7 +562,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)"
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -452,7 +594,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)"
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -483,7 +626,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)"
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -514,7 +658,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)"
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -546,7 +691,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)"
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -578,7 +724,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)"
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -610,7 +757,8 @@
     "t0": 0,
     "t1": 0.45
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12"
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -642,7 +790,8 @@
     "t0": 0,
     "t1": 0.45
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12"
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -673,7 +822,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)"
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -704,7 +854,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)"
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -735,7 +886,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)"
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -766,7 +918,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)"
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -798,7 +951,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)"
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -830,7 +984,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)"
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -862,7 +1017,8 @@
     "t0": 0,
     "t1": 0.45
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12"
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -894,7 +1050,606 @@
     "t0": 0,
     "t1": 0.45
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12"
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==0"
+  },
+  {
+   "cle": "hPanL",
+   "id": "pd-tete-panneau",
+   "nom": "Panneau gauche de la tête de lit",
+   "dims": [
+    74.6,
+    53.7,
+    0.6
+   ],
+   "pos": [
+    -41.15,
+    66.4,
+    -101.875
+   ],
+   "demontage": {
+    "etape": 22,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 56,
+    "depl": [
+     -14,
+     8,
+     -12
+    ]
+   },
+   "note": "Panneau 646 x 537 x 6 (dessin AA-2585192, tableau 140) ; glisse dans les rainures de 6,9 mm des montants et des traverses (vues de bout des dessins AA-2585199 / 2585205 / 2585209)",
+   "fil": "y",
+   "dans": [
+    "hLegL",
+    "hLegR",
+    "hUp",
+    "hLow",
+    "hVert"
+   ],
+   "si": "g160==1"
+  },
+  {
+   "cle": "hPanR",
+   "id": "pd-tete-panneau",
+   "nom": "Panneau droit de la tête de lit",
+   "dims": [
+    74.6,
+    53.7,
+    0.6
+   ],
+   "pos": [
+    41.15,
+    66.4,
+    -101.875
+   ],
+   "demontage": {
+    "etape": 22,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 56,
+    "depl": [
+     14,
+     8,
+     -12
+    ]
+   },
+   "note": "Panneau 646 x 537 x 6 (dessin AA-2585192, tableau 140) ; glisse dans les rainures de 6,9 mm des montants et des traverses (vues de bout des dessins AA-2585199 / 2585205 / 2585209)",
+   "fil": "y",
+   "dans": [
+    "hLegL",
+    "hLegR",
+    "hUp",
+    "hLow",
+    "hVert"
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    -77.75,
+    37.9,
+    -101.875
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     -4.0,
+     -6
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    -77.75,
+    28.3,
+    -101.875
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     4.0,
+     -6
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    -77.75,
+    34.7,
+    -101.875
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 27,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     -5.0,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    -77.75,
+    25.1,
+    -101.875
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 27,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     5.0,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -75.3,
+    37.9,
+    -100.775
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -8,
+     -6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -75.3,
+    28.3,
+    -100.775
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -8,
+     6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -80.15,
+    37.9,
+    -100.475
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLegL",
+   "demontage": {
+    "etape": 24,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -10,
+     -6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.45
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -80.15,
+    28.3,
+    -100.475
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLegL",
+   "demontage": {
+    "etape": 24,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -10,
+     6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.45
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    77.75,
+    37.9,
+    -101.875
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     -4.0,
+     -6
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    77.75,
+    28.3,
+    -101.875
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     4.0,
+     -6
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Goujon D ø7 20/20 (153507) dans le bout de la traverse du bas, trou P3+K (ø8 x 20 + collerette ø14) à 26 et 122 mm sous le haut (dessin AA-2585205, vue de bout) ; moitié dans le montant (trou P3 du dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    77.75,
+    34.7,
+    -101.875
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 27,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     -5.0,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    77.75,
+    25.1,
+    -101.875
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 27,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     5.0,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 (101356) dans le bout de la traverse du bas, trou P3 ø8 x 20 à 58 et 154 mm sous le haut (dessin AA-2585205), moitié dans le trou P4 ø8 x 31 du montant (dessin AA-2585199)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    75.3,
+    37.9,
+    -100.775
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     8,
+     -6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    75.3,
+    28.3,
+    -100.775
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLow",
+   "demontage": {
+    "etape": 25,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     8,
+     6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, à 24 mm du bout et à 26 / 122 mm sous le haut : trous S4 (dessin AA-2585205) ; face intérieure : étapes 11-12 (p. 11)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    80.15,
+    37.9,
+    -100.475
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLegR",
+   "demontage": {
+    "etape": 24,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     10,
+     -6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.45
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    80.15,
+    28.3,
+    -100.475
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "hLegR",
+   "demontage": {
+    "etape": 24,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     10,
+     6.0,
+     14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.45
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, à 23,5 mm du bord, trous S9 à 546 et 642 mm sous le haut (dessin AA-2585199) ; arrivent avec les montants à l'étape 12",
+   "si": "g160==1"
   },
   {
    "id": "153507",
@@ -1052,7 +1807,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Goujon 153507 dans le haut du montant (trou P3+K à 20,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse du haut (trou P3, dessin AA-2585194)"
+   "note": "Goujon 153507 dans le haut du montant (trou P3+K à 20,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse du haut (trou P3, dessin AA-2585194)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -1083,7 +1839,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Tourillon ø8 x 50 dans le haut du montant (trou P3 à 52,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse (P4 à 28,5 mm du bout, dessin AA-2585194)"
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou P3 à 52,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse (P4 à 28,5 mm du bout, dessin AA-2585194)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -1115,7 +1872,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Excentrique ø15 dans la face extérieure du montant, à 24 mm du haut (trou S9 en pointillé sur la vue intérieure du dessin AA-2585199) ; étape 18 : tête de lit retournée"
+   "note": "Excentrique ø15 dans la face extérieure du montant, à 24 mm du haut (trou S9 en pointillé sur la vue intérieure du dessin AA-2585199) ; étape 18 : tête de lit retournée",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -1147,7 +1905,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Excentrique ø15 (S9) dans la face extérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585194, vue 'Outside')"
+   "note": "Excentrique ø15 (S9) dans la face extérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585194, vue 'Outside')",
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -1178,7 +1937,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Goujon 153507 dans le haut du montant (trou P3+K à 20,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse du haut (trou P3, dessin AA-2585194)"
+   "note": "Goujon 153507 dans le haut du montant (trou P3+K à 20,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse du haut (trou P3, dessin AA-2585194)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -1209,7 +1969,8 @@
     "t0": 0,
     "t1": 0.6
    },
-   "note": "Tourillon ø8 x 50 dans le haut du montant (trou P3 à 52,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse (P4 à 28,5 mm du bout, dessin AA-2585194)"
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou P3 à 52,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse (P4 à 28,5 mm du bout, dessin AA-2585194)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -1241,7 +2002,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Excentrique ø15 dans la face extérieure du montant, à 24 mm du haut (trou S9 en pointillé sur la vue intérieure du dessin AA-2585199) ; étape 18 : tête de lit retournée"
+   "note": "Excentrique ø15 dans la face extérieure du montant, à 24 mm du haut (trou S9 en pointillé sur la vue intérieure du dessin AA-2585199) ; étape 18 : tête de lit retournée",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -1273,7 +2035,268 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Excentrique ø15 (S9) dans la face extérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585194, vue 'Outside')"
+   "note": "Excentrique ø15 (S9) dans la face extérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585194, vue 'Outside')",
+   "si": "g160==0"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    -79.85,
+    92.5,
+    -101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "hLegL",
+   "demontage": {
+    "etape": 20,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Goujon 153507 dans le haut du montant (trou P3+K à 20,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse du haut (trou P3, dessin AA-2585194)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    -83.05,
+    92.5,
+    -101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "hLegL",
+   "demontage": {
+    "etape": 21,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     14,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou P3 à 52,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse (P4 à 28,5 mm du bout, dessin AA-2585194)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -79.85,
+    90.1,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hLegL",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -8,
+     4,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø15 dans la face extérieure du montant, à 24 mm du haut (trou S9 en pointillé sur la vue intérieure du dessin AA-2585199) ; étape 18 : tête de lit retournée",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -79.75,
+    94.85,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hUp",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -12,
+     10,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø15 (S9) dans la face extérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585194, vue 'Outside')",
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    79.85,
+    92.5,
+    -101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "hLegR",
+   "demontage": {
+    "etape": 20,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Goujon 153507 dans le haut du montant (trou P3+K à 20,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse du haut (trou P3, dessin AA-2585194)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    83.05,
+    92.5,
+    -101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "hLegR",
+   "demontage": {
+    "etape": 21,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     14,
+     -8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.6
+   },
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou P3 à 52,5 mm du bord, dessin AA-2585199) ; l'autre moitié dans la traverse (P4 à 28,5 mm du bout, dessin AA-2585194)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    79.85,
+    90.1,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hLegR",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     8,
+     4,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø15 dans la face extérieure du montant, à 24 mm du haut (trou S9 en pointillé sur la vue intérieure du dessin AA-2585199) ; étape 18 : tête de lit retournée",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    79.75,
+    94.85,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "hUp",
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     12,
+     10,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø15 (S9) dans la face extérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585194, vue 'Outside')",
+   "si": "g160==1"
   },
   {
    "id": "153507",
@@ -1474,7 +2497,8 @@
    ],
    "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
    "suit": "hLegL",
-   "couleur": "#D8CFB5"
+   "couleur": "#D8CFB5",
+   "si": "g160==0"
   },
   {
    "id": "153548",
@@ -1549,7 +2573,8 @@
    "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
    "suit": "hLegR",
    "couleur": "#D8CFB5",
-   "etiquette": true
+   "etiquette": true,
+   "si": "g160==0"
   },
   {
    "cle": "fLegL",
@@ -1582,7 +2607,8 @@
     "t1": 1.0
    },
    "note": "Montant de pied 80 x 28 x 305 (dessin AA-2585196), dessous à 5 mm du sol (hauteur 390 = 5 + 305 + 80)",
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "fLegR",
@@ -1615,7 +2641,8 @@
     "t1": 1.0
    },
    "note": "Montant de pied 80 x 28 x 305 (dessin AA-2585196), dessous à 5 mm du sol (hauteur 390 = 5 + 305 + 80)",
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "fUp",
@@ -1648,7 +2675,8 @@
     "t1": 1.0
    },
    "note": "Traverse du haut 1516 x 80 x 28 (dessin AA-2585202), de 310 à 390 mm",
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "fLow",
@@ -1681,7 +2709,295 @@
     "t1": 1.0
    },
    "note": "Traverse du bas 1354 x 80 x 22 (dessin AA-2585193) ; son haut est à 105 mm : le montant du milieu (205) rejoint le dessous de la traverse du haut (310)",
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
+  },
+  {
+   "id": "153548",
+   "nom": "Pied plastique sous la tête de lit",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -81.8,
+    0.0,
+    -101.875
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.25,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     -4,
+     -10.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
+   "suit": "hLegL",
+   "couleur": "#D8CFB5",
+   "si": "g160==1"
+  },
+  {
+   "id": "153548",
+   "nom": "Pied plastique sous la tête de lit",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    81.8,
+    0.0,
+    -101.875
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.25,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     -4,
+     -10.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
+   "suit": "hLegR",
+   "couleur": "#D8CFB5",
+   "etiquette": true,
+   "si": "g160==1"
+  },
+  {
+   "cle": "fLegL",
+   "id": "pd-pied-montant",
+   "nom": "Montant gauche du pied de lit",
+   "dims": [
+    8.0,
+    30.5,
+    2.8
+   ],
+   "pos": [
+    -81.8,
+    15.75,
+    101.875
+   ],
+   "demontage": {
+    "etape": 35,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 20,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "t0": 0.5,
+    "t1": 1.0
+   },
+   "note": "Montant de pied 80 x 28 x 305 (dessin AA-2585196), dessous à 5 mm du sol (hauteur 390 = 5 + 305 + 80)",
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "fLegR",
+   "id": "pd-pied-montant",
+   "nom": "Montant droit du pied de lit",
+   "dims": [
+    8.0,
+    30.5,
+    2.8
+   ],
+   "pos": [
+    81.8,
+    15.75,
+    101.875
+   ],
+   "demontage": {
+    "etape": 35,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 20,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "t0": 0.5,
+    "t1": 1.0
+   },
+   "note": "Montant de pied 80 x 28 x 305 (dessin AA-2585196), dessous à 5 mm du sol (hauteur 390 = 5 + 305 + 80)",
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "fUp",
+   "id": "pd-pied-traverse-haute",
+   "nom": "Traverse du haut du pied de lit",
+   "dims": [
+    171.6,
+    8.0,
+    2.8
+   ],
+   "pos": [
+    0,
+    35.0,
+    101.875
+   ],
+   "demontage": {
+    "etape": 32,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     0,
+     24,
+     14
+    ],
+    "t0": 0.5,
+    "t1": 1.0
+   },
+   "note": "Traverse du haut 1516 x 80 x 28 (dessin AA-2585202), de 310 à 390 mm",
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "fLow",
+   "id": "pd-pied-traverse-basse",
+   "nom": "Traverse du bas du pied de lit",
+   "dims": [
+    155.4,
+    8.0,
+    2.2
+   ],
+   "pos": [
+    0,
+    6.5,
+    101.875
+   ],
+   "demontage": {
+    "etape": 35,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 14,
+    "depl": [
+     0,
+     -3,
+     16
+    ],
+    "t0": 0.6,
+    "t1": 1.0
+   },
+   "note": "Traverse du bas 1354 x 80 x 22 (dessin AA-2585193) ; son haut est à 105 mm : le montant du milieu (205) rejoint le dessous de la traverse du haut (310)",
+   "fil": "x",
+   "si": "g160==1"
   },
   {
    "cle": "fVert",
@@ -1752,7 +3068,8 @@
     "fUp",
     "fLow",
     "fVert"
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "cle": "fPanR",
@@ -1790,7 +3107,86 @@
     "fUp",
     "fLow",
     "fVert"
-   ]
+   ],
+   "si": "g160==0"
+  },
+  {
+   "cle": "fPanL",
+   "id": "pd-pied-panneau",
+   "nom": "Panneau gauche du pied de lit",
+   "dims": [
+    74.6,
+    22.2,
+    0.6
+   ],
+   "pos": [
+    -41.15,
+    20.7,
+    101.875
+   ],
+   "demontage": {
+    "etape": 33,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 23,
+    "depl": [
+     -14,
+     8,
+     12
+    ]
+   },
+   "note": "Panneau 646 x 222 x 6 (dessin AA-2585192, tableau 140), dans les rainures des montants, du montant du milieu et des traverses",
+   "fil": "y",
+   "dans": [
+    "fLegL",
+    "fLegR",
+    "fUp",
+    "fLow",
+    "fVert"
+   ],
+   "si": "g160==1"
+  },
+  {
+   "cle": "fPanR",
+   "id": "pd-pied-panneau",
+   "nom": "Panneau droit du pied de lit",
+   "dims": [
+    74.6,
+    22.2,
+    0.6
+   ],
+   "pos": [
+    41.15,
+    20.7,
+    101.875
+   ],
+   "demontage": {
+    "etape": 33,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 23,
+    "depl": [
+     14,
+     8,
+     12
+    ]
+   },
+   "note": "Panneau 646 x 222 x 6 (dessin AA-2585192, tableau 140), dans les rainures des montants, du montant du milieu et des traverses",
+   "fil": "y",
+   "dans": [
+    "fLegL",
+    "fLegR",
+    "fUp",
+    "fLow",
+    "fVert"
+   ],
+   "si": "g160==1"
   },
   {
    "cle": "fMid",
@@ -1853,7 +3249,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Goujon 153507 dans le bout de la traverse du bas, trou A (ø8 x 20 + ø14 x 1,5) à 24 mm du haut (dessin AA-2585193) ; moitié dans le montant"
+   "note": "Goujon 153507 dans le bout de la traverse du bas, trou A (ø8 x 20 + ø14 x 1,5) à 24 mm du haut (dessin AA-2585193) ; moitié dans le montant",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -1884,7 +3281,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 dans le bout de la traverse du bas, trou B (ø8 x 20) à 56 mm du haut (dessin AA-2585193)"
+   "note": "Tourillon ø8 x 50 dans le bout de la traverse du bas, trou B (ø8 x 20) à 56 mm du haut (dessin AA-2585193)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -1916,7 +3314,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, trou C à 24 mm du bout (dessin AA-2585193)"
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, trou C à 24 mm du bout (dessin AA-2585193)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -1948,7 +3347,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 76 mm du bas (dessin AA-2585196), en face du goujon de la traverse du bas"
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 76 mm du bas (dessin AA-2585196), en face du goujon de la traverse du bas",
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -1979,7 +3379,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Goujon 153507 dans le haut du montant (trou A à 20,5 mm du bord, dessin AA-2585196)"
+   "note": "Goujon 153507 dans le haut du montant (trou A à 20,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -2010,7 +3411,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 dans le haut du montant (trou B à 52,5 mm du bord, dessin AA-2585196)"
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou B à 52,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -2042,7 +3444,8 @@
     "t0": 0.4,
     "t1": 1.0
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 24 mm du haut (dessin AA-2585196)"
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 24 mm du haut (dessin AA-2585196)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -2074,7 +3477,8 @@
     "t0": 0,
     "t1": 0.7
    },
-   "note": "Excentrique ø15 (S9) dans la face intérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585202, vue 'Inside')"
+   "note": "Excentrique ø15 (S9) dans la face intérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585202, vue 'Inside')",
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -2105,7 +3509,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Goujon 153507 dans le bout de la traverse du bas, trou A (ø8 x 20 + ø14 x 1,5) à 24 mm du haut (dessin AA-2585193) ; moitié dans le montant"
+   "note": "Goujon 153507 dans le bout de la traverse du bas, trou A (ø8 x 20 + ø14 x 1,5) à 24 mm du haut (dessin AA-2585193) ; moitié dans le montant",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -2136,7 +3541,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 dans le bout de la traverse du bas, trou B (ø8 x 20) à 56 mm du haut (dessin AA-2585193)"
+   "note": "Tourillon ø8 x 50 dans le bout de la traverse du bas, trou B (ø8 x 20) à 56 mm du haut (dessin AA-2585193)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -2168,7 +3574,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, trou C à 24 mm du bout (dessin AA-2585193)"
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, trou C à 24 mm du bout (dessin AA-2585193)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -2200,7 +3607,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 76 mm du bas (dessin AA-2585196), en face du goujon de la traverse du bas"
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 76 mm du bas (dessin AA-2585196), en face du goujon de la traverse du bas",
+   "si": "g160==0"
   },
   {
    "id": "153507",
@@ -2231,7 +3639,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Goujon 153507 dans le haut du montant (trou A à 20,5 mm du bord, dessin AA-2585196)"
+   "note": "Goujon 153507 dans le haut du montant (trou A à 20,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101356",
@@ -2262,7 +3671,8 @@
     "t0": 0,
     "t1": 0.5
    },
-   "note": "Tourillon ø8 x 50 dans le haut du montant (trou B à 52,5 mm du bord, dessin AA-2585196)"
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou B à 52,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -2294,7 +3704,8 @@
     "t0": 0.4,
     "t1": 1.0
    },
-   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 24 mm du haut (dessin AA-2585196)"
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 24 mm du haut (dessin AA-2585196)",
+   "si": "g160==0"
   },
   {
    "id": "192800",
@@ -2326,7 +3737,528 @@
     "t0": 0,
     "t1": 0.7
    },
-   "note": "Excentrique ø15 (S9) dans la face intérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585202, vue 'Inside')"
+   "note": "Excentrique ø15 (S9) dans la face intérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585202, vue 'Inside')",
+   "si": "g160==0"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    -77.75,
+    8.1,
+    101.875
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "fLow",
+   "demontage": {
+    "etape": 35,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     4,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Goujon 153507 dans le bout de la traverse du bas, trou A (ø8 x 20 + ø14 x 1,5) à 24 mm du haut (dessin AA-2585193) ; moitié dans le montant",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    -77.75,
+    4.9,
+    101.875
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "fLow",
+   "demontage": {
+    "etape": 35,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     -4,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 dans le bout de la traverse du bas, trou B (ø8 x 20) à 56 mm du haut (dessin AA-2585193)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -75.3,
+    8.1,
+    100.775
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLow",
+   "demontage": {
+    "etape": 35,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -8,
+     6,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, trou C à 24 mm du bout (dessin AA-2585193)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -80.15,
+    8.1,
+    100.475
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLegL",
+   "demontage": {
+    "etape": 35,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -10,
+     8,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 76 mm du bas (dessin AA-2585196), en face du goujon de la traverse du bas",
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    -79.85,
+    31.0,
+    101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "fLegL",
+   "demontage": {
+    "etape": 34,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     14,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Goujon 153507 dans le haut du montant (trou A à 20,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    -83.05,
+    31.0,
+    101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "fLegL",
+   "demontage": {
+    "etape": 34,
+    "sortie": 3.0,
+    "depl": [
+     -10,
+     14,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou B à 52,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -80.15,
+    28.6,
+    100.475
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLegL",
+   "demontage": {
+    "etape": 34,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -8,
+     4,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0.4,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 24 mm du haut (dessin AA-2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    -79.75,
+    33.35,
+    100.775
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fUp",
+   "demontage": {
+    "etape": 32,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     -12,
+     10,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.7
+   },
+   "note": "Excentrique ø15 (S9) dans la face intérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585202, vue 'Inside')",
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    77.75,
+    8.1,
+    101.875
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "fLow",
+   "demontage": {
+    "etape": 35,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     4,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Goujon 153507 dans le bout de la traverse du bas, trou A (ø8 x 20 + ø14 x 1,5) à 24 mm du haut (dessin AA-2585193) ; moitié dans le montant",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    77.75,
+    4.9,
+    101.875
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "fLow",
+   "demontage": {
+    "etape": 35,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     -4,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 dans le bout de la traverse du bas, trou B (ø8 x 20) à 56 mm du haut (dessin AA-2585193)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    75.3,
+    8.1,
+    100.775
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLow",
+   "demontage": {
+    "etape": 35,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     8,
+     6,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Excentrique ø15 dans la face intérieure de la traverse du bas, trou C à 24 mm du bout (dessin AA-2585193)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    80.15,
+    8.1,
+    100.475
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLegR",
+   "demontage": {
+    "etape": 35,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     10,
+     8,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 76 mm du bas (dessin AA-2585196), en face du goujon de la traverse du bas",
+   "si": "g160==1"
+  },
+  {
+   "id": "153507",
+   "nom": "Goujon à bague",
+   "type": "tourillon",
+   "d": 0.7,
+   "len": 4.0,
+   "pos": [
+    79.85,
+    31.0,
+    101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "fLegR",
+   "demontage": {
+    "etape": 34,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     14,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Goujon 153507 dans le haut du montant (trou A à 20,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101356",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 5.0,
+   "pos": [
+    83.05,
+    31.0,
+    101.875
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "fLegR",
+   "demontage": {
+    "etape": 34,
+    "sortie": 3.0,
+    "depl": [
+     10,
+     14,
+     8
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Tourillon ø8 x 50 dans le haut du montant (trou B à 52,5 mm du bord, dessin AA-2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    80.15,
+    28.6,
+    100.475
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLegR",
+   "demontage": {
+    "etape": 34,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     8,
+     4,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0.4,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø15 dans la face intérieure du montant, trou D à 24 mm du haut (dessin AA-2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "192800",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.4,
+   "pos": [
+    79.75,
+    33.35,
+    100.775
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fUp",
+   "demontage": {
+    "etape": 32,
+    "sortie": 1.6,
+    "tours": 1,
+    "depl": [
+     12,
+     10,
+     -14
+    ],
+    "echelle": 2.6,
+    "t0": 0,
+    "t1": 0.7
+   },
+   "note": "Excentrique ø15 (S9) dans la face intérieure de la traverse du haut, à 23,5 mm du dessous et 60,5 mm du bout (dessin AA-2585202, vue 'Inside')",
+   "si": "g160==1"
   },
   {
    "id": "192800",
@@ -2654,7 +4586,8 @@
    ],
    "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
    "suit": "fLegL",
-   "couleur": "#D8CFB5"
+   "couleur": "#D8CFB5",
+   "si": "g160==0"
   },
   {
    "id": "153548",
@@ -2728,7 +4661,158 @@
    ],
    "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
    "suit": "fLegR",
-   "couleur": "#D8CFB5"
+   "couleur": "#D8CFB5",
+   "si": "g160==0"
+  },
+  {
+   "id": "153548",
+   "nom": "Pied plastique sous le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -81.8,
+    0.0,
+    101.875
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.25,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    }
+   ],
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     -8,
+     -4,
+     10.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
+   "suit": "fLegL",
+   "couleur": "#D8CFB5",
+   "si": "g160==1"
+  },
+  {
+   "id": "153548",
+   "nom": "Pied plastique sous le pied de lit",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    81.8,
+    0.0,
+    101.875
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.25,
+      0
+     ],
+     "dims": [
+      7.2,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.0,
+      0.9,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.0
+    }
+   ],
+   "demontage": {
+    "etape": 28,
+    "sortie": 2.0,
+    "depl": [
+     8,
+     -4,
+     10.0
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Pied 14 x 72 x 5 (Spartacus FOOT INS P 72x14x5 PP NAT), 2 tenons dans les 2 trous F1 du dessous du montant (dessin AA-2585199) ; couleur naturelle",
+   "suit": "fLegR",
+   "couleur": "#D8CFB5",
+   "si": "g160==1"
   },
   {
    "id": "100217",
@@ -3033,7 +5117,8 @@
     ]
    },
    "note": "Côté 2007 x 180 x 22 (dessin AA-2585208) entre les montants (distance 2009,5, jeu de 1,25 mm à chaque bout) ; hauteur : les trous de boulon du bout (B à 27 et 123 mm) tombent sur les trous L0 du montant de tête (dessin AA-2585199) à 262 et 358 mm : dessous à 205 mm",
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
   },
   {
    "cle": "sideR",
@@ -3064,7 +5149,8 @@
     ]
    },
    "note": "Côté 2007 x 180 x 22 (dessin AA-2585208) entre les montants (distance 2009,5, jeu de 1,25 mm à chaque bout) ; hauteur : les trous de boulon du bout (B à 27 et 123 mm) tombent sur les trous L0 du montant de tête (dessin AA-2585199) à 262 et 358 mm : dessous à 205 mm",
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3095,7 +5181,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3126,7 +5213,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3157,7 +5245,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3188,7 +5277,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3219,7 +5309,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3250,7 +5341,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3281,7 +5373,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "101359",
@@ -3312,7 +5405,8 @@
     "t0": 0,
     "t1": 1.0
    },
-   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)"
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==0"
   },
   {
    "id": "120208",
@@ -3377,7 +5471,8 @@
     "echelle": 3.0
    },
    "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
-   "suit": null
+   "suit": null,
+   "si": "g160==0"
   },
   {
    "id": "120208",
@@ -3442,7 +5537,8 @@
     "echelle": 3.0
    },
    "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
-   "suit": null
+   "suit": null,
+   "si": "g160==0"
   },
   {
    "id": "120208",
@@ -3507,7 +5603,8 @@
     "echelle": 3.0
    },
    "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
-   "suit": null
+   "suit": null,
+   "si": "g160==0"
   },
   {
    "id": "120208",
@@ -3572,7 +5669,8 @@
     "echelle": 3.0
    },
    "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
-   "suit": null
+   "suit": null,
+   "si": "g160==0"
   },
   {
    "id": "102335",
@@ -3632,7 +5730,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "104875",
@@ -3692,7 +5791,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "102335",
@@ -3752,7 +5852,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "104875",
@@ -3812,7 +5913,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "102335",
@@ -3872,7 +5974,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "104875",
@@ -3932,7 +6035,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "102335",
@@ -3992,7 +6096,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "104875",
@@ -4052,7 +6157,8 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "g160==0"
   },
   {
    "id": "114670",
@@ -4084,7 +6190,8 @@
     "t0": 0.2,
     "t1": 1.0
    },
-   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)"
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==0"
   },
   {
    "id": "114670",
@@ -4116,7 +6223,8 @@
     "t0": 0.2,
     "t1": 1.0
    },
-   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)"
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==0"
   },
   {
    "id": "114670",
@@ -4148,7 +6256,8 @@
     "t0": 0.2,
     "t1": 1.0
    },
-   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)"
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==0"
   },
   {
    "id": "114670",
@@ -4180,7 +6289,8 @@
     "t0": 0.2,
     "t1": 1.0
    },
-   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)"
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==0"
   },
   {
    "id": "114671",
@@ -4211,7 +6321,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du montant de pied (trou F ø10 x 19 à 48 mm du haut, dessin AA-2585196), face intérieure ; 262 mm du sol : en face des trous B du côté"
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du montant de pied (trou F ø10 x 19 à 48 mm du haut, dessin AA-2585196), face intérieure ; 262 mm du sol : en face des trous B du côté",
+   "si": "g160==0"
   },
   {
    "id": "114671",
@@ -4242,7 +6353,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Goujon M8 x 11 vissé dans l'écrou noyé de la traverse du haut du pied (trou R4 ø10 x 19, à 41 mm du bout et 32 mm du haut, dessin AA-2585202 ; écrou ø12,5 x 17 du dessin AA-2586435) ; 358 mm du sol"
+   "note": "Goujon M8 x 11 vissé dans l'écrou noyé de la traverse du haut du pied (trou R4 ø10 x 19, à 41 mm du bout et 32 mm du haut, dessin AA-2585202 ; écrou ø12,5 x 17 du dessin AA-2586435) ; 358 mm du sol",
+   "si": "g160==0"
   },
   {
    "id": "114671",
@@ -4273,7 +6385,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du montant de pied (trou F ø10 x 19 à 48 mm du haut, dessin AA-2585196), face intérieure ; 262 mm du sol : en face des trous B du côté"
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du montant de pied (trou F ø10 x 19 à 48 mm du haut, dessin AA-2585196), face intérieure ; 262 mm du sol : en face des trous B du côté",
+   "si": "g160==0"
   },
   {
    "id": "114671",
@@ -4304,7 +6417,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Goujon M8 x 11 vissé dans l'écrou noyé de la traverse du haut du pied (trou R4 ø10 x 19, à 41 mm du bout et 32 mm du haut, dessin AA-2585202 ; écrou ø12,5 x 17 du dessin AA-2586435) ; 358 mm du sol"
+   "note": "Goujon M8 x 11 vissé dans l'écrou noyé de la traverse du haut du pied (trou R4 ø10 x 19, à 41 mm du bout et 32 mm du haut, dessin AA-2585202 ; écrou ø12,5 x 17 du dessin AA-2586435) ; 358 mm du sol",
+   "si": "g160==0"
   },
   {
    "id": "10058751",
@@ -4370,7 +6484,8 @@
     1
    ],
    "note": "Profilé en L 34 x 34 galvanisé, longueur 2000 (dessin AA-2586704 pos. 2 ; Spartacus 10058751 donne L=1970) ; aile verticale contre la face intérieure du côté, vis dans la rangée de trous ø5 à 110 mm du bord (dessin AA-2585208) ; aile horizontale en bas (les vis sont au-dessus du feutre, notice p. 29) ; épaisseur de tôle estimée",
-   "suit": null
+   "suit": null,
+   "si": "g160==0"
   },
   {
    "id": "10058751",
@@ -4437,7 +6552,8 @@
    ],
    "note": "Profilé en L 34 x 34 galvanisé, longueur 2000 (dessin AA-2586704 pos. 2 ; Spartacus 10058751 donne L=1970) ; aile verticale contre la face intérieure du côté, vis dans la rangée de trous ø5 à 110 mm du bord (dessin AA-2585208) ; aile horizontale en bas (les vis sont au-dessus du feutre, notice p. 29) ; épaisseur de tôle estimée",
    "suit": null,
-   "etiquette": true
+   "etiquette": true,
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4467,7 +6583,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4497,7 +6614,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4527,7 +6645,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4557,7 +6676,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4587,7 +6707,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4617,7 +6738,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4647,7 +6769,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4677,7 +6800,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4707,7 +6831,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4737,7 +6862,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4767,7 +6893,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4797,7 +6924,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4827,7 +6955,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4857,7 +6986,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4887,7 +7017,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
   },
   {
    "id": "10050446",
@@ -4917,7 +7048,1971 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)"
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==0"
+  },
+  {
+   "cle": "sideL",
+   "id": "pd-cote-gauche",
+   "nom": "Côté gauche",
+   "dims": [
+    2.2,
+    18.0,
+    200.7
+   ],
+   "pos": [
+    -81.8,
+    29.5,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     -18,
+     0,
+     -6
+    ]
+   },
+   "note": "Côté 2007 x 180 x 22 (dessin AA-2585208) entre les montants (distance 2009,5, jeu de 1,25 mm à chaque bout) ; hauteur : les trous de boulon du bout (B à 27 et 123 mm) tombent sur les trous L0 du montant de tête (dessin AA-2585199) à 262 et 358 mm : dessous à 205 mm",
+   "fil": "z",
+   "si": "g160==1"
+  },
+  {
+   "cle": "sideR",
+   "id": "pd-cote-droit",
+   "nom": "Côté droit",
+   "dims": [
+    2.2,
+    18.0,
+    200.7
+   ],
+   "pos": [
+    81.8,
+    29.5,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 8,
+    "depl": [
+     18,
+     0,
+     6
+    ]
+   },
+   "note": "Côté 2007 x 180 x 22 (dessin AA-2585208) entre les montants (distance 2009,5, jeu de 1,25 mm à chaque bout) ; hauteur : les trous de boulon du bout (B à 27 et 123 mm) tombent sur les trous L0 du montant de tête (dessin AA-2585199) à 262 et 358 mm : dessous à 205 mm",
+   "fil": "z",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -81.8,
+    23.0,
+    -99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     -5.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -81.8,
+    32.6,
+    -99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     5.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -81.8,
+    23.0,
+    99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     -5.0,
+     6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    -81.8,
+    32.6,
+    99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     -8,
+     5.0,
+     6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    81.8,
+    23.0,
+    -99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     -5.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    81.8,
+    32.6,
+    -99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     5.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    81.8,
+    23.0,
+    99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     -5.0,
+     6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 1.0,
+   "len": 4.0,
+   "pos": [
+    81.8,
+    32.6,
+    99.64999999999999
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3.0,
+    "depl": [
+     8,
+     5.0,
+     6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 1.0
+   },
+   "note": "Tourillon ø10 x 40 : 27 mm dans le bout du côté (trous A ø10 x 27 à 59 et 155 mm du bord du dessin AA-2585208), 15 mm dans le montant (trous R3 ø10 x 15, dessins AA-2585199 / 2585196)",
+   "si": "g160==1"
+  },
+  {
+   "id": "120208",
+   "nom": "Grande vis M6 x 80",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -81.8,
+    35.8,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 8.4,
+    "tours": 10,
+    "depl": [
+     -10,
+     -4.0,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
+   "suit": null,
+   "si": "g160==1"
+  },
+  {
+   "id": "120208",
+   "nom": "Grande vis M6 x 80",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -81.8,
+    26.2,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 8.4,
+    "tours": 10,
+    "depl": [
+     -10,
+     4.0,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
+   "suit": null,
+   "si": "g160==1"
+  },
+  {
+   "id": "120208",
+   "nom": "Grande vis M6 x 80",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    81.8,
+    35.8,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.4,
+    "tours": 10,
+    "depl": [
+     10,
+     -4.0,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
+   "suit": null,
+   "si": "g160==1"
+  },
+  {
+   "id": "120208",
+   "nom": "Grande vis M6 x 80",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    81.8,
+    26.2,
+    -103.275
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.175,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.35,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "d": 0.6,
+     "len": 8.0,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.765,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 8.4,
+    "tours": 10,
+    "depl": [
+     10,
+     4.0,
+     -8
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis PF6S M6 x 80 : passe dans le trou L0 ø7 du montant de tête (axe à 40 mm du bord, dessin AA-2585199) et se visse dans le trou B ø9 x 56 du bout du côté ; tête à l'extérieur de la tête de lit ; diamètre et hauteur de la tête estimés",
+   "suit": null,
+   "si": "g160==1"
+  },
+  {
+   "id": "102335",
+   "nom": "Clip noir",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -82.1,
+    35.8,
+    -94.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.7
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.35,
+      0.9
+     ],
+     "dims": [
+      1.2,
+      0.7,
+      0.35
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.4,
+    "depl": [
+     10,
+     -4.0,
+     -4
+    ],
+    "echelle": 3.0,
+    "t0": 0.5,
+    "t1": 1.0
+   },
+   "note": "Rondelle noire R15 17 x 7 (Spartacus WASHER ASM R15 17x7 PA6 BL) dans le fond du trou ø35 x 18 de la face intérieure du côté, à 55 mm du bout (dessin AA-2585208, trous C) ; profondeur d'assise estimée",
+   "suit": "sideL",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "104875",
+   "nom": "Écrou M6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -81.2,
+    35.8,
+    -94.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.7,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.72,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.4,
+    "tours": 4,
+    "depl": [
+     8,
+     -4.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Écrou M6 à bride (Spartacus NUT M6M M6 CL.8 S=10 ZN) sur le bout de la vis dans le trou ø35 du côté ; profondeur estimée",
+   "suit": "sideL",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "102335",
+   "nom": "Clip noir",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -82.1,
+    26.2,
+    -94.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.7
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.35,
+      0.9
+     ],
+     "dims": [
+      1.2,
+      0.7,
+      0.35
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.4,
+    "depl": [
+     10,
+     4.0,
+     -4
+    ],
+    "echelle": 3.0,
+    "t0": 0.5,
+    "t1": 1.0
+   },
+   "note": "Rondelle noire R15 17 x 7 (Spartacus WASHER ASM R15 17x7 PA6 BL) dans le fond du trou ø35 x 18 de la face intérieure du côté, à 55 mm du bout (dessin AA-2585208, trous C) ; profondeur d'assise estimée",
+   "suit": "sideL",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "104875",
+   "nom": "Écrou M6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -81.2,
+    26.2,
+    -94.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.7,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.72,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2.4,
+    "tours": 4,
+    "depl": [
+     8,
+     4.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Écrou M6 à bride (Spartacus NUT M6M M6 CL.8 S=10 ZN) sur le bout de la vis dans le trou ø35 du côté ; profondeur estimée",
+   "suit": "sideL",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "102335",
+   "nom": "Clip noir",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    82.1,
+    35.8,
+    -94.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.7
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.35,
+      0.9
+     ],
+     "dims": [
+      1.2,
+      0.7,
+      0.35
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.4,
+    "depl": [
+     -10,
+     -4.0,
+     -4
+    ],
+    "echelle": 3.0,
+    "t0": 0.5,
+    "t1": 1.0
+   },
+   "note": "Rondelle noire R15 17 x 7 (Spartacus WASHER ASM R15 17x7 PA6 BL) dans le fond du trou ø35 x 18 de la face intérieure du côté, à 55 mm du bout (dessin AA-2585208, trous C) ; profondeur d'assise estimée",
+   "suit": "sideR",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "104875",
+   "nom": "Écrou M6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    81.2,
+    35.8,
+    -94.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.7,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.72,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.4,
+    "tours": 4,
+    "depl": [
+     -8,
+     -4.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Écrou M6 à bride (Spartacus NUT M6M M6 CL.8 S=10 ZN) sur le bout de la vis dans le trou ø35 du côté ; profondeur estimée",
+   "suit": "sideR",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "102335",
+   "nom": "Clip noir",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    82.1,
+    26.2,
+    -94.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.7
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.35,
+      0.9
+     ],
+     "dims": [
+      1.2,
+      0.7,
+      0.35
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.4,
+    "depl": [
+     -10,
+     4.0,
+     -4
+    ],
+    "echelle": 3.0,
+    "t0": 0.5,
+    "t1": 1.0
+   },
+   "note": "Rondelle noire R15 17 x 7 (Spartacus WASHER ASM R15 17x7 PA6 BL) dans le fond du trou ø35 x 18 de la face intérieure du côté, à 55 mm du bout (dessin AA-2585208, trous C) ; profondeur d'assise estimée",
+   "suit": "sideR",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "104875",
+   "nom": "Écrou M6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    81.2,
+    26.2,
+    -94.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.7,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.36,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.72,
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 2.4,
+    "tours": 4,
+    "depl": [
+     -8,
+     4.0,
+     -6
+    ],
+    "echelle": 3.0,
+    "t0": 0,
+    "t1": 0.5
+   },
+   "note": "Écrou M6 à bride (Spartacus NUT M6M M6 CL.8 S=10 ZN) sur le bout de la vis dans le trou ø35 du côté ; profondeur estimée",
+   "suit": "sideR",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "g160==1"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    -80.7,
+    35.8,
+    94.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "tours": 1,
+    "depl": [
+     10,
+     -6.0,
+     8
+    ],
+    "echelle": 2.4,
+    "t0": 0.2,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==1"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    -80.7,
+    26.2,
+    94.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "sideL",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "tours": 1,
+    "depl": [
+     10,
+     6.0,
+     8
+    ],
+    "echelle": 2.4,
+    "t0": 0.2,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==1"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    80.7,
+    35.8,
+    94.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "tours": 1,
+    "depl": [
+     -10,
+     -6.0,
+     8
+    ],
+    "echelle": 2.4,
+    "t0": 0.2,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==1"
+  },
+  {
+   "id": "114670",
+   "nom": "Excentrique",
+   "type": "excentrique",
+   "d": 3.5,
+   "h": 1.7,
+   "pos": [
+    80.7,
+    26.2,
+    94.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "sideR",
+   "demontage": {
+    "etape": 10,
+    "sortie": 2.2,
+    "tours": 1,
+    "depl": [
+     -10,
+     6.0,
+     8
+    ],
+    "echelle": 2.4,
+    "t0": 0.2,
+    "t1": 1.0
+   },
+   "note": "Excentrique ø35 dans la face intérieure du côté, à 55 mm du bout du pied de lit (trous C ø35 x 18 du dessin AA-2585208), en face du goujon M8 du montant de pied (trou F) ou de la traverse du haut (trou R4)",
+   "si": "g160==1"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    -81.8,
+    26.2,
+    100.475
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLegL",
+   "demontage": {
+    "etape": 29,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     -6,
+     -2,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du montant de pied (trou F ø10 x 19 à 48 mm du haut, dessin AA-2585196), face intérieure ; 262 mm du sol : en face des trous B du côté",
+   "si": "g160==1"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    -81.8,
+    35.8,
+    100.775
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fUp",
+   "demontage": {
+    "etape": 29,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     -6,
+     4,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 vissé dans l'écrou noyé de la traverse du haut du pied (trou R4 ø10 x 19, à 41 mm du bout et 32 mm du haut, dessin AA-2585202 ; écrou ø12,5 x 17 du dessin AA-2586435) ; 358 mm du sol",
+   "si": "g160==1"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    81.8,
+    26.2,
+    100.475
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fLegR",
+   "demontage": {
+    "etape": 29,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     6,
+     -2,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 (ø8,5 x 46) vissé dans l'écrou noyé du montant de pied (trou F ø10 x 19 à 48 mm du haut, dessin AA-2585196), face intérieure ; 262 mm du sol : en face des trous B du côté",
+   "si": "g160==1"
+  },
+  {
+   "id": "114671",
+   "nom": "Goujon à excentrique",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.5,
+   "d": 0.85,
+   "pos": [
+    81.8,
+    35.8,
+    100.775
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "fUp",
+   "demontage": {
+    "etape": 29,
+    "sortie": 4.6,
+    "tours": 4,
+    "depl": [
+     6,
+     4,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Goujon M8 x 11 vissé dans l'écrou noyé de la traverse du haut du pied (trou R4 ø10 x 19, à 41 mm du bout et 32 mm du haut, dessin AA-2585202 ; écrou ø12,5 x 17 du dessin AA-2586435) ; 358 mm du sol",
+   "si": "g160==1"
+  },
+  {
+   "id": "10058751",
+   "nom": "Rail porte-lattes",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -80.7,
+    25.8,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.0,
+      1.7,
+      0
+     ],
+     "dims": [
+      0.15,
+      3.4,
+      200.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      1.7,
+      0.075,
+      0
+     ],
+     "dims": [
+      3.4,
+      0.15,
+      200.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.0,
+    "depl": [
+     14,
+     12,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Profilé en L 34 x 34 galvanisé, longueur 2000 (dessin AA-2586704 pos. 2 ; Spartacus 10058751 donne L=1970) ; aile verticale contre la face intérieure du côté, vis dans la rangée de trous ø5 à 110 mm du bord (dessin AA-2585208) ; aile horizontale en bas (les vis sont au-dessus du feutre, notice p. 29) ; épaisseur de tôle estimée",
+   "suit": null,
+   "si": "g160==1"
+  },
+  {
+   "id": "10058751",
+   "nom": "Rail porte-lattes",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    80.7,
+    25.8,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.0,
+      1.7,
+      0
+     ],
+     "dims": [
+      0.15,
+      3.4,
+      200.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -1.7,
+      0.075,
+      0
+     ],
+     "dims": [
+      3.4,
+      0.15,
+      200.0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 3.0,
+    "depl": [
+     -14,
+     12,
+     0
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Profilé en L 34 x 34 galvanisé, longueur 2000 (dessin AA-2586704 pos. 2 ; Spartacus 10058751 donne L=1970) ; aile verticale contre la face intérieure du côté, vis dans la rangée de trous ø5 à 110 mm du bord (dessin AA-2585208) ; aile horizontale en bas (les vis sont au-dessus du feutre, notice p. 29) ; épaisseur de tôle estimée",
+   "suit": null,
+   "etiquette": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    -89.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    -80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    -54.349999999999994
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    -19.14999999999999
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    19.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    54.45000000000002
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    80.05000000000001
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    -81.5,
+    27.5,
+    89.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    -89.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    -80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    -54.349999999999994
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    -19.14999999999999
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    19.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    54.45000000000002
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    80.05000000000001
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     14,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
+  },
+  {
+   "id": "10050446",
+   "nom": "Vis à tête large",
+   "type": "vis",
+   "len": 1.9,
+   "d": 0.66,
+   "tete": "euro",
+   "pos": [
+    81.5,
+    27.5,
+    89.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 2.4,
+    "tours": 6,
+    "depl": [
+     -8,
+     20,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis ø6,6 x 19 dans un des 8 trous ø5 x 18 de la rangée à 110 mm du bord du côté (dessin AA-2585208 : 107,5 / 96 / 256 / 352 / 384 / 352 / 256 / 96 / 107,5 depuis le bout)",
+   "si": "g160==1"
   },
   {
    "id": "10127809",
@@ -5394,7 +9489,68 @@
     0,
     1
    ],
-   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées"
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
+   "si": "g160==0"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -38.9,
+    22.5,
+    -63.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      61.92,
+      0.15,
+      1.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      41.1,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     14,
+     -4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
+   "estime": true,
+   "si": "g160==1"
   },
   {
    "id": "117327",
@@ -5522,7 +9678,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "si": "g160==0"
   },
   {
    "id": "117327",
@@ -5586,7 +9743,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "si": "g160==0"
   },
   {
    "id": "117228",
@@ -5644,7 +9802,200 @@
     0,
     1
    ],
-   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées"
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
+   "si": "g160==0"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -76.8,
+    26.0,
+    -29.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -73.8,
+    26.0,
+    -32.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -6,
+     22,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    38.9,
+    22.5,
+    -63.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      61.92,
+      0.15,
+      1.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -41.1,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     14,
+     -4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
+   "estime": true,
+   "si": "g160==1"
   },
   {
    "id": "117327",
@@ -5772,7 +10123,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "si": "g160==0"
   },
   {
    "id": "117327",
@@ -5836,7 +10188,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "si": "g160==0"
   },
   {
    "id": "117228",
@@ -5894,7 +10247,200 @@
     0,
     1
    ],
-   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées"
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
+   "si": "g160==0"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    76.8,
+    26.0,
+    -29.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    73.8,
+    26.0,
+    -32.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     6,
+     22,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -38.9,
+    22.5,
+    63.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      61.92,
+      0.15,
+      1.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -41.1,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     -6,
+     14,
+     4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
+   "estime": true,
+   "si": "g160==1"
   },
   {
    "id": "117327",
@@ -6022,7 +10568,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "si": "g160==0"
   },
   {
    "id": "117327",
@@ -6086,7 +10633,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "si": "g160==0"
   },
   {
    "id": "117228",
@@ -6145,7 +10693,201 @@
     1
    ],
    "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
-   "etiquette": true
+   "etiquette": true,
+   "si": "g160==0"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -76.8,
+    26.0,
+    29.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -73.8,
+    26.0,
+    32.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     -6,
+     22,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "117228",
+   "nom": "Barre de renfort croisée",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    38.9,
+    22.5,
+    63.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      61.92,
+      0.15,
+      1.6
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      41.1,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     6,
+     14,
+     4
+    ],
+    "echelle": 1.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Barre télescopique 855-1260 mm (Spartacus BRACE CROSS) ; part du support de poutre (z = ±97,5) et rejoint le rail à 678 mm de l'axe, à 45° (plan d'ensemble AA-2586704 feuille 2 : croix entre supports et rails) ; largeur, épaisseur, hauteur et forme télescopique estimées",
+   "estime": true,
+   "etiquette": true,
+   "si": "g160==1"
   },
   {
    "id": "117327",
@@ -6273,7 +11015,8 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "si": "g160==0"
   },
   {
    "id": "117327",
@@ -6337,7 +11080,140 @@
     ],
     "echelle": 3.0
    },
-   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée"
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "si": "g160==0"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    76.8,
+    26.0,
+    29.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     12,
+     24,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 au bout de la barre, sur l'aile horizontale du rail (notice étape 31, p. 25) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "117327",
+   "nom": "Petite vis M4 x 6",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    73.8,
+    26.0,
+    32.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 0.75,
+     "len": 0.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 0.4,
+     "len": 0.6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.21000000000000002,
+      0
+     ],
+     "d": 0.3375,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2.0,
+    "tours": 4,
+    "depl": [
+     6,
+     22,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis trilobulaire M4 x 6 dans une fente de la barre, près du rail (notice étape 32, p. 26) ; position exacte non cotée",
+   "estime": true,
+   "si": "g160==1"
   },
   {
    "id": "10096501",
@@ -6571,7 +11447,8 @@
     1
    ],
    "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "105163",
@@ -6636,7 +11513,8 @@
     "echelle": 3.0
    },
    "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "10096286",
@@ -6725,7 +11603,8 @@
     1
    ],
    "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "105163",
@@ -6790,7 +11669,8 @@
     "echelle": 3.0
    },
    "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "10096286",
@@ -6879,7 +11759,8 @@
     1
    ],
    "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "105163",
@@ -6944,7 +11825,8 @@
     "echelle": 3.0
    },
    "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "10096286",
@@ -7033,7 +11915,8 @@
     1
    ],
    "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "105163",
@@ -7098,7 +11981,8 @@
     "echelle": 3.0
    },
    "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
-   "estime": true
+   "estime": true,
+   "si": "g160==0"
   },
   {
    "id": "10075106",
@@ -7129,7 +12013,8 @@
      0
     ]
    },
-   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée"
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==0"
   },
   {
    "id": "10075106",
@@ -7160,7 +12045,8 @@
      0
     ]
    },
-   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée"
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==0"
   },
   {
    "id": "10075106",
@@ -7191,7 +12077,8 @@
      0
     ]
    },
-   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée"
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==0"
   },
   {
    "id": "10075106",
@@ -7222,7 +12109,8 @@
      0
     ]
    },
-   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée"
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==0"
   },
   {
    "id": "10075106",
@@ -7253,7 +12141,8 @@
      0
     ]
    },
-   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée"
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==0"
   },
   {
    "id": "10075106",
@@ -7284,7 +12173,824 @@
      0
     ]
    },
-   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée"
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==0"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -78.5,
+    25.95,
+    -70.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     -10,
+     12,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -78.5,
+    25.75,
+    -70.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     -10,
+     -10,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -78.5,
+    25.95,
+    70.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     -10,
+     12,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -78.5,
+    25.75,
+    70.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     -10,
+     -10,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    78.5,
+    25.95,
+    -70.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     12,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    78.5,
+    25.75,
+    -70.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     10,
+     -10,
+     -6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "10096286",
+   "nom": "Support de lattes (rail)",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    78.5,
+    25.95,
+    70.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.4,
+      1.0,
+      0
+     ],
+     "dims": [
+      0.3,
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      2.15,
+      0
+     ],
+     "dims": [
+      1.1,
+      0.3,
+      1.5
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "d": 0.6,
+     "len": 0.9
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "depl": [
+     10,
+     12,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "Support noir pour latte de 19 mm, queue taraudée M6 (Spartacus HOLD SLAT M6X19.5 PA BL1) posé sur l'aile du rail, une vis M6 x 12 par dessous (notice étape 33, p. 27) ; position le long du rail non cotée",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "105163",
+   "nom": "Vis M6 x 12",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    78.5,
+    25.75,
+    70.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.3,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.2,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.31,
+      0
+     ],
+     "d": 0.45,
+     "len": 0.05,
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.0,
+    "tours": 5,
+    "depl": [
+     10,
+     -10,
+     6
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis M6 x 12 montée par dessous dans l'aile du rail (notice p. 27 loupe) ; position estimée comme celle du support",
+   "estime": true,
+   "si": "g160==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre 30 mm",
+   "dims": [
+    3.0,
+    0.12,
+    59.5
+   ],
+   "pos": [
+    -79.0,
+    27.509999999999998,
+    -66.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8A8F96",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -10,
+     8,
+     0
+    ]
+   },
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre 30 mm",
+   "dims": [
+    3.0,
+    0.12,
+    59.5
+   ],
+   "pos": [
+    -79.0,
+    27.509999999999998,
+    0.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8A8F96",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -10,
+     8,
+     0
+    ]
+   },
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre 30 mm",
+   "dims": [
+    3.0,
+    0.12,
+    59.5
+   ],
+   "pos": [
+    -79.0,
+    27.509999999999998,
+    66.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8A8F96",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -10,
+     8,
+     0
+    ]
+   },
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre 30 mm",
+   "dims": [
+    3.0,
+    0.12,
+    59.5
+   ],
+   "pos": [
+    79.0,
+    27.509999999999998,
+    -66.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8A8F96",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     10,
+     8,
+     0
+    ]
+   },
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre 30 mm",
+   "dims": [
+    3.0,
+    0.12,
+    59.5
+   ],
+   "pos": [
+    79.0,
+    27.509999999999998,
+    0.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8A8F96",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     10,
+     8,
+     0
+    ]
+   },
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==1"
+  },
+  {
+   "id": "10075106",
+   "nom": "Bande de feutre 30 mm",
+   "dims": [
+    3.0,
+    0.12,
+    59.5
+   ],
+   "pos": [
+    79.0,
+    27.509999999999998,
+    66.0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8A8F96",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     10,
+     8,
+     0
+    ]
+   },
+   "note": "Bande de feutre 595 x 30 x 1 adhésive (Spartacus SET FELT PAD 1PCS 595x30x1 GRY) collée sur l'aile horizontale du rail (notice étape 36, p. 29 : 3 par côté) ; répartition le long du rail non cotée",
+   "si": "g160==1"
   },
   {
    "id": "10139631",

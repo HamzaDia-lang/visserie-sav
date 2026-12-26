@@ -1,0 +1,1366 @@
+{
+ "notice": "AA-845318-5",
+ "titre": "KOMPLEMENT tablette en verre",
+ "sources": {
+  "cotes": "dessins PDoc 2507493, 2507491, 2507492, 2507482, 2380632, 1937126",
+  "montage": "notice AA-845318-5, étapes 1 et 2"
+ },
+ "params": {
+  "L": 46.1,
+  "P": 57.3,
+  "T": 0.35,
+  "tg": 0.3,
+  "H": 3.05,
+  "yb": 1.25
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Soulever la tablette de ses 6 supports",
+   "notice": "étape 2 à l'envers"
+  },
+  {
+   "titre": "Desserrer et retirer les 6 supports des parois du caisson",
+   "notice": "étape 1 à l'envers"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "bg",
+   "id": "pd-tablette",
+   "nom": "Rail gauche (corps)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    0,
+    "yb+0.9",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      "-1*(L/2-0)",
+      "-(P/2-0)"
+     ],
+     [
+      "-1*(L/2-0)",
+      "(P/2-0)"
+     ],
+     [
+      "-1*(L/2-2.2)",
+      "(P/2-2.2)"
+     ],
+     [
+      "-1*(L/2-2.2)",
+      "-(P/2-2.2)"
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.3,
+     "pts": [
+      [
+       "-1*(L/2-1)",
+       "-0.9",
+       "P/2-2.5"
+      ],
+      [
+       "-1*(L/2-1)",
+       "-0.9",
+       "P/2-24.9"
+      ],
+      [
+       "-1*(L/2-1)",
+       "-0.9",
+       "P/2-54.9"
+      ]
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "3 trous ø6 profonds de 10 mm à 10 mm du bord extérieur, à 25, 249 et 549 mm d'une extrémité (dessin 2507482). Le dessin ne dit pas quelle extrémité est à l'avant : positions mesurées depuis l'avant par hypothèse, rail droit symétrique du gauche (dessin : « côté droit en miroir »).",
+   "dans": [
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "lg",
+   "id": "pd-tablette",
+   "nom": "Rail gauche (lèvre sous le verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    0,
+    "yb+0.175",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 0.35,
+    "points": [
+     [
+      "-1*(L/2-2.2)",
+      "-(P/2-2.2)"
+     ],
+     [
+      "-1*(L/2-2.2)",
+      "(P/2-2.2)"
+     ],
+     [
+      "-1*(L/2-3.2)",
+      "(P/2-3.2)"
+     ],
+     [
+      "-1*(L/2-3.2)",
+      "-(P/2-3.2)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "hg",
+   "id": "pd-tablette",
+   "nom": "Rail gauche (rebord au-dessus du verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    0,
+    "yb+0.35+T+(1.45-T)/2",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": "1.45-T",
+    "points": [
+     [
+      "-1*(L/2-2.2)",
+      "-(P/2-2.2)"
+     ],
+     [
+      "-1*(L/2-2.2)",
+      "(P/2-2.2)"
+     ],
+     [
+      "-1*(L/2-3.7)",
+      "(P/2-3.7)"
+     ],
+     [
+      "-1*(L/2-3.7)",
+      "-(P/2-3.7)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "bd",
+   "id": "pd-tablette",
+   "nom": "Rail droit (corps)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    0,
+    "yb+0.9",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      "1*(L/2-0)",
+      "-(P/2-0)"
+     ],
+     [
+      "1*(L/2-0)",
+      "(P/2-0)"
+     ],
+     [
+      "1*(L/2-2.2)",
+      "(P/2-2.2)"
+     ],
+     [
+      "1*(L/2-2.2)",
+      "-(P/2-2.2)"
+     ]
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.3,
+     "pts": [
+      [
+       "1*(L/2-1)",
+       "-0.9",
+       "P/2-2.5"
+      ],
+      [
+       "1*(L/2-1)",
+       "-0.9",
+       "P/2-24.9"
+      ],
+      [
+       "1*(L/2-1)",
+       "-0.9",
+       "P/2-54.9"
+      ]
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "3 trous ø6 profonds de 10 mm à 10 mm du bord extérieur, à 25, 249 et 549 mm d'une extrémité (dessin 2507482). Le dessin ne dit pas quelle extrémité est à l'avant : positions mesurées depuis l'avant par hypothèse, rail droit symétrique du gauche (dessin : « côté droit en miroir »).",
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "ld",
+   "id": "pd-tablette",
+   "nom": "Rail droit (lèvre sous le verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    0,
+    "yb+0.175",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 0.35,
+    "points": [
+     [
+      "1*(L/2-2.2)",
+      "-(P/2-2.2)"
+     ],
+     [
+      "1*(L/2-2.2)",
+      "(P/2-2.2)"
+     ],
+     [
+      "1*(L/2-3.2)",
+      "(P/2-3.2)"
+     ],
+     [
+      "1*(L/2-3.2)",
+      "-(P/2-3.2)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "hd",
+   "id": "pd-tablette",
+   "nom": "Rail droit (rebord au-dessus du verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "z",
+   "pos": [
+    0,
+    "yb+0.35+T+(1.45-T)/2",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": "1.45-T",
+    "points": [
+     [
+      "1*(L/2-2.2)",
+      "-(P/2-2.2)"
+     ],
+     [
+      "1*(L/2-2.2)",
+      "(P/2-2.2)"
+     ],
+     [
+      "1*(L/2-3.7)",
+      "(P/2-3.7)"
+     ],
+     [
+      "1*(L/2-3.7)",
+      "-(P/2-3.7)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "ba",
+   "id": "pd-tablette",
+   "nom": "Rail arrière (corps)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "yb+0.9",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      "-(L/2-0)",
+      "-1*(P/2-0)"
+     ],
+     [
+      "(L/2-0)",
+      "-1*(P/2-0)"
+     ],
+     [
+      "(L/2-2.2)",
+      "-1*(P/2-2.2)"
+     ],
+     [
+      "-(L/2-2.2)",
+      "-1*(P/2-2.2)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "la",
+   "id": "pd-tablette",
+   "nom": "Rail arrière (lèvre sous le verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "yb+0.175",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 0.35,
+    "points": [
+     [
+      "-(L/2-2.2)",
+      "-1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-2.2)",
+      "-1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-3.2)",
+      "-1*(P/2-3.2)"
+     ],
+     [
+      "-(L/2-3.2)",
+      "-1*(P/2-3.2)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "ha",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "ha",
+   "id": "pd-tablette",
+   "nom": "Rail arrière (rebord au-dessus du verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "yb+0.35+T+(1.45-T)/2",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": "1.45-T",
+    "points": [
+     [
+      "-(L/2-2.2)",
+      "-1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-2.2)",
+      "-1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-3.7)",
+      "-1*(P/2-3.7)"
+     ],
+     [
+      "-(L/2-3.7)",
+      "-1*(P/2-3.7)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "bf",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "bf",
+   "id": "pd-tablette",
+   "nom": "Rail avant (corps)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "yb+0.9",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 1.8,
+    "points": [
+     [
+      "-(L/2-0)",
+      "1*(P/2-0)"
+     ],
+     [
+      "(L/2-0)",
+      "1*(P/2-0)"
+     ],
+     [
+      "(L/2-2.2)",
+      "1*(P/2-2.2)"
+     ],
+     [
+      "-(L/2-2.2)",
+      "1*(P/2-2.2)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "lf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "lf",
+   "id": "pd-tablette",
+   "nom": "Rail avant (lèvre sous le verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "yb+0.175",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": 0.35,
+    "points": [
+     [
+      "-(L/2-2.2)",
+      "1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-2.2)",
+      "1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-3.2)",
+      "1*(P/2-3.2)"
+     ],
+     [
+      "-(L/2-3.2)",
+      "1*(P/2-3.2)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "hf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "hf",
+   "id": "pd-tablette",
+   "nom": "Rail avant (rebord au-dessus du verre)",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "forme": "profil",
+   "fil": "x",
+   "pos": [
+    0,
+    "yb+0.35+T+(1.45-T)/2",
+    0
+   ],
+   "profil": {
+    "plan": "xz",
+    "ep": "1.45-T",
+    "points": [
+     [
+      "-(L/2-2.2)",
+      "1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-2.2)",
+      "1*(P/2-2.2)"
+     ],
+     [
+      "(L/2-3.7)",
+      "1*(P/2-3.7)"
+     ],
+     [
+      "-(L/2-3.7)",
+      "1*(P/2-3.7)"
+     ]
+    ]
+   },
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "verre"
+   ]
+  },
+  {
+   "cle": "verre",
+   "id": "pd-tablette",
+   "nom": "Verre",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 14
+   },
+   "dims": [
+    "L-4.5",
+    "tg",
+    "P-4.5"
+   ],
+   "pos": [
+    0,
+    "yb+0.35+T/2",
+    0
+   ],
+   "matiere": "verre",
+   "partie": true,
+   "dans": [
+    "bg",
+    "lg",
+    "hg",
+    "bd",
+    "ld",
+    "hd",
+    "ba",
+    "la",
+    "ha",
+    "bf",
+    "lf",
+    "hf"
+   ]
+  },
+  {
+   "cle": "sg0",
+   "id": "115344",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#D9CBA6",
+   "pos": [
+    "-1*L/2",
+    "yb",
+    "P/2-2.5"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.4,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.2,
+      -0.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      1.25,
+      0.35
+     ],
+     "pos": [
+      0,
+      0.625,
+      -0.175
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.0,
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      1.32,
+      -0.175
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "Support de tablette ø5 11x12.5 (SWA-03771, dessin 2507493 : 6 par tablette). Forme d'après l'image de la notice p.2 (plaque + bloc contre la paroi + ergot de maintien + pion ø5) ; cotes de la plaque 11 x 12.5 mm ; hauteur du pion et du bloc non cotées (proportions de l'image). Le pion entre dans le trou ø6 x 10 du rail.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "sd0",
+   "id": "115344",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#D9CBA6",
+   "pos": [
+    "1*L/2",
+    "yb",
+    "P/2-2.5"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.4,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.2,
+      -0.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      1.25,
+      0.35
+     ],
+     "pos": [
+      0,
+      0.625,
+      -0.175
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.0,
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      1.32,
+      -0.175
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "Support de tablette ø5 11x12.5 (SWA-03771, dessin 2507493 : 6 par tablette). Forme d'après l'image de la notice p.2 (plaque + bloc contre la paroi + ergot de maintien + pion ø5) ; cotes de la plaque 11 x 12.5 mm ; hauteur du pion et du bloc non cotées (proportions de l'image). Le pion entre dans le trou ø6 x 10 du rail.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "sg1",
+   "id": "115344",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#D9CBA6",
+   "pos": [
+    "-1*L/2",
+    "yb",
+    "P/2-24.9"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.4,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.2,
+      -0.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      1.25,
+      0.35
+     ],
+     "pos": [
+      0,
+      0.625,
+      -0.175
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.0,
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      1.32,
+      -0.175
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "Support de tablette ø5 11x12.5 (SWA-03771, dessin 2507493 : 6 par tablette). Forme d'après l'image de la notice p.2 (plaque + bloc contre la paroi + ergot de maintien + pion ø5) ; cotes de la plaque 11 x 12.5 mm ; hauteur du pion et du bloc non cotées (proportions de l'image). Le pion entre dans le trou ø6 x 10 du rail.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "sd1",
+   "id": "115344",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#D9CBA6",
+   "pos": [
+    "1*L/2",
+    "yb",
+    "P/2-24.9"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.4,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.2,
+      -0.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      1.25,
+      0.35
+     ],
+     "pos": [
+      0,
+      0.625,
+      -0.175
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.0,
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      1.32,
+      -0.175
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "Support de tablette ø5 11x12.5 (SWA-03771, dessin 2507493 : 6 par tablette). Forme d'après l'image de la notice p.2 (plaque + bloc contre la paroi + ergot de maintien + pion ø5) ; cotes de la plaque 11 x 12.5 mm ; hauteur du pion et du bloc non cotées (proportions de l'image). Le pion entre dans le trou ø6 x 10 du rail.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "sg2",
+   "id": "115344",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#D9CBA6",
+   "pos": [
+    "-1*L/2",
+    "yb",
+    "P/2-54.9"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.4,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.2,
+      -0.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      1.25,
+      0.35
+     ],
+     "pos": [
+      0,
+      0.625,
+      -0.175
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.0,
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      1.32,
+      -0.175
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "Support de tablette ø5 11x12.5 (SWA-03771, dessin 2507493 : 6 par tablette). Forme d'après l'image de la notice p.2 (plaque + bloc contre la paroi + ergot de maintien + pion ø5) ; cotes de la plaque 11 x 12.5 mm ; hauteur du pion et du bloc non cotées (proportions de l'image). Le pion entre dans le trou ø6 x 10 du rail.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "echelle": 2.5
+   }
+  },
+  {
+   "cle": "sd2",
+   "id": "115344",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#D9CBA6",
+   "pos": [
+    "1*L/2",
+    "yb",
+    "P/2-54.9"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      0.4,
+      0.9
+     ],
+     "pos": [
+      0,
+      0.2,
+      -0.8
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.1,
+      1.25,
+      0.35
+     ],
+     "pos": [
+      0,
+      0.625,
+      -0.175
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.0,
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.15,
+     "pos": [
+      0,
+      1.32,
+      -0.175
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "Support de tablette ø5 11x12.5 (SWA-03771, dessin 2507493 : 6 par tablette). Forme d'après l'image de la notice p.2 (plaque + bloc contre la paroi + ergot de maintien + pion ø5) ; cotes de la plaque 11 x 12.5 mm ; hauteur du pion et du bloc non cotées (proportions de l'image). Le pion entre dans le trou ø6 x 10 du rail.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3,
+    "echelle": 2.5
+   }
+  }
+ ]
+}

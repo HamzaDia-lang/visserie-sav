@@ -1,0 +1,2945 @@
+{
+ "notice": "AA-2299467-2",
+ "titre": "PINNTORP table 125x75",
+ "sources": {
+  "cotes": "dessins PDoc AA-2298466-6, AA-2298982-5, AA-2298976-4, AA-2298971-4, AA-2296020-6",
+  "montage": "notice AA-2299467-2, étapes 1 à 7 (p.4 à p.8)"
+ },
+ "params": {
+  "L": 125.0,
+  "H": 75.0,
+  "P": 75.0
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 8 écrous, les 8 rondelles et les 4 pieds",
+   "notice": "étape 7 (p.8) : écrous, rondelles et pieds"
+  },
+  {
+   "titre": "Dévisser les 8 tiges et sortir les 4 écrous cylindriques des pieds",
+   "notice": "étape 6 (p.7)"
+  },
+  {
+   "titre": "Retirer les 10 vis sous les traverses",
+   "notice": "étape 5 (p.6)"
+  },
+  {
+   "titre": "Soulever le plateau",
+   "notice": "étape 4 (p.5)"
+  },
+  {
+   "titre": "Retirer les 2 tourillons du dessus du cadre",
+   "notice": "étape 3 (p.5)"
+  },
+  {
+   "titre": "Retirer les 8 vis des traverses longues et les 2 traverses",
+   "notice": "étape 2 (p.4) : vis et traverses longues"
+  },
+  {
+   "titre": "Retirer les 8 vis et les 4 équerres des traverses courtes",
+   "notice": "étape 1 (p.4)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "top",
+   "id": "pd-plateau",
+   "nom": "Plateau",
+   "pos": [
+    0,
+    74.0,
+    0
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 2.0,
+    "points": [
+     [
+      -61.7,
+      -37.5
+     ],
+     [
+      61.7,
+      -37.5
+     ],
+     {
+      "q": [
+       62.5,
+       -37.5,
+       62.5,
+       -36.7
+      ]
+     },
+     [
+      62.5,
+      36.7
+     ],
+     {
+      "q": [
+       62.5,
+       37.5,
+       61.7,
+       37.5
+      ]
+     },
+     [
+      -61.7,
+      37.5
+     ],
+     {
+      "q": [
+       -62.5,
+       37.5,
+       -62.5,
+       36.7
+      ]
+     },
+     [
+      -62.5,
+      -36.7
+     ],
+     {
+      "q": [
+       -62.5,
+       -37.5,
+       -61.7,
+       -37.5
+      ]
+     }
+    ]
+   },
+   "fil": "x",
+   "teinte": false,
+   "couleur": "#D8B47E",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 14.0
+   },
+   "note": "Plateau 1250 x 750 x 20, coins R8 (AA-2298982-5). Le chant bombé R16 (flèche 0,8 mm) n'est pas dessiné."
+  },
+  {
+   "cle": "tl-1",
+   "id": "pd-traverse-longue",
+   "nom": "Traverse longue",
+   "pos": [
+    0,
+    68.6,
+    -31.9
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.2,
+    "points": [
+     [
+      -49.45,
+      -4.4
+     ],
+     [
+      49.45,
+      -4.4
+     ],
+     [
+      48.68,
+      4.4
+     ],
+     [
+      -48.68,
+      4.4
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 14.0
+   },
+   "note": "Traverse longue 989 x 88 x 22 (AA-2298976-4), bouts à 95 degrés ; face extérieure au ras du pied (z 33,0)."
+  },
+  {
+   "cle": "tl1",
+   "id": "pd-traverse-longue",
+   "nom": "Traverse longue",
+   "pos": [
+    0,
+    68.6,
+    31.9
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.2,
+    "points": [
+     [
+      -49.45,
+      -4.4
+     ],
+     [
+      49.45,
+      -4.4
+     ],
+     [
+      48.68,
+      4.4
+     ],
+     [
+      -48.68,
+      4.4
+     ]
+    ]
+   },
+   "fil": "x",
+   "partie": true,
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 14.0
+   },
+   "note": "Traverse longue 989 x 88 x 22 (AA-2298976-4), bouts à 95 degrés ; face extérieure au ras du pied (z 33,0)."
+  },
+  {
+   "cle": "ts-1",
+   "id": "pd-traverse-courte",
+   "nom": "Traverse courte",
+   "pos": [
+    -51.65,
+    68.6,
+    0
+   ],
+   "dims": [
+    2.2,
+    8.8,
+    58.4
+   ],
+   "fil": "z",
+   "demontage": {
+    "etape": 7
+   },
+   "note": "Traverse courte 584 x 88 x 22 (AA-2298971-4) ; axe x = trou du tourillon du plateau, 108,5 mm du bout (AA-2298982-5)."
+  },
+  {
+   "cle": "ts1",
+   "id": "pd-traverse-courte",
+   "nom": "Traverse courte",
+   "pos": [
+    51.65,
+    68.6,
+    0
+   ],
+   "dims": [
+    2.2,
+    8.8,
+    58.4
+   ],
+   "fil": "z",
+   "partie": true,
+   "demontage": {
+    "etape": 7
+   },
+   "note": "Traverse courte 584 x 88 x 22 (AA-2298971-4) ; axe x = trou du tourillon du plateau, 108,5 mm du bout (AA-2298982-5)."
+  },
+  {
+   "cle": "pi-1-1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "pos": [
+    0,
+    0,
+    -31.1
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.8,
+    "points": [
+     [
+      -48.68,
+      73.0
+     ],
+     [
+      -53.08,
+      73.0
+     ],
+     [
+      -59.467,
+      0.0
+     ],
+     [
+      -55.067,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     -1,
+     0,
+     -1
+    ],
+    "sortie": 14.0,
+    "t0": 0.2,
+    "t1": 0.42
+   },
+   "note": "Pied 44 x 38 (AA-2296020-6), écarté de 5 degrés vers l'extérieur dans la longueur ; sort dans l'axe des tiges (diagonale à 45 degrés, coupe A-A)."
+  },
+  {
+   "cle": "pi-11",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "pos": [
+    0,
+    0,
+    31.1
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.8,
+    "points": [
+     [
+      -48.68,
+      73.0
+     ],
+     [
+      -53.08,
+      73.0
+     ],
+     [
+      -59.467,
+      0.0
+     ],
+     [
+      -55.067,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "partie": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     -1,
+     0,
+     1
+    ],
+    "sortie": 14.0,
+    "t0": 0.2,
+    "t1": 0.42
+   },
+   "note": "Pied 44 x 38 (AA-2296020-6), écarté de 5 degrés vers l'extérieur dans la longueur ; sort dans l'axe des tiges (diagonale à 45 degrés, coupe A-A)."
+  },
+  {
+   "cle": "pi1-1",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "pos": [
+    0,
+    0,
+    -31.1
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.8,
+    "points": [
+     [
+      48.68,
+      73.0
+     ],
+     [
+      53.08,
+      73.0
+     ],
+     [
+      59.467,
+      0.0
+     ],
+     [
+      55.067,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "partie": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     1,
+     0,
+     -1
+    ],
+    "sortie": 14.0,
+    "t0": 0.2,
+    "t1": 0.42
+   },
+   "note": "Pied 44 x 38 (AA-2296020-6), écarté de 5 degrés vers l'extérieur dans la longueur ; sort dans l'axe des tiges (diagonale à 45 degrés, coupe A-A)."
+  },
+  {
+   "cle": "pi11",
+   "id": "pd-pied",
+   "nom": "Pied",
+   "pos": [
+    0,
+    0,
+    31.1
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 3.8,
+    "points": [
+     [
+      48.68,
+      73.0
+     ],
+     [
+      53.08,
+      73.0
+     ],
+     [
+      59.467,
+      0.0
+     ],
+     [
+      55.067,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "partie": true,
+   "demontage": {
+    "etape": 1,
+    "dir": [
+     1,
+     0,
+     1
+    ],
+    "sortie": 14.0,
+    "t0": 0.2,
+    "t1": 0.42
+   },
+   "note": "Pied 44 x 38 (AA-2296020-6), écarté de 5 degrés vers l'extérieur dans la longueur ; sort dans l'axe des tiges (diagonale à 45 degrés, coupe A-A)."
+  },
+  {
+   "cle": "eq-1-1",
+   "id": "122483",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "pos": [
+    -48.353,
+    68.6,
+    -28.603
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6.582,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      5.362,
+      0,
+      -2.072
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.859,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      45,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      5.5,
+      6.532
+     ],
+     "pos": [
+      -2.072,
+      0,
+      5.337
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1.6
+   },
+   "note": "Équerre 82,5 x 82,5 x 55 (notice p.3) : une aile sur la face intérieure de la traverse longue, une aile sur celle de la traverse courte, une face à 45 degrés devant le coin du pied (2 trous des tiges). Hauteur 55 centrée sur les rangées de trous. Contour (longueur des ailes, jeu, tôle) non coté : forme du dessin p.3 et de la vue DETAIL A."
+  },
+  {
+   "cle": "eq-11",
+   "id": "122483",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "pos": [
+    -48.353,
+    68.6,
+    28.603
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6.582,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      5.362,
+      0,
+      2.072
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.859,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      5.5,
+      6.532
+     ],
+     "pos": [
+      -2.072,
+      0,
+      -5.337
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1.6
+   },
+   "note": "Équerre 82,5 x 82,5 x 55 (notice p.3) : une aile sur la face intérieure de la traverse longue, une aile sur celle de la traverse courte, une face à 45 degrés devant le coin du pied (2 trous des tiges). Hauteur 55 centrée sur les rangées de trous. Contour (longueur des ailes, jeu, tôle) non coté : forme du dessin p.3 et de la vue DETAIL A."
+  },
+  {
+   "cle": "eq1-1",
+   "id": "122483",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "pos": [
+    48.353,
+    68.6,
+    -28.603
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6.582,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      -5.362,
+      0,
+      -2.072
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.859,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      5.5,
+      6.532
+     ],
+     "pos": [
+      2.072,
+      0,
+      5.337
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1.6
+   },
+   "note": "Équerre 82,5 x 82,5 x 55 (notice p.3) : une aile sur la face intérieure de la traverse longue, une aile sur celle de la traverse courte, une face à 45 degrés devant le coin du pied (2 trous des tiges). Hauteur 55 centrée sur les rangées de trous. Contour (longueur des ailes, jeu, tôle) non coté : forme du dessin p.3 et de la vue DETAIL A."
+  },
+  {
+   "cle": "eq11",
+   "id": "122483",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "pos": [
+    48.353,
+    68.6,
+    28.603
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      6.582,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      -5.362,
+      0,
+      2.072
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.859,
+      5.5,
+      0.25
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      45,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      5.5,
+      6.532
+     ],
+     "pos": [
+      2.072,
+      0,
+      -5.337
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 7.0,
+    "echelle": 1.6
+   },
+   "note": "Équerre 82,5 x 82,5 x 55 (notice p.3) : une aile sur la face intérieure de la traverse longue, une aile sur celle de la traverse courte, une face à 45 degrés devant le coin du pied (2 trous des tiges). Hauteur 55 centrée sur les rangées de trous. Contour (longueur des ailes, jeu, tôle) non coté : forme du dessin p.3 et de la vue DETAIL A."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -40.7,
+    70.2,
+    -31.35
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -51.1,
+    70.2,
+    -20.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -40.7,
+    67.0,
+    -31.35
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -51.1,
+    67.0,
+    -20.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -40.7,
+    70.2,
+    31.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     -4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -51.1,
+    70.2,
+    20.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -40.7,
+    67.0,
+    31.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     -4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -51.1,
+    67.0,
+    20.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    40.7,
+    70.2,
+    -31.35
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    51.1,
+    70.2,
+    -20.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     -4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    40.7,
+    67.0,
+    -31.35
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    51.1,
+    67.0,
+    -20.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     -4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    40.7,
+    70.2,
+    31.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     -4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    51.1,
+    70.2,
+    20.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     -4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    40.7,
+    67.0,
+    31.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     0,
+     -4.0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse longue, trou de 5,5 à 87,5 du bout et rangée à 28 ou 60 du bas (AA-2298976-4), posée depuis l'intérieur à travers l'équerre (notice étape 2)."
+  },
+  {
+   "id": "100325",
+   "nom": "Vis euro",
+   "type": "vis",
+   "len": 1.6,
+   "d": 0.62,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    51.1,
+    67.0,
+    20.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 3.0,
+    "depl": [
+     -4.0,
+     0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Vis dans la traverse courte, trou de 5,5 à 82,5 du bout et rangée à 28 ou 60 du bas (AA-2298971-4), posée depuis l'intérieur à travers l'équerre (notice étape 1)."
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    -51.65,
+    72.5,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     5.0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø8 x 30 : 21 dans le haut de la traverse courte (AA-2298971-4, trou ø8 au centre) et 10 dans le plateau (AA-2298982-5, 108,5 du bout, au milieu de la profondeur) ; notice étape 3."
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon en bois",
+   "type": "tourillon",
+   "d": 0.8,
+   "len": 3.0,
+   "pos": [
+    51.65,
+    72.5,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.0,
+    "depl": [
+     0,
+     5.0,
+     0
+    ],
+    "echelle": 3.0
+   },
+   "note": "Tourillon ø8 x 30 : 21 dans le haut de la traverse courte (AA-2298971-4, trou ø8 au centre) et 10 dans le plateau (AA-2298982-5, 108,5 du bout, au milieu de la profondeur) ; notice étape 3."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -44.8,
+    70.1,
+    -31.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    0.0,
+    70.1,
+    -31.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    44.8,
+    70.1,
+    -31.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -44.8,
+    70.1,
+    31.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    0.0,
+    70.1,
+    31.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    44.8,
+    70.1,
+    31.9
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -51.65,
+    70.1,
+    -25.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    -51.65,
+    70.1,
+    25.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    51.65,
+    70.1,
+    -25.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "10056782",
+   "nom": "Vis du plateau",
+   "type": "vis",
+   "len": 9.0,
+   "d": 0.5,
+   "tete": "euro",
+   "matiere": "zinc",
+   "pos": [
+    51.65,
+    70.1,
+    25.6
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9.5,
+    "tours": 8,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Vis 5 x 90 par dessous, dans le trou ø7 de la traverse (tête dans le lamage ø14 x 14) jusque dans le plateau ; trous AA-2298976-4 (46,5 du bout, milieu) et AA-2298971-4 (36 du bout)."
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pi-1-1",
+   "pos": [
+    -51.675,
+    68.6,
+    -31.54
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.15,
+      0.2
+     ],
+     "pos": [
+      0,
+      3.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Écrou ø12 x 60 dans le trou ø13 x 76 du haut du pied (AA-2296020-6) ; axe à 14,6 et 26,1 des faces ; haut à 14 sous le haut du pied (2 trous taraudés à 28 et 60 du haut, 32 entre eux, 14 du bout)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    1,
+    0,
+    1
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "suit": "pi-1-1",
+   "pos": [
+    -49.448,
+    70.2,
+    -29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "pos": [
+    -48.387,
+    70.2,
+    -28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "pos": [
+    -48.086,
+    70.2,
+    -27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    1,
+    0,
+    1
+   ],
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "suit": "pi-1-1",
+   "pos": [
+    -49.448,
+    67.0,
+    -29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "pos": [
+    -48.387,
+    67.0,
+    -28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    1
+   ],
+   "pos": [
+    -48.086,
+    67.0,
+    -27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pi-11",
+   "pos": [
+    -51.675,
+    68.6,
+    31.54
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.15,
+      0.2
+     ],
+     "pos": [
+      0,
+      3.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Écrou ø12 x 60 dans le trou ø13 x 76 du haut du pied (AA-2296020-6) ; axe à 14,6 et 26,1 des faces ; haut à 14 sous le haut du pied (2 trous taraudés à 28 et 60 du haut, 32 entre eux, 14 du bout)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    1,
+    0,
+    -1
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "suit": "pi-11",
+   "pos": [
+    -49.448,
+    70.2,
+    29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "pos": [
+    -48.387,
+    70.2,
+    28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "pos": [
+    -48.086,
+    70.2,
+    27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    1,
+    0,
+    -1
+   ],
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "suit": "pi-11",
+   "pos": [
+    -49.448,
+    67.0,
+    29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "pos": [
+    -48.387,
+    67.0,
+    28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    1,
+    0,
+    -1
+   ],
+   "pos": [
+    -48.086,
+    67.0,
+    27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pi1-1",
+   "pos": [
+    51.675,
+    68.6,
+    -31.54
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.15,
+      0.2
+     ],
+     "pos": [
+      0,
+      3.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Écrou ø12 x 60 dans le trou ø13 x 76 du haut du pied (AA-2296020-6) ; axe à 14,6 et 26,1 des faces ; haut à 14 sous le haut du pied (2 trous taraudés à 28 et 60 du haut, 32 entre eux, 14 du bout)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    -1,
+    0,
+    1
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "suit": "pi1-1",
+   "pos": [
+    49.448,
+    70.2,
+    -29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "pos": [
+    48.387,
+    70.2,
+    -28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "pos": [
+    48.086,
+    70.2,
+    -27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    -1,
+    0,
+    1
+   ],
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "suit": "pi1-1",
+   "pos": [
+    49.448,
+    67.0,
+    -29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "pos": [
+    48.387,
+    67.0,
+    -28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    1
+   ],
+   "pos": [
+    48.086,
+    67.0,
+    -27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "pi11",
+   "pos": [
+    51.675,
+    68.6,
+    31.54
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      0.15,
+      0.2
+     ],
+     "pos": [
+      0,
+      3.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Écrou ø12 x 60 dans le trou ø13 x 76 du haut du pied (AA-2296020-6) ; axe à 14,6 et 26,1 des faces ; haut à 14 sous le haut du pied (2 trous taraudés à 28 et 60 du haut, 32 entre eux, 14 du bout)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    -1,
+    0,
+    -1
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "suit": "pi11",
+   "pos": [
+    49.448,
+    70.2,
+    29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "pos": [
+    48.387,
+    70.2,
+    28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "pos": [
+    48.086,
+    70.2,
+    27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "100033",
+   "nom": "Tige filetée M8",
+   "type": "cylindre",
+   "d": 0.8,
+   "len": 6.3,
+   "matiere": "zinc",
+   "oriente": [
+    -1,
+    0,
+    -1
+   ],
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "suit": "pi11",
+   "pos": [
+    49.448,
+    67.0,
+    29.313
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 7.0,
+    "depl": [
+     0,
+     -3.0,
+     0
+    ],
+    "echelle": 2.5
+   },
+   "note": "Tige M8 x 63 : 35 dans le pied (trou ø10 à 45 degrés depuis le coin intérieur, coupe A-A, rangées 28 et 60 du haut), 28 dehors à travers la face de l'équerre."
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle élastique M8",
+   "type": "rondelle",
+   "d": 1.5,
+   "e": 0.2,
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "pos": [
+    48.387,
+    67.0,
+    28.252
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -6.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Rondelle sur la tige, côté intérieur de la face de l'équerre (notice étape 7, p.8)."
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "dir": [
+    -1,
+    0,
+    -1
+   ],
+   "pos": [
+    48.086,
+    67.0,
+    27.951
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.65,
+     "segments": 6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.0,
+    "depl": [
+     0,
+     -9.0,
+     0
+    ],
+    "echelle": 2.5,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Écrou M8 serré avec la clé creuse sur la tige, après la rondelle (notice étape 7, p.8)."
+  },
+  {
+   "id": "120202",
+   "nom": "Clé creuse 13",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "outil": true,
+   "estime": true,
+   "pos": [
+    -50.0,
+    60.599999999999994,
+    -26.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 6.0,
+     "pos": [
+      0,
+      3.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 12.0,
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "depl": [
+     -4.0,
+     -4.0,
+     4.0
+    ],
+    "echelle": 2.0,
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   "note": "Clé creuse de 13 mm (notice p.3, p.8) : forme d'après le dessin, position non cotée (outil fourni)."
+  },
+  {
+   "id": "107271",
+   "nom": "Pied en plastique",
+   "type": "assemblage",
+   "suit": "pi-1-1",
+   "pos": [
+    -57.267,
+    0.15,
+    -31.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#D9CFB4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Pied ø25x3, téton ø8,2x13 (dessin AA-2298466-6, pos. 8) dans le trou du bout du pied ; posé en usine, absent de la notice."
+  },
+  {
+   "id": "107271",
+   "nom": "Pied en plastique",
+   "type": "assemblage",
+   "suit": "pi-11",
+   "pos": [
+    -57.267,
+    0.15,
+    31.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#D9CFB4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Pied ø25x3, téton ø8,2x13 (dessin AA-2298466-6, pos. 8) dans le trou du bout du pied ; posé en usine, absent de la notice."
+  },
+  {
+   "id": "107271",
+   "nom": "Pied en plastique",
+   "type": "assemblage",
+   "suit": "pi1-1",
+   "pos": [
+    57.267,
+    0.15,
+    -31.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#D9CFB4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Pied ø25x3, téton ø8,2x13 (dessin AA-2298466-6, pos. 8) dans le trou du bout du pied ; posé en usine, absent de la notice."
+  },
+  {
+   "id": "107271",
+   "nom": "Pied en plastique",
+   "type": "assemblage",
+   "suit": "pi11",
+   "pos": [
+    57.267,
+    0.15,
+    31.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#D9CFB4",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.0,
+    "depl": [
+     0,
+     -5.0,
+     0
+    ],
+    "echelle": 2.0
+   },
+   "note": "Pied ø25x3, téton ø8,2x13 (dessin AA-2298466-6, pos. 8) dans le trou du bout du pied ; posé en usine, absent de la notice."
+  }
+ ]
+}

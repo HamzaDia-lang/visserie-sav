@@ -8,7 +8,8 @@
  "params": {
   "L": 151.7,
   "H": 98.9,
-  "P": 208.1
+  "P": 208.1,
+  "g160": 0
  },
  "etapes": [
   {
@@ -263,7 +264,8 @@
    },
    "couleur": "#C2C1BF",
    "teinte": false,
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "arc",
@@ -614,7 +616,8 @@
     "leg1",
     "ctr"
    ],
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "mont0",
@@ -642,7 +645,8 @@
    "couleur": "#C2C1BF",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "mont1",
@@ -670,7 +674,611 @@
    "couleur": "#C2C1BF",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
+  },
+  {
+   "cle": "tete",
+   "id": "pd-tete",
+   "nom": "Tête de lit matelassée",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.6,
+    "points": [
+     [
+      -85.85,
+      38.9
+     ],
+     [
+      85.85,
+      38.9
+     ],
+     [
+      85.85,
+      75.5
+     ],
+     [
+      85.2,
+      77.6
+     ],
+     [
+      83.6,
+      78.9
+     ],
+     [
+      80,
+      79.5
+     ],
+     [
+      77.151,
+      80.348
+     ],
+     [
+      74.314,
+      81.236
+     ],
+     [
+      71.49,
+      82.164
+     ],
+     [
+      68.679,
+      83.131
+     ],
+     [
+      65.882,
+      84.138
+     ],
+     [
+      63.1,
+      85.184
+     ],
+     [
+      60.332,
+      86.268
+     ],
+     [
+      57.58,
+      87.392
+     ],
+     [
+      50.693,
+      90.062
+     ],
+     [
+      43.682,
+      92.39
+     ],
+     [
+      36.565,
+      94.369
+     ],
+     [
+      29.359,
+      95.995
+     ],
+     [
+      22.082,
+      97.263
+     ],
+     [
+      14.751,
+      98.172
+     ],
+     [
+      7.385,
+      98.718
+     ],
+     [
+      0.0,
+      98.9
+     ],
+     [
+      -7.385,
+      98.718
+     ],
+     [
+      -14.751,
+      98.172
+     ],
+     [
+      -22.082,
+      97.263
+     ],
+     [
+      -29.359,
+      95.995
+     ],
+     [
+      -36.565,
+      94.369
+     ],
+     [
+      -43.682,
+      92.39
+     ],
+     [
+      -50.693,
+      90.062
+     ],
+     [
+      -57.58,
+      87.392
+     ],
+     [
+      -60.332,
+      86.268
+     ],
+     [
+      -63.1,
+      85.184
+     ],
+     [
+      -65.882,
+      84.138
+     ],
+     [
+      -68.679,
+      83.131
+     ],
+     [
+      -71.49,
+      82.164
+     ],
+     [
+      -74.314,
+      81.236
+     ],
+     [
+      -77.151,
+      80.348
+     ],
+     [
+      -80,
+      79.5
+     ],
+     [
+      -83.6,
+      78.9
+     ],
+     [
+      -85.2,
+      77.6
+     ],
+     [
+      -85.85,
+      75.5
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -100.75
+   ],
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "arc",
+   "id": "pd-tete",
+   "nom": "Cadre courbe de la tête de lit",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      85.85,
+      75.5
+     ],
+     [
+      85.2,
+      77.6
+     ],
+     [
+      83.6,
+      78.9
+     ],
+     [
+      80,
+      79.5
+     ],
+     [
+      77.151,
+      80.348
+     ],
+     [
+      74.314,
+      81.236
+     ],
+     [
+      71.49,
+      82.164
+     ],
+     [
+      68.679,
+      83.131
+     ],
+     [
+      65.882,
+      84.138
+     ],
+     [
+      63.1,
+      85.184
+     ],
+     [
+      60.332,
+      86.268
+     ],
+     [
+      57.58,
+      87.392
+     ],
+     [
+      50.693,
+      90.062
+     ],
+     [
+      43.682,
+      92.39
+     ],
+     [
+      36.565,
+      94.369
+     ],
+     [
+      29.359,
+      95.995
+     ],
+     [
+      22.082,
+      97.263
+     ],
+     [
+      14.751,
+      98.172
+     ],
+     [
+      7.385,
+      98.718
+     ],
+     [
+      0.0,
+      98.9
+     ],
+     [
+      -7.385,
+      98.718
+     ],
+     [
+      -14.751,
+      98.172
+     ],
+     [
+      -22.082,
+      97.263
+     ],
+     [
+      -29.359,
+      95.995
+     ],
+     [
+      -36.565,
+      94.369
+     ],
+     [
+      -43.682,
+      92.39
+     ],
+     [
+      -50.693,
+      90.062
+     ],
+     [
+      -57.58,
+      87.392
+     ],
+     [
+      -60.332,
+      86.268
+     ],
+     [
+      -63.1,
+      85.184
+     ],
+     [
+      -65.882,
+      84.138
+     ],
+     [
+      -68.679,
+      83.131
+     ],
+     [
+      -71.49,
+      82.164
+     ],
+     [
+      -74.314,
+      81.236
+     ],
+     [
+      -77.151,
+      80.348
+     ],
+     [
+      -80,
+      79.5
+     ],
+     [
+      -83.6,
+      78.9
+     ],
+     [
+      -85.2,
+      77.6
+     ],
+     [
+      -85.85,
+      75.5
+     ],
+     [
+      -85.85,
+      72.5
+     ],
+     [
+      -85.2,
+      74.6
+     ],
+     [
+      -83.6,
+      75.9
+     ],
+     [
+      -80,
+      76.5
+     ],
+     [
+      -77.151,
+      77.348
+     ],
+     [
+      -74.314,
+      78.236
+     ],
+     [
+      -71.49,
+      79.164
+     ],
+     [
+      -68.679,
+      80.131
+     ],
+     [
+      -65.882,
+      81.138
+     ],
+     [
+      -63.1,
+      82.184
+     ],
+     [
+      -60.332,
+      83.268
+     ],
+     [
+      -57.58,
+      84.392
+     ],
+     [
+      -50.693,
+      87.062
+     ],
+     [
+      -43.682,
+      89.39
+     ],
+     [
+      -36.565,
+      91.369
+     ],
+     [
+      -29.359,
+      92.995
+     ],
+     [
+      -22.082,
+      94.263
+     ],
+     [
+      -14.751,
+      95.172
+     ],
+     [
+      -7.385,
+      95.718
+     ],
+     [
+      0.0,
+      95.9
+     ],
+     [
+      7.385,
+      95.718
+     ],
+     [
+      14.751,
+      95.172
+     ],
+     [
+      22.082,
+      94.263
+     ],
+     [
+      29.359,
+      92.995
+     ],
+     [
+      36.565,
+      91.369
+     ],
+     [
+      43.682,
+      89.39
+     ],
+     [
+      50.693,
+      87.062
+     ],
+     [
+      57.58,
+      84.392
+     ],
+     [
+      60.332,
+      83.268
+     ],
+     [
+      63.1,
+      82.184
+     ],
+     [
+      65.882,
+      81.138
+     ],
+     [
+      68.679,
+      80.131
+     ],
+     [
+      71.49,
+      79.164
+     ],
+     [
+      74.314,
+      78.236
+     ],
+     [
+      77.151,
+      77.348
+     ],
+     [
+      80,
+      76.5
+     ],
+     [
+      83.6,
+      75.9
+     ],
+     [
+      85.2,
+      74.6
+     ],
+     [
+      85.85,
+      72.5
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    -101.8
+   ],
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "suit": "tete",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "tete",
+    "mont0",
+    "mont1",
+    "bloc",
+    "leg0",
+    "leg1",
+    "ctr"
+   ],
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "mont0",
+   "id": "pd-tete",
+   "nom": "Montant bois de la tête",
+   "dims": [
+    2.1,
+    52.2,
+    3.0
+   ],
+   "pos": [
+    -84.8,
+    53.65,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "suit": "tete",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "mont1",
+   "id": "pd-tete",
+   "nom": "Montant bois de la tête",
+   "dims": [
+    2.1,
+    52.2,
+    3.0
+   ],
+   "pos": [
+    84.8,
+    53.65,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "suit": "tete",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
   },
   {
    "cle": "bloc",
@@ -724,7 +1332,8 @@
    },
    "couleur": "#1d1d1f",
    "teinte": false,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "leg0b",
@@ -747,7 +1356,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "cale0",
@@ -773,7 +1383,8 @@
    },
    "couleur": "#C2C1BF",
    "teinte": false,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "q1",
@@ -797,7 +1408,8 @@
    "suit": "tete",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q2",
@@ -821,7 +1433,8 @@
    "suit": "tete",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q3",
@@ -845,7 +1458,8 @@
    "suit": "leg0",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q4",
@@ -869,7 +1483,8 @@
    "suit": "leg0",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q5",
@@ -893,7 +1508,8 @@
    "suit": "leg0",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "leg1",
@@ -919,7 +1535,8 @@
    },
    "couleur": "#1d1d1f",
    "teinte": false,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "leg1b",
@@ -942,7 +1559,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "cale1",
@@ -968,7 +1586,8 @@
    },
    "couleur": "#C2C1BF",
    "teinte": false,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "q6",
@@ -992,7 +1611,8 @@
    "suit": "tete",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q7",
@@ -1016,7 +1636,8 @@
    "suit": "tete",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q8",
@@ -1040,7 +1661,8 @@
    "suit": "leg1",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q9",
@@ -1064,7 +1686,8 @@
    "suit": "leg1",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q10",
@@ -1088,7 +1711,8 @@
    "suit": "leg1",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "bar",
@@ -1114,7 +1738,441 @@
    },
    "couleur": "#1d1d1f",
    "teinte": false,
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
+  },
+  {
+   "cle": "leg0",
+   "id": "pd-montant-g",
+   "nom": "Montant métallique gauche de la tête",
+   "dims": [
+    1.5,
+    78.0,
+    3.0
+   ],
+   "pos": [
+    -83.0,
+    39.5,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     -18,
+     0,
+     0
+    ]
+   },
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "leg0b",
+   "id": "pd-montant-g",
+   "nom": "Équerre du montant",
+   "dims": [
+    5.35,
+    11.3,
+    0.3
+   ],
+   "pos": [
+    -79.575,
+    30.15,
+    -100.9
+   ],
+   "demontage": {
+    "etape": 15
+   },
+   "suit": "leg0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "cale0",
+   "id": "pd-cale",
+   "nom": "Cale basse de la tête",
+   "dims": [
+    2.1,
+    24.4,
+    3.0
+   ],
+   "pos": [
+    -84.8,
+    14.75,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 12,
+    "depl": [
+     -14,
+     0,
+     0
+    ]
+   },
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q1",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    -83.85,
+    37.9,
+    -102.55
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "echelle": 2
+   },
+   "suit": "tete",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q2",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    -83.85,
+    70.9,
+    -102.55
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "echelle": 2
+   },
+   "suit": "tete",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q3",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    -83.85,
+    6.2,
+    -102.55
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 6,
+    "echelle": 2
+   },
+   "suit": "leg0",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q4",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    -83.85,
+    23.3,
+    -102.55
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 6,
+    "echelle": 2
+   },
+   "suit": "leg0",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q5",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    -81.75,
+    3.7,
+    -102.55
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 7,
+    "echelle": 2
+   },
+   "suit": "leg0",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "leg1",
+   "id": "pd-montant-d",
+   "nom": "Montant métallique droit de la tête",
+   "dims": [
+    1.5,
+    78.0,
+    3.0
+   ],
+   "pos": [
+    83.0,
+    39.5,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 15,
+    "depl": [
+     18,
+     0,
+     0
+    ]
+   },
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "leg1b",
+   "id": "pd-montant-d",
+   "nom": "Équerre du montant",
+   "dims": [
+    5.35,
+    11.3,
+    0.3
+   ],
+   "pos": [
+    79.575,
+    30.15,
+    -100.9
+   ],
+   "demontage": {
+    "etape": 15
+   },
+   "suit": "leg1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "cale1",
+   "id": "pd-cale",
+   "nom": "Cale basse de la tête",
+   "dims": [
+    2.1,
+    24.4,
+    3.0
+   ],
+   "pos": [
+    84.8,
+    14.75,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 12,
+    "depl": [
+     14,
+     0,
+     0
+    ]
+   },
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q6",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    83.85,
+    37.9,
+    -102.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "echelle": 2
+   },
+   "suit": "tete",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q7",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    83.85,
+    70.9,
+    -102.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 7,
+    "echelle": 2
+   },
+   "suit": "tete",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q8",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    83.85,
+    6.2,
+    -102.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 6,
+    "echelle": 2
+   },
+   "suit": "leg1",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q9",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    83.85,
+    23.3,
+    -102.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 6,
+    "echelle": 2
+   },
+   "suit": "leg1",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q10",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    81.75,
+    3.7,
+    -102.55
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 7,
+    "echelle": 2
+   },
+   "suit": "leg1",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "bar",
+   "id": "pd-barre-basse",
+   "nom": "Barre basse métallique (1642)",
+   "dims": [
+    164.5,
+    1.5,
+    3.0
+   ],
+   "pos": [
+    0.0,
+    3.7,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 13,
+    "depl": [
+     0,
+     -12,
+     -14
+    ]
+   },
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "fil": "x",
+   "si": "g160==1"
   },
   {
    "cle": "ctr",
@@ -1351,7 +2409,8 @@
    },
    "couleur": "#C2C1BF",
    "teinte": false,
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "fbh",
@@ -1377,7 +2436,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "r_bas",
@@ -1403,7 +2463,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "r_haut",
@@ -1429,7 +2490,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "c70",
@@ -1455,7 +2517,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "c30",
@@ -1481,7 +2544,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "c90",
@@ -1507,7 +2571,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "c60",
@@ -1591,7 +2656,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "c71",
@@ -1617,7 +2683,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "c31",
@@ -1643,7 +2710,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "c91",
@@ -1669,7 +2737,8 @@
    "dans": [
     "fb"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "c61",
@@ -1753,7 +2822,514 @@
    "dans": [
     "fb"
    ],
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
+  },
+  {
+   "cle": "fb",
+   "id": "pd-pied-lit",
+   "nom": "Pied de lit matelassé",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 0.3,
+    "points": [
+     [
+      -81.75,
+      2.65
+     ],
+     [
+      81.75,
+      2.65
+     ],
+     [
+      81.75,
+      38.05
+     ],
+     [
+      81.586,
+      39.292
+     ],
+     [
+      81.107,
+      40.45
+     ],
+     [
+      80.344,
+      41.444
+     ],
+     [
+      79.35,
+      42.207
+     ],
+     [
+      78.192,
+      42.686
+     ],
+     [
+      76.95,
+      42.85
+     ],
+     [
+      -76.95,
+      42.85
+     ],
+     [
+      -78.192,
+      42.686
+     ],
+     [
+      -79.35,
+      42.207
+     ],
+     [
+      -80.344,
+      41.444
+     ],
+     [
+      -81.107,
+      40.45
+     ],
+     [
+      -81.586,
+      39.292
+     ],
+     [
+      -81.75,
+      38.05
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    103.9
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     0,
+     55
+    ]
+   },
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "fbh",
+   "id": "pd-pied-lit",
+   "nom": "Panneau arrière du pied de lit",
+   "dims": [
+    163.5,
+    19.4,
+    0.3
+   ],
+   "pos": [
+    0.0,
+    33.15,
+    100.6
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "r_bas",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    163.5,
+    1.5,
+    3.0
+   ],
+   "pos": [
+    0.0,
+    3.4,
+    102.25
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "r_haut",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    153.9,
+    1.5,
+    3.0
+   ],
+   "pos": [
+    0.0,
+    42.1,
+    102.25
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c70",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    9.5,
+    33.9,
+    1.5
+   ],
+   "pos": [
+    -77.0,
+    21.1,
+    101.5
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c30",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    1.5,
+    33.9,
+    1.5
+   ],
+   "pos": [
+    -74.0,
+    21.1,
+    103.0
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c90",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    2.1,
+    37.2,
+    3.0
+   ],
+   "pos": [
+    -27.15,
+    22.75,
+    102.25
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c60",
+   "id": "pd-pied-lit",
+   "nom": "Coin courbe du pied de lit",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      -81.75,
+      38.05
+     ],
+     [
+      -81.586,
+      39.292
+     ],
+     [
+      -81.107,
+      40.45
+     ],
+     [
+      -80.344,
+      41.444
+     ],
+     [
+      -79.35,
+      42.207
+     ],
+     [
+      -78.192,
+      42.686
+     ],
+     [
+      -76.95,
+      42.85
+     ],
+     [
+      -76.95,
+      41.35
+     ],
+     [
+      -77.804,
+      41.238
+     ],
+     [
+      -78.6,
+      40.908
+     ],
+     [
+      -79.283,
+      40.383
+     ],
+     [
+      -79.808,
+      39.7
+     ],
+     [
+      -80.138,
+      38.904
+     ],
+     [
+      -80.25,
+      38.05
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    101.5
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c71",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    9.5,
+    33.9,
+    1.5
+   ],
+   "pos": [
+    77.0,
+    21.1,
+    101.5
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c31",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    1.5,
+    33.9,
+    1.5
+   ],
+   "pos": [
+    74.0,
+    21.1,
+    103.0
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c91",
+   "id": "pd-pied-lit",
+   "nom": "Cadre intérieur du pied de lit",
+   "dims": [
+    2.1,
+    37.2,
+    3.0
+   ],
+   "pos": [
+    27.15,
+    22.75,
+    102.25
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "c61",
+   "id": "pd-pied-lit",
+   "nom": "Coin courbe du pied de lit",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.5,
+    "points": [
+     [
+      81.75,
+      38.05
+     ],
+     [
+      81.586,
+      39.292
+     ],
+     [
+      81.107,
+      40.45
+     ],
+     [
+      80.344,
+      41.444
+     ],
+     [
+      79.35,
+      42.207
+     ],
+     [
+      78.192,
+      42.686
+     ],
+     [
+      76.95,
+      42.85
+     ],
+     [
+      76.95,
+      41.35
+     ],
+     [
+      77.804,
+      41.238
+     ],
+     [
+      78.6,
+      40.908
+     ],
+     [
+      79.283,
+      40.383
+     ],
+     [
+      79.808,
+      39.7
+     ],
+     [
+      80.138,
+      38.904
+     ],
+     [
+      80.25,
+      38.05
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    101.5
+   ],
+   "demontage": {
+    "etape": 6
+   },
+   "suit": "fb",
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "fb"
+   ],
+   "fil": "x",
+   "si": "g160==1"
   },
   {
    "cle": "c4",
@@ -1806,7 +3382,8 @@
    "suit": "fb",
    "couleur": "#1d1d1f",
    "teinte": false,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "q16",
@@ -1830,7 +3407,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q17",
@@ -1854,7 +3432,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q18",
@@ -1878,7 +3457,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q19",
@@ -1902,7 +3482,8 @@
    "suit": "leg0",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q20",
@@ -1926,7 +3507,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q21",
@@ -1950,7 +3532,8 @@
    "suit": "leg0",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "fl1",
@@ -1977,7 +3560,8 @@
    "suit": "fb",
    "couleur": "#1d1d1f",
    "teinte": false,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "q22",
@@ -2001,7 +3585,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q23",
@@ -2025,7 +3610,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q24",
@@ -2049,7 +3635,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q25",
@@ -2073,7 +3660,8 @@
    "suit": "leg1",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q26",
@@ -2097,7 +3685,8 @@
    "suit": "fb",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q27",
@@ -2121,7 +3710,364 @@
    "suit": "leg1",
    "len": 2,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
+  },
+  {
+   "cle": "fl0",
+   "id": "pd-pied-patte",
+   "nom": "Pied métallique du pied de lit (185)",
+   "dims": [
+    3.0,
+    18.5,
+    1.5
+   ],
+   "pos": [
+    -74.75,
+    9.65,
+    99.7
+   ],
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     0,
+     0,
+     -18
+    ]
+   },
+   "suit": "fb",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q16",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    -74.75,
+    7.9,
+    99.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q17",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    -74.75,
+    15.9,
+    99.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q18",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    -78.25,
+    27.15,
+    101.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q19",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    -78.25,
+    27.15,
+    -101.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "leg0",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q20",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    -78.25,
+    33.15,
+    101.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q21",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    -78.25,
+    33.15,
+    -101.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "leg0",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "fl1",
+   "id": "pd-pied-patte",
+   "nom": "Pied métallique du pied de lit (185)",
+   "dims": [
+    3.0,
+    18.5,
+    1.5
+   ],
+   "pos": [
+    74.75,
+    9.65,
+    99.7
+   ],
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     0,
+     0,
+     -18
+    ]
+   },
+   "suit": "fb",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q22",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    74.75,
+    7.9,
+    99.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q23",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    74.75,
+    15.9,
+    99.95
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q24",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    78.25,
+    27.15,
+    101.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q25",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    78.25,
+    27.15,
+    -101.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "leg1",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q26",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    78.25,
+    33.15,
+    101.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "fb",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q27",
+   "id": "105102",
+   "type": "vis",
+   "pos": [
+    78.25,
+    33.15,
+    -101.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "leg1",
+   "len": 2,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
   },
   {
    "cle": "q28",
@@ -2195,7 +4141,8 @@
    },
    "couleur": "#C2C1BF",
    "teinte": false,
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
   },
   {
    "cle": "lat0p",
@@ -2218,7 +4165,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
   },
   {
    "cle": "lat0e0",
@@ -2241,7 +4189,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "lat0f0",
@@ -2269,7 +4218,8 @@
     "lat0p",
     "lat0e0"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "lat0e1",
@@ -2292,7 +4242,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "lat0f1",
@@ -2320,7 +4271,8 @@
     "lat0p",
     "lat0e1"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "lat1",
@@ -2346,7 +4298,8 @@
    },
    "couleur": "#C2C1BF",
    "teinte": false,
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
   },
   {
    "cle": "lat1p",
@@ -2369,7 +4322,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
   },
   {
    "cle": "lat1e0",
@@ -2392,7 +4346,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "lat1f0",
@@ -2420,7 +4375,8 @@
     "lat1p",
     "lat1e0"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "lat1e1",
@@ -2443,7 +4399,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
   },
   {
    "cle": "lat1f1",
@@ -2471,7 +4428,322 @@
     "lat1p",
     "lat1e1"
    ],
-   "fil": "y"
+   "fil": "y",
+   "si": "g160==0"
+  },
+  {
+   "cle": "lat0",
+   "id": "pd-longeron-g",
+   "nom": "Longeron gauche matelassé avec sa poutre",
+   "dims": [
+    1.5,
+    14.5,
+    201.2
+   ],
+   "pos": [
+    -80.95,
+    30.85,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     -40,
+     0,
+     0
+    ]
+   },
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "fil": "z",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat0p",
+   "id": "pd-longeron-g",
+   "nom": "Poutre métallique du longeron (25x25)",
+   "dims": [
+    2.5,
+    2.5,
+    200.6
+   ],
+   "pos": [
+    -78.95,
+    30.15,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "z",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat0e0",
+   "id": "pd-longeron-g",
+   "nom": "Plaque d'accrochage",
+   "dims": [
+    3.5,
+    10.5,
+    0.3
+   ],
+   "pos": [
+    -78.5,
+    30.15,
+    -100.6
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat0f0",
+   "id": "pd-longeron-g",
+   "nom": "Retour de la plaque",
+   "dims": [
+    0.3,
+    10.5,
+    3.0
+   ],
+   "pos": [
+    -80.1,
+    30.15,
+    -99.25
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "lat0",
+    "lat0p",
+    "lat0e0"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat0e1",
+   "id": "pd-longeron-g",
+   "nom": "Plaque d'accrochage",
+   "dims": [
+    3.5,
+    10.5,
+    0.3
+   ],
+   "pos": [
+    -78.5,
+    30.15,
+    100.3
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat0f1",
+   "id": "pd-longeron-g",
+   "nom": "Retour de la plaque",
+   "dims": [
+    0.3,
+    10.5,
+    3.0
+   ],
+   "pos": [
+    -80.1,
+    30.15,
+    98.95
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "lat0",
+    "lat0p",
+    "lat0e1"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat1",
+   "id": "pd-longeron-d",
+   "nom": "Longeron droit matelassé avec sa poutre",
+   "dims": [
+    1.5,
+    14.5,
+    201.2
+   ],
+   "pos": [
+    80.95,
+    30.85,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     40,
+     0,
+     0
+    ]
+   },
+   "couleur": "#C2C1BF",
+   "teinte": false,
+   "fil": "z",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat1p",
+   "id": "pd-longeron-d",
+   "nom": "Poutre métallique du longeron (25x25)",
+   "dims": [
+    2.5,
+    2.5,
+    200.6
+   ],
+   "pos": [
+    78.95,
+    30.15,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "z",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat1e0",
+   "id": "pd-longeron-d",
+   "nom": "Plaque d'accrochage",
+   "dims": [
+    3.5,
+    10.5,
+    0.3
+   ],
+   "pos": [
+    78.5,
+    30.15,
+    -100.6
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat1f0",
+   "id": "pd-longeron-d",
+   "nom": "Retour de la plaque",
+   "dims": [
+    0.3,
+    10.5,
+    3.0
+   ],
+   "pos": [
+    80.1,
+    30.15,
+    -99.25
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "lat1",
+    "lat1p",
+    "lat1e0"
+   ],
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat1e1",
+   "id": "pd-longeron-d",
+   "nom": "Plaque d'accrochage",
+   "dims": [
+    3.5,
+    10.5,
+    0.3
+   ],
+   "pos": [
+    78.5,
+    30.15,
+    100.3
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "y",
+   "si": "g160==1"
+  },
+  {
+   "cle": "lat1f1",
+   "id": "pd-longeron-d",
+   "nom": "Retour de la plaque",
+   "dims": [
+    0.3,
+    10.5,
+    3.0
+   ],
+   "pos": [
+    80.1,
+    30.15,
+    98.95
+   ],
+   "demontage": {
+    "etape": 7
+   },
+   "suit": "lat1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "dans": [
+    "lat1",
+    "lat1p",
+    "lat1e1"
+   ],
+   "fil": "y",
+   "si": "g160==1"
   },
   {
    "cle": "mid",
@@ -2617,7 +4889,8 @@
    },
    "couleur": "#1d1d1f",
    "teinte": false,
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "q32",
@@ -2641,7 +4914,8 @@
    "suit": "trav",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q33",
@@ -2664,7 +4938,8 @@
    },
    "suit": "lat0",
    "d": 1.25,
-   "e": 0.5
+   "e": 0.5,
+   "si": "g160==0"
   },
   {
    "cle": "q34",
@@ -2688,7 +4963,8 @@
    "suit": "trav",
    "len": 4,
    "d": 0.6,
-   "tete": "euro"
+   "tete": "euro",
+   "si": "g160==0"
   },
   {
    "cle": "q35",
@@ -2711,7 +4987,133 @@
    },
    "suit": "lat1",
    "d": 1.25,
-   "e": 0.5
+   "e": 0.5,
+   "si": "g160==0"
+  },
+  {
+   "cle": "trav",
+   "id": "pd-traverse",
+   "nom": "Traverse métallique (20x20x1604)",
+   "dims": [
+    160.4,
+    2.0,
+    2.0
+   ],
+   "pos": [
+    0.0,
+    27.4,
+    -0.4
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     20,
+     0
+    ]
+   },
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q32",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    -78.95,
+    28.4,
+    -0.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "trav",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q33",
+   "id": "10088054",
+   "type": "rondelle",
+   "pos": [
+    -78.95,
+    28.65,
+    -0.4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6,
+    "echelle": 2
+   },
+   "suit": "lat0",
+   "d": 1.25,
+   "e": 0.5,
+   "si": "g160==1"
+  },
+  {
+   "cle": "q34",
+   "id": "105109",
+   "type": "vis",
+   "pos": [
+    78.95,
+    28.4,
+    -0.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 8,
+    "echelle": 2
+   },
+   "suit": "trav",
+   "len": 4,
+   "d": 0.6,
+   "tete": "euro",
+   "si": "g160==1"
+  },
+  {
+   "cle": "q35",
+   "id": "10088054",
+   "type": "rondelle",
+   "pos": [
+    78.95,
+    28.65,
+    -0.4
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6,
+    "echelle": 2
+   },
+   "suit": "lat1",
+   "d": 1.25,
+   "e": 0.5,
+   "si": "g160==1"
   },
   {
    "cle": "q36",
@@ -2919,7 +5321,85 @@
     "sortie": 9,
     "echelle": 2.4
    },
-   "suit": "lat0"
+   "suit": "lat0",
+   "si": "g160==0"
+  },
+  {
+   "cle": "a39",
+   "id": "10096290",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -78.95,
+    31.4,
+    -90.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      0.4,
+      3
+     ],
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      2.6,
+      3
+     ],
+     "pos": [
+      -0.7,
+      1.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.4
+   },
+   "suit": "lat0",
+   "si": "g160==1"
   },
   {
    "cle": "a40",
@@ -3071,7 +5551,85 @@
     "sortie": 9,
     "echelle": 2.4
    },
-   "suit": "lat1"
+   "suit": "lat1",
+   "si": "g160==0"
+  },
+  {
+   "cle": "a41",
+   "id": "10096290",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    78.95,
+    31.4,
+    -90.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      0.4,
+      3
+     ],
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      2.6,
+      3
+     ],
+     "pos": [
+      0.7,
+      1.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.4
+   },
+   "suit": "lat1",
+   "si": "g160==1"
   },
   {
    "cle": "a42",
@@ -3223,7 +5781,85 @@
     "sortie": 9,
     "echelle": 2.4
    },
-   "suit": "lat0"
+   "suit": "lat0",
+   "si": "g160==0"
+  },
+  {
+   "cle": "a43",
+   "id": "10096290",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    -78.95,
+    31.4,
+    90.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      0.4,
+      3
+     ],
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      2.6,
+      3
+     ],
+     "pos": [
+      -0.7,
+      1.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.4
+   },
+   "suit": "lat0",
+   "si": "g160==1"
   },
   {
    "cle": "a44",
@@ -3375,7 +6011,85 @@
     "sortie": 9,
     "echelle": 2.4
    },
-   "suit": "lat1"
+   "suit": "lat1",
+   "si": "g160==0"
+  },
+  {
+   "cle": "a45",
+   "id": "10096290",
+   "nom": "Support de lattes",
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "pos": [
+    78.95,
+    31.4,
+    90.6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      0.4,
+      3
+     ],
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      2.6,
+      3
+     ],
+     "pos": [
+      0.7,
+      1.6,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#3a3a3c"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 2.4
+   },
+   "suit": "lat1",
+   "si": "g160==1"
   },
   {
    "cle": "a46",
@@ -3474,7 +6188,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "embt0",
@@ -3497,7 +6212,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
   },
   {
    "cle": "embf1",
@@ -3520,7 +6236,8 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "x"
+   "fil": "x",
+   "si": "g160==0"
   },
   {
    "cle": "embt1",
@@ -3543,7 +6260,104 @@
    "couleur": "#1d1d1f",
    "teinte": false,
    "partie": true,
-   "fil": "z"
+   "fil": "z",
+   "si": "g160==0"
+  },
+  {
+   "cle": "embf0",
+   "id": "pd-pied-patte",
+   "nom": "Embout sous le pied",
+   "dims": [
+    3.0,
+    0.4,
+    1.5
+   ],
+   "pos": [
+    -74.75,
+    0.2,
+    99.7
+   ],
+   "demontage": {
+    "etape": 9
+   },
+   "suit": "fl0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "embt0",
+   "id": "pd-montant-g",
+   "nom": "Embout sous le montant",
+   "dims": [
+    1.5,
+    0.5,
+    3.0
+   ],
+   "pos": [
+    -83.0,
+    0.25,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 15
+   },
+   "suit": "leg0",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "z",
+   "si": "g160==1"
+  },
+  {
+   "cle": "embf1",
+   "id": "pd-pied-patte",
+   "nom": "Embout sous le pied",
+   "dims": [
+    3.0,
+    0.4,
+    1.5
+   ],
+   "pos": [
+    74.75,
+    0.2,
+    99.7
+   ],
+   "demontage": {
+    "etape": 9
+   },
+   "suit": "fl1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "x",
+   "si": "g160==1"
+  },
+  {
+   "cle": "embt1",
+   "id": "pd-montant-d",
+   "nom": "Embout sous le montant",
+   "dims": [
+    1.5,
+    0.5,
+    3.0
+   ],
+   "pos": [
+    83.0,
+    0.25,
+    -102.55
+   ],
+   "demontage": {
+    "etape": 15
+   },
+   "suit": "leg1",
+   "couleur": "#1d1d1f",
+   "teinte": false,
+   "partie": true,
+   "fil": "z",
+   "si": "g160==1"
   }
  ]
 }

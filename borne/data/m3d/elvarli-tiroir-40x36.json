@@ -5,7 +5,9 @@
   "cotes": "dessins PDoc 2545886 (ensemble), 2546177 (insert), 2546174 (côté), 2546175 (tablette), 2546173 (panneau arrière), 2575011 (tablette prémontée), 2546374 (tiroir), 2546178 (façade), 2078463 (côté de tiroir), 2076921 (arrière de tiroir), 2637634 (fond de tiroir)",
   "montage": "notice AA-2133935-4, étapes 1 à 20 (variante sur montants p. 5-9, variante sur échelles p. 10-12, tiroir p. 13-19) et encadré p. 21 ; vue montée : insert et tiroir fermé, tourillons du haut en place (les montants ELVARLI et la tablette du dessus ne sont pas dans la liste)"
  },
- "params": {},
+ "params": {
+  "L": 39.6
+ },
  "etapes": [
   {
    "titre": "Retirer les 4 tourillons du haut des côtés",
@@ -125,7 +127,40 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "etag",
+   "id": "pd-etagere",
+   "nom": "Tablette du bas de l'insert",
+   "dims": [
+    79.6,
+    2.5,
+    35.8
+   ],
+   "pos": [
+    0,
+    1.25,
+    0
+   ],
+   "fil": "x",
+   "note": "AA-2654490-3 : 796 x 358 x 25 (configuration Shelf 80x36).",
+   "demontage": {
+    "etape": 20,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "si": "L>60"
   },
   {
    "cle": "cotIG",
@@ -219,7 +254,103 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "cotIG",
+   "id": "pd-insert-cote",
+   "nom": "Côté de l'insert gauche",
+   "dims": [
+    1.6,
+    19.7,
+    35.7
+   ],
+   "pos": [
+    -39.0,
+    12.35,
+    0.049999999999998934
+   ],
+   "fil": "z",
+   "dans": [
+    "etag"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.8,
+       -4.949999999999999,
+       14.9
+      ],
+      [
+       0.8,
+       -4.949999999999999,
+       -14.899999999999999
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.25,
+     "pts": [
+      [
+       0.8,
+       -6.3999999999999995,
+       12.4
+      ],
+      [
+       0.8,
+       -6.3999999999999995,
+       3.6500000000000004
+      ],
+      [
+       0.8,
+       -6.3999999999999995,
+       -3.6500000000000004
+      ],
+      [
+       0.8,
+       -6.3999999999999995,
+       -12.4
+      ]
+     ]
+    },
+    {
+     "normale": "+x",
+     "r": 0.15,
+     "pts": [
+      [
+       0.8,
+       -8.0,
+       -16.950000000000003
+      ],
+      [
+       0.8,
+       7.999999999999998,
+       -16.950000000000003
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2546174-1 : 357 x 197 x 16 ; face intérieure : 2 x ø15 x 13 à 29,5 des bouts et 49 du bas (excentriques), 4 x ø5 x 13 à 54,5 / 142 / 215 / 302,5 des bouts et 34,5 du bas (vis de coulisse), 4 x ø3 x 10 à 9 des bouts et 18,5 du haut et du bas (fil). Chant du bas : 2 x ø8 x 49 à 29,5 des bouts (axes). Chant du haut : 2 x ø6 x 15 à 7,5 des bouts (tourillons)",
+   "demontage": {
+    "etape": 17,
+    "sortie": 6,
+    "depl": [
+     -12,
+     4,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "si": "L>60"
   },
   {
    "cle": "cotID",
@@ -313,7 +444,103 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "cotID",
+   "id": "pd-insert-cote",
+   "nom": "Côté de l'insert droit",
+   "dims": [
+    1.6,
+    19.7,
+    35.7
+   ],
+   "pos": [
+    39.0,
+    12.35,
+    0.049999999999998934
+   ],
+   "fil": "z",
+   "dans": [
+    "etag"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.8,
+       -4.949999999999999,
+       14.9
+      ],
+      [
+       -0.8,
+       -4.949999999999999,
+       -14.899999999999999
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.25,
+     "pts": [
+      [
+       -0.8,
+       -6.3999999999999995,
+       12.4
+      ],
+      [
+       -0.8,
+       -6.3999999999999995,
+       3.6500000000000004
+      ],
+      [
+       -0.8,
+       -6.3999999999999995,
+       -3.6500000000000004
+      ],
+      [
+       -0.8,
+       -6.3999999999999995,
+       -12.4
+      ]
+     ]
+    },
+    {
+     "normale": "-x",
+     "r": 0.15,
+     "pts": [
+      [
+       -0.8,
+       -8.0,
+       -16.950000000000003
+      ],
+      [
+       -0.8,
+       7.999999999999998,
+       -16.950000000000003
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2546174-1 : 357 x 197 x 16 ; face intérieure : 2 x ø15 x 13 à 29,5 des bouts et 49 du bas (excentriques), 4 x ø5 x 13 à 54,5 / 142 / 215 / 302,5 des bouts et 34,5 du bas (vis de coulisse), 4 x ø3 x 10 à 9 des bouts et 18,5 du haut et du bas (fil). Chant du bas : 2 x ø8 x 49 à 29,5 des bouts (axes). Chant du haut : 2 x ø6 x 15 à 7,5 des bouts (tourillons)",
+   "demontage": {
+    "etape": 17,
+    "sortie": 6,
+    "depl": [
+     12,
+     4,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "si": "L>60"
   },
   {
    "cle": "dosI",
@@ -349,7 +576,45 @@
     0,
     1,
     0
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "dosI",
+   "id": "pd-insert-dos",
+   "nom": "Panneau arrière de l'insert",
+   "dims": [
+    76.4,
+    20.0,
+    1.2
+   ],
+   "pos": [
+    0,
+    12.5,
+    -16.9
+   ],
+   "fil": "x",
+   "dans": [
+    "cotIG",
+    "cotID",
+    "etag"
+   ],
+   "note": "AA-2546173-1 : Insert back 80 = 764 x 200 x 12, en retrait de 3 mm (vue de dessus AA-2545887-1).",
+   "demontage": {
+    "etape": 14,
+    "sortie": 22,
+    "depl": [
+     0,
+     4,
+     -8
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "si": "L>60"
   },
   {
    "id": "101345",
@@ -382,7 +647,42 @@
     ],
     "echelle": 2
    },
-   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)"
+   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
+   "si": "L<60"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon du haut",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -39.0,
+    22.2,
+    17.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
+   "si": "L>60"
   },
   {
    "id": "101345",
@@ -415,7 +715,42 @@
     ],
     "echelle": 2
    },
-   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)"
+   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
+   "si": "L<60"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon du haut",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    -39.0,
+    22.2,
+    -17.05
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     -4,
+     6,
+     0
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
+   "si": "L>60"
   },
   {
    "id": "101345",
@@ -449,7 +784,43 @@
     "echelle": 2
    },
    "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon du haut",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    39.0,
+    22.2,
+    17.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "101345",
@@ -482,7 +853,42 @@
     ],
     "echelle": 2
    },
-   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)"
+   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
+   "si": "L<60"
+  },
+  {
+   "id": "101345",
+   "nom": "Tourillon du haut",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 3.0,
+   "pos": [
+    39.0,
+    22.2,
+    -17.05
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     4,
+     6,
+     0
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x30 : dans le trou ø6 x 15 du chant du haut, à 7,5 du bout et 8 de la face (AA-2546174-1) ; dépasse de 15 mm (AA-2545886-1 vue de côté)",
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -512,7 +918,39 @@
     "tours": 1,
     "echelle": 2
    },
-   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)"
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique de l'insert",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.2,
+   "pos": [
+    -38.2,
+    7.4,
+    14.95
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     5,
+     3,
+     3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -542,7 +980,39 @@
     "tours": 1,
     "echelle": 2
    },
-   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)"
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique de l'insert",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.2,
+   "pos": [
+    -38.2,
+    7.4,
+    -14.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     5,
+     -1,
+     -3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -573,7 +1043,40 @@
     "echelle": 2
    },
    "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique de l'insert",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.2,
+   "pos": [
+    38.2,
+    7.4,
+    14.95
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     -5,
+     3,
+     3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -603,7 +1106,39 @@
     "tours": 1,
     "echelle": 2
    },
-   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)"
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique de l'insert",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.2,
+   "pos": [
+    38.2,
+    7.4,
+    -14.85
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "demontage": {
+    "etape": 16,
+    "sortie": 1.8,
+    "depl": [
+     -5,
+     -1,
+     -3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 13 de la face intérieure du côté, à 29,5 du bout et 49 du bas (AA-2546174-1) ; face intérieure : notice étape 5 (p. 7)",
+   "si": "L>60"
   },
   {
    "id": "101513",
@@ -681,7 +1216,87 @@
     1
    ],
    "note": "HOLD SHELF WIRE ø3 CC160 ZN : les 2 bouts entrent dans 2 trous ø3 x 10 de la face intérieure, entraxe 160 (AA-2546174-1) ; extrémité arrière choisie d'après l'étape 8 (p. 9) : le fil est près du panneau arrière, bout non coté",
-   "estime": true
+   "estime": true,
+   "si": "L<60"
+  },
+  {
+   "id": "101513",
+   "nom": "Fil de maintien gauche",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -38.2,
+    12.35,
+    -16.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "droit": true,
+     "points": [
+      [
+       -1.0,
+       8.0,
+       0
+      ],
+      [
+       0,
+       8.0,
+       0
+      ],
+      [
+       0.45,
+       8.0,
+       0
+      ],
+      [
+       0.45,
+       -8.0,
+       0
+      ],
+      [
+       0,
+       -8.0,
+       0
+      ],
+      [
+       -1.0,
+       -8.0,
+       0
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 2.0,
+    "depl": [
+     6,
+     2,
+     -4
+    ],
+    "echelle": 1.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "HOLD SHELF WIRE ø3 CC160 ZN : les 2 bouts entrent dans 2 trous ø3 x 10 de la face intérieure, entraxe 160 (AA-2546174-1) ; extrémité arrière choisie d'après l'étape 8 (p. 9) : le fil est près du panneau arrière, bout non coté",
+   "estime": true,
+   "si": "L>60"
   },
   {
    "id": "101513",
@@ -760,7 +1375,88 @@
    ],
    "note": "HOLD SHELF WIRE ø3 CC160 ZN : les 2 bouts entrent dans 2 trous ø3 x 10 de la face intérieure, entraxe 160 (AA-2546174-1) ; extrémité arrière choisie d'après l'étape 8 (p. 9) : le fil est près du panneau arrière, bout non coté",
    "estime": true,
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "101513",
+   "nom": "Fil de maintien droit",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    38.2,
+    12.35,
+    -16.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.3,
+     "droit": true,
+     "points": [
+      [
+       1.0,
+       8.0,
+       0
+      ],
+      [
+       0,
+       8.0,
+       0
+      ],
+      [
+       -0.45,
+       8.0,
+       0
+      ],
+      [
+       -0.45,
+       -8.0,
+       0
+      ],
+      [
+       0,
+       -8.0,
+       0
+      ],
+      [
+       1.0,
+       -8.0,
+       0
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 2.0,
+    "depl": [
+     -6,
+     2,
+     -4
+    ],
+    "echelle": 1.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "HOLD SHELF WIRE ø3 CC160 ZN : les 2 bouts entrent dans 2 trous ø3 x 10 de la face intérieure, entraxe 160 (AA-2546174-1) ; extrémité arrière choisie d'après l'étape 8 (p. 9) : le fil est près du panneau arrière, bout non coté",
+   "estime": true,
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "121902",
@@ -869,7 +1565,118 @@
    "note": "DOWEL ASM ART M6x11.5 ø6x40 ZN : filet M6 dans la douille ø10,2 x 13 du dessus de la tablette (8,5 du bord, 30 du bout : AA-2546175-2), tige de 40 dans le trou ø8 x 49 du chant du bas du côté (29,5 du bout : AA-2546174-1) ; forme : notice p. 3 et 5",
    "dans": [
     "etag"
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "id": "121902",
+   "nom": "Axe d'insert",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -38.95,
+    2.5,
+    14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.575,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.15,
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "sphere",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "d": 0.8,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 3.0,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.35,
+      0
+     ],
+     "d": 0.9,
+     "len": 0.12,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.7,
+      0
+     ],
+     "d": 0.42,
+     "len": 0.55,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.05,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     -5,
+     4,
+     3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL ASM ART M6x11.5 ø6x40 ZN : filet M6 dans la douille ø10,2 x 13 du dessus de la tablette (8,5 du bord, 30 du bout : AA-2546175-2), tige de 40 dans le trou ø8 x 49 du chant du bas du côté (29,5 du bout : AA-2546174-1) ; forme : notice p. 3 et 5",
+   "dans": [
+    "etag"
+   ],
+   "si": "L>60"
   },
   {
    "id": "121902",
@@ -978,7 +1785,118 @@
    "note": "DOWEL ASM ART M6x11.5 ø6x40 ZN : filet M6 dans la douille ø10,2 x 13 du dessus de la tablette (8,5 du bord, 30 du bout : AA-2546175-2), tige de 40 dans le trou ø8 x 49 du chant du bas du côté (29,5 du bout : AA-2546174-1) ; forme : notice p. 3 et 5",
    "dans": [
     "etag"
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "id": "121902",
+   "nom": "Axe d'insert",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -38.95,
+    2.5,
+    -14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.575,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.15,
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "sphere",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "d": 0.8,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 3.0,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.35,
+      0
+     ],
+     "d": 0.9,
+     "len": 0.12,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.7,
+      0
+     ],
+     "d": 0.42,
+     "len": 0.55,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.05,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     -5,
+     4,
+     -3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL ASM ART M6x11.5 ø6x40 ZN : filet M6 dans la douille ø10,2 x 13 du dessus de la tablette (8,5 du bord, 30 du bout : AA-2546175-2), tige de 40 dans le trou ø8 x 49 du chant du bas du côté (29,5 du bout : AA-2546174-1) ; forme : notice p. 3 et 5",
+   "dans": [
+    "etag"
+   ],
+   "si": "L>60"
   },
   {
    "id": "121902",
@@ -1088,7 +2006,119 @@
    "dans": [
     "etag"
    ],
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "121902",
+   "nom": "Axe d'insert",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    38.95,
+    2.5,
+    14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.575,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.15,
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "sphere",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "d": 0.8,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 3.0,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.35,
+      0
+     ],
+     "d": 0.9,
+     "len": 0.12,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.7,
+      0
+     ],
+     "d": 0.42,
+     "len": 0.55,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.05,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     5,
+     4,
+     3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL ASM ART M6x11.5 ø6x40 ZN : filet M6 dans la douille ø10,2 x 13 du dessus de la tablette (8,5 du bord, 30 du bout : AA-2546175-2), tige de 40 dans le trou ø8 x 49 du chant du bas du côté (29,5 du bout : AA-2546174-1) ; forme : notice p. 3 et 5",
+   "dans": [
+    "etag"
+   ],
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "121902",
@@ -1197,7 +2227,118 @@
    "note": "DOWEL ASM ART M6x11.5 ø6x40 ZN : filet M6 dans la douille ø10,2 x 13 du dessus de la tablette (8,5 du bord, 30 du bout : AA-2546175-2), tige de 40 dans le trou ø8 x 49 du chant du bas du côté (29,5 du bout : AA-2546174-1) ; forme : notice p. 3 et 5",
    "dans": [
     "etag"
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "id": "121902",
+   "nom": "Axe d'insert",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    38.95,
+    2.5,
+    -14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.575,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.15,
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "sphere",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "d": 0.8,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "d": 0.62,
+     "len": 3.0,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.35,
+      0
+     ],
+     "d": 0.9,
+     "len": 0.12,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      3.7,
+      0
+     ],
+     "d": 0.42,
+     "len": 0.55,
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      4.05,
+      0
+     ],
+     "d": 0.7,
+     "len": 0.2,
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     5,
+     4,
+     -3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL ASM ART M6x11.5 ø6x40 ZN : filet M6 dans la douille ø10,2 x 13 du dessus de la tablette (8,5 du bord, 30 du bout : AA-2546175-2), tige de 40 dans le trou ø8 x 49 du chant du bas du côté (29,5 du bout : AA-2546174-1) ; forme : notice p. 3 et 5",
+   "dans": [
+    "etag"
+   ],
+   "si": "L>60"
   },
   {
    "id": "144575",
@@ -1258,7 +2399,70 @@
     0,
     1
    ],
-   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)"
+   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
+   "si": "L<60"
+  },
+  {
+   "id": "144575",
+   "nom": "Douille d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -39.0,
+    0,
+    17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.625,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.1,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.2,
+    "depl": [
+     -4,
+     -1.5,
+     3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
+   "si": "L>60"
   },
   {
    "id": "144574",
@@ -1319,7 +2523,70 @@
     0,
     1
    ],
-   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)"
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L<60"
+  },
+  {
+   "id": "144574",
+   "nom": "Bouton d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -39.0,
+    0,
+    17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.175,
+      0
+     ],
+     "d": 1.14,
+     "len": 0.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "d": 0.29,
+     "len": 1.4,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.2,
+    "depl": [
+     -4,
+     -1.5,
+     3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L>60"
   },
   {
    "id": "144575",
@@ -1380,7 +2647,70 @@
     0,
     1
    ],
-   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)"
+   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
+   "si": "L<60"
+  },
+  {
+   "id": "144575",
+   "nom": "Douille d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -39.0,
+    0,
+    -17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.625,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.1,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.2,
+    "depl": [
+     -4,
+     -1.5,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
+   "si": "L>60"
   },
   {
    "id": "144574",
@@ -1441,7 +2771,70 @@
     0,
     1
    ],
-   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)"
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L<60"
+  },
+  {
+   "id": "144574",
+   "nom": "Bouton d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -39.0,
+    0,
+    -17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.175,
+      0
+     ],
+     "d": 1.14,
+     "len": 0.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "d": 0.29,
+     "len": 1.4,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.2,
+    "depl": [
+     -4,
+     -1.5,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L>60"
   },
   {
    "id": "144575",
@@ -1503,7 +2896,71 @@
     1
    ],
    "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "144575",
+   "nom": "Douille d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    39.0,
+    0,
+    17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.625,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.1,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     -1.5,
+     3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "144574",
@@ -1564,7 +3021,70 @@
     0,
     1
    ],
-   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)"
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L<60"
+  },
+  {
+   "id": "144574",
+   "nom": "Bouton d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    39.0,
+    0,
+    17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.175,
+      0
+     ],
+     "d": 1.14,
+     "len": 0.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "d": 0.29,
+     "len": 1.4,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.2,
+    "depl": [
+     4,
+     -1.5,
+     3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L>60"
   },
   {
    "id": "144575",
@@ -1625,7 +3145,70 @@
     0,
     1
    ],
-   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)"
+   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
+   "si": "L<60"
+  },
+  {
+   "id": "144575",
+   "nom": "Douille d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    39.0,
+    0,
+    -17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.625,
+      0
+     ],
+     "d": 0.6,
+     "len": 1.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "d": 1.0,
+     "len": 0.1,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 1.2,
+    "depl": [
+     4,
+     -1.5,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLEEVE SNAP ø6x12.5 WHB : dans le trou ø6 x 15 du dessous de la tablette, à 8 des deux bords (AA-2546175-2) ; notice étape 3 (p. 6)",
+   "si": "L>60"
   },
   {
    "id": "144574",
@@ -1686,7 +3269,70 @@
     0,
     1
    ],
-   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)"
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L<60"
+  },
+  {
+   "id": "144574",
+   "nom": "Bouton d'accroche du dessous",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    39.0,
+    0,
+    -17.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.175,
+      0
+     ],
+     "d": 1.14,
+     "len": 0.25,
+     "matiere": "plastique_blanc"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "d": 0.29,
+     "len": 1.4,
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 3.2,
+    "depl": [
+     4,
+     -1.5,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "DOWEL SNAP ø11.4/2.9x14 WHB : se pousse dans la douille 144575 par le dessous ; la tête dépasse d'environ 2,5 mm sous la tablette (vue de côté AA-2545886-1)",
+   "si": "L>60"
   },
   {
    "id": "10139435",
@@ -1783,7 +3429,106 @@
     1
    ],
    "note": "SLIDE CS PE SSC L300 L/R ZN : plaque sur la face intérieure du côté, vis dans les trous ø5 x 13 (AA-2546174-1). Gauche/droite d'après la désignation Spartacus (pas de dessin de la coulisse) ; longueur 300 (désignation), hauteur et épaisseur lues sur la page 4 (proportions), non cotées",
-   "estime": true
+   "estime": true,
+   "si": "L<60"
+  },
+  {
+   "id": "10139435",
+   "nom": "Coulisse gauche",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -38.2,
+    5.95,
+    0.05
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0.075,
+      0,
+      0
+     ],
+     "dims": [
+      0.15,
+      3.6,
+      30.0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.475,
+      -1.7,
+      0
+     ],
+     "dims": [
+      0.95,
+      0.15,
+      30.0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.55,
+      -0.9,
+      0
+     ],
+     "dims": [
+      0.45,
+      1.1,
+      30.0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0.5,
+      -0.55,
+      14.6
+     ],
+     "dims": [
+      0.5,
+      0.8,
+      0.9
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.5,
+    "depl": [
+     7,
+     -2,
+     -6
+    ],
+    "echelle": 1.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLIDE CS PE SSC L300 L/R ZN : plaque sur la face intérieure du côté, vis dans les trous ø5 x 13 (AA-2546174-1). Gauche/droite d'après la désignation Spartacus (pas de dessin de la coulisse) ; longueur 300 (désignation), hauteur et épaisseur lues sur la page 4 (proportions), non cotées",
+   "estime": true,
+   "si": "L>60"
   },
   {
    "id": "100349",
@@ -1812,7 +3557,38 @@
     ],
     "echelle": 2
    },
-   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté"
+   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
+   "si": "L<60"
+  },
+  {
+   "id": "100349",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "fraisee",
+   "pos": [
+    -37.4,
+    5.95,
+    12.45
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.8,
+    "depl": [
+     3.5,
+     3,
+     4
+    ],
+    "echelle": 2
+   },
+   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
+   "si": "L>60"
   },
   {
    "id": "100349",
@@ -1841,7 +3617,38 @@
     ],
     "echelle": 2
    },
-   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté"
+   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
+   "si": "L<60"
+  },
+  {
+   "id": "100349",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "fraisee",
+   "pos": [
+    -37.4,
+    5.95,
+    -12.35
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.8,
+    "depl": [
+     3.5,
+     -1,
+     -4
+    ],
+    "echelle": 2
+   },
+   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
+   "si": "L>60"
   },
   {
    "id": "10139397",
@@ -1939,7 +3746,107 @@
    ],
    "note": "SLIDE CS PE SSC L300 L/R ZN : plaque sur la face intérieure du côté, vis dans les trous ø5 x 13 (AA-2546174-1). Gauche/droite d'après la désignation Spartacus (pas de dessin de la coulisse) ; longueur 300 (désignation), hauteur et épaisseur lues sur la page 4 (proportions), non cotées",
    "estime": true,
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "10139397",
+   "nom": "Coulisse droite",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    38.2,
+    5.95,
+    0.05
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      -0.075,
+      0,
+      0
+     ],
+     "dims": [
+      0.15,
+      3.6,
+      30.0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.475,
+      -1.7,
+      0
+     ],
+     "dims": [
+      0.95,
+      0.15,
+      30.0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.55,
+      -0.9,
+      0
+     ],
+     "dims": [
+      0.45,
+      1.1,
+      30.0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      -0.5,
+      -0.55,
+      14.6
+     ],
+     "dims": [
+      0.5,
+      0.8,
+      0.9
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.5,
+    "depl": [
+     -7,
+     5,
+     6
+    ],
+    "echelle": 1.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SLIDE CS PE SSC L300 L/R ZN : plaque sur la face intérieure du côté, vis dans les trous ø5 x 13 (AA-2546174-1). Gauche/droite d'après la désignation Spartacus (pas de dessin de la coulisse) ; longueur 300 (désignation), hauteur et épaisseur lues sur la page 4 (proportions), non cotées",
+   "estime": true,
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "100349",
@@ -1969,7 +3876,39 @@
     "echelle": 2
    },
    "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "100349",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "fraisee",
+   "pos": [
+    37.4,
+    5.95,
+    12.45
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.8,
+    "depl": [
+     -3.5,
+     3,
+     4
+    ],
+    "echelle": 2
+   },
+   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "100349",
@@ -1998,7 +3937,38 @@
     ],
     "echelle": 2
    },
-   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté"
+   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
+   "si": "L<60"
+  },
+  {
+   "id": "100349",
+   "nom": "Vis de coulisse",
+   "type": "vis",
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "fraisee",
+   "pos": [
+    37.4,
+    5.95,
+    -12.35
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 2.8,
+    "depl": [
+     -3.5,
+     -1,
+     -4
+    ],
+    "echelle": 2
+   },
+   "note": "EUROSCREW FX ø6.2x13 : plaque de la coulisse dans un des 4 trous ø5 x 13 du côté (AA-2546174-1) ; 2 vis par coulisse (notice étape 19, p. 18) ; les 2 trous des extrémités sont retenus, le choix parmi 4 n'est pas coté",
+   "si": "L>60"
   },
   {
    "cle": "f",
@@ -2105,7 +4075,116 @@
     0,
     0,
     1
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "f",
+   "id": "pd-tiroir-facade",
+   "nom": "Façade du tiroir",
+   "dims": [
+    75.8,
+    19.15,
+    1.6
+   ],
+   "pos": [
+    0,
+    12.075,
+    17.099999999999998
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+z",
+     "r": 1.6,
+     "pts": [
+      [
+       0,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.6,
+     "pts": [
+      [
+       0,
+       0,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.3,
+     "pts": [
+      [
+       -36.8,
+       5.824999999999999,
+       -0.8
+      ],
+      [
+       -36.8,
+       -5.374999999999999,
+       -0.8
+      ],
+      [
+       36.8,
+       5.824999999999999,
+       -0.8
+      ],
+      [
+       36.8,
+       -5.374999999999999,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "pts": [
+      [
+       -36.8,
+       4.225000000000001,
+       -0.8
+      ],
+      [
+       -36.8,
+       -2.174999999999999,
+       -0.8
+      ],
+      [
+       36.8,
+       4.225000000000001,
+       -0.8
+      ],
+      [
+       36.8,
+       -2.174999999999999,
+       -0.8
+      ]
+     ]
+    }
+   ],
+   "note": "Drawer front 80, 758 x 191,5 (AA-2546378-2).",
+   "demontage": {
+    "etape": 3,
+    "sortie": 33,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "si": "L>60"
   },
   {
    "cle": "tcG",
@@ -2196,7 +4275,100 @@
     0,
     0,
     -1
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "tcG",
+   "id": "pd-tiroir-cote",
+   "nom": "Côté du tiroir gauche",
+   "dims": [
+    1.2,
+    15.6,
+    28.8
+   ],
+   "pos": [
+    -36.8,
+    11.5,
+    1.8999999999999968
+   ],
+   "fil": "z",
+   "suit": "f",
+   "dans": [
+    "f",
+    "tf",
+    "td"
+   ],
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.75,
+     "pts": [
+      [
+       0.6,
+       4.800000000000001,
+       11.0
+      ],
+      [
+       0.6,
+       4.800000000000001,
+       -11.0
+      ],
+      [
+       0.6,
+       -1.5999999999999996,
+       11.0
+      ],
+      [
+       0.6,
+       -1.5999999999999996,
+       -11.0
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.3,
+     "pts": [
+      [
+       0,
+       -7.8,
+       9.9
+      ],
+      [
+       0,
+       -7.8,
+       6.700000000000001
+      ],
+      [
+       0,
+       -7.8,
+       -6.700000000000001
+      ],
+      [
+       0,
+       -7.8,
+       -9.9
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2078463-2 : 288 x 156 x 12 ; face intérieure : 4 x ø15 x 10,5 à 34 des bouts (hauteurs 126 et 62) ; bouts : ø6 x 28 à 142 et 30, ø8 x 28 à 126 et 62 ; rainure du fond à 9-15 du bas ; chant du bas : 4 x ø6 à 45 / 77 et 211 / 243 des bouts. Bas à 12 au-dessus du bas de la façade (cotes des trous AA-2546178-3 moins AA-2078463-2)",
+   "demontage": {
+    "etape": 11,
+    "sortie": 5,
+    "depl": [
+     -12,
+     3,
+     -4
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "si": "L>60"
   },
   {
    "cle": "tcD",
@@ -2287,7 +4459,100 @@
     0,
     0,
     -1
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "tcD",
+   "id": "pd-tiroir-cote",
+   "nom": "Côté du tiroir droit",
+   "dims": [
+    1.2,
+    15.6,
+    28.8
+   ],
+   "pos": [
+    36.8,
+    11.5,
+    1.8999999999999968
+   ],
+   "fil": "z",
+   "suit": "f",
+   "dans": [
+    "f",
+    "tf",
+    "td"
+   ],
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.75,
+     "pts": [
+      [
+       -0.6,
+       4.800000000000001,
+       11.0
+      ],
+      [
+       -0.6,
+       4.800000000000001,
+       -11.0
+      ],
+      [
+       -0.6,
+       -1.5999999999999996,
+       11.0
+      ],
+      [
+       -0.6,
+       -1.5999999999999996,
+       -11.0
+      ]
+     ]
+    },
+    {
+     "normale": "-y",
+     "r": 0.3,
+     "pts": [
+      [
+       0,
+       -7.8,
+       9.9
+      ],
+      [
+       0,
+       -7.8,
+       6.700000000000001
+      ],
+      [
+       0,
+       -7.8,
+       -6.700000000000001
+      ],
+      [
+       0,
+       -7.8,
+       -9.9
+      ]
+     ]
+    }
+   ],
+   "note": "AA-2078463-2 : 288 x 156 x 12 ; face intérieure : 4 x ø15 x 10,5 à 34 des bouts (hauteurs 126 et 62) ; bouts : ø6 x 28 à 142 et 30, ø8 x 28 à 126 et 62 ; rainure du fond à 9-15 du bas ; chant du bas : 4 x ø6 à 45 / 77 et 211 / 243 des bouts. Bas à 12 au-dessus du bas de la façade (cotes des trous AA-2546178-3 moins AA-2078463-2)",
+   "demontage": {
+    "etape": 11,
+    "sortie": 5,
+    "depl": [
+     12,
+     3,
+     -4
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "si": "L>60"
   },
   {
    "cle": "td",
@@ -2324,7 +4589,46 @@
     0,
     0,
     -1
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "td",
+   "id": "pd-tiroir-dos",
+   "nom": "Arrière du tiroir",
+   "dims": [
+    75.2,
+    15.6,
+    1.2
+   ],
+   "pos": [
+    0,
+    11.5,
+    -13.100000000000003
+   ],
+   "fil": "x",
+   "suit": "f",
+   "dans": [
+    "tcG",
+    "tcD",
+    "tf"
+   ],
+   "note": "AA-2076923-4 : 752 x 156 x 12.",
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     0,
+     12,
+     -8
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "si": "L>60"
   },
   {
    "cle": "tf",
@@ -2362,7 +4666,47 @@
     0,
     0,
     -1
-   ]
+   ],
+   "si": "L<60"
+  },
+  {
+   "cle": "tf",
+   "id": "pd-tiroir-fond",
+   "nom": "Fond du tiroir",
+   "dims": [
+    73.2,
+    0.6,
+    29.9
+   ],
+   "pos": [
+    0,
+    4.8999999999999995,
+    2.049999999999997
+   ],
+   "fil": "x",
+   "suit": "f",
+   "dans": [
+    "tcG",
+    "tcD",
+    "td",
+    "f"
+   ],
+   "note": "AA-2546176-1 : Drawer bottom 80x36 = 732 x 299 x 6.",
+   "demontage": {
+    "etape": 9,
+    "sortie": 33,
+    "depl": [
+     0,
+     -6,
+     -3
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "si": "L>60"
   },
   {
    "id": "110519",
@@ -2396,7 +4740,43 @@
     ],
     "echelle": 2
    },
-   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)"
+   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
+   "si": "L<60"
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    -36.8,
+    17.9,
+    -13.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "dans": [
+    "td"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 4.6,
+    "depl": [
+     -4,
+     2.5,
+     -3
+    ],
+    "echelle": 2
+   },
+   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
+   "si": "L>60"
   },
   {
    "id": "110519",
@@ -2430,7 +4810,43 @@
     ],
     "echelle": 2
    },
-   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)"
+   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
+   "si": "L<60"
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    -36.8,
+    6.7,
+    -13.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "dans": [
+    "td"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 4.6,
+    "depl": [
+     -4,
+     -1,
+     -3
+    ],
+    "echelle": 2
+   },
+   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
+   "si": "L>60"
   },
   {
    "id": "110519",
@@ -2465,7 +4881,44 @@
     "echelle": 2
    },
    "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    36.8,
+    17.9,
+    -13.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "dans": [
+    "td"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 4.6,
+    "depl": [
+     4,
+     2.5,
+     -3
+    ],
+    "echelle": 2
+   },
+   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "110519",
@@ -2499,7 +4952,43 @@
     ],
     "echelle": 2
    },
-   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)"
+   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
+   "si": "L<60"
+  },
+  {
+   "id": "110519",
+   "nom": "Clou de montage",
+   "type": "clou",
+   "d": 0.69,
+   "len": 4.0,
+   "matiere": "plastique_blanc",
+   "couleur": "#E4D8B8",
+   "pos": [
+    36.8,
+    6.7,
+    -13.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "dans": [
+    "td"
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 4.6,
+    "depl": [
+     4,
+     -1,
+     -3
+    ],
+    "echelle": 2
+   },
+   "note": "DOWEL KD ø6.9x40 : traverse l'arrière (ø7 à 8 du bout, hauteurs 30 et 142) et entre dans le trou ø6 x 28 du bout du côté (même hauteurs : AA-2076921-3, AA-2078463-2) ; notice étape 16 (p. 17)",
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -2530,7 +5019,40 @@
     "tours": 1,
     "echelle": 2
    },
-   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)"
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.0,
+   "pos": [
+    -36.2,
+    16.3,
+    12.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "suit": "f",
+   "demontage": {
+    "etape": 10,
+    "sortie": 1.8,
+    "depl": [
+     4,
+     2,
+     3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -2561,7 +5083,40 @@
     "tours": 1,
     "echelle": 2
    },
-   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)"
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.0,
+   "pos": [
+    -36.2,
+    9.9,
+    12.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "suit": "f",
+   "demontage": {
+    "etape": 10,
+    "sortie": 1.8,
+    "depl": [
+     4,
+     -2,
+     3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -2593,7 +5148,41 @@
     "echelle": 2
    },
    "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.0,
+   "pos": [
+    36.2,
+    16.3,
+    12.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "suit": "f",
+   "demontage": {
+    "etape": 10,
+    "sortie": 1.8,
+    "depl": [
+     -4,
+     2,
+     3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "119030",
@@ -2624,7 +5213,40 @@
     "tours": 1,
     "echelle": 2
    },
-   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)"
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
+   "si": "L<60"
+  },
+  {
+   "id": "119030",
+   "nom": "Excentrique du tiroir",
+   "type": "excentrique",
+   "d": 1.5,
+   "h": 1.0,
+   "pos": [
+    36.2,
+    9.9,
+    12.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "suit": "f",
+   "demontage": {
+    "etape": 10,
+    "sortie": 1.8,
+    "depl": [
+     -4,
+     -2,
+     3
+    ],
+    "tours": 1,
+    "echelle": 2
+   },
+   "note": "ECC CASE ø15/12 : dans le trou ø15 x 10,5 de la face intérieure du côté, à 34 du bout avant, hauteurs 126 et 62 (AA-2078463-2) ; face intérieure : notice étape 13 (p. 14)",
+   "si": "L>60"
   },
   {
    "id": "118331",
@@ -2655,7 +5277,40 @@
     "tours": 4,
     "echelle": 2
    },
-   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)"
+   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
+   "si": "L<60"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon de façade",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -36.8,
+    16.3,
+    16.299999999999997
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     -3,
+     1,
+     -3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
+   "si": "L>60"
   },
   {
    "id": "118331",
@@ -2686,7 +5341,40 @@
     "tours": 4,
     "echelle": 2
    },
-   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)"
+   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
+   "si": "L<60"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon de façade",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    -36.8,
+    9.9,
+    16.299999999999997
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     -3,
+     -1,
+     -3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
+   "si": "L>60"
   },
   {
    "id": "118331",
@@ -2718,7 +5406,41 @@
     "echelle": 2
    },
    "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon de façade",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    36.8,
+    16.3,
+    16.299999999999997
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     3,
+     1,
+     -3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "118331",
@@ -2749,7 +5471,40 @@
     "tours": 4,
     "echelle": 2
    },
-   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)"
+   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
+   "si": "L<60"
+  },
+  {
+   "id": "118331",
+   "nom": "Goujon de façade",
+   "type": "goujon",
+   "filet": 1.1,
+   "len": 3.03,
+   "d": 0.7,
+   "pos": [
+    36.8,
+    9.9,
+    16.299999999999997
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "f",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     3,
+     -1,
+     -3
+    ],
+    "tours": 4,
+    "echelle": 2
+   },
+   "note": "DOWEL ASM ø6.2x11 ø7x30.3 : filet dans le trou ø5 x 13 de la face intérieure de la façade (138 et 74 du bas, 11 du bout : AA-2546178-3), corps dans le trou ø8 x 28 du bout du côté (126 et 62 : AA-2078463-2) ; notice étape 11 (p. 13)",
+   "si": "L>60"
   },
   {
    "id": "101372",
@@ -2783,7 +5538,43 @@
     ],
     "echelle": 2
    },
-   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)"
+   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
+   "si": "L<60"
+  },
+  {
+   "id": "101372",
+   "nom": "Tourillon de côté",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 4.0,
+   "pos": [
+    -36.8,
+    17.9,
+    15.5
+   ],
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcG",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4,
+    "depl": [
+     -3,
+     2,
+     3
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
+   "si": "L>60"
   },
   {
    "id": "101372",
@@ -2817,7 +5608,43 @@
     ],
     "echelle": 2
    },
-   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)"
+   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
+   "si": "L<60"
+  },
+  {
+   "id": "101372",
+   "nom": "Tourillon de côté",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 4.0,
+   "pos": [
+    -36.8,
+    6.7,
+    15.5
+   ],
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcG",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4,
+    "depl": [
+     -3,
+     -1,
+     3
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
+   "si": "L>60"
   },
   {
    "id": "101372",
@@ -2852,7 +5679,44 @@
     "echelle": 2
    },
    "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "101372",
+   "nom": "Tourillon de côté",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 4.0,
+   "pos": [
+    36.8,
+    17.9,
+    15.5
+   ],
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcD",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4,
+    "depl": [
+     3,
+     2,
+     3
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "101372",
@@ -2886,7 +5750,43 @@
     ],
     "echelle": 2
    },
-   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)"
+   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
+   "si": "L<60"
+  },
+  {
+   "id": "101372",
+   "nom": "Tourillon de côté",
+   "type": "tourillon",
+   "d": 0.6,
+   "len": 4.0,
+   "pos": [
+    36.8,
+    6.7,
+    15.5
+   ],
+   "oriente": [
+    0,
+    0,
+    1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "tcD",
+   "demontage": {
+    "etape": 13,
+    "sortie": 4,
+    "depl": [
+     3,
+     -1,
+     3
+    ],
+    "echelle": 2
+   },
+   "note": "WOOD DOWEL ø6x40 : 28 dans le trou ø6 du bout du côté (142 et 30 du bas du côté) et 13 dans le trou ø6 de la façade (154 et 42 du bas), à 11 du bout (AA-2078463-2, AA-2546178-3) ; notice étape 10 (p. 13)",
+   "si": "L>60"
   },
   {
    "id": "139251",
@@ -2958,7 +5858,81 @@
     1
    ],
    "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
-   "suit": "f"
+   "suit": "f",
+   "si": "L<60"
+  },
+  {
+   "id": "139251",
+   "nom": "Cache de trou",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -36.2,
+    16.3,
+    -9.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.8,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      0,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.1,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.5,
+    "depl": [
+     4,
+     2,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
+   "suit": "f",
+   "si": "L>60"
   },
   {
    "id": "139251",
@@ -3030,7 +6004,81 @@
     1
    ],
    "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
-   "suit": "f"
+   "suit": "f",
+   "si": "L<60"
+  },
+  {
+   "id": "139251",
+   "nom": "Cache de trou",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -36.2,
+    9.9,
+    -9.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.8,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.05,
+      0,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.1,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.5,
+    "depl": [
+     4,
+     -2,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
+   "suit": "f",
+   "si": "L>60"
   },
   {
    "id": "139251",
@@ -3103,7 +6151,82 @@
    ],
    "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
    "suit": "f",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "139251",
+   "nom": "Cache de trou",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    36.2,
+    16.3,
+    -9.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.8,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      0,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.1,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.5,
+    "depl": [
+     -4,
+     2,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
+   "suit": "f",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "139251",
@@ -3175,7 +6298,81 @@
     1
    ],
    "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
-   "suit": "f"
+   "suit": "f",
+   "si": "L<60"
+  },
+  {
+   "id": "139251",
+   "nom": "Cache de trou",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    36.2,
+    9.9,
+    -9.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "d": 1.5,
+     "len": 0.8,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.05,
+      0,
+      0
+     ],
+     "d": 1.7,
+     "len": 0.1,
+     "matiere": "plastique_blanc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 1.5,
+    "depl": [
+     -4,
+     -2,
+     -3
+    ],
+    "echelle": 2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "COVER CAP ø15x8 WHB : sur les 4 trous ø15 du bout arrière des côtés (34 du bout, hauteurs 126 et 62 : AA-2078463-2), laissés libres car l'arrière se fixe par clous ; notice étape 18 (p. 17)",
+   "suit": "f",
+   "si": "L>60"
   },
   {
    "id": "146970",
@@ -3375,7 +6572,62 @@
     0,
     1
    ],
-   "note": "BRACKET 48x12x0.8 ZN : sous le chant du bas du côté du tiroir, ses 2 trous (entraxe 32) sur les trous ø6 à 45 et 77 de l'avant (AA-2078463-2) ; paire avant d'après la vue de droite AA-2545886-1 ; notice étape 20 (p. 19)"
+   "note": "BRACKET 48x12x0.8 ZN : sous le chant du bas du côté du tiroir, ses 2 trous (entraxe 32) sur les trous ø6 à 45 et 77 de l'avant (AA-2078463-2) ; paire avant d'après la vue de droite AA-2545886-1 ; notice étape 20 (p. 19)",
+   "si": "L<60"
+  },
+  {
+   "id": "195225",
+   "nom": "Plaque de loquet",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -36.8,
+    3.7,
+    10.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.04,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.08,
+      4.8
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "depl": [
+     -4,
+     -2,
+     3
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "BRACKET 48x12x0.8 ZN : sous le chant du bas du côté du tiroir, ses 2 trous (entraxe 32) sur les trous ø6 à 45 et 77 de l'avant (AA-2078463-2) ; paire avant d'après la vue de droite AA-2545886-1 ; notice étape 20 (p. 19)",
+   "si": "L>60"
   },
   {
    "id": "110670",
@@ -3455,7 +6707,89 @@
     1
    ],
    "note": "LOCKING DEVICE : sa vis passe dans le trou avant de la plaque et se visse sous le côté du tiroir ; le levier bloque la coulisse (notice étape 20, p. 19) ; forme simplifiée, lue sur la vue de droite AA-2545886-1",
-   "couleur": "#C9CDD2"
+   "couleur": "#C9CDD2",
+   "si": "L<60"
+  },
+  {
+   "id": "110670",
+   "nom": "Loquet de tiroir",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    -36.8,
+    3.62,
+    11.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "d": 0.55,
+     "len": 0.9,
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.15,
+      -1.7
+     ],
+     "dims": [
+      0.7,
+      0.3,
+      3.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     -5,
+     -2,
+     -2
+    ],
+    "tours": 2,
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "LOCKING DEVICE : sa vis passe dans le trou avant de la plaque et se visse sous le côté du tiroir ; le levier bloque la coulisse (notice étape 20, p. 19) ; forme simplifiée, lue sur la vue de droite AA-2545886-1",
+   "couleur": "#C9CDD2",
+   "si": "L>60"
   },
   {
    "id": "195225",
@@ -3509,7 +6843,63 @@
     1
    ],
    "note": "BRACKET 48x12x0.8 ZN : sous le chant du bas du côté du tiroir, ses 2 trous (entraxe 32) sur les trous ø6 à 45 et 77 de l'avant (AA-2078463-2) ; paire avant d'après la vue de droite AA-2545886-1 ; notice étape 20 (p. 19)",
-   "etiquette": true
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "195225",
+   "nom": "Plaque de loquet",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    36.8,
+    3.7,
+    10.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.04,
+      0
+     ],
+     "dims": [
+      1.2,
+      0.08,
+      4.8
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "depl": [
+     4,
+     -2,
+     3
+    ],
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "BRACKET 48x12x0.8 ZN : sous le chant du bas du côté du tiroir, ses 2 trous (entraxe 32) sur les trous ø6 à 45 et 77 de l'avant (AA-2078463-2) ; paire avant d'après la vue de droite AA-2545886-1 ; notice étape 20 (p. 19)",
+   "etiquette": true,
+   "si": "L>60"
   },
   {
    "id": "110670",
@@ -3590,7 +6980,371 @@
    ],
    "note": "LOCKING DEVICE : sa vis passe dans le trou avant de la plaque et se visse sous le côté du tiroir ; le levier bloque la coulisse (notice étape 20, p. 19) ; forme simplifiée, lue sur la vue de droite AA-2545886-1",
    "couleur": "#C9CDD2",
+   "etiquette": true,
+   "si": "L<60"
+  },
+  {
+   "id": "110670",
+   "nom": "Loquet de tiroir",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "pos": [
+    36.8,
+    3.62,
+    11.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "d": 0.55,
+     "len": 0.9,
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "d": 1.1,
+     "len": 0.3,
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    },
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      -0.15,
+      -1.7
+     ],
+     "dims": [
+      0.7,
+      0.3,
+      3.4
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 2.0,
+    "depl": [
+     5,
+     -2,
+     -2
+    ],
+    "tours": 2,
+    "echelle": 1.8
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "LOCKING DEVICE : sa vis passe dans le trou avant de la plaque et se visse sous le côté du tiroir ; le levier bloque la coulisse (notice étape 20, p. 19) ; forme simplifiée, lue sur la vue de droite AA-2545886-1",
+   "couleur": "#C9CDD2",
+   "etiquette": true,
+   "si": "L>60"
+  },
+  {
+   "id": "105740",
+   "nom": "Douille filetée de la tablette",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -38.95,
+    2.5,
+    14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.36,
+       -1.3
+      ],
+      [
+       0.5,
+       -1.2
+      ],
+      [
+       0.5,
+       -0.05
+      ],
+      [
+       0.42,
+       0.0
+      ],
+      [
+       0.32,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.5,
+    "depl": [
+     -3,
+     2,
+     2
+    ],
+    "echelle": 2.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SOCKET EXP M6 posée en usine dans le trou ø10,2 x 13 du dessus de la tablette (AA-2654490-3)",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "si": "L>60",
    "etiquette": true
+  },
+  {
+   "id": "105740",
+   "nom": "Douille filetée de la tablette",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -38.95,
+    2.5,
+    -14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.36,
+       -1.3
+      ],
+      [
+       0.5,
+       -1.2
+      ],
+      [
+       0.5,
+       -0.05
+      ],
+      [
+       0.42,
+       0.0
+      ],
+      [
+       0.32,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.5,
+    "depl": [
+     -3,
+     2,
+     -2
+    ],
+    "echelle": 2.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SOCKET EXP M6 posée en usine dans le trou ø10,2 x 13 du dessus de la tablette (AA-2654490-3)",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "si": "L>60"
+  },
+  {
+   "id": "105740",
+   "nom": "Douille filetée de la tablette",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    38.95,
+    2.5,
+    14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.36,
+       -1.3
+      ],
+      [
+       0.5,
+       -1.2
+      ],
+      [
+       0.5,
+       -0.05
+      ],
+      [
+       0.42,
+       0.0
+      ],
+      [
+       0.32,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.5,
+    "depl": [
+     3,
+     2,
+     2
+    ],
+    "echelle": 2.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SOCKET EXP M6 posée en usine dans le trou ø10,2 x 13 du dessus de la tablette (AA-2654490-3)",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "si": "L>60"
+  },
+  {
+   "id": "105740",
+   "nom": "Douille filetée de la tablette",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    38.95,
+    2.5,
+    -14.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0.36,
+       -1.3
+      ],
+      [
+       0.5,
+       -1.2
+      ],
+      [
+       0.5,
+       -0.05
+      ],
+      [
+       0.42,
+       0.0
+      ],
+      [
+       0.32,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc"
+    }
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 2.5,
+    "depl": [
+     3,
+     2,
+     -2
+    ],
+    "echelle": 2.5
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "note": "SOCKET EXP M6 posée en usine dans le trou ø10,2 x 13 du dessus de la tablette (AA-2654490-3)",
+   "suit": "etag",
+   "dans": [
+    "etag"
+   ],
+   "si": "L>60"
   }
  ]
 }

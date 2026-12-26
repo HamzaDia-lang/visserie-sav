@@ -5,7 +5,9 @@
   "cotes": "dessins AA-2556784, 2556566, 2184522, 2184520, 2184519",
   "montage": "notice AA-2539507, étapes 2 à 12"
  },
- "params": {},
+ "params": {
+  "L": 36.4
+ },
  "vue": {
   "demonte": [
    0.6,
@@ -35,12 +37,24 @@
    "notice": "étape 9"
   },
   {
+   "titre": "Dévisser la vis qui relie le support à la façade",
+   "notice": "étape 8 (80 cm)"
+  },
+  {
+   "titre": "Dévisser les 2 vis et retirer le support sous le fond",
+   "notice": "étape 7 (80 cm)"
+  },
+  {
    "titre": "Décrocher la façade",
    "notice": "étape 6"
   },
   {
    "titre": "Dévisser les 2 ferrures de la façade",
    "notice": "étape 5"
+  },
+  {
+   "titre": "Dévisser la vis longue à l’arrière du fond",
+   "notice": "étape 4 (80 cm)"
   },
   {
    "titre": "Faire glisser le fond vers l’avant",
@@ -121,7 +135,80 @@
      0.0,
      45.0
     ]
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "pd-arriere",
+   "cle": "arr",
+   "nom": "Dos métal",
+   "forme": "profil",
+   "matiere": "plastique_noir",
+   "couleur": "#2B2C2E",
+   "teinte": false,
+   "profil": {
+    "plan": "zy",
+    "ep": 73.6,
+    "points": [
+     [
+      -24.75,
+      0.79
+     ],
+     [
+      -24.75,
+      7.8
+     ],
+     [
+      -23.39,
+      7.8
+     ],
+     [
+      -23.39,
+      7.5
+     ],
+     [
+      -24.45,
+      7.5
+     ],
+     [
+      -24.45,
+      2.18
+     ],
+     [
+      -24.45,
+      0.91
+     ],
+     [
+      -23.57,
+      0.91
+     ],
+     [
+      -23.57,
+      0.79
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "fond"
+   ],
+   "estime": true,
+   "note": "Profondeur non cotée : déduite du fond D=509,5 et de la lèvre du dos.",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0.0,
+     0.0,
+     45.0
+    ]
+   },
+   "si": "L>50"
   },
   {
    "id": "pd-cote-g",
@@ -196,9 +283,88 @@
     0
    ],
    "demontage": {
-    "etape": 9,
+    "etape": 12,
     "sortie": 12
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "pd-cote-g",
+   "cle": "cg",
+   "nom": "Côté métal gauche",
+   "suit": "arr",
+   "forme": "profil",
+   "matiere": "plastique_noir",
+   "couleur": "#2B2C2E",
+   "teinte": false,
+   "profil": {
+    "plan": "xy",
+    "ep": 53.0,
+    "points": [
+     [
+      -37.64,
+      0.7
+     ],
+     [
+      -37.4,
+      7.8
+     ],
+     [
+      -35.97,
+      7.8
+     ],
+     [
+      -35.97,
+      6.8
+     ],
+     [
+      -35.0,
+      4.2
+     ],
+     [
+      -34.0,
+      2.5
+     ],
+     [
+      -34.0,
+      2.21
+     ],
+     [
+      -34.45,
+      2.21
+     ],
+     [
+      -34.45,
+      0.91
+     ],
+     [
+      -32.8,
+      0.91
+     ],
+     [
+      -32.8,
+      0.7
+     ]
+    ]
+   },
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dans": [
+    "arr"
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 12
+   },
+   "si": "L>50"
   },
   {
    "id": "pd-cote-d",
@@ -273,9 +439,88 @@
     0
    ],
    "demontage": {
-    "etape": 9,
+    "etape": 12,
     "sortie": 12
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "pd-cote-d",
+   "cle": "cd",
+   "nom": "Côté métal droit",
+   "suit": "arr",
+   "forme": "profil",
+   "matiere": "plastique_noir",
+   "couleur": "#2B2C2E",
+   "teinte": false,
+   "profil": {
+    "plan": "xy",
+    "ep": 53.0,
+    "points": [
+     [
+      37.64,
+      0.7
+     ],
+     [
+      37.4,
+      7.8
+     ],
+     [
+      35.97,
+      7.8
+     ],
+     [
+      35.97,
+      6.8
+     ],
+     [
+      35.0,
+      4.2
+     ],
+     [
+      34.0,
+      2.5
+     ],
+     [
+      34.0,
+      2.21
+     ],
+     [
+      34.45,
+      2.21
+     ],
+     [
+      34.45,
+      0.91
+     ],
+     [
+      32.8,
+      0.91
+     ],
+     [
+      32.8,
+      0.7
+     ]
+    ]
+   },
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dans": [
+    "arr"
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 12
+   },
+   "si": "L>50"
   },
   {
    "id": "pd-fond",
@@ -308,9 +553,46 @@
     1
    ],
    "demontage": {
-    "etape": 8,
+    "etape": 11,
     "sortie": 56.0
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "pd-fond",
+   "cle": "fond",
+   "nom": "Fond du tiroir",
+   "suit": "arr",
+   "matiere": "plastique_noir",
+   "couleur": "#36373A",
+   "teinte": false,
+   "dims": [
+    68.9,
+    1.3,
+    50.95
+   ],
+   "pos": [
+    0.0,
+    1.56,
+    1.025
+   ],
+   "dans": [
+    "cg",
+    "cd",
+    "arr"
+   ],
+   "estime": true,
+   "note": "Bord avant supposé au ras des côtés.",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 56.0
+   },
+   "si": "L>50"
   },
   {
    "id": "pd-facade",
@@ -343,14 +625,56 @@
    "estime": true,
    "note": "Façade non fournie, aucun dessin : taille indicative.",
    "demontage": {
-    "etape": 6,
+    "etape": 8,
     "depl": [
      0.0,
      20.0,
      14.0
     ],
     "echelle": 1
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "pd-facade",
+   "cle": "fac",
+   "nom": "Façade (vendue à part)",
+   "type": "assemblage",
+   "suit": "arr",
+   "pos": [
+    0.0,
+    4.7,
+    26.5
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      79.7,
+      10.0,
+      1.8
+     ],
+     "pos": [
+      0.0,
+      0.0,
+      0.9
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D5"
+    }
+   ],
+   "estime": true,
+   "note": "Façade non fournie, aucun dessin : taille indicative.",
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     0.0,
+     20.0,
+     14.0
+    ],
+    "echelle": 1
+   },
+   "si": "L>50"
   },
   {
    "id": "126888",
@@ -415,14 +739,88 @@
    "estime": true,
    "note": "Hauteur sur la façade non cotée.",
    "demontage": {
-    "etape": 7,
+    "etape": 9,
     "depl": [
      0.0,
      0.0,
      -6.0
     ],
     "echelle": 1.6
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126888",
+   "cle": "ferrg",
+   "nom": "Ferrure de façade g",
+   "type": "assemblage",
+   "suit": "fac",
+   "pos": [
+    -36.6,
+    5.2,
+    26.5
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      4.95,
+      3.9
+     ],
+     "pos": [
+      -0.2,
+      0.0,
+      -1.95
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      4.95,
+      0.3
+     ],
+     "pos": [
+      0.8,
+      0.0,
+      -0.15
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 0.3,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "pos": [
+      0.1,
+      0.0,
+      -1.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    }
+   ],
+   "estime": true,
+   "note": "Hauteur sur la façade non cotée.",
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     0.0,
+     0.0,
+     -6.0
+    ],
+    "echelle": 1.6
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -445,10 +843,38 @@
    "estime": true,
    "note": "Écartement des 2 vis non coté.",
    "demontage": {
-    "etape": 7,
+    "etape": 9,
     "sortie": 13.0,
     "echelle": 2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de ferrure g1",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "suit": "fac",
+   "pos": [
+    -35.8,
+    3.6,
+    26.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "note": "Écartement des 2 vis non coté.",
+   "demontage": {
+    "etape": 9,
+    "sortie": 13.0,
+    "echelle": 2
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -471,10 +897,38 @@
    "estime": true,
    "note": "Écartement des 2 vis non coté.",
    "demontage": {
-    "etape": 7,
+    "etape": 9,
     "sortie": 13.0,
     "echelle": 2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de ferrure g2",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "suit": "fac",
+   "pos": [
+    -35.8,
+    6.8,
+    26.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "note": "Écartement des 2 vis non coté.",
+   "demontage": {
+    "etape": 9,
+    "sortie": 13.0,
+    "echelle": 2
+   },
+   "si": "L>50"
   },
   {
    "id": "126888",
@@ -539,14 +993,88 @@
    "estime": true,
    "note": "Hauteur sur la façade non cotée.",
    "demontage": {
-    "etape": 7,
+    "etape": 9,
     "depl": [
      0.0,
      0.0,
      -6.0
     ],
     "echelle": 1.6
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126888",
+   "cle": "ferrd",
+   "nom": "Ferrure de façade d",
+   "type": "assemblage",
+   "suit": "fac",
+   "pos": [
+    36.6,
+    5.2,
+    26.5
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      4.95,
+      3.9
+     ],
+     "pos": [
+      0.2,
+      0.0,
+      -1.95
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.8,
+      4.95,
+      0.3
+     ],
+     "pos": [
+      -0.8,
+      0.0,
+      -0.15
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 0.3,
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "pos": [
+      -0.1,
+      0.0,
+      -1.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    }
+   ],
+   "estime": true,
+   "note": "Hauteur sur la façade non cotée.",
+   "demontage": {
+    "etape": 9,
+    "depl": [
+     0.0,
+     0.0,
+     -6.0
+    ],
+    "echelle": 1.6
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -569,10 +1097,38 @@
    "estime": true,
    "note": "Écartement des 2 vis non coté.",
    "demontage": {
-    "etape": 7,
+    "etape": 9,
     "sortie": 13.0,
     "echelle": 2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de ferrure d1",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "suit": "fac",
+   "pos": [
+    35.8,
+    3.6,
+    26.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "note": "Écartement des 2 vis non coté.",
+   "demontage": {
+    "etape": 9,
+    "sortie": 13.0,
+    "echelle": 2
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -595,10 +1151,38 @@
    "estime": true,
    "note": "Écartement des 2 vis non coté.",
    "demontage": {
-    "etape": 7,
+    "etape": 9,
     "sortie": 13.0,
     "echelle": 2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de ferrure d2",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "suit": "fac",
+   "pos": [
+    35.8,
+    6.8,
+    26.85
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "estime": true,
+   "note": "Écartement des 2 vis non coté.",
+   "demontage": {
+    "etape": 9,
+    "sortie": 13.0,
+    "echelle": 2
+   },
+   "si": "L>50"
   },
   {
    "id": "10129573",
@@ -680,7 +1264,91 @@
      0.0
     ],
     "echelle": 1
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "10129573",
+   "cle": "coulg",
+   "nom": "Coulisse gauche",
+   "type": "assemblage",
+   "pos": [
+    -38.2,
+    0.0,
+    -0.05
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      5.81,
+      52.7
+     ],
+     "pos": [
+      0.075,
+      2.905,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.1,
+      0.3,
+      50.0
+     ],
+     "pos": [
+      1.7,
+      0.15,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.6,
+      50.0
+     ],
+     "pos": [
+      0.8,
+      1.1,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      0.9,
+      48.0
+     ],
+     "pos": [
+      2.9,
+      0.7,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     2.0,
+     15.0,
+     0.0
+    ],
+    "echelle": 1
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -703,7 +1371,32 @@
     "etape": 4,
     "sortie": 7.0,
     "echelle": 2.2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de coulisse gauche à 16",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "pos": [
+    -38.7,
+    4.72,
+    24.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 2.2
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -726,7 +1419,32 @@
     "etape": 4,
     "sortie": 7.0,
     "echelle": 2.2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de coulisse gauche à 48",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "pos": [
+    -38.7,
+    4.72,
+    21.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 2.2
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -749,7 +1467,32 @@
     "etape": 4,
     "sortie": 7.0,
     "echelle": 2.2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de coulisse gauche à 272",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "pos": [
+    -38.7,
+    4.72,
+    -0.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 2.2
+   },
+   "si": "L>50"
   },
   {
    "id": "10129574",
@@ -831,7 +1574,91 @@
      0.0
     ],
     "echelle": 1
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "10129574",
+   "cle": "could",
+   "nom": "Coulisse droite",
+   "type": "assemblage",
+   "pos": [
+    38.2,
+    0.0,
+    -0.05
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      5.81,
+      52.7
+     ],
+     "pos": [
+      -0.075,
+      2.905,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.1,
+      0.3,
+      50.0
+     ],
+     "pos": [
+      -1.7,
+      0.15,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      1.6,
+      50.0
+     ],
+     "pos": [
+      -0.8,
+      1.1,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      0.9,
+      48.0
+     ],
+     "pos": [
+      -2.9,
+      0.7,
+      0.0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC4"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     -2.0,
+     15.0,
+     0.0
+    ],
+    "echelle": 1
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -854,7 +1681,32 @@
     "etape": 4,
     "sortie": 7.0,
     "echelle": 2.2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de coulisse droite à 16",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "pos": [
+    38.7,
+    4.72,
+    24.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 2.2
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -877,7 +1729,32 @@
     "etape": 4,
     "sortie": 7.0,
     "echelle": 2.2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de coulisse droite à 48",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "pos": [
+    38.7,
+    4.72,
+    21.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 2.2
+   },
+   "si": "L>50"
   },
   {
    "id": "126887",
@@ -900,7 +1777,32 @@
     "etape": 4,
     "sortie": 7.0,
     "echelle": 2.2
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "126887",
+   "nom": "Vis de coulisse droite à 272",
+   "type": "vis",
+   "tete": "euro",
+   "len": 1.3,
+   "d": 0.62,
+   "pos": [
+    38.7,
+    4.72,
+    -0.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7.0,
+    "echelle": 2.2
+   },
+   "si": "L>50"
   },
   {
    "id": "10128352",
@@ -994,7 +1896,103 @@
     "etape": 1,
     "sortie": 6.0,
     "echelle": 1.3
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "10128352",
+   "nom": "Cache cg",
+   "type": "assemblage",
+   "suit": "cg",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.6,
+      0.13,
+      3.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3B3E"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      -2.4,
+      -0.2,
+      -0.9
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      -2.4,
+      -0.2,
+      0.9
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      2.4,
+      -0.2,
+      -0.9
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      2.4,
+      -0.2,
+      0.9
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "pos": [
+    -37.66,
+    5.56,
+    22.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 1.3
+   },
+   "si": "L>50"
   },
   {
    "id": "10128352",
@@ -1088,7 +2086,103 @@
     "etape": 1,
     "sortie": 6.0,
     "echelle": 1.3
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "10128352",
+   "nom": "Cache cd",
+   "type": "assemblage",
+   "suit": "cd",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.6,
+      0.13,
+      3.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3B3E"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      -2.4,
+      -0.2,
+      -0.9
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      -2.4,
+      -0.2,
+      0.9
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      2.4,
+      -0.2,
+      -0.9
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.3,
+      0.4
+     ],
+     "pos": [
+      2.4,
+      -0.2,
+      0.9
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "pos": [
+    37.66,
+    5.56,
+    22.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6.0,
+    "echelle": 1.3
+   },
+   "si": "L>50"
   },
   {
    "id": "107091",
@@ -1124,7 +2218,45 @@
      0.0
     ],
     "echelle": 2.5
-   }
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir gauche",
+   "type": "assemblage",
+   "pos": [
+    -39.1,
+    4.7,
+    26.41
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.18,
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    }
+   ],
+   "estime": true,
+   "note": "Hauteur du butoir non cotée.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "depl": [
+     -7.0,
+     0.0,
+     0.0
+    ],
+    "echelle": 2.5
+   },
+   "si": "L>50"
   },
   {
    "id": "107091",
@@ -1160,6 +2292,264 @@
      0.0
     ],
     "echelle": 2.5
+   },
+   "si": "L<50"
+  },
+  {
+   "id": "107091",
+   "nom": "Butoir droit",
+   "type": "assemblage",
+   "pos": [
+    39.1,
+    4.7,
+    26.41
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.18,
+     "matiere": "plastique_gris",
+     "couleur": "#C9CDD2"
+    }
+   ],
+   "estime": true,
+   "note": "Hauteur du butoir non cotée.",
+   "demontage": {
+    "etape": 2,
+    "sortie": 3.0,
+    "depl": [
+     7.0,
+     0.0,
+     0.0
+    ],
+    "echelle": 2.5
+   },
+   "si": "L>50"
+  },
+  {
+   "id": "10127680",
+   "nom": "Support sous le fond",
+   "type": "assemblage",
+   "suit": "arr",
+   "pos": [
+    0.0,
+    0.51,
+    24.19
+   ],
+   "si": "L>50",
+   "estime": true,
+   "note": "Au milieu, sous le fond, contre la façade (notice p. 11-12) ; centrage non coté.",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.63,
+      0.2,
+      4.62
+     ],
+     "pos": [
+      0.0,
+      0.3,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.63,
+      0.8,
+      0.35
+     ],
+     "pos": [
+      0.0,
+      0.0,
+      2.13
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.4,
+      3.0
+     ],
+     "pos": [
+      -0.7,
+      0.0,
+      0.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      0.4,
+      3.0
+     ],
+     "pos": [
+      0.7,
+      0.0,
+      0.4
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.6,
+     "pos": [
+      -1.1,
+      -0.1,
+      -1.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.6,
+     "pos": [
+      1.1,
+      -0.1,
+      -1.6
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0.0,
+     -9.0,
+     -2.0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "130702",
+   "nom": "Vis du support dans le fond",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 1.5,
+   "d": 0.35,
+   "suit": "arr",
+   "si": "L>50",
+   "estime": true,
+   "pos": [
+    -1.1,
+    1.26,
+    22.59
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "Dans les 2 cuvettes du support (notice p. 11) ; position non cotée.",
+   "demontage": {
+    "etape": 7,
+    "sortie": 14.0,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "130702",
+   "nom": "Vis du support dans le fond",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 1.5,
+   "d": 0.35,
+   "suit": "arr",
+   "si": "L>50",
+   "estime": true,
+   "pos": [
+    1.1,
+    1.26,
+    22.59
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "note": "Dans les 2 cuvettes du support (notice p. 11) ; position non cotée.",
+   "demontage": {
+    "etape": 7,
+    "sortie": 14.0,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "130702",
+   "nom": "Vis du support vers la façade",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 1.5,
+   "d": 0.35,
+   "suit": "arr",
+   "si": "L>50",
+   "estime": true,
+   "pos": [
+    0.0,
+    0.51,
+    26.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "note": "Dans la patte du support (notice p. 12) ; position non cotée.",
+   "demontage": {
+    "etape": 6,
+    "sortie": 11.0,
+    "depl": [
+     0.0,
+     -6.0,
+     0.0
+    ],
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "109510",
+   "nom": "Vis à l’arrière du fond",
+   "type": "vis",
+   "tete": "fraisee",
+   "len": 3.0,
+   "d": 0.35,
+   "suit": "arr",
+   "si": "L>50",
+   "pos": [
+    0.0,
+    1.47,
+    -23.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 14.0,
+    "echelle": 2
    }
   }
  ]

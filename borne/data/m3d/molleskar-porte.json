@@ -1,0 +1,499 @@
+{
+ "notice": "AA-2745704-2",
+ "titre": "MÖLLESKÄR porte de cuisine METOD",
+ "sources": {
+  "cotes": "dessins PDoc 2581094 (cotes, coupes, perçages), 2641298 (cache-trous)",
+  "montage": "notice AA-2745704-2, étape 1 (p.3) et encadré p.4"
+ },
+ "params": {
+  "L": 59.7,
+  "H": 119.7,
+  "P": 1.8,
+  "hA": 59.85
+ },
+ "vue": {
+  "demonte": [
+   -0.45,
+   0.3,
+   -0.85
+  ]
+ },
+ "calc": {
+  "T": 1.8,
+  "rc": 0.25
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 3 cache-trous des trous de charnière",
+   "notice": "étape 1 à l'envers (encadré p.4 : retrait au tournevis)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "dalle",
+   "id": "pd-porte",
+   "nom": "Porte",
+   "pos": [
+    0,
+    "H/2",
+    "-rc/2"
+   ],
+   "dims": [
+    "L",
+    "H",
+    "T-rc"
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "-1*(L/2-2.3)",
+       "4.85-H/2",
+       "-T/2"
+      ],
+      [
+       "-1*(L/2-2.3)",
+       "hA-H/2",
+       "-T/2"
+      ],
+      [
+       "-1*(L/2-2.3)",
+       "(H-4.85)-H/2",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "-1*(L/2-2.3-0.95)",
+       "4.85-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(L/2-2.3-0.95)",
+       "4.85-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(L/2-2.3-0.95)",
+       "hA-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(L/2-2.3-0.95)",
+       "hA-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(L/2-2.3-0.95)",
+       "(H-4.85)-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "-1*(L/2-2.3-0.95)",
+       "(H-4.85)-H/2+2.25",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.75,
+     "pts": [
+      [
+       "1*(L/2-2.3)",
+       "4.85-H/2",
+       "-T/2"
+      ],
+      [
+       "1*(L/2-2.3)",
+       "hA-H/2",
+       "-T/2"
+      ],
+      [
+       "1*(L/2-2.3)",
+       "(H-4.85)-H/2",
+       "-T/2"
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.4,
+     "pts": [
+      [
+       "1*(L/2-2.3-0.95)",
+       "4.85-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "1*(L/2-2.3-0.95)",
+       "4.85-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "1*(L/2-2.3-0.95)",
+       "hA-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "1*(L/2-2.3-0.95)",
+       "hA-H/2+2.25",
+       "-T/2"
+      ],
+      [
+       "1*(L/2-2.3-0.95)",
+       "(H-4.85)-H/2-2.25",
+       "-T/2"
+      ],
+      [
+       "1*(L/2-2.3-0.95)",
+       "(H-4.85)-H/2+2.25",
+       "-T/2"
+      ]
+     ]
+    }
+   ],
+   "estime": true,
+   "note": "Épaisseur de la porte non cotée sur les dessins : 18 mm mesurés à l'échelle sur le détail D (1:1) du dessin 2581094 p.2. Trous : p.3 (ø35 à 23 mm du bord, 48,5 mm du bas ; ø8 à 22,5 mm de part et d'autre et 9,5 mm vers l'intérieur). Champs en creux de 2,5 mm (détail E).",
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "bas",
+   "id": "pd-porte",
+   "nom": "Bord bas",
+   "fil": "x",
+   "dims": [
+    "L",
+    5.85,
+    "rc"
+   ],
+   "pos": [
+    0,
+    2.925,
+    "T/2-rc/2"
+   ],
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "haut",
+   "id": "pd-porte",
+   "nom": "Bord haut",
+   "fil": "x",
+   "dims": [
+    "L",
+    5.85,
+    "rc"
+   ],
+   "pos": [
+    0,
+    "H-2.925",
+    "T/2-rc/2"
+   ],
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "g",
+   "id": "pd-porte",
+   "nom": "Bord gauche",
+   "fil": "y",
+   "dims": [
+    5.85,
+    "H-11.7",
+    "rc"
+   ],
+   "pos": [
+    "-(L/2-2.925)",
+    "H/2",
+    "T/2-rc/2"
+   ],
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "d",
+   "id": "pd-porte",
+   "nom": "Bord droit",
+   "fil": "y",
+   "dims": [
+    5.85,
+    "H-11.7",
+    "rc"
+   ],
+   "pos": [
+    "L/2-2.925",
+    "H/2",
+    "T/2-rc/2"
+   ],
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "m",
+   "id": "pd-porte",
+   "nom": "Traverse du milieu",
+   "fil": "x",
+   "dims": [
+    "L-11.7",
+    6.07,
+    "rc"
+   ],
+   "pos": [
+    0,
+    76.87499999999999,
+    "T/2-rc/2"
+   ],
+   "note": "Traverse de 60,7 mm entre le champ bas de 679,9 mm et le champ haut (dessin 2581094 p.1).",
+   "partie": true,
+   "demontage": {
+    "etape": 1
+   }
+  },
+  {
+   "cle": "c1",
+   "id": "128891",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F2",
+   "ancre": "dalle",
+   "pos": [
+    "-(L/2-2.3)",
+    "4.85",
+    "-T/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou ø35 à clipser, ergots dans les ø8 (dessin 2641298 : 3 cache-trous par porte). Positions : dessin 2581094 p.3. Épaisseur et ø de la plaque : proportions de l'image de la notice (non cotées).",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -13,
+     0,
+     -4
+    ]
+   }
+  },
+  {
+   "cle": "c2",
+   "id": "128891",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F2",
+   "ancre": "dalle",
+   "pos": [
+    "-(L/2-2.3)",
+    "hA",
+    "-T/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou ø35 à clipser, ergots dans les ø8 (dessin 2641298 : 3 cache-trous par porte). Positions : dessin 2581094 p.3. Épaisseur et ø de la plaque : proportions de l'image de la notice (non cotées).",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -13,
+     0,
+     -4
+    ]
+   }
+  },
+  {
+   "cle": "c3",
+   "id": "128891",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#F4F4F2",
+   "ancre": "dalle",
+   "pos": [
+    "-(L/2-2.3)",
+    "H-4.85",
+    "-T/2"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "d": 4.3,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.95,
+      0.1,
+      -2.25
+     ],
+     "d": 1.5,
+     "len": 0.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "d": 3.4,
+     "len": 0.6
+    }
+   ],
+   "note": "Cache-trou ø35 à clipser, ergots dans les ø8 (dessin 2641298 : 3 cache-trous par porte). Positions : dessin 2581094 p.3. Épaisseur et ø de la plaque : proportions de l'image de la notice (non cotées).",
+   "demontage": {
+    "etape": 1,
+    "sortie": 2.5,
+    "echelle": 3,
+    "depl": [
+     -13,
+     0,
+     -4
+    ]
+   }
+  }
+ ]
+}

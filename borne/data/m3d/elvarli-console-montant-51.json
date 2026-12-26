@@ -60,7 +60,8 @@
      0
     ]
    },
-   "note": "AA-2565881-1 feuille 2 (51) : 508 x 28 (mur) x 27 (aile). Épaisseur de tôle non cotée : 3 mm choisi. Blanc : photos ikea.com. Mur contre le montant, aile vers la tablette (AA-1976411-1)."
+   "note": "AA-2565881-1 feuille 2 (51) : 508 x 28 (mur) x 27 (aile). Épaisseur de tôle non cotée : 3 mm choisi. Blanc : photos ikea.com. Mur contre le montant, aile vers la tablette (AA-1976411-1).",
+   "si": "P>40"
   },
   {
    "cle": "aileA",
@@ -88,7 +89,8 @@
    "demontage": {
     "etape": 2
    },
-   "note": "Aile horizontale de 27 mm (AA-2565881-1 feuille 2, coupe)."
+   "note": "Aile horizontale de 27 mm (AA-2565881-1 feuille 2, coupe).",
+   "si": "P>40"
   },
   {
    "id": "117784",
@@ -157,6 +159,7 @@
    ],
    "cle": "visA",
    "note": "Tête fraisée à l'intérieur (côté aile), passe dans le mur, la pièce d'écartement, puis l'écrou : notice p. 5, étape 2.",
+   "si": "P>40",
    "estime": false
   },
   {
@@ -226,6 +229,7 @@
    ],
    "cle": "entA",
    "note": "DISTANCE 34,2x28x6,6 (AA-2565881-1 pos. 3), Spartacus 146677 : SPACER GUIDE 28x31x4.7 ZN. Entre le mur de la console et le montant.",
+   "si": "P>40",
    "estime": false
   },
   {
@@ -283,6 +287,7 @@
    ],
    "cle": "ecrA",
    "note": "ø10,6 x 5,5 (AA-2565881-1 pos. 2). Logé dans la fente en trou de serrure du montant (p. 4), derrière la pièce d'écartement.",
+   "si": "P>40",
    "estime": false
   },
   {
@@ -316,7 +321,8 @@
      0
     ]
    },
-   "note": "AA-2565881-1 feuille 2 (51) : 508 x 28 (mur) x 27 (aile). Épaisseur de tôle non cotée : 3 mm choisi. Blanc : photos ikea.com. Mur contre le montant, aile vers la tablette (AA-1976411-1)."
+   "note": "AA-2565881-1 feuille 2 (51) : 508 x 28 (mur) x 27 (aile). Épaisseur de tôle non cotée : 3 mm choisi. Blanc : photos ikea.com. Mur contre le montant, aile vers la tablette (AA-1976411-1).",
+   "si": "P>40"
   },
   {
    "cle": "aileB",
@@ -344,7 +350,8 @@
    "demontage": {
     "etape": 2
    },
-   "note": "Aile horizontale de 27 mm (AA-2565881-1 feuille 2, coupe)."
+   "note": "Aile horizontale de 27 mm (AA-2565881-1 feuille 2, coupe).",
+   "si": "P>40"
   },
   {
    "id": "117784",
@@ -413,6 +420,7 @@
    ],
    "cle": "visB",
    "note": "Tête fraisée à l'intérieur (côté aile), passe dans le mur, la pièce d'écartement, puis l'écrou : notice p. 5, étape 2.",
+   "si": "P>40",
    "estime": false
   },
   {
@@ -482,6 +490,7 @@
    ],
    "cle": "entB",
    "note": "DISTANCE 34,2x28x6,6 (AA-2565881-1 pos. 3), Spartacus 146677 : SPACER GUIDE 28x31x4.7 ZN. Entre le mur de la console et le montant.",
+   "si": "P>40",
    "estime": false
   },
   {
@@ -539,6 +548,7 @@
    ],
    "cle": "ecrB",
    "note": "ø10,6 x 5,5 (AA-2565881-1 pos. 2). Logé dans la fente en trou de serrure du montant (p. 4), derrière la pièce d'écartement.",
+   "si": "P>40",
    "estime": false
   },
   {
@@ -613,6 +623,604 @@
    "cle": "cle",
    "outil": true,
    "note": "Fournie (1x). Bras long environ 66 mm d'après la désignation Spartacus KEY HEXAGON 4MM L66.",
+   "si": "P>40",
+   "estime": false
+  },
+  {
+   "cle": "consA36",
+   "id": "pd-console",
+   "si": "P<40",
+   "nom": "Console gauche (mur)",
+   "dims": [
+    0.3,
+    2.8,
+    35.8
+   ],
+   "pos": [
+    -39.65,
+    1.4,
+    0
+   ],
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "matiere": "plastique_blanc",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 14,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "AA-2524308-1 : post 36, L1 = 358, profil 28 x 20 x 3. Écartement entre consoles repris du montage (AA-1976411-1, dessiné en 51)."
+  },
+  {
+   "cle": "aileA36",
+   "id": "pd-console",
+   "si": "P<40",
+   "partie": true,
+   "nom": "Console gauche (aile)",
+   "dims": [
+    1.7,
+    0.3,
+    35.8
+   ],
+   "pos": [
+    -38.65,
+    0.15,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EE",
+   "suit": "consA36",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "note": "Aile de 20 mm (AA-2524308-1, profil)."
+  },
+  {
+   "cle": "consB36",
+   "id": "pd-console",
+   "si": "P<40",
+   "nom": "Console droite (mur)",
+   "dims": [
+    0.3,
+    2.8,
+    35.8
+   ],
+   "pos": [
+    39.65,
+    1.4,
+    0
+   ],
+   "teinte": false,
+   "couleur": "#F2F2EE",
+   "matiere": "plastique_blanc",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 14,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "AA-2524308-1 : post 36, L1 = 358, profil 28 x 20 x 3. Écartement entre consoles repris du montage (AA-1976411-1, dessiné en 51)."
+  },
+  {
+   "cle": "aileB36",
+   "id": "pd-console",
+   "si": "P<40",
+   "partie": true,
+   "nom": "Console droite (aile)",
+   "dims": [
+    1.7,
+    0.3,
+    35.8
+   ],
+   "pos": [
+    38.65,
+    0.15,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F2F2EE",
+   "suit": "consB36",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2
+   },
+   "note": "Aile de 20 mm (AA-2524308-1, profil)."
+  },
+  {
+   "id": "117784",
+   "nom": "Vis d'assemblage M6x12",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -38.9,
+    1.4,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 0.6,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.1,
+     "len": 0.2
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "tours": 6,
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "visA36",
+   "note": "Tête fraisée à l'intérieur (côté aile), passe dans le mur, la pièce d'écartement, puis l'écrou : notice p. 5, étape 2.",
+   "si": "P<40",
+   "estime": false
+  },
+  {
+   "id": "146677",
+   "nom": "Pièce d'écartement",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -40.13,
+    1.4,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      0.66,
+      2.8,
+      3.42
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 0.9,
+     "len": 0.3
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "depl": [
+     0,
+     5,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "entA36",
+   "note": "DISTANCE 34,2x28x6,6 (AA-2565881-1 pos. 3), Spartacus 146677 : SPACER GUIDE 28x31x4.7 ZN. Entre le mur de la console et le montant.",
+   "si": "P<40",
+   "estime": false
+  },
+  {
+   "id": "146693",
+   "nom": "Écrou à trou de serrure M6",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -40.735,
+    1.4,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.06,
+     "len": 0.55
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "ecrA36",
+   "note": "ø10,6 x 5,5 (AA-2565881-1 pos. 2). Logé dans la fente en trou de serrure du montant (p. 4), derrière la pièce d'écartement.",
+   "si": "P<40",
+   "estime": false
+  },
+  {
+   "id": "117784",
+   "nom": "Vis d'assemblage M6x12",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    38.9,
+    1.4,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 0.6,
+     "len": 1.2
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.1,
+     "len": 0.2
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "tours": 6,
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "visB36",
+   "note": "Tête fraisée à l'intérieur (côté aile), passe dans le mur, la pièce d'écartement, puis l'écrou : notice p. 5, étape 2.",
+   "si": "P<40",
+   "estime": false
+  },
+  {
+   "id": "146677",
+   "nom": "Pièce d'écartement",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    40.13,
+    1.4,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "dims": [
+      0.66,
+      2.8,
+      3.42
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 0.9,
+     "len": 0.3
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 5,
+    "depl": [
+     0,
+     5,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "entB36",
+   "note": "DISTANCE 34,2x28x6,6 (AA-2565881-1 pos. 3), Spartacus 146677 : SPACER GUIDE 28x31x4.7 ZN. Entre le mur de la console et le montant.",
+   "si": "P<40",
+   "estime": false
+  },
+  {
+   "id": "146693",
+   "nom": "Écrou à trou de serrure M6",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    40.735,
+    1.4,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 1.06,
+     "len": 0.55
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 3,
+    "depl": [
+     0,
+     -3,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "ecrB36",
+   "note": "ø10,6 x 5,5 (AA-2565881-1 pos. 2). Logé dans la fente en trou de serrure du montant (p. 4), derrière la pièce d'écartement.",
+   "si": "P<40",
+   "estime": false
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "matiere": "acier",
+   "pos": [
+    -38.0,
+    1.4,
+    2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "d": 0.4,
+     "len": 5
+    },
+    {
+     "forme": "cylindre",
+     "pos": [
+      2.4,
+      0,
+      3.2
+     ],
+     "matiere": "acier",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "d": 0.4,
+     "len": 6.6
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "depl": [
+     0,
+     3,
+     6
+    ],
+    "echelle": 1.6
+   },
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "cle": "cle36",
+   "outil": true,
+   "note": "Fournie (1x). Bras long environ 66 mm d'après la désignation Spartacus KEY HEXAGON 4MM L66.",
+   "si": "P<40",
    "estime": false
   }
  ]

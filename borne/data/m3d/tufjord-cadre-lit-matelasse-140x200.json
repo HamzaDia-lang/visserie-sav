@@ -164,7 +164,60 @@
 0,
 0
 ]
+},
+"si": "L==160"
+},
+{
+"cle": "cg",
+"id": "pd-longpan",
+"nom": "côté",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 210.56,
+"points": [
+[
+2.75,
+-8.5
+],
+{
+"q": [
+-2.75,
+-8.5,
+-2.75,
+-4.5
+]
+},
+[
+-2.75,
+4.5
+],
+{
+"q": [
+-2.75,
+8.5,
+2.75,
+8.5
+]
 }
+]
+},
+"pos": [
+-83.65,
+27.5,
+0.28000000000000114
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1",
+"demontage": {
+"etape": 19,
+"depl": [
+-36,
+0,
+0
+]
+},
+"si": "L==180"
 },
 {
 "cle": "cd",
@@ -215,7 +268,60 @@
 0,
 0
 ]
+},
+"si": "L==160"
+},
+{
+"cle": "cd",
+"id": "pd-longpan",
+"nom": "côté",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 210.56,
+"points": [
+[
+-2.75,
+-8.5
+],
+{
+"q": [
+2.75,
+-8.5,
+2.75,
+-4.5
+]
+},
+[
+2.75,
+4.5
+],
+{
+"q": [
+2.75,
+8.5,
+-2.75,
+8.5
+]
 }
+]
+},
+"pos": [
+83.65,
+27.5,
+0.28000000000000114
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1",
+"demontage": {
+"etape": 21,
+"depl": [
+36,
+0,
+0
+]
+},
+"si": "L==180"
 },
 {
 "cle": "pied",
@@ -266,7 +372,60 @@
 0,
 38
 ]
+},
+"si": "L==160"
+},
+{
+"cle": "pied",
+"id": "pd-traverse-pied",
+"nom": "traverse de pied",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 161.8,
+"points": [
+[
+-2.75,
+-8.5
+],
+{
+"q": [
+2.75,
+-8.5,
+2.75,
+-4.5
+]
+},
+[
+2.75,
+4.5
+],
+{
+"q": [
+2.75,
+8.5,
+-2.75,
+8.5
+]
 }
+]
+},
+"pos": [
+0,
+27.5,
+102.95
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1",
+"demontage": {
+"etape": 17,
+"depl": [
+0,
+0,
+38
+]
+},
+"si": "L==180"
 },
 {
 "cle": "tete",
@@ -291,7 +450,34 @@
 0,
 0
 ]
-}
+},
+"si": "L==160"
+},
+{
+"cle": "tete",
+"id": "pd-traverse-tete",
+"nom": "traverse de tête",
+"dims": [
+161,
+17,
+4
+],
+"pos": [
+0,
+27.5,
+-103.0
+],
+"matiere": "tissu",
+"couleur": "#98989a",
+"demontage": {
+"etape": 21,
+"depl": [
+0,
+0,
+0
+]
+},
+"si": "L==180"
 },
 {
 "cle": "pang",
@@ -318,12 +504,12 @@
 "q": [
 26.9,
 41.7,
-23,
+23.0,
 41.7
 ]
 },
 [
--23,
+-23.0,
 41.7
 ],
 {
@@ -337,7 +523,7 @@
 ]
 },
 "pos": [
--27,
+-27.0,
 63.7,
 -108.3
 ],
@@ -350,7 +536,68 @@
 62,
 0
 ]
+},
+"si": "L==160"
+},
+{
+"cle": "pang",
+"id": "pd-panneau-g",
+"nom": "panneau de tête",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 5.5,
+"points": [
+[
+-31.9,
+-41.7
+],
+[
+31.9,
+-41.7
+],
+[
+31.9,
+38
+],
+{
+"q": [
+31.9,
+41.7,
+28.0,
+41.7
+]
+},
+[
+-28.0,
+41.7
+],
+{
+"q": [
+-31.9,
+41.7,
+-31.9,
+38
+]
 }
+]
+},
+"pos": [
+-32.0,
+63.7,
+-108.3
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1",
+"demontage": {
+"etape": 14,
+"depl": [
+-14,
+62,
+0
+]
+},
+"si": "L==180"
 },
 {
 "cle": "pionspang",
@@ -414,7 +661,73 @@
 "echelle": 1,
 "ligne": false
 },
-"suit": "pang"
+"suit": "pang",
+"si": "L==160"
+},
+{
+"cle": "pionspang",
+"id": "pd-pion",
+"nom": "goujons du panneau",
+"type": "assemblage",
+"pos": [
+-32.15,
+36,
+-103.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1,
+"len": 4.8,
+"pos": [
+-27.5,
+-2.4,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "cylindre",
+"d": 1,
+"len": 4.8,
+"pos": [
+27.5,
+-2.4,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "boite",
+"dims": [
+57,
+0.3,
+2.4
+],
+"pos": [
+0,
+0.1,
+-1.5
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+}
+],
+"demontage": {
+"etape": 14,
+"sortie": 0,
+"echelle": 1,
+"ligne": false
+},
+"suit": "pang",
+"si": "L==180"
 },
 {
 "cle": "pand",
@@ -441,12 +754,12 @@
 "q": [
 26.9,
 41.7,
-23,
+23.0,
 41.7
 ]
 },
 [
--23,
+-23.0,
 41.7
 ],
 {
@@ -460,7 +773,7 @@
 ]
 },
 "pos": [
-27,
+27.0,
 63.7,
 -108.3
 ],
@@ -473,7 +786,68 @@
 62,
 0
 ]
+},
+"si": "L==160"
+},
+{
+"cle": "pand",
+"id": "pd-panneau-d",
+"nom": "panneau de tête",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 5.5,
+"points": [
+[
+-31.9,
+-41.7
+],
+[
+31.9,
+-41.7
+],
+[
+31.9,
+38
+],
+{
+"q": [
+31.9,
+41.7,
+28.0,
+41.7
+]
+},
+[
+-28.0,
+41.7
+],
+{
+"q": [
+-31.9,
+41.7,
+-31.9,
+38
+]
 }
+]
+},
+"pos": [
+32.0,
+63.7,
+-108.3
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1",
+"demontage": {
+"etape": 14,
+"depl": [
+14,
+62,
+0
+]
+},
+"si": "L==180"
 },
 {
 "cle": "pionspand",
@@ -537,7 +911,73 @@
 "echelle": 1,
 "ligne": false
 },
-"suit": "pand"
+"suit": "pand",
+"si": "L==160"
+},
+{
+"cle": "pionspand",
+"id": "pd-pion",
+"nom": "goujons du panneau",
+"type": "assemblage",
+"pos": [
+32.15,
+36,
+-103.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1,
+"len": 4.8,
+"pos": [
+-27.5,
+-2.4,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "cylindre",
+"d": 1,
+"len": 4.8,
+"pos": [
+27.5,
+-2.4,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "boite",
+"dims": [
+57,
+0.3,
+2.4
+],
+"pos": [
+0,
+0.1,
+-1.5
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+}
+],
+"demontage": {
+"etape": 14,
+"sortie": 0,
+"echelle": 1,
+"ligne": false
+},
+"suit": "pand",
+"si": "L==180"
 },
 {
 "cle": "org",
@@ -592,7 +1032,64 @@
 6,
 0
 ]
-}
+},
+"si": "L==160"
+},
+{
+"cle": "org",
+"id": "pd-oreille-g",
+"nom": "côté de tête de lit",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 3.6,
+"points": [
+[
+-10.5,
+-40
+],
+[
+10.5,
+-40
+],
+{
+"q": [
+13.5,
+-10,
+13,
+20
+]
+},
+{
+"q": [
+12.5,
+43,
+2,
+43.4
+]
+},
+[
+-10.5,
+43.4
+]
+]
+},
+"pos": [
+-88.2,
+62,
+-95.5
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1",
+"demontage": {
+"etape": 13,
+"depl": [
+-48,
+6,
+0
+]
+},
+"si": "L==180"
 },
 {
 "cle": "orgf",
@@ -633,7 +1130,50 @@
 "ligne": false
 },
 "suit": "org",
-"partie": true
+"partie": true,
+"si": "L==160"
+},
+{
+"cle": "orgf",
+"id": "pd-oreille-g",
+"nom": "retour",
+"type": "assemblage",
+"pos": [
+-77.0,
+62,
+-108.3
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+26.0,
+83.4,
+5.5
+],
+"pos": [
+0,
+1.7,
+0
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1"
+}
+],
+"demontage": {
+"etape": 13,
+"sortie": 0,
+"echelle": 1,
+"ligne": false
+},
+"suit": "org",
+"partie": true,
+"si": "L==180"
 },
 {
 "cle": "ord",
@@ -688,7 +1228,64 @@
 6,
 0
 ]
-}
+},
+"si": "L==160"
+},
+{
+"cle": "ord",
+"id": "pd-oreille-d",
+"nom": "côté de tête de lit",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 3.6,
+"points": [
+[
+-10.5,
+-40
+],
+[
+10.5,
+-40
+],
+{
+"q": [
+13.5,
+-10,
+13,
+20
+]
+},
+{
+"q": [
+12.5,
+43,
+2,
+43.4
+]
+},
+[
+-10.5,
+43.4
+]
+]
+},
+"pos": [
+88.2,
+62,
+-95.5
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1",
+"demontage": {
+"etape": 12,
+"depl": [
+48,
+6,
+0
+]
+},
+"si": "L==180"
 },
 {
 "cle": "ordf",
@@ -729,7 +1326,50 @@
 "ligne": false
 },
 "suit": "ord",
-"partie": true
+"partie": true,
+"si": "L==160"
+},
+{
+"cle": "ordf",
+"id": "pd-oreille-d",
+"nom": "retour",
+"type": "assemblage",
+"pos": [
+77.0,
+62,
+-108.3
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+26.0,
+83.4,
+5.5
+],
+"pos": [
+0,
+1.7,
+0
+],
+"matiere": "tissu",
+"couleur": "#a3a3a1"
+}
+],
+"demontage": {
+"etape": 12,
+"sortie": 0,
+"echelle": 1,
+"ligne": false
+},
+"suit": "ord",
+"partie": true,
+"si": "L==180"
 },
 {
 "cle": "eqcg-1",
@@ -804,7 +1444,84 @@
 "echelle": 1,
 "ligne": false
 },
-"suit": "cg"
+"suit": "cg",
+"si": "L==160"
+},
+{
+"cle": "eqcg-1",
+"id": "10051931",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+-80.75,
+20,
+-100.85
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+14.5,
+9.6
+],
+"pos": [
+0,
+7.25,
+4.65
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+9.6,
+14.5,
+0.3
+],
+"pos": [
+4.65,
+7.25,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+6.6,
+0.3,
+6.6
+],
+"pos": [
+3.3,
+0.15,
+3.3
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 26,
+"sortie": 0,
+"depl": [
+13,
+16,
+6
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "cg",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -828,7 +1545,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcg-1"
+"suit": "eqcg-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-81.85,
+22.0,
+-95.75
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcg-1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -852,7 +1595,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcg-1"
+"suit": "eqcg-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-75.9,
+22.0,
+-101.95
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 18,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcg-1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -876,7 +1645,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcg-1"
+"suit": "eqcg-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-81.85,
+31.6,
+-95.75
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcg-1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -900,7 +1695,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcg-1"
+"suit": "eqcg-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-75.9,
+31.6,
+-101.95
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 18,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcg-1",
+"si": "L==180"
 },
 {
 "cle": "ptcg-1",
@@ -986,7 +1807,95 @@
 "ligne": false
 },
 "suit": "eqcg-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "ptcg-1",
+"id": "10054877",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+-76.5,
+20,
+-96.8
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "courbe",
+"d": 3,
+"points": [
+[
+0,
+-0.2,
+0
+],
+[
+-3.5,
+-2,
+-2
+],
+[
+-5.5,
+-7,
+-3.2
+],
+[
+-7.5,
+-19,
+-4.6
+]
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "boite",
+"dims": [
+5,
+0.5,
+3.5
+],
+"pos": [
+0,
+-0.25,
+0
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "cylindre",
+"d": 4,
+"len": 0.8,
+"pos": [
+-7.5,
+-19.6,
+-4.6
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+}
+],
+"demontage": {
+"etape": 24,
+"sortie": 0,
+"depl": [
+-13,
+0,
+-13
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "eqcg-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "192494",
@@ -1011,7 +1920,34 @@
 "echelle": 3
 },
 "suit": "eqcg-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "192494",
+"nom": "vis de pied",
+"type": "vis",
+"tete": "euro",
+"len": 2,
+"d": 0.8,
+"pos": [
+-75.1,
+20.5,
+-96.8
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 23,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcg-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "eqcg1",
@@ -1086,7 +2022,84 @@
 "echelle": 1,
 "ligne": false
 },
-"suit": "cg"
+"suit": "cg",
+"si": "L==160"
+},
+{
+"cle": "eqcg1",
+"id": "10051931",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+-80.75,
+20,
+100.05
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+14.5,
+9.6
+],
+"pos": [
+0,
+7.25,
+-4.65
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+9.6,
+14.5,
+0.3
+],
+"pos": [
+4.65,
+7.25,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+6.6,
+0.3,
+6.6
+],
+"pos": [
+3.3,
+0.15,
+-3.3
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 26,
+"sortie": 0,
+"depl": [
+13,
+16,
+-6
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "cg",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1110,7 +2123,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcg1"
+"suit": "eqcg1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-81.85,
+22.0,
+95.3
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcg1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1134,7 +2173,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcg1"
+"suit": "eqcg1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-76.3,
+22.0,
+101.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 16,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcg1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1158,7 +2223,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcg1"
+"suit": "eqcg1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-81.85,
+31.6,
+95.3
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcg1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1182,7 +2273,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcg1"
+"suit": "eqcg1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+-76.3,
+31.6,
+101.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 16,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcg1",
+"si": "L==180"
 },
 {
 "cle": "ptcg1",
@@ -1268,7 +2385,95 @@
 "ligne": false
 },
 "suit": "eqcg1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "ptcg1",
+"id": "10054877",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+-76.5,
+20,
+96.0
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "courbe",
+"d": 3,
+"points": [
+[
+0,
+-0.2,
+0
+],
+[
+-3.5,
+-2,
+2
+],
+[
+-5.5,
+-7,
+3.2
+],
+[
+-7.5,
+-19,
+4.6
+]
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "boite",
+"dims": [
+5,
+0.5,
+3.5
+],
+"pos": [
+0,
+-0.25,
+0
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "cylindre",
+"d": 4,
+"len": 0.8,
+"pos": [
+-7.5,
+-19.6,
+4.6
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+}
+],
+"demontage": {
+"etape": 24,
+"sortie": 0,
+"depl": [
+-13,
+0,
+13
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "eqcg1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "192494",
@@ -1293,7 +2498,34 @@
 "echelle": 3
 },
 "suit": "eqcg1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "192494",
+"nom": "vis de pied",
+"type": "vis",
+"tete": "euro",
+"len": 2,
+"d": 0.8,
+"pos": [
+-75.1,
+20.5,
+96.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 23,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcg1",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "eqcd-1",
@@ -1368,7 +2600,84 @@
 "echelle": 1,
 "ligne": false
 },
-"suit": "cd"
+"suit": "cd",
+"si": "L==160"
+},
+{
+"cle": "eqcd-1",
+"id": "10051931",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+80.75,
+20,
+-100.85
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+14.5,
+9.6
+],
+"pos": [
+0,
+7.25,
+4.65
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+9.6,
+14.5,
+0.3
+],
+"pos": [
+-4.65,
+7.25,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+6.6,
+0.3,
+6.6
+],
+"pos": [
+-3.3,
+0.15,
+3.3
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 26,
+"sortie": 0,
+"depl": [
+-13,
+16,
+6
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "cd",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1392,7 +2701,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcd-1"
+"suit": "eqcd-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+81.85,
+22.0,
+-95.75
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcd-1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1416,7 +2751,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcd-1"
+"suit": "eqcd-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+75.9,
+22.0,
+-101.95
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 20,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcd-1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1440,7 +2801,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcd-1"
+"suit": "eqcd-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+81.85,
+31.6,
+-95.75
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcd-1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1464,7 +2851,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcd-1"
+"suit": "eqcd-1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+75.9,
+31.6,
+-101.95
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 20,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcd-1",
+"si": "L==180"
 },
 {
 "cle": "ptcd-1",
@@ -1550,7 +2963,95 @@
 "ligne": false
 },
 "suit": "eqcd-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "ptcd-1",
+"id": "10054877",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+76.5,
+20,
+-96.8
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "courbe",
+"d": 3,
+"points": [
+[
+0,
+-0.2,
+0
+],
+[
+3.5,
+-2,
+-2
+],
+[
+5.5,
+-7,
+-3.2
+],
+[
+7.5,
+-19,
+-4.6
+]
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "boite",
+"dims": [
+5,
+0.5,
+3.5
+],
+"pos": [
+0,
+-0.25,
+0
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "cylindre",
+"d": 4,
+"len": 0.8,
+"pos": [
+7.5,
+-19.6,
+-4.6
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+}
+],
+"demontage": {
+"etape": 24,
+"sortie": 0,
+"depl": [
+13,
+0,
+-13
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "eqcd-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "192494",
@@ -1575,7 +3076,34 @@
 "echelle": 3
 },
 "suit": "eqcd-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "192494",
+"nom": "vis de pied",
+"type": "vis",
+"tete": "euro",
+"len": 2,
+"d": 0.8,
+"pos": [
+75.1,
+20.5,
+-96.8
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 23,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcd-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "eqcd1",
@@ -1650,7 +3178,84 @@
 "echelle": 1,
 "ligne": false
 },
-"suit": "cd"
+"suit": "cd",
+"si": "L==160"
+},
+{
+"cle": "eqcd1",
+"id": "10051931",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+80.75,
+20,
+100.05
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+14.5,
+9.6
+],
+"pos": [
+0,
+7.25,
+-4.65
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+9.6,
+14.5,
+0.3
+],
+"pos": [
+-4.65,
+7.25,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+6.6,
+0.3,
+6.6
+],
+"pos": [
+-3.3,
+0.15,
+-3.3
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 26,
+"sortie": 0,
+"depl": [
+-13,
+16,
+-6
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "cd",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1674,7 +3279,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcd1"
+"suit": "eqcd1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+81.85,
+22.0,
+95.3
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcd1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1698,7 +3329,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcd1"
+"suit": "eqcd1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+76.3,
+22.0,
+101.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 16,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcd1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1722,7 +3379,33 @@
 "sortie": 9,
 "echelle": 3
 },
-"suit": "eqcd1"
+"suit": "eqcd1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis d'équerre",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+81.85,
+31.6,
+95.3
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 25,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcd1",
+"si": "L==180"
 },
 {
 "id": "112090",
@@ -1746,7 +3429,33 @@
 "sortie": 11,
 "echelle": 3
 },
-"suit": "eqcd1"
+"suit": "eqcd1",
+"si": "L==160"
+},
+{
+"id": "112090",
+"nom": "vis de traverse",
+"type": "vis",
+"tete": "fraisee",
+"len": 2.5,
+"d": 0.8,
+"pos": [
+76.3,
+31.6,
+101.15
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 16,
+"sortie": 11,
+"echelle": 3
+},
+"suit": "eqcd1",
+"si": "L==180"
 },
 {
 "cle": "ptcd1",
@@ -1832,7 +3541,95 @@
 "ligne": false
 },
 "suit": "eqcd1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "ptcd1",
+"id": "10054877",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+76.5,
+20,
+96.0
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "courbe",
+"d": 3,
+"points": [
+[
+0,
+-0.2,
+0
+],
+[
+3.5,
+-2,
+2
+],
+[
+5.5,
+-7,
+3.2
+],
+[
+7.5,
+-19,
+4.6
+]
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "boite",
+"dims": [
+5,
+0.5,
+3.5
+],
+"pos": [
+0,
+-0.25,
+0
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+},
+{
+"forme": "cylindre",
+"d": 4,
+"len": 0.8,
+"pos": [
+7.5,
+-19.6,
+4.6
+],
+"matiere": "alu",
+"couleur": "#a9adb2"
+}
+],
+"demontage": {
+"etape": 24,
+"sortie": 0,
+"depl": [
+13,
+0,
+13
+],
+"echelle": 1,
+"ligne": false
+},
+"suit": "eqcd1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "192494",
@@ -1857,7 +3654,34 @@
 "echelle": 3
 },
 "suit": "eqcd1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "192494",
+"nom": "vis de pied",
+"type": "vis",
+"tete": "euro",
+"len": 2,
+"d": 0.8,
+"pos": [
+75.1,
+20.5,
+96.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 23,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "eqcd1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "101359",
@@ -1880,7 +3704,32 @@
 "etape": 22,
 "sortie": 9,
 "echelle": 3
-}
+},
+"si": "L==160"
+},
+{
+"id": "101359",
+"nom": "tourillon",
+"type": "tourillon",
+"d": 1,
+"len": 4,
+"pos": [
+-80.7,
+22.9,
+-103.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "tete",
+"demontage": {
+"etape": 22,
+"sortie": 9,
+"echelle": 3
+},
+"si": "L==180"
 },
 {
 "id": "101359",
@@ -1903,7 +3752,32 @@
 "etape": 22,
 "sortie": 9,
 "echelle": 3
-}
+},
+"si": "L==160"
+},
+{
+"id": "101359",
+"nom": "tourillon",
+"type": "tourillon",
+"d": 1,
+"len": 4,
+"pos": [
+-80.7,
+32.5,
+-103.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"suit": "tete",
+"demontage": {
+"etape": 22,
+"sortie": 9,
+"echelle": 3
+},
+"si": "L==180"
 },
 {
 "id": "101359",
@@ -1926,7 +3800,32 @@
 "etape": 22,
 "sortie": 9,
 "echelle": 3
-}
+},
+"si": "L==160"
+},
+{
+"id": "101359",
+"nom": "tourillon",
+"type": "tourillon",
+"d": 1,
+"len": 4,
+"pos": [
+80.7,
+22.9,
+-103.5
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "tete",
+"demontage": {
+"etape": 22,
+"sortie": 9,
+"echelle": 3
+},
+"si": "L==180"
 },
 {
 "id": "101359",
@@ -1949,7 +3848,32 @@
 "etape": 22,
 "sortie": 9,
 "echelle": 3
-}
+},
+"si": "L==160"
+},
+{
+"id": "101359",
+"nom": "tourillon",
+"type": "tourillon",
+"d": 1,
+"len": 4,
+"pos": [
+80.7,
+32.5,
+-103.5
+],
+"dir": [
+1,
+0,
+0
+],
+"suit": "tete",
+"demontage": {
+"etape": 22,
+"sortie": 9,
+"echelle": 3
+},
+"si": "L==180"
 },
 {
 "cle": "ro-1",
@@ -1996,7 +3920,56 @@
 0,
 1,
 0
+],
+"si": "L==160"
+},
+{
+"cle": "ro-1",
+"id": "100854",
+"nom": "rondelle",
+"type": "assemblage",
+"pos": [
+-80.82000000000001,
+28.8,
+-88.25
+],
+"dir": [
+1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 2.2,
+"len": 0.16,
+"pos": [
+0,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0",
+"rot": [
+0,
+0,
+90
 ]
+}
+],
+"demontage": {
+"etape": 10,
+"sortie": 13,
+"echelle": 2.5,
+"ligne": true
+},
+"suit": "cg",
+"oriente": [
+0,
+1,
+0
+],
+"si": "L==180"
 },
 {
 "id": "104558",
@@ -2020,7 +3993,33 @@
 "sortie": 19,
 "echelle": 2
 },
-"suit": "cg"
+"suit": "cg",
+"si": "L==160"
+},
+{
+"id": "104558",
+"nom": "longue vis",
+"type": "vis",
+"tete": "euro",
+"len": 8,
+"d": 0.6,
+"pos": [
+-84.74,
+28.8,
+-88.25
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 10,
+"sortie": 19,
+"echelle": 2
+},
+"suit": "cg",
+"si": "L==180"
 },
 {
 "cle": "ro1",
@@ -2067,7 +4066,56 @@
 0,
 1,
 0
+],
+"si": "L==160"
+},
+{
+"cle": "ro1",
+"id": "100854",
+"nom": "rondelle",
+"type": "assemblage",
+"pos": [
+80.82000000000001,
+28.8,
+-88.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 2.2,
+"len": 0.16,
+"pos": [
+0,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0",
+"rot": [
+0,
+0,
+90
 ]
+}
+],
+"demontage": {
+"etape": 10,
+"sortie": 13,
+"echelle": 2.5,
+"ligne": true
+},
+"suit": "cd",
+"oriente": [
+0,
+1,
+0
+],
+"si": "L==180"
 },
 {
 "id": "104558",
@@ -2091,7 +4139,33 @@
 "sortie": 19,
 "echelle": 2
 },
-"suit": "cd"
+"suit": "cd",
+"si": "L==160"
+},
+{
+"id": "104558",
+"nom": "longue vis",
+"type": "vis",
+"tete": "euro",
+"len": 8,
+"d": 0.6,
+"pos": [
+84.74,
+28.8,
+-88.25
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 10,
+"sortie": 19,
+"echelle": 2
+},
+"suit": "cd",
+"si": "L==180"
 },
 {
 "cle": "rt-1",
@@ -2306,7 +4380,82 @@
 "ligne": false
 },
 "suit": "org",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "crog0",
+"id": "150022",
+"nom": "crochet",
+"type": "assemblage",
+"pos": [
+-64,
+42,
+-107.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.4,
+3
+],
+"pos": [
+0.15,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "courbe",
+"d": 0.7,
+"points": [
+[
+0.2,
+0.8,
+0
+],
+[
+1.6,
+0.6,
+0
+],
+[
+2.2,
+-1.2,
+0
+],
+[
+2.8,
+-2.4,
+0
+]
+],
+"matiere": "zinc"
+}
+],
+"demontage": {
+"etape": 15,
+"sortie": 0,
+"depl": [
+7,
+0,
+9
+],
+"echelle": 2,
+"ligne": false
+},
+"suit": "org",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "101084",
@@ -2336,7 +4485,39 @@
 "echelle": 3
 },
 "suit": "org",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "101084",
+"nom": "vis de crochet",
+"type": "vis",
+"tete": "fraisee",
+"len": 2,
+"d": 0.6,
+"pos": [
+-64.7,
+43.6,
+-107.5
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 14,
+"depl": [
+0,
+0,
+9
+],
+"echelle": 3
+},
+"suit": "org",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "crod0",
@@ -2409,7 +4590,82 @@
 "ligne": false
 },
 "suit": "ord",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "crod0",
+"id": "150022",
+"nom": "crochet",
+"type": "assemblage",
+"pos": [
+64,
+42,
+-107.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.4,
+3
+],
+"pos": [
+-0.15,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "courbe",
+"d": 0.7,
+"points": [
+[
+-0.2,
+0.8,
+0
+],
+[
+-1.6,
+0.6,
+0
+],
+[
+-2.2,
+-1.2,
+0
+],
+[
+-2.8,
+-2.4,
+0
+]
+],
+"matiere": "zinc"
+}
+],
+"demontage": {
+"etape": 15,
+"sortie": 0,
+"depl": [
+-7,
+0,
+9
+],
+"echelle": 2,
+"ligne": false
+},
+"suit": "ord",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "101084",
@@ -2439,7 +4695,39 @@
 "echelle": 3
 },
 "suit": "ord",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "101084",
+"nom": "vis de crochet",
+"type": "vis",
+"tete": "fraisee",
+"len": 2,
+"d": 0.6,
+"pos": [
+64.7,
+43.6,
+-107.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 14,
+"depl": [
+0,
+0,
+9
+],
+"echelle": 3
+},
+"suit": "ord",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "crog1",
@@ -2512,7 +4800,82 @@
 "ligne": false
 },
 "suit": "org",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "crog1",
+"id": "150022",
+"nom": "crochet",
+"type": "assemblage",
+"pos": [
+-64,
+64,
+-107.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.4,
+3
+],
+"pos": [
+0.15,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "courbe",
+"d": 0.7,
+"points": [
+[
+0.2,
+0.8,
+0
+],
+[
+1.6,
+0.6,
+0
+],
+[
+2.2,
+-1.2,
+0
+],
+[
+2.8,
+-2.4,
+0
+]
+],
+"matiere": "zinc"
+}
+],
+"demontage": {
+"etape": 15,
+"sortie": 0,
+"depl": [
+7,
+0,
+9
+],
+"echelle": 2,
+"ligne": false
+},
+"suit": "org",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "101084",
@@ -2542,7 +4905,39 @@
 "echelle": 3
 },
 "suit": "org",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "101084",
+"nom": "vis de crochet",
+"type": "vis",
+"tete": "fraisee",
+"len": 2,
+"d": 0.6,
+"pos": [
+-64.7,
+65.6,
+-107.5
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 14,
+"depl": [
+0,
+0,
+9
+],
+"echelle": 3
+},
+"suit": "org",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "crod1",
@@ -2615,7 +5010,82 @@
 "ligne": false
 },
 "suit": "ord",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "crod1",
+"id": "150022",
+"nom": "crochet",
+"type": "assemblage",
+"pos": [
+64,
+64,
+-107.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.4,
+3
+],
+"pos": [
+-0.15,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "courbe",
+"d": 0.7,
+"points": [
+[
+-0.2,
+0.8,
+0
+],
+[
+-1.6,
+0.6,
+0
+],
+[
+-2.2,
+-1.2,
+0
+],
+[
+-2.8,
+-2.4,
+0
+]
+],
+"matiere": "zinc"
+}
+],
+"demontage": {
+"etape": 15,
+"sortie": 0,
+"depl": [
+-7,
+0,
+9
+],
+"echelle": 2,
+"ligne": false
+},
+"suit": "ord",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "101084",
@@ -2645,7 +5115,39 @@
 "echelle": 3
 },
 "suit": "ord",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "101084",
+"nom": "vis de crochet",
+"type": "vis",
+"tete": "fraisee",
+"len": 2,
+"d": 0.6,
+"pos": [
+64.7,
+65.6,
+-107.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 14,
+"depl": [
+0,
+0,
+9
+],
+"echelle": 3
+},
+"suit": "ord",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "crog2",
@@ -2718,7 +5220,82 @@
 "ligne": false
 },
 "suit": "org",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "crog2",
+"id": "150022",
+"nom": "crochet",
+"type": "assemblage",
+"pos": [
+-64,
+88,
+-107.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.4,
+3
+],
+"pos": [
+0.15,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "courbe",
+"d": 0.7,
+"points": [
+[
+0.2,
+0.8,
+0
+],
+[
+1.6,
+0.6,
+0
+],
+[
+2.2,
+-1.2,
+0
+],
+[
+2.8,
+-2.4,
+0
+]
+],
+"matiere": "zinc"
+}
+],
+"demontage": {
+"etape": 15,
+"sortie": 0,
+"depl": [
+7,
+0,
+9
+],
+"echelle": 2,
+"ligne": false
+},
+"suit": "org",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "101084",
@@ -2748,7 +5325,39 @@
 "echelle": 3
 },
 "suit": "org",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "101084",
+"nom": "vis de crochet",
+"type": "vis",
+"tete": "fraisee",
+"len": 2,
+"d": 0.6,
+"pos": [
+-64.7,
+89.6,
+-107.5
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 14,
+"depl": [
+0,
+0,
+9
+],
+"echelle": 3
+},
+"suit": "org",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "crod2",
@@ -2821,7 +5430,82 @@
 "ligne": false
 },
 "suit": "ord",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "crod2",
+"id": "150022",
+"nom": "crochet",
+"type": "assemblage",
+"pos": [
+64,
+88,
+-107.5
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.4,
+3
+],
+"pos": [
+-0.15,
+0,
+0
+],
+"matiere": "zinc",
+"couleur": "#b9bcc0"
+},
+{
+"forme": "courbe",
+"d": 0.7,
+"points": [
+[
+-0.2,
+0.8,
+0
+],
+[
+-1.6,
+0.6,
+0
+],
+[
+-2.2,
+-1.2,
+0
+],
+[
+-2.8,
+-2.4,
+0
+]
+],
+"matiere": "zinc"
+}
+],
+"demontage": {
+"etape": 15,
+"sortie": 0,
+"depl": [
+-7,
+0,
+9
+],
+"echelle": 2,
+"ligne": false
+},
+"suit": "ord",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "101084",
@@ -2851,7 +5535,39 @@
 "echelle": 3
 },
 "suit": "ord",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "101084",
+"nom": "vis de crochet",
+"type": "vis",
+"tete": "fraisee",
+"len": 2,
+"d": 0.6,
+"pos": [
+64.7,
+89.6,
+-107.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 15,
+"sortie": 14,
+"depl": [
+0,
+0,
+9
+],
+"echelle": 3
+},
+"suit": "ord",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "crpg0",
@@ -3116,7 +5832,68 @@
 ],
 "echelle": 1,
 "ligne": false
+},
+"si": "L==160"
+},
+{
+"cle": "rail-1",
+"id": "114291",
+"nom": "rail porte-lattes",
+"type": "assemblage",
+"pos": [
+-80.60000000000001,
+24.4,
+-0.4
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+3.4,
+200
+],
+"pos": [
+0.15,
+1.7,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
+},
+{
+"forme": "boite",
+"dims": [
+3.4,
+0.3,
+200
+],
+"pos": [
+1.7,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
 }
+],
+"demontage": {
+"etape": 7,
+"sortie": 0,
+"depl": [
+24,
+26,
+0
+],
+"echelle": 1,
+"ligne": false
+},
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3140,7 +5917,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+-89.8
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3164,7 +5967,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+-80.2
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3188,7 +6017,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+-54.6
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3212,7 +6067,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+-19.4
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3236,7 +6117,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+19.0
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3260,7 +6167,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+54.2
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3284,7 +6217,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+79.8
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3308,7 +6267,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail-1"
+"suit": "rail-1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+-81.25,
+26.1,
+89.4
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail-1",
+"si": "L==180"
 },
 {
 "cle": "cale-1_0",
@@ -3369,7 +6354,70 @@
 "ligne": false
 },
 "suit": "rail-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "cale-1_0",
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+-78.30000000000001,
+24.7,
+-96
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.6,
+2,
+1
+],
+"pos": [
+0,
+1,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+2.4,
+0.5,
+1
+],
+"pos": [
+0.4,
+2.2,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 8,
+"sortie": 0,
+"depl": [
+0,
+13,
+0
+],
+"echelle": 2.5,
+"ligne": false
+},
+"suit": "rail-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "105163",
@@ -3394,7 +6442,34 @@
 "echelle": 3
 },
 "suit": "rail-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "105163",
+"nom": "vis de cale",
+"type": "vis",
+"tete": "euro",
+"len": 1.2,
+"d": 0.6,
+"pos": [
+-78.3,
+25.0,
+-96.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "rail-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "cale-1_1",
@@ -3455,7 +6530,70 @@
 "ligne": false
 },
 "suit": "rail-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "cale-1_1",
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+-78.30000000000001,
+24.7,
+95
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.6,
+2,
+1
+],
+"pos": [
+0,
+1,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+2.4,
+0.5,
+1
+],
+"pos": [
+0.4,
+2.2,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 8,
+"sortie": 0,
+"depl": [
+0,
+13,
+0
+],
+"echelle": 2.5,
+"ligne": false
+},
+"suit": "rail-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "105163",
@@ -3480,7 +6618,34 @@
 "echelle": 3
 },
 "suit": "rail-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "105163",
+"nom": "vis de cale",
+"type": "vis",
+"tete": "euro",
+"len": 1.2,
+"d": 0.6,
+"pos": [
+-78.3,
+25.0,
+95.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "rail-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "rail1",
@@ -3539,7 +6704,68 @@
 ],
 "echelle": 1,
 "ligne": false
+},
+"si": "L==160"
+},
+{
+"cle": "rail1",
+"id": "114291",
+"nom": "rail porte-lattes",
+"type": "assemblage",
+"pos": [
+80.60000000000001,
+24.4,
+-0.4
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+3.4,
+200
+],
+"pos": [
+-0.15,
+1.7,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
+},
+{
+"forme": "boite",
+"dims": [
+3.4,
+0.3,
+200
+],
+"pos": [
+-1.7,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
 }
+],
+"demontage": {
+"etape": 7,
+"sortie": 0,
+"depl": [
+-24,
+26,
+0
+],
+"echelle": 1,
+"ligne": false
+},
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3563,7 +6789,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+-89.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3587,7 +6839,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+-80.2
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3611,7 +6889,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+-54.6
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3635,7 +6939,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+-19.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3659,7 +6989,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+19.0
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3683,7 +7039,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+54.2
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3707,7 +7089,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+79.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "id": "110789",
@@ -3731,7 +7139,33 @@
 "sortie": 8,
 "echelle": 3
 },
-"suit": "rail1"
+"suit": "rail1",
+"si": "L==160"
+},
+{
+"id": "110789",
+"nom": "vis de rail",
+"type": "vis",
+"tete": "euro",
+"len": 1.9,
+"d": 0.65,
+"pos": [
+81.25,
+26.1,
+89.4
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 6,
+"sortie": 8,
+"echelle": 3
+},
+"suit": "rail1",
+"si": "L==180"
 },
 {
 "cle": "cale1_0",
@@ -3792,7 +7226,70 @@
 "ligne": false
 },
 "suit": "rail1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "cale1_0",
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+78.30000000000001,
+24.7,
+-96
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.6,
+2,
+1
+],
+"pos": [
+0,
+1,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+2.4,
+0.5,
+1
+],
+"pos": [
+-0.4,
+2.2,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 8,
+"sortie": 0,
+"depl": [
+0,
+13,
+0
+],
+"echelle": 2.5,
+"ligne": false
+},
+"suit": "rail1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "105163",
@@ -3817,7 +7314,34 @@
 "echelle": 3
 },
 "suit": "rail1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "105163",
+"nom": "vis de cale",
+"type": "vis",
+"tete": "euro",
+"len": 1.2,
+"d": 0.6,
+"pos": [
+78.3,
+25.0,
+-96.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "rail1",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "cale1_1",
@@ -3878,7 +7402,70 @@
 "ligne": false
 },
 "suit": "rail1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"cle": "cale1_1",
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+78.30000000000001,
+24.7,
+95
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+1.6,
+2,
+1
+],
+"pos": [
+0,
+1,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+},
+{
+"forme": "boite",
+"dims": [
+2.4,
+0.5,
+1
+],
+"pos": [
+-0.4,
+2.2,
+0
+],
+"matiere": "plastique_noir",
+"couleur": "#232325"
+}
+],
+"demontage": {
+"etape": 8,
+"sortie": 0,
+"depl": [
+0,
+13,
+0
+],
+"echelle": 2.5,
+"ligne": false
+},
+"suit": "rail1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "105163",
@@ -3903,7 +7490,34 @@
 "echelle": 3
 },
 "suit": "rail1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "105163",
+"nom": "vis de cale",
+"type": "vis",
+"tete": "euro",
+"len": 1.2,
+"d": 0.6,
+"pos": [
+78.3,
+25.0,
+95.0
+],
+"dir": [
+0,
+-1,
+0
+],
+"demontage": {
+"etape": 8,
+"sortie": 9,
+"echelle": 3
+},
+"suit": "rail1",
+"estime": true,
+"si": "L==180"
 },
 {
 "cle": "poutre",
@@ -4506,7 +8120,83 @@
 ],
 "echelle": 1,
 "ligne": false
+},
+"si": "L==160"
+},
+{
+"cle": "renf-1",
+"id": "124401",
+"nom": "renfort réglable",
+"type": "assemblage",
+"pos": [
+0,
+23.2,
+-0.4
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+44,
+1.1,
+2.2
+],
+"pos": [
+-26.5,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
+},
+{
+"forme": "boite",
+"dims": [
+32,
+0.9,
+1.8
+],
+"pos": [
+-64,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#b6bac0"
+},
+{
+"forme": "boite",
+"dims": [
+1.6,
+1.8,
+2.4
+],
+"pos": [
+-78.9,
+0.3,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
 }
+],
+"demontage": {
+"etape": 2,
+"sortie": 0,
+"depl": [
+-4,
+38,
+-7
+],
+"echelle": 1,
+"ligne": false
+},
+"si": "L==180"
 },
 {
 "id": "117327",
@@ -4531,7 +8221,34 @@
 "echelle": 3.5
 },
 "suit": "rail-1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "117327",
+"nom": "petite vis",
+"type": "vis",
+"tete": "euro",
+"len": 0.6,
+"d": 0.4,
+"pos": [
+-78.9,
+24.4,
+-0.4
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 3.5
+},
+"suit": "rail-1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "117327",
@@ -4630,7 +8347,83 @@
 ],
 "echelle": 1,
 "ligne": false
+},
+"si": "L==160"
+},
+{
+"cle": "renf1",
+"id": "124401",
+"nom": "renfort réglable",
+"type": "assemblage",
+"pos": [
+0,
+23.2,
+-0.4
+],
+"dir": [
+0,
+1,
+0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+44,
+1.1,
+2.2
+],
+"pos": [
+26.5,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
+},
+{
+"forme": "boite",
+"dims": [
+32,
+0.9,
+1.8
+],
+"pos": [
+64,
+0,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#b6bac0"
+},
+{
+"forme": "boite",
+"dims": [
+1.6,
+1.8,
+2.4
+],
+"pos": [
+78.9,
+0.3,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#aeb2b8"
 }
+],
+"demontage": {
+"etape": 2,
+"sortie": 0,
+"depl": [
+4,
+38,
+7
+],
+"echelle": 1,
+"ligne": false
+},
+"si": "L==180"
 },
 {
 "id": "117327",
@@ -4655,7 +8448,34 @@
 "echelle": 3.5
 },
 "suit": "rail1",
-"estime": true
+"estime": true,
+"si": "L==160"
+},
+{
+"id": "117327",
+"nom": "petite vis",
+"type": "vis",
+"tete": "euro",
+"len": 0.6,
+"d": 0.4,
+"pos": [
+78.9,
+24.4,
+-0.4
+],
+"dir": [
+0,
+1,
+0
+],
+"demontage": {
+"etape": 1,
+"sortie": 7,
+"echelle": 3.5
+},
+"suit": "rail1",
+"estime": true,
+"si": "L==180"
 },
 {
 "id": "117327",
