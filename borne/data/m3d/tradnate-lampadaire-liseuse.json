@@ -1,0 +1,1330 @@
+{
+ "notice": "AA-2618595-2",
+ "titre": "TRÅDNATE lampadaire/liseuse",
+ "sources": {
+  "cotes": "dessins PDoc 2583252, 2583639, 2583646, 2583651, 2583663, 2583667, 2583672, 2583680, 2585256, 2732385",
+  "montage": "notice AA-2618595-2, étapes 3 à 11"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Remonter le disque le long des tubes",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Dévisser les 4 vis au pied des tubes avec la clé",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Sortir les tubes du socle avec leurs fils",
+   "notice": "étapes 7 et 8"
+  },
+  {
+   "titre": "Dévisser les tubes du haut de ceux du bas",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Desserrer la vis sans tête du grand abat-jour",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer le grand abat-jour et son fil",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Desserrer la vis sans tête du petit abat-jour",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer le petit abat-jour et son fil",
+   "notice": "étape 3"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-socle",
+   "cle": "socle",
+   "nom": "Socle",
+   "forme": "cylindre",
+   "r": 8.5,
+   "h": 33.1,
+   "axe": "y",
+   "pos": [
+    0,
+    16.85,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#26272A",
+   "demontage": {
+    "etape": 3
+   }
+  },
+  {
+   "id": "pd-socle",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "socle",
+   "elements": [
+    {
+     "forme": "tour",
+     "segments": 64,
+     "profil": [
+      [
+       8.5,
+       33.4
+      ],
+      [
+       8.5,
+       34.3
+      ],
+      [
+       8.4,
+       34.3
+      ],
+      [
+       8.4,
+       33.4
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "tour",
+     "segments": 64,
+     "profil": [
+      [
+       8.4,
+       34.0
+      ],
+      [
+       8.4,
+       34.25
+      ],
+      [
+       4.2,
+       34.25
+      ],
+      [
+       4.2,
+       34.0
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      27.85,
+      8.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.5,
+     "len": 0.7,
+     "pos": [
+      0,
+      22.85,
+      8.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-tube-bas",
+   "cle": "bas-g",
+   "nom": "Tube du bas",
+   "forme": "cylindre",
+   "r": 0.8,
+   "h": 66.1,
+   "axe": "y",
+   "pos": [
+    -2,
+    66.65,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#26272A",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     22,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-tube-bas",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bas-g",
+   "dans": [
+    "socle"
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.8,
+     "len": 0.3,
+     "pos": [
+      0,
+      33.65,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.58,
+     "len": 1.24,
+     "pos": [
+      0,
+      100.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    }
+   ]
+  },
+  {
+   "id": "pd-tube-bas",
+   "cle": "bas-d",
+   "nom": "Tube du bas",
+   "forme": "cylindre",
+   "r": 0.8,
+   "h": 66.1,
+   "axe": "y",
+   "pos": [
+    2,
+    66.65,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#26272A",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     22,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-tube-bas",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "bas-d",
+   "dans": [
+    "socle"
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.8,
+     "len": 0.3,
+     "pos": [
+      0,
+      33.65,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.58,
+     "len": 1.24,
+     "pos": [
+      0,
+      100.3,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    }
+   ]
+  },
+  {
+   "id": "pd-disque",
+   "cle": "disque",
+   "nom": "Disque",
+   "forme": "cylindre",
+   "r": 4.4,
+   "h": 0.25,
+   "axe": "y",
+   "pos": [
+    0,
+    34.43,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#B59555",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 1.0,
+     "pts": [
+      [
+       -2,
+       0.125,
+       0
+      ],
+      [
+       2,
+       0.125,
+       0
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "socle",
+    "bas-g",
+    "bas-d"
+   ],
+   "suit": "bas-g",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-tube-haut-long",
+   "cle": "haut-g",
+   "nom": "Tube du haut (grand)",
+   "forme": "cylindre",
+   "r": 0.8,
+   "h": 55.1,
+   "axe": "y",
+   "pos": [
+    -2,
+    128.45,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#26272A",
+   "suit": "bas-g",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-tube-haut-long",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut-g",
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "tension": 0.3,
+     "points": [
+      [
+       -2,
+       128.45,
+       0
+      ],
+      [
+       -2.0,
+       156.0,
+       0
+      ],
+      [
+       -2.063,
+       156.923,
+       0
+      ],
+      [
+       -2.25,
+       157.829,
+       0
+      ],
+      [
+       -2.559,
+       158.701,
+       0
+      ],
+      [
+       -2.984,
+       159.523,
+       0
+      ],
+      [
+       -3.515,
+       160.279,
+       0
+      ],
+      [
+       -11.287,
+       169.877,
+       0
+      ],
+      [
+       -19.059,
+       179.475,
+       0
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "courbe",
+     "droit": true,
+     "d": 1.6,
+     "points": [
+      [
+       -15.094,
+       174.579,
+       0
+      ],
+      [
+       -14.006,
+       175.46,
+       0
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    }
+   ]
+  },
+  {
+   "id": "10136681",
+   "cle": "stv-g",
+   "type": "assemblage",
+   "pos": [
+    -14.317,
+    175.208,
+    0.55
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "haut-g",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.5,
+     "matiere": "acier",
+     "couleur": "#4A4C50",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.28,
+     "len": 0.06,
+     "segments": 6,
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 2,
+    "tours": 6,
+    "depl": [
+     0,
+     0,
+     6
+    ],
+    "echelle": 6
+   }
+  },
+  {
+   "id": "pd-abat-jour-grand",
+   "cle": "aj-g",
+   "nom": "Abat-jour",
+   "forme": "cylindre",
+   "r": 2.6,
+   "h": 8.0,
+   "axe": "y",
+   "pos": [
+    0,
+    176.2,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#26272A",
+   "suit": "haut-g",
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     9,
+     8,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-abat-jour-grand",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "aj-g",
+   "dans": [
+    "haut-g"
+   ],
+   "demontage": {
+    "etape": 6,
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "tour",
+     "segments": 64,
+     "profil": [
+      [
+       0,
+       166.9
+      ],
+      [
+       1.0,
+       167.17
+      ],
+      [
+       2.5,
+       167.57
+      ],
+      [
+       3.93,
+       168.23
+      ],
+      [
+       5.4,
+       169.29
+      ],
+      [
+       7.18,
+       170.89
+      ],
+      [
+       8.96,
+       172.89
+      ],
+      [
+       10.58,
+       174.88
+      ],
+      [
+       12.15,
+       176.88
+      ],
+      [
+       13.8,
+       178.87
+      ],
+      [
+       14.95,
+       180.2
+      ],
+      [
+       14.75,
+       180.32
+      ],
+      [
+       13.6,
+       178.99
+      ],
+      [
+       11.95,
+       177.0
+      ],
+      [
+       10.38,
+       175.0
+      ],
+      [
+       8.76,
+       173.01
+      ],
+      [
+       6.98,
+       171.01
+      ],
+      [
+       5.2,
+       169.41
+      ],
+      [
+       3.73,
+       168.35
+      ],
+      [
+       2.3,
+       167.69
+      ],
+      [
+       0.8,
+       167.29
+      ],
+      [
+       0,
+       167.02
+      ]
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "tour",
+     "segments": 64,
+     "profil": [
+      [
+       1.45,
+       173.3
+      ],
+      [
+       3.75,
+       173.3
+      ],
+      [
+       14.7,
+       180.1
+      ],
+      [
+       14.55,
+       180.15
+      ],
+      [
+       3.6,
+       173.45
+      ],
+      [
+       1.45,
+       173.45
+      ]
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35363A"
+    },
+    {
+     "forme": "courbe",
+     "droit": true,
+     "d": 1.2,
+     "points": [
+      [
+       -14.006,
+       175.46,
+       0
+      ],
+      [
+       -13.307,
+       176.026,
+       0
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    },
+    {
+     "forme": "sphere",
+     "d": 1.6,
+     "pos": [
+      -13.151,
+      176.151,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    },
+    {
+     "forme": "courbe",
+     "droit": true,
+     "d": 1.2,
+     "points": [
+      [
+       -13.151,
+       176.151,
+       0
+      ],
+      [
+       -11.986,
+       177.095,
+       0
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    }
+   ]
+  },
+  {
+   "id": "pd-tube-haut-court",
+   "cle": "haut-d",
+   "nom": "Tube du haut (petit)",
+   "forme": "cylindre",
+   "r": 0.8,
+   "h": 6.0,
+   "axe": "y",
+   "pos": [
+    2,
+    103.9,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#26272A",
+   "suit": "bas-d",
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-tube-haut-court",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "haut-d",
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "tension": 0.3,
+     "points": [
+      [
+       2,
+       103.9,
+       0
+      ],
+      [
+       2.0,
+       106.9,
+       0
+      ],
+      [
+       2.049,
+       107.619,
+       0
+      ],
+      [
+       2.195,
+       108.325,
+       0
+      ],
+      [
+       2.436,
+       109.005,
+       0
+      ],
+      [
+       2.767,
+       109.646,
+       0
+      ],
+      [
+       3.181,
+       110.235,
+       0
+      ],
+      [
+       6.579,
+       114.432,
+       0
+      ],
+      [
+       9.978,
+       118.628,
+       0
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "courbe",
+     "droit": true,
+     "d": 1.6,
+     "points": [
+      [
+       8.279,
+       116.53,
+       0
+      ],
+      [
+       9.367,
+       115.649,
+       0
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    }
+   ]
+  },
+  {
+   "id": "10136681",
+   "cle": "stv-d",
+   "type": "assemblage",
+   "pos": [
+    9.056,
+    115.901,
+    0.55
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "haut-d",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.5,
+     "matiere": "acier",
+     "couleur": "#4A4C50",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.28,
+     "len": 0.06,
+     "segments": 6,
+     "pos": [
+      0,
+      0.26,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 2,
+    "tours": 6,
+    "depl": [
+     0,
+     0,
+     6
+    ],
+    "echelle": 6
+   }
+  },
+  {
+   "id": "pd-abat-jour-petit",
+   "cle": "aj-d",
+   "nom": "Abat-jour",
+   "forme": "cylindre",
+   "r": 2.6,
+   "h": 5.8,
+   "axe": "y",
+   "pos": [
+    18.3,
+    112.3,
+    0
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#26272A",
+   "suit": "haut-d",
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     9,
+     -6,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-abat-jour-petit",
+   "partie": true,
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "aj-d",
+   "dans": [
+    "haut-d"
+   ],
+   "demontage": {
+    "etape": 8,
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "tour",
+     "segments": 64,
+     "profil": [
+      [
+       11.35,
+       106.1
+      ],
+      [
+       10.5,
+       107.11
+      ],
+      [
+       9.36,
+       108.63
+      ],
+      [
+       8.13,
+       110.14
+      ],
+      [
+       6.9,
+       111.66
+      ],
+      [
+       5.57,
+       113.17
+      ],
+      [
+       4.19,
+       114.38
+      ],
+      [
+       2.92,
+       115.19
+      ],
+      [
+       1.76,
+       115.69
+      ],
+      [
+       0,
+       116.2
+      ],
+      [
+       0,
+       116.08
+      ],
+      [
+       1.56,
+       115.57
+      ],
+      [
+       2.72,
+       115.07
+      ],
+      [
+       3.99,
+       114.26
+      ],
+      [
+       5.37,
+       113.05
+      ],
+      [
+       6.7,
+       111.54
+      ],
+      [
+       7.93,
+       110.02
+      ],
+      [
+       9.16,
+       108.51
+      ],
+      [
+       10.3,
+       106.99
+      ],
+      [
+       11.15,
+       105.98
+      ]
+     ],
+     "pos": [
+      18.3,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26272A"
+    },
+    {
+     "forme": "tour",
+     "segments": 64,
+     "profil": [
+      [
+       1.45,
+       111.5
+      ],
+      [
+       3.75,
+       111.5
+      ],
+      [
+       11.1,
+       106.2
+      ],
+      [
+       11.0,
+       106.15
+      ],
+      [
+       3.6,
+       111.4
+      ],
+      [
+       1.45,
+       111.4
+      ]
+     ],
+     "pos": [
+      18.3,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#35363A"
+    },
+    {
+     "forme": "courbe",
+     "droit": true,
+     "d": 1.2,
+     "points": [
+      [
+       9.367,
+       115.649,
+       0
+      ],
+      [
+       10.066,
+       115.083,
+       0
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    },
+    {
+     "forme": "sphere",
+     "d": 1.6,
+     "pos": [
+      10.222,
+      114.957,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    },
+    {
+     "forme": "courbe",
+     "droit": true,
+     "d": 1.2,
+     "points": [
+      [
+       10.222,
+       114.957,
+       0
+      ],
+      [
+       12.0,
+       112.3,
+       0
+      ]
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B59555"
+    }
+   ]
+  },
+  {
+   "id": "117783",
+   "type": "vis",
+   "pos": [
+    -3.45,
+    33.3,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.0,
+   "d": 0.4,
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "tours": 6,
+    "depl": [
+     -9,
+     0,
+     9
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "117783",
+   "type": "vis",
+   "pos": [
+    -0.55,
+    33.3,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.0,
+   "d": 0.4,
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "tours": 6,
+    "depl": [
+     -3,
+     0,
+     11
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "117783",
+   "type": "vis",
+   "pos": [
+    0.55,
+    33.3,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.0,
+   "d": 0.4,
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "tours": 6,
+    "depl": [
+     3,
+     0,
+     11
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "117783",
+   "type": "vis",
+   "pos": [
+    3.45,
+    33.3,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.0,
+   "d": 0.4,
+   "estime": true,
+   "demontage": {
+    "etape": 2,
+    "sortie": 5,
+    "tours": 6,
+    "depl": [
+     9,
+     0,
+     9
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10089605",
+   "type": "assemblage",
+   "outil": true,
+   "nom": "Clé",
+   "pos": [
+    13,
+    36,
+    9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.35,
+     "droit": true,
+     "matiere": "acier",
+     "couleur": "#4A4C50",
+     "points": [
+      [
+       2.4,
+       10.5,
+       0
+      ],
+      [
+       0,
+       10.5,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "echelle": 1.5,
+    "ligne": false
+   }
+  }
+ ]
+}

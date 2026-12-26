@@ -1,0 +1,2237 @@
+{
+ "notice": "AA-2236505",
+ "titre": "STIG chaise de bar 63",
+ "sources": {
+  "cotes": "dessins PDoc 439575, 439574, 2500724, 439576, 439577, 439579, 439580, 439581, 439582, 483920",
+  "montage": "notice AA-2236505-3, étapes 1 à 16"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Déclipser et retirer l'assise",
+   "notice": "étapes 15 et 16"
+  },
+  {
+   "titre": "Dévisser les 2 vis à l'avant du repose-pieds",
+   "notice": "étape 11"
+  },
+  {
+   "titre": "Dévisser les 2 vis arrière et retirer le repose-pieds",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser les 2 petites vis derrière le dossier",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Soulever le dossier hors de ses 2 tubes",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer les 2 vis et la traverse avant du bas",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Côté gauche : retirer la vis et l'écrou du tube de dossier",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Côté gauche : retirer la 2e vis et le tube de dossier",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Côté droit : retirer la vis et la traverse arrière",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Côté droit : retirer la vis, l'écrou et le tube de dossier",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer la vis gauche et écarter le pied gauche",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Retirer la vis droite et la traverse avant du haut",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "piedD",
+   "id": "pd-pied-d",
+   "nom": "Pied droit",
+   "dims": [
+    0.8,
+    3,
+    0.8
+   ],
+   "pos": [
+    19.93,
+    2.1,
+    20.7
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#ECEBE6",
+   "demontage": {
+    "etape": 12
+   }
+  },
+  {
+   "id": "pd-pied-d",
+   "nom": "Pied droit",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.9,
+     "points": [
+      [
+       20.0,
+       0.5,
+       20.8
+      ],
+      [
+       18.6,
+       25,
+       19.5
+      ],
+      [
+       16.65,
+       57.5,
+       17.8
+      ],
+      [
+       16.5,
+       59.8,
+       17.55
+      ],
+      [
+       16.45,
+       61.2,
+       17.0
+      ],
+      [
+       16.42,
+       61.9,
+       15.9
+      ],
+      [
+       16.4,
+       61.9,
+       14.5
+      ],
+      [
+       16.38,
+       60.8,
+       -1
+      ],
+      [
+       16.35,
+       59.9,
+       -10.0
+      ],
+      [
+       16.6,
+       59.6,
+       -11.6
+      ],
+      [
+       17.5,
+       59.0,
+       -13.0
+      ],
+      [
+       18.2,
+       57.8,
+       -14.0
+      ],
+      [
+       18.55,
+       55.5,
+       -14.45
+      ],
+      [
+       21.4,
+       28,
+       -17.6
+      ],
+      [
+       24.37,
+       0.5,
+       -20.8
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6",
+     "droit": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      20.0,
+      0.3,
+      20.8
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D8D2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      24.37,
+      0.3,
+      -20.8
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D8D2"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 12
+   },
+   "suit": "piedD",
+   "partie": true
+  },
+  {
+   "cle": "piedDb",
+   "id": "pd-pied-d",
+   "nom": "Pied droit",
+   "dims": [
+    0.8,
+    3,
+    0.8
+   ],
+   "pos": [
+    24.2,
+    2.1,
+    -20.6
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#ECEBE6",
+   "demontage": {
+    "etape": 12
+   },
+   "partie": true,
+   "suit": "piedD"
+  },
+  {
+   "cle": "piedG",
+   "id": "pd-pied-g",
+   "nom": "Pied gauche",
+   "dims": [
+    0.8,
+    3,
+    0.8
+   ],
+   "pos": [
+    -19.93,
+    2.1,
+    20.7
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#ECEBE6",
+   "demontage": {
+    "etape": 11,
+    "depl": [
+     -11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-pied-g",
+   "nom": "Pied gauche",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.9,
+     "points": [
+      [
+       -20.0,
+       0.5,
+       20.8
+      ],
+      [
+       -18.6,
+       25,
+       19.5
+      ],
+      [
+       -16.65,
+       57.5,
+       17.8
+      ],
+      [
+       -16.5,
+       59.8,
+       17.55
+      ],
+      [
+       -16.45,
+       61.2,
+       17.0
+      ],
+      [
+       -16.42,
+       61.9,
+       15.9
+      ],
+      [
+       -16.4,
+       61.9,
+       14.5
+      ],
+      [
+       -16.38,
+       60.8,
+       -1
+      ],
+      [
+       -16.35,
+       59.9,
+       -10.0
+      ],
+      [
+       -16.6,
+       59.6,
+       -11.6
+      ],
+      [
+       -17.5,
+       59.0,
+       -13.0
+      ],
+      [
+       -18.2,
+       57.8,
+       -14.0
+      ],
+      [
+       -18.55,
+       55.5,
+       -14.45
+      ],
+      [
+       -21.4,
+       28,
+       -17.6
+      ],
+      [
+       -24.37,
+       0.5,
+       -20.8
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6",
+     "droit": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      -20.0,
+      0.3,
+      20.8
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D8D2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      -24.37,
+      0.3,
+      -20.8
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D8D2"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 11
+   },
+   "suit": "piedG",
+   "partie": true
+  },
+  {
+   "cle": "piedGb",
+   "id": "pd-pied-g",
+   "nom": "Pied gauche",
+   "dims": [
+    0.8,
+    3,
+    0.8
+   ],
+   "pos": [
+    -24.2,
+    2.1,
+    -20.6
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#ECEBE6",
+   "demontage": {
+    "etape": 11
+   },
+   "partie": true,
+   "suit": "piedG"
+  },
+  {
+   "id": "pd-traverse-haute",
+   "nom": "Traverse avant du haut",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.9,
+     "points": [
+      [
+       -15.6,
+       60.6,
+       16.9
+      ],
+      [
+       15.6,
+       60.6,
+       16.9
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6",
+     "droit": true
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 12,
+    "depl": [
+     0,
+     0,
+     13
+    ]
+   },
+   "cle": "th"
+  },
+  {
+   "id": "pd-traverse-basse",
+   "nom": "Traverse avant du bas",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "points": [
+      [
+       -16.2,
+       50.8,
+       18.2
+      ],
+      [
+       0,
+       50.8,
+       18.05
+      ],
+      [
+       16.2,
+       50.8,
+       18.2
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 6,
+    "depl": [
+     0,
+     0,
+     15
+    ]
+   },
+   "cle": "tb"
+  },
+  {
+   "id": "pd-traverse-arriere",
+   "nom": "Traverse arrière",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.9,
+     "points": [
+      [
+       -14.7,
+       60.1,
+       -9.6
+      ],
+      [
+       -7,
+       59.7,
+       -9.6
+      ],
+      [
+       0,
+       59.55,
+       -9.6
+      ],
+      [
+       7,
+       59.7,
+       -9.6
+      ],
+      [
+       14.7,
+       60.1,
+       -9.6
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 9,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "cle": "ta"
+  },
+  {
+   "id": "pd-tube-dossier-g",
+   "nom": "Tube de dossier gauche",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      1.9,
+      7.5
+     ],
+     "rot": [
+      4,
+      0,
+      0
+     ],
+     "pos": [
+      -15.0,
+      60.3,
+      -6.95
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "points": [
+      [
+       -15.02,
+       60.0,
+       -10.6
+      ],
+      [
+       -15.05,
+       60.0,
+       -12.4
+      ],
+      [
+       -15.05,
+       60.6,
+       -14.6
+      ],
+      [
+       -15.05,
+       62.4,
+       -16.0
+      ],
+      [
+       -15.05,
+       65,
+       -16.5
+      ],
+      [
+       -15.05,
+       71,
+       -16.4
+      ],
+      [
+       -15.05,
+       73,
+       -16.7
+      ],
+      [
+       -15.05,
+       89,
+       -19.55
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6",
+     "droit": true
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 8,
+    "depl": [
+     -3,
+     4,
+     -13
+    ]
+   },
+   "cle": "tdG"
+  },
+  {
+   "id": "pd-tube-dossier-d",
+   "nom": "Tube de dossier droit",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.6,
+      1.9,
+      7.5
+     ],
+     "rot": [
+      4,
+      0,
+      0
+     ],
+     "pos": [
+      15.0,
+      60.3,
+      -6.95
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "points": [
+      [
+       15.02,
+       60.0,
+       -10.6
+      ],
+      [
+       15.05,
+       60.0,
+       -12.4
+      ],
+      [
+       15.05,
+       60.6,
+       -14.6
+      ],
+      [
+       15.05,
+       62.4,
+       -16.0
+      ],
+      [
+       15.05,
+       65,
+       -16.5
+      ],
+      [
+       15.05,
+       71,
+       -16.4
+      ],
+      [
+       15.05,
+       73,
+       -16.7
+      ],
+      [
+       15.05,
+       89,
+       -19.55
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6",
+     "droit": true
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 10,
+    "depl": [
+     3,
+     4,
+     -13
+    ]
+   },
+   "cle": "tdD"
+  },
+  {
+   "cle": "as",
+   "id": "pd-assise",
+   "nom": "Assise",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 35.8,
+    "points": [
+     [
+      19.4,
+      59.6
+     ],
+     [
+      19.3,
+      61.4
+     ],
+     {
+      "q": [
+       18.8,
+       63.4,
+       16.0,
+       63.4
+      ]
+     },
+     [
+      -13.0,
+      61.4
+     ],
+     [
+      -14.1,
+      60.9
+     ],
+     [
+      -13.4,
+      60.6
+     ],
+     [
+      -12.9,
+      61.0
+     ],
+     [
+      16.0,
+      62.95
+     ],
+     {
+      "q": [
+       18.2,
+       62.7,
+       18.4,
+       59.6
+      ]
+     }
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#ECEBE6",
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     26,
+     14
+    ]
+   }
+  },
+  {
+   "cle": "dos",
+   "id": "pd-dossier",
+   "nom": "Dossier",
+   "dims": [
+    16,
+    0.5,
+    0.2
+   ],
+   "pos": [
+    0,
+    89.0,
+    -21.65
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#ECEBE6",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     17,
+     -15
+    ]
+   }
+  },
+  {
+   "id": "pd-dossier",
+   "nom": "Dossier",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      16.7,
+      0.45
+     ],
+     "pos": [
+      -13.68,
+      80.9,
+      -18.72
+     ],
+     "rot": [
+      -10,
+      12.3,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      17.57,
+      0.45
+     ],
+     "pos": [
+      -10.95,
+      80.56,
+      -19.2
+     ],
+     "rot": [
+      -10,
+      9.9,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      18.24,
+      0.45
+     ],
+     "pos": [
+      -8.21,
+      80.29,
+      -19.57
+     ],
+     "rot": [
+      -10,
+      7.4,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      18.72,
+      0.45
+     ],
+     "pos": [
+      -5.47,
+      80.1,
+      -19.83
+     ],
+     "rot": [
+      -10,
+      5.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      19.0,
+      0.45
+     ],
+     "pos": [
+      -2.74,
+      79.99,
+      -19.99
+     ],
+     "rot": [
+      -10,
+      2.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      19.1,
+      0.45
+     ],
+     "pos": [
+      0.0,
+      79.95,
+      -20.04
+     ],
+     "rot": [
+      -10,
+      -0.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      19.0,
+      0.45
+     ],
+     "pos": [
+      2.74,
+      79.99,
+      -19.99
+     ],
+     "rot": [
+      -10,
+      -2.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      18.72,
+      0.45
+     ],
+     "pos": [
+      5.47,
+      80.1,
+      -19.83
+     ],
+     "rot": [
+      -10,
+      -5.0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      18.24,
+      0.45
+     ],
+     "pos": [
+      8.21,
+      80.29,
+      -19.57
+     ],
+     "rot": [
+      -10,
+      -7.4,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      17.57,
+      0.45
+     ],
+     "pos": [
+      10.95,
+      80.56,
+      -19.2
+     ],
+     "rot": [
+      -10,
+      -9.9,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.8563636363636364,
+      16.7,
+      0.45
+     ],
+     "pos": [
+      13.68,
+      80.9,
+      -18.72
+     ],
+     "rot": [
+      -10,
+      -12.3,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "courbe",
+     "d": 2.4,
+     "points": [
+      [
+       -15.05,
+       73.0,
+       -16.76
+      ],
+      [
+       -15.05,
+       89.4,
+       -19.68
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6",
+     "droit": true
+    },
+    {
+     "forme": "courbe",
+     "d": 2.4,
+     "points": [
+      [
+       15.05,
+       73.0,
+       -16.76
+      ],
+      [
+       15.05,
+       89.4,
+       -19.68
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6",
+     "droit": true
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 5
+   },
+   "suit": "dos",
+   "partie": true
+  },
+  {
+   "id": "pd-repose-pieds",
+   "nom": "Repose-pieds",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "points": [
+      [
+       -21.45,
+       16.9,
+       -18.9
+      ],
+      [
+       -21.2,
+       16.9,
+       -16.9
+      ],
+      [
+       -21.1,
+       16.9,
+       2
+      ],
+      [
+       -20.4,
+       16.9,
+       13
+      ],
+      [
+       -19.4,
+       16.9,
+       16.6
+      ],
+      [
+       -18.05,
+       16.9,
+       18.5
+      ],
+      [
+       -15.3,
+       16.9,
+       19.35
+      ],
+      [
+       -8,
+       16.9,
+       19.75
+      ],
+      [
+       0,
+       16.9,
+       19.9
+      ],
+      [
+       8,
+       16.9,
+       19.75
+      ],
+      [
+       15.3,
+       16.9,
+       19.35
+      ],
+      [
+       18.05,
+       16.9,
+       18.5
+      ],
+      [
+       19.4,
+       16.9,
+       16.6
+      ],
+      [
+       20.4,
+       16.9,
+       13
+      ],
+      [
+       21.1,
+       16.9,
+       2
+      ],
+      [
+       21.2,
+       16.9,
+       -16.9
+      ],
+      [
+       21.45,
+       16.9,
+       -18.9
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      2.2,
+      2.4
+     ],
+     "pos": [
+      -21.45,
+      16.9,
+      -18.9
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      2.2,
+      2.4
+     ],
+     "pos": [
+      21.45,
+      16.9,
+      -18.9
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECEBE6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.5,
+     "points": [
+      [
+       -14.5,
+       17.35,
+       19.55
+      ],
+      [
+       -7,
+       17.35,
+       19.95
+      ],
+      [
+       0,
+       17.35,
+       20.1
+      ],
+      [
+       7,
+       17.35,
+       19.95
+      ],
+      [
+       14.5,
+       17.35,
+       19.55
+      ]
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#222222"
+    }
+   ],
+   "demontage": {
+    "echelle": 1,
+    "ligne": false,
+    "etape": 3,
+    "depl": [
+     0,
+     -9,
+     15
+    ]
+   },
+   "cle": "rp"
+  },
+  {
+   "id": "105107",
+   "nom": "105107",
+   "type": "assemblage",
+   "pos": [
+    -17.53,
+    60.6,
+    16.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.5,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 17
+   }
+  },
+  {
+   "id": "105107",
+   "nom": "105107",
+   "type": "assemblage",
+   "pos": [
+    -18.12,
+    50.8,
+    18.2
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.5,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 17
+   }
+  },
+  {
+   "id": "105107",
+   "nom": "105107",
+   "type": "assemblage",
+   "pos": [
+    -17.3,
+    60.1,
+    -9.6
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.5,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 17
+   }
+  },
+  {
+   "id": "105105",
+   "nom": "105105",
+   "type": "assemblage",
+   "pos": [
+    -17.3,
+    60.5,
+    -4.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.0,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 17
+   }
+  },
+  {
+   "id": "100716",
+   "nom": "Écrou",
+   "type": "assemblage",
+   "pos": [
+    -14.42,
+    60.5,
+    -4.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.55,
+     "matiere": "acier"
+    },
+    {
+     "forme": "tore",
+     "d": 0.75,
+     "e": 0.16,
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 4,
+    "depl": [
+     0,
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "120926",
+   "nom": "120926",
+   "type": "assemblage",
+   "pos": [
+    -21.2,
+    16.9,
+    -18.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.3,
+     "pos": [
+      0,
+      -0.65,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45499999999999996,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "depl": [
+     0,
+     -5,
+     0
+    ]
+   }
+  },
+  {
+   "id": "117626",
+   "nom": "117626",
+   "type": "assemblage",
+   "pos": [
+    -17.6,
+    16.9,
+    17.93
+   ],
+   "dir": [
+    0.588,
+    0,
+    -0.809
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.2,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.17,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.2,
+     "pos": [
+      0,
+      -1.4000000000000001,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.02,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "107399",
+   "nom": "107399",
+   "type": "assemblage",
+   "pos": [
+    -15.05,
+    76.5,
+    -18.5
+   ],
+   "dir": [
+    0,
+    -0.174,
+    -0.985
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 0.95,
+     "pos": [
+      0,
+      -0.475,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.27999999999999997,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "105107",
+   "nom": "105107",
+   "type": "assemblage",
+   "pos": [
+    17.53,
+    60.6,
+    16.9
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.5,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "105107",
+   "nom": "105107",
+   "type": "assemblage",
+   "pos": [
+    18.12,
+    50.8,
+    18.2
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.5,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "105107",
+   "nom": "105107",
+   "type": "assemblage",
+   "pos": [
+    17.3,
+    60.1,
+    -9.6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.5,
+     "pos": [
+      0,
+      -1.75,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "105105",
+   "nom": "105105",
+   "type": "assemblage",
+   "pos": [
+    17.3,
+    60.5,
+    -4.1
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 3.0,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.595,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "100716",
+   "nom": "Écrou",
+   "type": "assemblage",
+   "pos": [
+    14.42,
+    60.5,
+    -4.1
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.55,
+     "matiere": "acier"
+    },
+    {
+     "forme": "tore",
+     "d": 0.75,
+     "e": 0.16,
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4,
+    "depl": [
+     0,
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "120926",
+   "nom": "120926",
+   "type": "assemblage",
+   "pos": [
+    21.2,
+    16.9,
+    -18.9
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 1.3,
+     "pos": [
+      0,
+      -0.65,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45499999999999996,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "depl": [
+     0,
+     -5,
+     0
+    ]
+   }
+  },
+  {
+   "id": "117626",
+   "nom": "117626",
+   "type": "assemblage",
+   "pos": [
+    17.6,
+    16.9,
+    17.93
+   ],
+   "dir": [
+    -0.588,
+    0,
+    -0.809
+   ],
+   "elements": [
+    {
+     "forme": "cone",
+     "d": 0.6,
+     "d2": 1.2,
+     "len": 0.35,
+     "pos": [
+      0,
+      -0.17,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.2,
+     "pos": [
+      0,
+      -1.4000000000000001,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.02,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6
+   }
+  },
+  {
+   "id": "107399",
+   "nom": "107399",
+   "type": "assemblage",
+   "pos": [
+    15.05,
+    76.5,
+    -18.5
+   ],
+   "dir": [
+    0,
+    -0.174,
+    -0.985
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.3,
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 0.95,
+     "pos": [
+      0,
+      -0.475,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.27999999999999997,
+     "len": 0.05,
+     "pos": [
+      0,
+      0.32,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 7
+   }
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "pos": [
+    29,
+    0.3,
+    16
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.5,
+     "droit": true,
+     "points": [
+      [
+       -3.3,
+       0,
+       0
+      ],
+      [
+       2.6,
+       0,
+       0
+      ],
+      [
+       3.1,
+       0,
+       0.2
+      ],
+      [
+       3.3,
+       0,
+       0.7
+      ],
+      [
+       3.3,
+       0,
+       2.4
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 2
+   }
+  }
+ ]
+}
