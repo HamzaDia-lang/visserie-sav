@@ -127,6 +127,7 @@
     [/^Notice, (.+)$/, m => 'Instructions, ' + tr(m[1])],
     [/^Notice de montage : (\d+) éditions? enregistrées?\. Un collaborateur peut vous l'imprimer\.$/, m => 'Assembly instructions: ' + m[1] + ' edition' + s2(m[1]) + ' on file. A co-worker can print it for you.'],
     [/^Meuble 3D : cotes des dessins techniques IKEA \(PDoc\) ; démontage dans l'ordre inverse de la notice (.+)\.$/, m => '3D furniture: dimensions from IKEA technical drawings (PDoc); disassembly in the reverse order of instructions ' + m[1] + '.'],
+    [/^Le code ouvre la (\d+)\. Si votre pièce porte un autre numéro \((.+)\), tapez-le sur la page\.$/, m => 'The code opens ' + m[1] + '. If your part carries another number (' + m[2] + '), type it on the page.'],
     [/^Pour votre (.+), IKEA donne aussi (.+) : la même pièce, compatible\.$/, m => 'For your ' + tr(m[1]) + ', IKEA also lists ' + refs(m[2]) + ': the same part, compatible.'],
     [/^Pour votre (.+), IKEA donne la (\d+) et la (\d+) : la même pièce, compatible\. Le comptoir a la (\d+)\.$/, m => 'For your ' + tr(m[1]) + ', IKEA lists ' + m[2] + ' and ' + m[3] + ': the same part, compatible. The counter has ' + m[4] + '.'],
     [/^Pour votre (.+), la notice donne la (\d+) : la même vis, en finition zinguée\. Le comptoir a la (\d+), en noir\.$/, m => 'For your ' + tr(m[1]) + ', the instructions list ' + m[2] + ': the same screw, in a galvanised finish. The counter has ' + m[3] + ', in black.'],

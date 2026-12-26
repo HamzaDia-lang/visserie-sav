@@ -826,7 +826,10 @@ function openPart(from){S.pd=null;S.from=from||"v-ref";quantite(1);$("p-qte").st
 /* écran « à commander » : QR vers la page Visserie d'IKEA.fr, ouverte directement sur la référence (lien ?item= vérifié le 14/12) */
 function commander(ref,nom,img,etat,plus){if(LIA)LIA.evenement("recherche",ref);$("no-ref").textContent=ref;$("no-ref2").textContent="Réf. "+ref;$("no-name").textContent=nom;const im=$("no-img");im.removeAttribute("style");delete im.dataset.sec;im.src=img||("images/"+ref+".webp");
   $("no-etat").textContent=etat||"● Pas en stock au SAV";const pl=$("no-plus");pl.textContent=plus||"";pl.style.display=plus?"":"none";
-  const q=$("qr");q.innerHTML="";try{new QRCode(q,{text:SHOP+ref,width:164,height:164,colorDark:"#0f1c2e",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});}catch(e){q.textContent=SHOP+ref;}
+  /* plusieurs références imprimées ensemble (« a / b ») : le QR ouvre la première, le texte dit que les autres existent */
+  const rs=String(ref).split(" / ").map(x=>x.trim()).filter(Boolean),r1=rs[0]||ref;
+  if(rs.length>1&&!plus){pl.textContent="Le code ouvre la "+r1+". Si votre pièce porte un autre numéro ("+rs.slice(1).join(", ")+"), tapez-le sur la page.";pl.style.display="";}
+  const q=$("qr");q.innerHTML="";try{new QRCode(q,{text:SHOP+r1,width:164,height:164,colorDark:"#0f1c2e",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});}catch(e){q.textContent=SHOP+r1;}
   go("v-no");}
 let envoi=false;
 $("b-yes").addEventListener("click",async()=>{if(envoi)return;const by=$("b-yes");
