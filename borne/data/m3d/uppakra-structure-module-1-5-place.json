@@ -1,0 +1,3712 @@
+{
+"notice": "AA-2641501-2",
+"titre": "UPPÅKRA structure module 1,5 place",
+"sources": {
+"cotes": "dessins PDoc AA-2581597, 2581617, 2581577, 2581637, 2581550, 2581548, 2581564, 2581588, 2581542, 2581669, 2581638, 2581627",
+"montage": "notice AA-2641501-2, pages 3 et 7 à 11"
+},
+"params": {},
+"calc": {},
+"etapes": [
+{
+"titre": "Retirer le coussin d'assise",
+"notice": "hors étapes (coussin posé, page 1)"
+},
+{
+"titre": "Soulever les lattes et les sortir des 4 cales",
+"notice": "étape 4, page 10"
+},
+{
+"titre": "Retirer les 4 vis de la planche avant",
+"notice": "étape 3, page 9"
+},
+{
+"titre": "Retirer les 6 vis arrière et sortir les deux côtés",
+"notice": "étape 2, page 8"
+},
+{
+"titre": "Démonter les 2 équerres avant des côtés",
+"notice": "étape 1, page 7"
+}
+],
+"pieces": [
+{
+"id": "pd-dossier",
+"cle": "dos",
+"nom": "dossier : panneau",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-49.68,
+9.0
+],
+[
+-37.48,
+9.0
+],
+[
+-37.48,
+24.5
+],
+[
+-43.98,
+48.5
+],
+[
+-49.68,
+48.5
+]
+]
+},
+"pos": [
+-52.75,
+0.0,
+0.0
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+}
+},
+{
+"id": "pd-dossier",
+"cle": "m1",
+"nom": "dossier : panneau",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-49.68,
+9.0
+],
+[
+-37.48,
+9.0
+],
+[
+-37.48,
+24.5
+],
+[
+-43.98,
+48.5
+],
+[
+-49.68,
+48.5
+]
+]
+},
+"pos": [
+-17.65,
+0.0,
+0.0
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos"
+},
+{
+"id": "pd-dossier",
+"cle": "m2",
+"nom": "dossier : panneau",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-49.68,
+9.0
+],
+[
+-37.48,
+9.0
+],
+[
+-37.48,
+24.5
+],
+[
+-43.98,
+48.5
+],
+[
+-49.68,
+48.5
+]
+]
+},
+"pos": [
+17.65,
+0.0,
+0.0
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos"
+},
+{
+"id": "pd-dossier",
+"cle": "pdd",
+"nom": "dossier : panneau",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-49.68,
+9.0
+],
+[
+-37.48,
+9.0
+],
+[
+-37.48,
+24.5
+],
+[
+-43.98,
+48.5
+],
+[
+-49.68,
+48.5
+]
+]
+},
+"pos": [
+52.75,
+0.0,
+0.0
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos"
+},
+{
+"id": "pd-dossier",
+"cle": "face",
+"nom": "dossier : face avant garnie",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 107,
+"points": [
+[
+-37.48,
+9.0
+],
+[
+-37.16,
+9.0
+],
+[
+-37.16,
+24.5
+],
+[
+-43.66,
+48.5
+],
+[
+-43.98,
+48.5
+],
+[
+-37.48,
+24.5
+]
+]
+},
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "tissu",
+"couleur": "#CFCDC8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos",
+"dans": [
+"dos",
+"m1",
+"m2",
+"pdd"
+]
+},
+{
+"id": "pd-dossier",
+"cle": "dosf",
+"nom": "dossier : panneau arrière",
+"dims": [
+107.0,
+39.5,
+0.32
+],
+"pos": [
+0.0,
+28.75,
+-49.84
+],
+"matiere": "tissu",
+"couleur": "#CFCDC8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos",
+"dans": [
+"dos",
+"m1",
+"m2",
+"pdd"
+]
+},
+{
+"id": "pd-dossier",
+"cle": "dessus",
+"nom": "dossier : traverse du haut",
+"dims": [
+107.0,
+1.5,
+5.35
+],
+"pos": [
+0.0,
+49.25,
+-47.32
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos"
+},
+{
+"id": "pd-dossier",
+"cle": "bas",
+"nom": "dossier : panneau bas",
+"dims": [
+100.8,
+7.5,
+1.5
+],
+"pos": [
+0.0,
+4.75,
+-38.25
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos"
+},
+{
+"id": "pd-dossier",
+"cle": "c1",
+"nom": "dossier : panneau latéral bas",
+"dims": [
+1.5,
+7.5,
+8.3
+],
+"pos": [
+-49.75,
+4.75,
+-43.15
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos"
+},
+{
+"id": "pd-dossier",
+"cle": "c2",
+"nom": "dossier : panneau latéral bas",
+"dims": [
+1.5,
+7.5,
+8.3
+],
+"pos": [
+49.75,
+4.75,
+-43.15
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"partie": true,
+"suit": "dos"
+},
+{
+"id": "pd-planche",
+"cle": "ar",
+"nom": "planche arrière",
+"dims": [
+107.0,
+7.5,
+2.7
+],
+"pos": [
+0.0,
+4.75,
+-48.65
+],
+"matiere": "bois_brut",
+"couleur": "#B4A48E",
+"demontage": {
+"etape": 5
+},
+"trous": [
+{
+"normale": "-z",
+"r": 1.25,
+"pts": [
+[
+-46.3,
+-2.0,
+-1.35
+],
+[
+-46.3,
+2.0,
+-1.35
+],
+[
+46.3,
+-2.0,
+-1.35
+],
+[
+46.3,
+2.0,
+-1.35
+]
+]
+},
+{
+"normale": "-z",
+"r": 0.35,
+"pts": [
+[
+-47.4,
+0.0,
+-1.35
+],
+[
+47.4,
+0.0,
+-1.35
+]
+]
+}
+],
+"suit": "dos"
+},
+{
+"id": "pd-planche",
+"cle": "av",
+"nom": "planche avant",
+"dims": [
+107.0,
+7.5,
+2.7
+],
+"pos": [
+0.0,
+4.75,
+48.65
+],
+"matiere": "bois_brut",
+"couleur": "#B4A48E",
+"demontage": {
+"etape": 3,
+"depl": [
+0,
+0,
+24
+]
+},
+"trous": [
+{
+"normale": "+z",
+"r": 1.25,
+"pts": [
+[
+-46.3,
+-2.0,
+1.35
+],
+[
+-46.3,
+2.0,
+1.35
+],
+[
+46.3,
+-2.0,
+1.35
+],
+[
+46.3,
+2.0,
+1.35
+]
+]
+},
+{
+"normale": "+z",
+"r": 0.35,
+"pts": [
+[
+-47.4,
+0.0,
+1.35
+],
+[
+47.4,
+0.0,
+1.35
+]
+]
+}
+]
+},
+{
+"id": "pd-cote",
+"cle": "g",
+"nom": "côté",
+"dims": [
+2.7,
+7.5,
+94.0
+],
+"pos": [
+-52.15,
+4.75,
+0.0
+],
+"matiere": "bois_brut",
+"couleur": "#B4A48E",
+"demontage": {
+"etape": 4,
+"depl": [
+-24,
+0,
+0
+]
+},
+"trous": [
+{
+"normale": "-x",
+"r": 1.25,
+"pts": [
+[
+-1.35,
+-2.0,
+-42.8
+],
+[
+-1.35,
+2.0,
+-42.8
+],
+[
+-1.35,
+-2.0,
+42.8
+],
+[
+-1.35,
+2.0,
+42.8
+],
+[
+-1.35,
+0.0,
+-40.1
+]
+]
+},
+{
+"normale": "-x",
+"r": 0.35,
+"pts": [
+[
+-1.35,
+0.0,
+-43.9
+],
+[
+-1.35,
+0.0,
+43.9
+]
+]
+}
+]
+},
+{
+"id": "pd-cote",
+"cle": "d",
+"nom": "côté",
+"dims": [
+2.7,
+7.5,
+94.0
+],
+"pos": [
+52.15,
+4.75,
+0.0
+],
+"matiere": "bois_brut",
+"couleur": "#B4A48E",
+"demontage": {
+"etape": 4,
+"depl": [
+24,
+0,
+0
+]
+},
+"trous": [
+{
+"normale": "+x",
+"r": 1.25,
+"pts": [
+[
+1.35,
+-2.0,
+-42.8
+],
+[
+1.35,
+2.0,
+-42.8
+],
+[
+1.35,
+-2.0,
+42.8
+],
+[
+1.35,
+2.0,
+42.8
+],
+[
+1.35,
+0.0,
+-40.1
+]
+]
+},
+{
+"normale": "+x",
+"r": 0.35,
+"pts": [
+[
+1.35,
+0.0,
+-43.9
+],
+[
+1.35,
+0.0,
+43.9
+]
+]
+}
+]
+},
+{
+"id": "pd-tasseau",
+"cle": "tav",
+"nom": "tasseau des lattes",
+"dims": [
+87.8,
+4.6,
+2.2
+],
+"pos": [
+0.0,
+3.3,
+46.2
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 3
+},
+"suit": "av",
+"trous": [
+{
+"normale": "-y",
+"r": 0.75,
+"pts": [
+[
+-38.4,
+-2.3,
+0
+],
+[
+38.4,
+-2.3,
+0
+]
+]
+}
+]
+},
+{
+"id": "pd-tasseau",
+"cle": "tar",
+"nom": "tasseau des lattes",
+"dims": [
+87.8,
+4.6,
+2.2
+],
+"pos": [
+0.0,
+3.3,
+-36.4
+],
+"matiere": "bois_brut",
+"couleur": "#CDBFA8",
+"demontage": {
+"etape": 5
+},
+"suit": "dos",
+"trous": [
+{
+"normale": "-y",
+"r": 0.75,
+"pts": [
+[
+-38.4,
+-2.3,
+0
+],
+[
+38.4,
+-2.3,
+0
+]
+]
+}
+]
+},
+{
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+-38.4,
+5.6,
+46.2
+],
+"dans": [
+"tav"
+],
+"suit": "av",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.9,
+1.8,
+1.4
+],
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+},
+{
+"forme": "boite",
+"dims": [
+1.3,
+0.4,
+1.4
+],
+"pos": [
+-0.9,
+1.8,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "130718",
+"nom": "vis M6x30",
+"type": "assemblage",
+"pos": [
+-38.4,
+3.6,
+46.2
+],
+"dir": [
+0,
+-1,
+0
+],
+"dans": [
+"tav"
+],
+"suit": "av",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.4,
+"pos": [
+0,
+0.2,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.6,
+"sortie": 7
+}
+},
+{
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+38.4,
+5.6,
+46.2
+],
+"dans": [
+"tav"
+],
+"suit": "av",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.9,
+1.8,
+1.4
+],
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+},
+{
+"forme": "boite",
+"dims": [
+1.3,
+0.4,
+1.4
+],
+"pos": [
+0.9,
+1.8,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "130718",
+"nom": "vis M6x30",
+"type": "assemblage",
+"pos": [
+38.4,
+3.6,
+46.2
+],
+"dir": [
+0,
+-1,
+0
+],
+"dans": [
+"tav"
+],
+"suit": "av",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.4,
+"pos": [
+0,
+0.2,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.6,
+"sortie": 7
+}
+},
+{
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+-38.4,
+5.6,
+-36.4
+],
+"dans": [
+"tar"
+],
+"suit": "dos",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.9,
+1.8,
+1.4
+],
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+},
+{
+"forme": "boite",
+"dims": [
+1.3,
+0.4,
+1.4
+],
+"pos": [
+-0.9,
+1.8,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "130718",
+"nom": "vis M6x30",
+"type": "assemblage",
+"pos": [
+-38.4,
+3.6,
+-36.4
+],
+"dir": [
+0,
+-1,
+0
+],
+"dans": [
+"tar"
+],
+"suit": "dos",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.4,
+"pos": [
+0,
+0.2,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.6,
+"sortie": 7
+}
+},
+{
+"id": "10096286",
+"nom": "cale de lattes",
+"type": "assemblage",
+"pos": [
+38.4,
+5.6,
+-36.4
+],
+"dans": [
+"tar"
+],
+"suit": "dos",
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.9,
+1.8,
+1.4
+],
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+},
+{
+"forme": "boite",
+"dims": [
+1.3,
+0.4,
+1.4
+],
+"pos": [
+0.9,
+1.8,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#2E2F31"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "130718",
+"nom": "vis M6x30",
+"type": "assemblage",
+"pos": [
+38.4,
+3.6,
+-36.4
+],
+"dir": [
+0,
+-1,
+0
+],
+"dans": [
+"tar"
+],
+"suit": "dos",
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.0,
+"len": 0.4,
+"pos": [
+0,
+0.2,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.6,
+"sortie": 7
+}
+},
+{
+"id": "usine-equerre",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+-50.8,
+0.0,
+-47.3
+],
+"dans": [
+"ar",
+"g",
+"bas",
+"c1",
+"c2"
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+6.1,
+8.5,
+0.3
+],
+"pos": [
+3.05,
+4.25,
+0.15
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+8.5,
+6.1
+],
+"pos": [
+0.15,
+4.25,
+3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+6.1,
+0.3,
+6.1
+],
+"pos": [
+3.05,
+0.15,
+3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+}
+],
+"suit": "dos",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "10129514",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+-50.8,
+0.0,
+47.3
+],
+"dans": [
+"av",
+"g",
+"tav"
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+6.1,
+8.5,
+0.3
+],
+"pos": [
+3.05,
+4.25,
+-0.15
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+8.5,
+6.1
+],
+"pos": [
+0.15,
+4.25,
+-3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+6.1,
+0.3,
+6.1
+],
+"pos": [
+3.05,
+0.15,
+-3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+}
+],
+"suit": "g",
+"cle": "eqg",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0,
+"depl": [
+9,
+0,
+6
+]
+}
+},
+{
+"id": "usine-equerre",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+50.8,
+0.0,
+-47.3
+],
+"dans": [
+"ar",
+"d",
+"bas",
+"c1",
+"c2"
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+6.1,
+8.5,
+0.3
+],
+"pos": [
+-3.05,
+4.25,
+0.15
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+8.5,
+6.1
+],
+"pos": [
+-0.15,
+4.25,
+3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+6.1,
+0.3,
+6.1
+],
+"pos": [
+-3.05,
+0.15,
+3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+}
+],
+"suit": "dos",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "10129514",
+"nom": "équerre d'angle",
+"type": "assemblage",
+"pos": [
+50.8,
+0.0,
+47.3
+],
+"dans": [
+"av",
+"d",
+"tav"
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+6.1,
+8.5,
+0.3
+],
+"pos": [
+-3.05,
+4.25,
+-0.15
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+8.5,
+6.1
+],
+"pos": [
+-0.15,
+4.25,
+-3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+},
+{
+"forme": "boite",
+"dims": [
+6.1,
+0.3,
+6.1
+],
+"pos": [
+-3.05,
+0.15,
+-3.05
+],
+"matiere": "plastique_gris",
+"couleur": "#3A3D42"
+}
+],
+"suit": "d",
+"cle": "eqd",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0,
+"depl": [
+-9,
+0,
+6
+]
+}
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-46.3,
+2.75,
+49.575
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 27.0
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-46.3,
+2.75,
+49.65
+],
+"dir": [
+0,
+0,
+1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 36
+}
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-53.075,
+2.75,
+42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 6.0
+},
+"suit": "g"
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-53.15,
+2.75,
+42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 8
+},
+"suit": "g"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-53.075,
+2.75,
+-42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 25.5
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-53.15,
+2.75,
+-42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 34
+}
+},
+{
+"id": "usine-rondelle",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-46.3,
+2.75,
+-49.575
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0.0
+},
+"suit": "dos"
+},
+{
+"id": "usine-vis",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-46.3,
+2.75,
+-49.65
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0
+},
+"suit": "dos"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+46.3,
+2.75,
+49.575
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 27.0
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+46.3,
+2.75,
+49.65
+],
+"dir": [
+0,
+0,
+1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 36
+}
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+53.075,
+2.75,
+42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 6.0
+},
+"suit": "d"
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+53.15,
+2.75,
+42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 8
+},
+"suit": "d"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+53.075,
+2.75,
+-42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 25.5
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+53.15,
+2.75,
+-42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 34
+}
+},
+{
+"id": "usine-rondelle",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+46.3,
+2.75,
+-49.575
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0.0
+},
+"suit": "dos"
+},
+{
+"id": "usine-vis",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+46.3,
+2.75,
+-49.65
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0
+},
+"suit": "dos"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-46.3,
+6.75,
+49.575
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 27.0
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-46.3,
+6.75,
+49.65
+],
+"dir": [
+0,
+0,
+1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 36
+}
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-53.075,
+6.75,
+42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 6.0
+},
+"suit": "g"
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-53.15,
+6.75,
+42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 8
+},
+"suit": "g"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-53.075,
+6.75,
+-42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 25.5
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-53.15,
+6.75,
+-42.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 34
+}
+},
+{
+"id": "usine-rondelle",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-46.3,
+6.75,
+-49.575
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0.0
+},
+"suit": "dos"
+},
+{
+"id": "usine-vis",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-46.3,
+6.75,
+-49.65
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0
+},
+"suit": "dos"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+46.3,
+6.75,
+49.575
+],
+"dir": [
+0,
+0,
+1
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 27.0
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+46.3,
+6.75,
+49.65
+],
+"dir": [
+0,
+0,
+1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1.5,
+"sortie": 36
+}
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+53.075,
+6.75,
+42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 6.0
+},
+"suit": "d"
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+53.15,
+6.75,
+42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 8
+},
+"suit": "d"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+53.075,
+6.75,
+-42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 25.5
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+53.15,
+6.75,
+-42.8
+],
+"dir": [
+1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 34
+}
+},
+{
+"id": "usine-rondelle",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+46.3,
+6.75,
+-49.575
+],
+"dir": [
+0,
+0,
+-1
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0.0
+},
+"suit": "dos"
+},
+{
+"id": "usine-vis",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+46.3,
+6.75,
+-49.65
+],
+"dir": [
+0,
+0,
+-1
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1.5,
+"sortie": 0
+},
+"suit": "dos"
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+-53.075,
+4.75,
+-40.1
+],
+"dir": [
+-1,
+0,
+0
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 25.5
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+-53.15,
+4.75,
+-40.1
+],
+"dir": [
+-1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 34
+}
+},
+{
+"id": "100854",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 2.2,
+"e": 0.15,
+"pos": [
+53.075,
+4.75,
+-40.1
+],
+"dir": [
+1,
+0,
+0
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 25.5
+}
+},
+{
+"id": "10098257",
+"nom": "vis M8x35",
+"type": "assemblage",
+"pos": [
+53.15,
+4.75,
+-40.1
+],
+"dir": [
+1,
+0,
+0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 3.5,
+"pos": [
+0,
+-1.75,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0,
+0.225,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"tourne": true
+}
+],
+"demontage": {
+"etape": 4,
+"echelle": 1.5,
+"sortie": 34
+}
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+-41.4,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+}
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+-31.05,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+-20.7,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+-10.35,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+0.0,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+10.35,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+20.7,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+31.05,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "latte",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 5,
+"points": [
+[
+-42.25,
+0
+],
+{
+"q": [
+0,
+2.2,
+42.25,
+0
+]
+},
+[
+42.25,
+1.2
+],
+{
+"q": [
+0,
+3.4,
+-42.25,
+1.2
+]
+}
+]
+},
+"pos": [
+41.4,
+5.6,
+4.95
+],
+"matiere": "bois_brut",
+"couleur": "#D8C8A8",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+},
+"partie": true
+},
+{
+"id": "pd-lattes",
+"nom": "sangle",
+"partie": true,
+"dims": [
+77.8,
+0.1,
+2.1
+],
+"pos": [
+0.0,
+5.55,
+-32.3
+],
+"matiere": "tissu",
+"couleur": "#8E8E8A",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+}
+},
+{
+"id": "pd-lattes",
+"nom": "sangle",
+"partie": true,
+"dims": [
+77.8,
+0.1,
+2.1
+],
+"pos": [
+0.0,
+5.55,
+42.2
+],
+"matiere": "tissu",
+"couleur": "#8E8E8A",
+"demontage": {
+"etape": 2,
+"depl": [
+0,
+36,
+0
+]
+}
+},
+{
+"id": "pd-coussin",
+"nom": "coussin d'assise",
+"forme": "profil",
+"profil": {
+"plan": "xy",
+"ep": 89,
+"points": [
+[
+-50,
+0
+],
+[
+50,
+0
+],
+{
+"q": [
+53,
+0,
+53,
+3
+]
+},
+[
+53,
+19
+],
+{
+"q": [
+53,
+22,
+50,
+22
+]
+},
+[
+-50,
+22
+],
+{
+"q": [
+-53,
+22,
+-53,
+19
+]
+},
+[
+-53,
+3
+],
+{
+"q": [
+-53,
+0,
+-50,
+0
+]
+}
+]
+},
+"pos": [
+0,
+8.5,
+7.3
+],
+"matiere": "tissu",
+"couleur": "#CFCDC8",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+62,
+0
+]
+}
+},
+{
+"id": "111631",
+"nom": "clé à 6 pans 5 mm",
+"type": "assemblage",
+"pos": [
+60.0,
+0.4,
+38.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 12,
+"pos": [
+0.0,
+0.0,
+6.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"rot": [
+90,
+0,
+0
+]
+},
+{
+"forme": "cylindre",
+"d": 0.55,
+"len": 3,
+"pos": [
+1.5,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE",
+"rot": [
+0,
+0,
+90
+]
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "10050800",
+"nom": "poignée de clé",
+"type": "assemblage",
+"pos": [
+68.0,
+0.8,
+40.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "boite",
+"dims": [
+2.4,
+1.6,
+6.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#33363A"
+},
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 2.2,
+"pos": [
+-1.1,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#33363A",
+"rot": [
+0,
+0,
+90
+]
+}
+],
+"demontage": {
+"etape": 3,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "128864",
+"nom": "vis M8x15",
+"type": "assemblage",
+"pos": [
+58.0,
+0.3,
+8.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0.0,
+-0.075,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "128864",
+"nom": "vis M8x15",
+"type": "assemblage",
+"pos": [
+61.6,
+0.3,
+8.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0.0,
+-0.075,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "128864",
+"nom": "vis M8x15",
+"type": "assemblage",
+"pos": [
+65.2,
+0.3,
+8.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0.0,
+-0.075,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "128864",
+"nom": "vis M8x15",
+"type": "assemblage",
+"pos": [
+68.8,
+0.3,
+8.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.7,
+"len": 0.45,
+"pos": [
+0.0,
+-0.075,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0.0,
+0.9,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "10128858",
+"nom": "plaque de liaison",
+"type": "assemblage",
+"pos": [
+64.0,
+0.2,
+-6.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "boite",
+"dims": [
+16.0,
+0.3,
+3.6
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#9AA0A8"
+},
+{
+"forme": "cone",
+"d": 1.6,
+"d2": 0.3,
+"len": 1.4,
+"pos": [
+-3.5,
+0.8,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#9AA0A8"
+},
+{
+"forme": "cone",
+"d": 1.6,
+"d2": 0.3,
+"len": 1.4,
+"pos": [
+3.5,
+0.8,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#9AA0A8"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.15,
+"pos": [
+0.0,
+0.225,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E737A"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+},
+{
+"id": "10128858",
+"nom": "plaque de liaison",
+"type": "assemblage",
+"pos": [
+64.0,
+0.2,
+-13.0
+],
+"outil": true,
+"elements": [
+{
+"forme": "boite",
+"dims": [
+16.0,
+0.3,
+3.6
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#9AA0A8"
+},
+{
+"forme": "cone",
+"d": 1.6,
+"d2": 0.3,
+"len": 1.4,
+"pos": [
+-3.5,
+0.8,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#9AA0A8"
+},
+{
+"forme": "cone",
+"d": 1.6,
+"d2": 0.3,
+"len": 1.4,
+"pos": [
+3.5,
+0.8,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#9AA0A8"
+},
+{
+"forme": "cylindre",
+"d": 1.6,
+"len": 0.15,
+"pos": [
+0.0,
+0.225,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E737A"
+}
+],
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+}
+}
+]
+}
