@@ -44,6 +44,7 @@
     "pas au comptoir": "not at the counter",
     /* fiche de la pièce */
     "Quantité": "Quantity", "C'est bien cette pièce ?": "Is this the right part?",
+    "Laquelle avez-vous ?": "Which one do you have?", "Touchez votre pays. Le premier choix est celui de ce magasin.": "Tap your country. The first choice is this store's.", "Regardez la pièce que vous avez en main, puis touchez celle qui lui ressemble.": "Look at the part you have in hand, then tap the one that looks like it.", "Pas de pièce séparée": "No separate part",
     "Oui, c'est elle": "Yes, that's it", "Non, autre référence": "No, another reference", "Non, revenir au meuble": "No, back to the furniture",
     "Dimensions": "Dimensions", "Matière": "Material", "Référence": "Reference", "Désignation": "Description", "Couleur": "Colour",
     "aucune pour cette couleur": "none for this colour", "Pièce": "Part", "Notice": "Instructions",

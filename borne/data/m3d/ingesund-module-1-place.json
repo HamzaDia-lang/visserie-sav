@@ -1,0 +1,9612 @@
+{
+"notice": "AA-2706110-1",
+"titre": "INGESUND module 1 place",
+"params": {
+"M": 1
+},
+"calc": {},
+"sources": {
+"cotes": "dessins PDoc AA-2701118, 2701121, 2701135, 2701139, 2701144, 2701119, 2701142, 2700758, 2700765, 2700798, 2700814",
+"montage": "notice AA-2706110-1, p.3, 4, 6-19, 24-29, 35"
+},
+"etapes": [
+{
+"titre": "Retirer les dossiers (canapé : débrancher d'abord les câbles)",
+"notice": "module : p.25 (étape 12) ; canapé : p.14-15 et p.11-12"
+},
+{
+"titre": "Module : tiges de liaison. Canapé : patins du dessous",
+"notice": "module : p.19 (étapes 5-6) ; canapé : p.8 (étape 4)"
+},
+{
+"titre": "Module : écarter le voisin. Canapé : tiges du milieu",
+"notice": "module : p.17-18 (étapes 3-4) ; canapé : p.7 (étapes 2-3)"
+},
+{
+"titre": "Module : retirer les patins. Canapé : séparer les 2 places",
+"notice": "module : p.16 (étape 2) ; canapé : p.6 (étape 1)"
+},
+{
+"titre": "Module : dévisser les 4 pieds. Canapé : pièces électriques",
+"notice": "module : p.16 (étape 1) ; canapé : p.35 (information)"
+}
+],
+"pieces": [
+{
+"id": "pd-facade-assise",
+"nom": "panneau avant de l'assise",
+"dims": [
+58.0,
+26.5,
+1.5
+],
+"pos": [
+0.0,
+20.55,
+44.75
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#A98B66",
+"demontage": {
+"etape": 5
+},
+"cle": "fac",
+"dans": [
+"cous"
+]
+},
+{
+"id": "pd-cote-assise",
+"nom": "côté de l'assise",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+44.0,
+7.8
+],
+[
+44.0,
+32.66
+],
+[
+39.18,
+32.66
+],
+[
+-23.95,
+23.7
+],
+[
+-26.32,
+22.91
+],
+[
+-21.76,
+8.9
+],
+{
+"q": [
+-16.37,
+8.3,
+-16.37,
+2.8
+]
+},
+[
+41.55,
+2.8
+],
+[
+41.55,
+5.8
+],
+{
+"q": [
+41.55,
+7.8,
+43.55,
+7.8
+]
+}
+]
+},
+"pos": [
+-27.75,
+0.0,
+0.0
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"cle": "cg",
+"trous": [
+{
+"normale": "-x",
+"r": 0.43,
+"pts": [
+[
+-0.75,
+5.37,
+32.85
+],
+[
+-0.75,
+4.38,
+30.95
+],
+[
+-0.75,
+5.37,
+26.85
+],
+[
+-0.75,
+3.8,
+15.05
+],
+[
+-0.75,
+5.37,
+6.15
+],
+[
+-0.75,
+4.38,
+4.25
+],
+[
+-0.75,
+5.37,
+0.15
+],
+[
+-0.75,
+3.8,
+-3.35
+],
+[
+-0.75,
+22.8,
+-14.45
+],
+[
+-0.75,
+24.3,
+-17.45
+],
+[
+-0.75,
+21.8,
+-18.45
+]
+]
+}
+]
+},
+{
+"id": "pd-bandeau",
+"nom": "bandeau intérieur",
+"dims": [
+1.5,
+5.0,
+45.0
+],
+"pos": [
+-26.25,
+26.0,
+18.55
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"cle": "bd-1"
+},
+{
+"id": "pd-cote-assise",
+"nom": "côté de l'assise",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+44.0,
+7.8
+],
+[
+44.0,
+32.66
+],
+[
+39.18,
+32.66
+],
+[
+-23.95,
+23.7
+],
+[
+-26.32,
+22.91
+],
+[
+-21.76,
+8.9
+],
+{
+"q": [
+-16.37,
+8.3,
+-16.37,
+2.8
+]
+},
+[
+41.55,
+2.8
+],
+[
+41.55,
+5.8
+],
+{
+"q": [
+41.55,
+7.8,
+43.55,
+7.8
+]
+}
+]
+},
+"pos": [
+27.75,
+0.0,
+0.0
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"cle": "cd",
+"trous": [
+{
+"normale": "+x",
+"r": 0.43,
+"pts": [
+[
+0.75,
+5.37,
+32.85
+],
+[
+0.75,
+4.38,
+30.95
+],
+[
+0.75,
+5.37,
+26.85
+],
+[
+0.75,
+3.8,
+15.05
+],
+[
+0.75,
+5.37,
+6.15
+],
+[
+0.75,
+4.38,
+4.25
+],
+[
+0.75,
+5.37,
+0.15
+],
+[
+0.75,
+3.8,
+-3.35
+],
+[
+0.75,
+22.8,
+-14.45
+],
+[
+0.75,
+24.3,
+-17.45
+],
+[
+0.75,
+21.8,
+-18.45
+]
+]
+}
+]
+},
+{
+"id": "pd-bandeau",
+"nom": "bandeau intérieur",
+"dims": [
+1.5,
+5.0,
+45.0
+],
+"pos": [
+26.25,
+26.0,
+18.55
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"cle": "bd1"
+},
+{
+"id": "pd-panneau-arriere",
+"nom": "panneau arrière de l'assise",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 54,
+"points": [
+[
+-23.079,
+13.113
+],
+[
+-26.0,
+22.09
+],
+[
+-24.574,
+22.554
+],
+[
+-21.652,
+13.578
+]
+]
+},
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"dans": [
+"cg",
+"cd"
+]
+},
+{
+"id": "pd-traverse-basse",
+"nom": "traverse basse",
+"dims": [
+54.0,
+2.1,
+4.6
+],
+"pos": [
+0.0,
+3.85,
+39.25
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"cle": "tb0",
+"trous": [
+{
+"normale": "-y",
+"r": 0.52,
+"pts": [
+[
+-23.5,
+-1.05,
+0.0
+],
+[
+23.5,
+-1.05,
+0.0
+]
+]
+}
+]
+},
+{
+"id": "191266",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+-23.5,
+2.8,
+39.25
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 5.0,
+"len": 1.8,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 4.4,
+"len": 0.7,
+"pos": [
+0,
+2.15,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"tours": 6,
+"echelle": 1.6
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+-23.5,
+0.3,
+39.25
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 4,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "191266",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+23.5,
+2.8,
+39.25
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 5.0,
+"len": 1.8,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 4.4,
+"len": 0.7,
+"pos": [
+0,
+2.15,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"tours": 6,
+"echelle": 1.6
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+23.5,
+0.3,
+39.25
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 4,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "pd-traverse-basse",
+"nom": "traverse basse",
+"dims": [
+54.0,
+2.1,
+4.6
+],
+"pos": [
+0.0,
+3.85,
+-13.45
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"cle": "tb1",
+"trous": [
+{
+"normale": "-y",
+"r": 0.52,
+"pts": [
+[
+-23.5,
+-1.05,
+0.0
+],
+[
+23.5,
+-1.05,
+0.0
+]
+]
+}
+]
+},
+{
+"id": "191266",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+-23.5,
+2.8,
+-13.45
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 5.0,
+"len": 1.8,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 4.4,
+"len": 0.7,
+"pos": [
+0,
+2.15,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"tours": 6,
+"echelle": 1.6
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+-23.5,
+0.3,
+-13.45
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 4,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "191266",
+"nom": "pied",
+"type": "assemblage",
+"pos": [
+23.5,
+2.8,
+-13.45
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.8,
+"len": 1.5,
+"pos": [
+0,
+-0.75,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 5.0,
+"len": 1.8,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 4.4,
+"len": 0.7,
+"pos": [
+0,
+2.15,
+0
+],
+"matiere": "plastique_noir",
+"tourne": true
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"sortie": 6,
+"tours": 6,
+"echelle": 1.6
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+23.5,
+0.3,
+-13.45
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 4,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+]
+},
+{
+"id": "pd-tasseau-avant",
+"nom": "tasseau haut avant",
+"dims": [
+54.0,
+2.7,
+6.1
+],
+"pos": [
+0.0,
+28.6,
+37.55
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"estime": true,
+"cle": "tav",
+"dans": [
+"bd-1",
+"bd1"
+]
+},
+{
+"id": "pd-tasseau-arriere",
+"nom": "tasseau haut arrière",
+"dims": [
+54.0,
+2.7,
+2.7
+],
+"pos": [
+0.0,
+21.3,
+-17.45
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"estime": true
+},
+{
+"id": "pd-tasseau-milieu",
+"nom": "tasseau du milieu",
+"dims": [
+54.0,
+2.1,
+2.5
+],
+"pos": [
+0.0,
+17.0,
+18.55
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"estime": true,
+"cle": "tm0"
+},
+{
+"id": "pd-tasseau-milieu",
+"nom": "tasseau du milieu",
+"dims": [
+54.0,
+2.1,
+2.5
+],
+"pos": [
+0.0,
+17.0,
+1.55
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 5
+},
+"estime": true,
+"cle": "tm1"
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+-16.5,
+0.0,
+0.0
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+22.347,
+-17.45
+],
+[
+-1.9,
+22.622,
+-16.586
+],
+[
+-1.9,
+22.622,
+-14.386
+],
+[
+1.9,
+23.172,
+-12.657
+],
+[
+1.9,
+23.172,
+-10.457
+],
+[
+-1.9,
+23.722,
+-8.729
+],
+[
+-1.9,
+23.722,
+-6.529
+],
+[
+1.9,
+24.272,
+-4.8
+],
+[
+1.9,
+24.272,
+-2.6
+],
+[
+-1.9,
+24.822,
+-0.871
+],
+[
+-1.9,
+24.822,
+1.329
+],
+[
+1.9,
+25.372,
+3.057
+],
+[
+1.9,
+25.372,
+5.257
+],
+[
+-1.9,
+25.922,
+6.986
+],
+[
+-1.9,
+25.922,
+9.186
+],
+[
+1.9,
+26.472,
+10.914
+],
+[
+1.9,
+26.472,
+13.114
+],
+[
+-1.9,
+27.022,
+14.843
+],
+[
+-1.9,
+27.022,
+17.043
+],
+[
+1.9,
+27.572,
+18.771
+],
+[
+1.9,
+27.572,
+20.971
+],
+[
+-1.9,
+28.122,
+22.7
+],
+[
+-1.9,
+28.122,
+24.9
+],
+[
+1.9,
+28.672,
+26.629
+],
+[
+1.9,
+28.672,
+28.829
+],
+[
+-1.9,
+29.222,
+30.557
+],
+[
+-1.9,
+29.222,
+32.757
+],
+[
+1.9,
+29.772,
+34.486
+],
+[
+1.9,
+29.772,
+36.686
+],
+[
+0.0,
+30.047,
+37.55
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+-5.5,
+0.0,
+0.0
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+22.347,
+-17.45
+],
+[
+-1.9,
+22.622,
+-16.586
+],
+[
+-1.9,
+22.622,
+-14.386
+],
+[
+1.9,
+23.172,
+-12.657
+],
+[
+1.9,
+23.172,
+-10.457
+],
+[
+-1.9,
+23.722,
+-8.729
+],
+[
+-1.9,
+23.722,
+-6.529
+],
+[
+1.9,
+24.272,
+-4.8
+],
+[
+1.9,
+24.272,
+-2.6
+],
+[
+-1.9,
+24.822,
+-0.871
+],
+[
+-1.9,
+24.822,
+1.329
+],
+[
+1.9,
+25.372,
+3.057
+],
+[
+1.9,
+25.372,
+5.257
+],
+[
+-1.9,
+25.922,
+6.986
+],
+[
+-1.9,
+25.922,
+9.186
+],
+[
+1.9,
+26.472,
+10.914
+],
+[
+1.9,
+26.472,
+13.114
+],
+[
+-1.9,
+27.022,
+14.843
+],
+[
+-1.9,
+27.022,
+17.043
+],
+[
+1.9,
+27.572,
+18.771
+],
+[
+1.9,
+27.572,
+20.971
+],
+[
+-1.9,
+28.122,
+22.7
+],
+[
+-1.9,
+28.122,
+24.9
+],
+[
+1.9,
+28.672,
+26.629
+],
+[
+1.9,
+28.672,
+28.829
+],
+[
+-1.9,
+29.222,
+30.557
+],
+[
+-1.9,
+29.222,
+32.757
+],
+[
+1.9,
+29.772,
+34.486
+],
+[
+1.9,
+29.772,
+36.686
+],
+[
+0.0,
+30.047,
+37.55
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+4.5,
+0.0,
+0.0
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+22.347,
+-17.45
+],
+[
+-1.9,
+22.622,
+-16.586
+],
+[
+-1.9,
+22.622,
+-14.386
+],
+[
+1.9,
+23.172,
+-12.657
+],
+[
+1.9,
+23.172,
+-10.457
+],
+[
+-1.9,
+23.722,
+-8.729
+],
+[
+-1.9,
+23.722,
+-6.529
+],
+[
+1.9,
+24.272,
+-4.8
+],
+[
+1.9,
+24.272,
+-2.6
+],
+[
+-1.9,
+24.822,
+-0.871
+],
+[
+-1.9,
+24.822,
+1.329
+],
+[
+1.9,
+25.372,
+3.057
+],
+[
+1.9,
+25.372,
+5.257
+],
+[
+-1.9,
+25.922,
+6.986
+],
+[
+-1.9,
+25.922,
+9.186
+],
+[
+1.9,
+26.472,
+10.914
+],
+[
+1.9,
+26.472,
+13.114
+],
+[
+-1.9,
+27.022,
+14.843
+],
+[
+-1.9,
+27.022,
+17.043
+],
+[
+1.9,
+27.572,
+18.771
+],
+[
+1.9,
+27.572,
+20.971
+],
+[
+-1.9,
+28.122,
+22.7
+],
+[
+-1.9,
+28.122,
+24.9
+],
+[
+1.9,
+28.672,
+26.629
+],
+[
+1.9,
+28.672,
+28.829
+],
+[
+-1.9,
+29.222,
+30.557
+],
+[
+-1.9,
+29.222,
+32.757
+],
+[
+1.9,
+29.772,
+34.486
+],
+[
+1.9,
+29.772,
+36.686
+],
+[
+0.0,
+30.047,
+37.55
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+15.5,
+0.0,
+0.0
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+22.347,
+-17.45
+],
+[
+-1.9,
+22.622,
+-16.586
+],
+[
+-1.9,
+22.622,
+-14.386
+],
+[
+1.9,
+23.172,
+-12.657
+],
+[
+1.9,
+23.172,
+-10.457
+],
+[
+-1.9,
+23.722,
+-8.729
+],
+[
+-1.9,
+23.722,
+-6.529
+],
+[
+1.9,
+24.272,
+-4.8
+],
+[
+1.9,
+24.272,
+-2.6
+],
+[
+-1.9,
+24.822,
+-0.871
+],
+[
+-1.9,
+24.822,
+1.329
+],
+[
+1.9,
+25.372,
+3.057
+],
+[
+1.9,
+25.372,
+5.257
+],
+[
+-1.9,
+25.922,
+6.986
+],
+[
+-1.9,
+25.922,
+9.186
+],
+[
+1.9,
+26.472,
+10.914
+],
+[
+1.9,
+26.472,
+13.114
+],
+[
+-1.9,
+27.022,
+14.843
+],
+[
+-1.9,
+27.022,
+17.043
+],
+[
+1.9,
+27.572,
+18.771
+],
+[
+1.9,
+27.572,
+20.971
+],
+[
+-1.9,
+28.122,
+22.7
+],
+[
+-1.9,
+28.122,
+24.9
+],
+[
+1.9,
+28.672,
+26.629
+],
+[
+1.9,
+28.672,
+28.829
+],
+[
+-1.9,
+29.222,
+30.557
+],
+[
+-1.9,
+29.222,
+32.757
+],
+[
+1.9,
+29.772,
+34.486
+],
+[
+1.9,
+29.772,
+36.686
+],
+[
+0.0,
+30.047,
+37.55
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-crochet",
+"nom": "crochet de liaison",
+"type": "assemblage",
+"pos": [
+28.5,
+5.37,
+29.85
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.6,
+7.4
+],
+"pos": [
+0.15,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.35,
+1.0,
+2.4
+],
+"pos": [
+0.25,
+0.6,
+0.8
+],
+"matiere": "noir"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"dans": [
+"cd"
+]
+},
+{
+"id": "pd-vis-epaulement",
+"nom": "vis à épaulement",
+"type": "assemblage",
+"pos": [
+-28.5,
+4.38,
+30.95
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.1,
+"pos": [
+0,
+0.55,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 2.2,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 1.2,
+"len": 0.4,
+"pos": [
+0,
+1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"dir": [
+-1,
+0,
+0
+],
+"estime": true
+},
+{
+"id": "pd-crochet",
+"nom": "crochet de liaison",
+"type": "assemblage",
+"pos": [
+28.5,
+5.37,
+3.15
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.3,
+5.6,
+7.4
+],
+"pos": [
+0.15,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.35,
+1.0,
+2.4
+],
+"pos": [
+0.25,
+0.6,
+0.8
+],
+"matiere": "noir"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"dans": [
+"cd"
+]
+},
+{
+"id": "pd-vis-epaulement",
+"nom": "vis à épaulement",
+"type": "assemblage",
+"pos": [
+-28.5,
+4.38,
+4.25
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 1.1,
+"pos": [
+0,
+0.55,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 2.2,
+"len": 0.2,
+"pos": [
+0,
+0.1,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "cylindre",
+"d": 1.2,
+"len": 0.4,
+"pos": [
+0,
+1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"dir": [
+-1,
+0,
+0
+],
+"estime": true
+},
+{
+"id": "pd-coussin",
+"nom": "assise garnie",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 57.6,
+"points": [
+[
+45.5,
+33.8
+],
+[
+44.0,
+41
+],
+{
+"q": [
+42.55,
+45.5,
+32.55,
+45
+]
+},
+[
+-6.45,
+40
+],
+[
+-8.45,
+24.5
+],
+[
+39.25,
+33.6
+]
+]
+},
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"si": "M==1",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 5
+},
+"dans": [
+"cg",
+"cd",
+"tav",
+"bd-1",
+"bd1"
+],
+"cle": "cous"
+},
+{
+"id": "pd-mousse-facade",
+"nom": "mousse de façade",
+"dims": [
+57.6,
+26.5,
+1.0
+],
+"pos": [
+0.0,
+20.55,
+46.0
+],
+"si": "M==1",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 5
+}
+},
+{
+"id": "pd-patte-dossier",
+"nom": "patte du dossier",
+"type": "assemblage",
+"pos": [
+-26.2,
+26.0,
+-18.45
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.4,
+13.0,
+2.4
+],
+"pos": [
+0.0,
+5.0,
+-1.6
+],
+"matiere": "plastique_gris",
+"rot": [
+-18,
+0,
+0
+],
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "pd-patte-dossier",
+"nom": "patte du dossier",
+"type": "assemblage",
+"pos": [
+26.2,
+26.0,
+-18.45
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.4,
+13.0,
+2.4
+],
+"pos": [
+0.0,
+5.0,
+-1.6
+],
+"matiere": "plastique_gris",
+"rot": [
+-18,
+0,
+0
+],
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 5,
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "pd-flanc-dossier",
+"nom": "flanc du dossier",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-14,
+26
+],
+[
+-25.5,
+26
+],
+[
+-45.5,
+85
+],
+[
+-42,
+86.0
+],
+[
+-27,
+49
+],
+{
+"q": [
+-22,
+45,
+-15.5,
+43
+]
+}
+]
+},
+"pos": [
+-27.7,
+0.0,
+0.0
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+]
+},
+"cle": "fl-1",
+"dans": [
+"cg",
+"cd"
+]
+},
+{
+"id": "pd-flanc-dossier",
+"nom": "flanc du dossier",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-14,
+26
+],
+[
+-25.5,
+26
+],
+[
+-45.5,
+85
+],
+[
+-42,
+86.0
+],
+[
+-27,
+49
+],
+{
+"q": [
+-22,
+45,
+-15.5,
+43
+]
+}
+]
+},
+"pos": [
+27.7,
+0.0,
+0.0
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+]
+},
+"cle": "fl1",
+"dans": [
+"cg",
+"cd"
+]
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau haut du dossier",
+"dims": [
+53.9,
+4.6,
+2.2
+],
+"pos": [
+0.0,
+83.0,
+-41.939
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+]
+},
+"rot": [
+-17.850318302216834,
+0,
+0
+],
+"dans": [
+"fl-1",
+"fl1"
+],
+"cle": "ta83"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau du dossier",
+"dims": [
+53.9,
+3.0,
+2.2
+],
+"pos": [
+0.0,
+52.0,
+-31.693
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+]
+},
+"rot": [
+-17.850318302216834,
+0,
+0
+],
+"dans": [
+"fl-1",
+"fl1"
+],
+"cle": "ta52"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau bas du dossier",
+"dims": [
+53.9,
+4.6,
+2.2
+],
+"pos": [
+0.0,
+30.0,
+-24.422
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+]
+},
+"rot": [
+-17.850318302216834,
+0,
+0
+],
+"dans": [
+"fl-1",
+"fl1"
+],
+"cle": "ta30"
+},
+{
+"id": "pd-fond-dossier",
+"nom": "fond en fibres",
+"dims": [
+53.9,
+30.0,
+0.35
+],
+"pos": [
+0.0,
+68.0,
+-38.781
+],
+"si": "M==1",
+"matiere": "bois_brut",
+"couleur": "#A98B66",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+]
+},
+"rot": [
+-17.850318302216834,
+0,
+0
+],
+"dans": [
+"fl-1",
+"fl1"
+]
+},
+{
+"id": "pd-ressort-dossier",
+"nom": "ressort du dossier",
+"type": "assemblage",
+"pos": [
+0.0,
+50.0,
+-29.832
+],
+"si": "M==1",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.3,
+"points": [
+[
+-26.5,
+-1.6,
+0.0
+],
+[
+-24.733,
+1.6,
+0.0
+],
+[
+-22.967,
+-1.6,
+0.0
+],
+[
+-21.2,
+1.6,
+0.0
+],
+[
+-19.433,
+-1.6,
+0.0
+],
+[
+-17.667,
+1.6,
+0.0
+],
+[
+-15.9,
+-1.6,
+0.0
+],
+[
+-14.133,
+1.6,
+0.0
+],
+[
+-12.367,
+-1.6,
+0.0
+],
+[
+-10.6,
+1.6,
+0.0
+],
+[
+-8.833,
+-1.6,
+0.0
+],
+[
+-7.067,
+1.6,
+0.0
+],
+[
+-5.3,
+-1.6,
+0.0
+],
+[
+-3.533,
+1.6,
+0.0
+],
+[
+-1.767,
+-1.6,
+0.0
+],
+[
+0.0,
+1.6,
+0.0
+],
+[
+1.767,
+-1.6,
+0.0
+],
+[
+3.533,
+1.6,
+0.0
+],
+[
+5.3,
+-1.6,
+0.0
+],
+[
+7.067,
+1.6,
+0.0
+],
+[
+8.833,
+-1.6,
+0.0
+],
+[
+10.6,
+1.6,
+0.0
+],
+[
+12.367,
+-1.6,
+0.0
+],
+[
+14.133,
+1.6,
+0.0
+],
+[
+15.9,
+-1.6,
+0.0
+],
+[
+17.667,
+1.6,
+0.0
+],
+[
+19.433,
+-1.6,
+0.0
+],
+[
+21.2,
+1.6,
+0.0
+],
+[
+22.967,
+-1.6,
+0.0
+],
+[
+24.733,
+1.6,
+0.0
+],
+[
+26.5,
+-1.6,
+0.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort-dossier",
+"nom": "ressort du dossier",
+"type": "assemblage",
+"pos": [
+0.0,
+60.0,
+-33.137
+],
+"si": "M==1",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.3,
+"points": [
+[
+-26.5,
+-1.6,
+0.0
+],
+[
+-24.733,
+1.6,
+0.0
+],
+[
+-22.967,
+-1.6,
+0.0
+],
+[
+-21.2,
+1.6,
+0.0
+],
+[
+-19.433,
+-1.6,
+0.0
+],
+[
+-17.667,
+1.6,
+0.0
+],
+[
+-15.9,
+-1.6,
+0.0
+],
+[
+-14.133,
+1.6,
+0.0
+],
+[
+-12.367,
+-1.6,
+0.0
+],
+[
+-10.6,
+1.6,
+0.0
+],
+[
+-8.833,
+-1.6,
+0.0
+],
+[
+-7.067,
+1.6,
+0.0
+],
+[
+-5.3,
+-1.6,
+0.0
+],
+[
+-3.533,
+1.6,
+0.0
+],
+[
+-1.767,
+-1.6,
+0.0
+],
+[
+0.0,
+1.6,
+0.0
+],
+[
+1.767,
+-1.6,
+0.0
+],
+[
+3.533,
+1.6,
+0.0
+],
+[
+5.3,
+-1.6,
+0.0
+],
+[
+7.067,
+1.6,
+0.0
+],
+[
+8.833,
+-1.6,
+0.0
+],
+[
+10.6,
+1.6,
+0.0
+],
+[
+12.367,
+-1.6,
+0.0
+],
+[
+14.133,
+1.6,
+0.0
+],
+[
+15.9,
+-1.6,
+0.0
+],
+[
+17.667,
+1.6,
+0.0
+],
+[
+19.433,
+-1.6,
+0.0
+],
+[
+21.2,
+1.6,
+0.0
+],
+[
+22.967,
+-1.6,
+0.0
+],
+[
+24.733,
+1.6,
+0.0
+],
+[
+26.5,
+-1.6,
+0.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-coussin-dossier",
+"nom": "dossier garni",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 57.6,
+"points": [
+[
+-23,
+39
+],
+[
+-9,
+39
+],
+{
+"q": [
+-10,
+62,
+-24,
+76
+]
+},
+{
+"q": [
+-31,
+86,
+-39,
+86
+]
+},
+[
+-42,
+83
+],
+[
+-28,
+50
+]
+]
+},
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"si": "M==1",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+30,
+-6
+]
+},
+"dans": [
+"fl-1",
+"fl1",
+"ta83",
+"ta52",
+"ta30",
+"cg",
+"cd"
+],
+"estime": true
+},
+{
+"id": "pd-porteur-voisin",
+"nom": "module voisin",
+"type": "assemblage",
+"pos": [
+30.0,
+3.8,
+15.05
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.1,
+0.1,
+0.1
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "tissu",
+"couleur": "#9A9A9A"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 3,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1
+},
+"cle": "porteur",
+"outil": true
+},
+{
+"id": "pd-voisin",
+"nom": "module voisin",
+"dims": [
+1.5,
+29.0,
+62.0
+],
+"pos": [
+29.25,
+17.3,
+7.55
+],
+"si": "M==1",
+"matiere": "tissu",
+"couleur": "#9A9A9A",
+"demontage": {
+"etape": 2,
+"depl": [
+0.02,
+0,
+0
+]
+},
+"suit": "porteur",
+"outil": true,
+"trous": [
+{
+"normale": "+x",
+"r": 0.43,
+"pts": [
+[
+0.75,
+-13.5,
+7.5
+],
+[
+0.75,
+-13.5,
+-10.9
+]
+]
+}
+]
+},
+{
+"id": "100018",
+"nom": "tige filetée M6 x 57",
+"type": "assemblage",
+"pos": [
+28.5,
+3.8,
+15.05
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 5.7,
+"pos": [
+0,
+0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 6,
+"depl": [
+-10,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"outil": true
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+26.925,
+3.8,
+15.05
+],
+"dir": [
+-1,
+0,
+0
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 3,
+"depl": [
+-6,
+0,
+0
+],
+"echelle": 2.5
+},
+"outil": true
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+26.85,
+3.8,
+15.05
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 8,
+"depl": [
+-13,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"outil": true
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+30.075,
+3.8,
+15.05
+],
+"dir": [
+1,
+0,
+0
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 3,
+"echelle": 2.5
+},
+"outil": true,
+"suit": "porteur"
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+30.15,
+3.8,
+15.05
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 8,
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+1,
+0,
+0
+],
+"outil": true,
+"suit": "porteur"
+},
+{
+"id": "100018",
+"nom": "tige filetée M6 x 57",
+"type": "assemblage",
+"pos": [
+28.5,
+3.8,
+-3.35
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 5.7,
+"pos": [
+0,
+0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 6,
+"depl": [
+-10,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"outil": true
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+26.925,
+3.8,
+-3.35
+],
+"dir": [
+-1,
+0,
+0
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 3,
+"depl": [
+-6,
+0,
+0
+],
+"echelle": 2.5
+},
+"outil": true
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+26.85,
+3.8,
+-3.35
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 8,
+"depl": [
+-13,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"outil": true
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+30.075,
+3.8,
+-3.35
+],
+"dir": [
+1,
+0,
+0
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 3,
+"echelle": 2.5
+},
+"outil": true,
+"suit": "porteur"
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+30.15,
+3.8,
+-3.35
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==1",
+"demontage": {
+"etape": 2,
+"sortie": 8,
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+1,
+0,
+0
+],
+"outil": true,
+"suit": "porteur"
+},
+{
+"id": "pd-longeron",
+"nom": "longeron intérieur",
+"dims": [
+3.6,
+6.5,
+69.2
+],
+"pos": [
+-3.3,
+30.0,
+10.7
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hgl3"
+},
+{
+"id": "pd-longeron",
+"nom": "longeron extérieur",
+"dims": [
+3.6,
+6.5,
+69.2
+],
+"pos": [
+-59.2,
+30.0,
+10.7
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hgl59"
+},
+{
+"id": "pd-traverse-assise",
+"nom": "traverse avant",
+"dims": [
+52.3,
+6.5,
+4.6
+],
+"pos": [
+-31.25,
+30.0,
+43.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true
+},
+{
+"id": "pd-traverse-assise",
+"nom": "traverse arrière",
+"dims": [
+52.3,
+6.5,
+4.6
+],
+"pos": [
+-31.25,
+30.0,
+-20.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+-14.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+-25.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+-34.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+-45.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-joue-liaison",
+"nom": "joue de liaison",
+"dims": [
+1.5,
+10.0,
+34.0
+],
+"pos": [
+-0.75,
+22.0,
+11.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hgj",
+"trous": [
+{
+"normale": "+x",
+"r": 0.43,
+"pts": [
+[
+0.75,
+0.0,
+9.2
+],
+[
+0.75,
+0.0,
+-9.2
+]
+]
+}
+]
+},
+{
+"id": "pd-repose-pied",
+"nom": "panneau du repose-pieds",
+"dims": [
+58.8,
+24.0,
+1.5
+],
+"pos": [
+-31.0,
+19.0,
+46.1
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#A98B66",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"trous": [
+{
+"normale": "+z",
+"r": 0.43,
+"pts": [
+[
+-22.6,
+6.5,
+0.75
+],
+[
+-22.6,
+-1.1,
+0.75
+],
+[
+22.6,
+6.5,
+0.75
+],
+[
+22.6,
+-1.1,
+0.75
+]
+]
+},
+{
+"normale": "+z",
+"r": 1.0,
+"pts": [
+[
+0,
+9,
+0.75
+]
+]
+}
+]
+},
+{
+"id": "pd-mousse-repose-pied",
+"nom": "mousse du repose-pieds",
+"dims": [
+60.6,
+26.0,
+1.1
+],
+"pos": [
+-30.8,
+19.0,
+47.45
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+}
+},
+{
+"id": "pd-rail-sol",
+"nom": "rail de sol",
+"dims": [
+58.0,
+2.0,
+4.5
+],
+"pos": [
+-31.0,
+4.3,
+39.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hgr0"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+-7.0,
+3.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+-7.0,
+0.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hgr0"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+-55.0,
+3.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+-55.0,
+0.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hgr0"
+},
+{
+"id": "pd-rail-sol",
+"nom": "rail de sol",
+"dims": [
+58.0,
+2.0,
+4.5
+],
+"pos": [
+-31.0,
+4.3,
+-14.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hgr1"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+-7.0,
+3.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+-7.0,
+0.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hgr1"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+-55.0,
+3.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+-55.0,
+0.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hgr1"
+},
+{
+"id": "pd-barre-mecanisme",
+"nom": "barre du mécanisme",
+"type": "assemblage",
+"pos": [
+-13.0,
+6.0,
+12.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+2.0,
+1.4,
+56.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+12.0
+],
+"matiere": "plastique_gris",
+"rot": [
+30,
+0,
+0
+],
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+-14.0
+],
+"matiere": "plastique_gris",
+"rot": [
+-30,
+0,
+0
+],
+"couleur": "#6B7077"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "pd-barre-mecanisme",
+"nom": "barre du mécanisme",
+"type": "assemblage",
+"pos": [
+-49.0,
+6.0,
+12.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+2.0,
+1.4,
+56.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+12.0
+],
+"matiere": "plastique_gris",
+"rot": [
+30,
+0,
+0
+],
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+-14.0
+],
+"matiere": "plastique_gris",
+"rot": [
+-30,
+0,
+0
+],
+"couleur": "#6B7077"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "pd-patte-sol",
+"nom": "patte arrière du mécanisme",
+"type": "assemblage",
+"pos": [
+-13.0,
+0.3,
+-24.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.5,
+16.0
+],
+"pos": [
+0.0,
+0.25,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#8E939A"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"cle": "hgp"
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+-13.0,
+0.02,
+-29.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+-4
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hgp",
+"estime": true
+},
+{
+"id": "pd-accoudoir-g",
+"nom": "accoudoir",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 12.0,
+"points": [
+[
+47.5,
+13.6
+],
+[
+47.5,
+54
+],
+{
+"q": [
+47.5,
+58,
+42.0,
+58
+]
+},
+[
+-37.3,
+58
+],
+[
+-23.900000000000006,
+4.6
+]
+]
+},
+"pos": [
+-67.3,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#BDBBB6",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"cle": "hga"
+},
+{
+"id": "pd-manchette-g",
+"nom": "rouleau d'accoudoir",
+"type": "assemblage",
+"pos": [
+-70.37,
+54.19,
+5.35
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 14.5,
+"len": 84.4,
+"pos": [
+0,
+0,
+0
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#C9C7C2"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"dans": [
+"hga"
+]
+},
+{
+"id": "pd-coussin-g",
+"nom": "assise garnie",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 59.6,
+"points": [
+[
+48.0,
+33.3
+],
+[
+48.0,
+42
+],
+{
+"q": [
+47.0,
+47.5,
+40.0,
+47
+]
+},
+[
+-16.0,
+42
+],
+[
+-16.0,
+33.3
+]
+]
+},
+"pos": [
+-31.1,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 4,
+"depl": [
+-13,
+0,
+0
+]
+},
+"estime": true
+},
+{
+"id": "pd-flanc-dossier",
+"nom": "flanc du dossier",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-16.0,
+33.5
+],
+[
+-27.0,
+33.5
+],
+[
+-47.0,
+84
+],
+[
+-43.5,
+85.13
+],
+[
+-29.0,
+52
+],
+{
+"q": [
+-25.0,
+48,
+-18.0,
+46
+]
+}
+]
+},
+"pos": [
+-58.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+-13,
+32,
+-6
+]
+},
+"cle": "hgf-1"
+},
+{
+"id": "pd-flanc-dossier",
+"nom": "flanc du dossier",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-16.0,
+33.5
+],
+[
+-27.0,
+33.5
+],
+[
+-47.0,
+84
+],
+[
+-43.5,
+85.13
+],
+[
+-29.0,
+52
+],
+{
+"q": [
+-25.0,
+48,
+-18.0,
+46
+]
+}
+]
+},
+"pos": [
+-3.3,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+-13,
+32,
+-6
+]
+},
+"cle": "hgf1"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau haut du dossier",
+"dims": [
+53.9,
+4.0,
+2.2
+],
+"pos": [
+-31.0,
+82.0,
+-43.808
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+-13,
+32,
+-6
+]
+},
+"dans": [
+"hgf-1",
+"hgf1"
+],
+"cle": "hgt82"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau du dossier",
+"dims": [
+53.9,
+4.0,
+2.2
+],
+"pos": [
+-31.0,
+56.0,
+-33.511
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+-13,
+32,
+-6
+]
+},
+"dans": [
+"hgf-1",
+"hgf1"
+],
+"cle": "hgt56"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau bas du dossier",
+"dims": [
+53.9,
+4.0,
+2.2
+],
+"pos": [
+-31.0,
+37.0,
+-25.986
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+-13,
+32,
+-6
+]
+},
+"dans": [
+"hgf-1",
+"hgf1"
+],
+"cle": "hgt37"
+},
+{
+"id": "pd-fond-dossier",
+"nom": "panneau arrière du dossier",
+"dims": [
+53.9,
+26.0,
+0.8
+],
+"pos": [
+-31.0,
+68.0,
+-40.063
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#A98B66",
+"demontage": {
+"etape": 1,
+"depl": [
+-13,
+32,
+-6
+]
+},
+"rot": [
+-21.6,
+0,
+0
+],
+"dans": [
+"hgf-1",
+"hgf1"
+]
+},
+{
+"id": "pd-coussin-dossier",
+"nom": "dossier garni",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 59.4,
+"points": [
+[
+-25.0,
+40
+],
+[
+-12.0,
+40
+],
+{
+"q": [
+-13.0,
+66,
+-26.0,
+78
+]
+},
+{
+"q": [
+-33.0,
+85,
+-41.0,
+85.1
+]
+},
+[
+-44.0,
+82
+],
+[
+-30.0,
+54
+]
+]
+},
+"pos": [
+-31.0,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 1,
+"depl": [
+-13,
+32,
+-6
+]
+},
+"estime": true,
+"dans": [
+"hgf-1",
+"hgf1",
+"hgt82",
+"hgt56",
+"hgt37"
+]
+},
+{
+"id": "10224425",
+"nom": "moteur de relevage",
+"type": "assemblage",
+"pos": [
+-31.0,
+12.0,
+18.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+2.4,
+2.4,
+36.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+7.0,
+7.0,
+9.0
+],
+"pos": [
+0.0,
+-1.5,
+14.0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 5.5,
+"len": 8,
+"pos": [
+5,
+-1.5,
+14
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "acier",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+3.0,
+4.0
+],
+"pos": [
+0.0,
+0.0,
+-19.0
+],
+"matiere": "noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 5,
+"depl": [
+0,
+-16,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"suit": "hgl3"
+},
+{
+"id": "10222391",
+"nom": "boîtier de commande",
+"type": "assemblage",
+"pos": [
+-31.0,
+23.0,
+-12.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+14.0,
+4.0,
+6.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+3.0,
+2.0,
+3.0
+],
+"pos": [
+8.5,
+0.0,
+0.0
+],
+"matiere": "noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 5,
+"depl": [
+0,
+-24,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"suit": "hgl3"
+},
+{
+"id": "10219540",
+"nom": "interrupteur",
+"type": "assemblage",
+"pos": [
+-60.9,
+45.0,
+36.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.9,
+3.2,
+8.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+1.4,
+1.4
+],
+"pos": [
+0.6,
+0.0,
+1.8
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+1.4,
+1.4
+],
+"pos": [
+0.6,
+0.0,
+-1.8
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 5,
+"depl": [
+0,
+14,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"suit": "hgl3"
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+-1.575,
+22.0,
+20.2
+],
+"dir": [
+-1,
+0,
+0
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 3,
+"depl": [
+-4,
+0,
+0
+],
+"echelle": 2.5
+},
+"suit": "hgj",
+"estime": true
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+-1.65,
+22.0,
+20.2
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+-4,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"suit": "hgj",
+"estime": true
+},
+{
+"id": "100018",
+"nom": "tige filetée M6 x 57",
+"type": "assemblage",
+"pos": [
+0.0,
+22.0,
+20.2
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 5.7,
+"pos": [
+0,
+0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 12,
+"depl": [
+0,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"estime": true
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+-1.575,
+22.0,
+1.8
+],
+"dir": [
+-1,
+0,
+0
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 3,
+"depl": [
+-4,
+0,
+0
+],
+"echelle": 2.5
+},
+"suit": "hgj",
+"estime": true
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+-1.65,
+22.0,
+1.8
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+-4,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"suit": "hgj",
+"estime": true
+},
+{
+"id": "100018",
+"nom": "tige filetée M6 x 57",
+"type": "assemblage",
+"pos": [
+0.0,
+22.0,
+1.8
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 0.6,
+"len": 5.7,
+"pos": [
+0,
+0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#C4C8CE",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+-0.0,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.6,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+0.9,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.2,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.5,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+1.8,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.1,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.4,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+},
+{
+"forme": "cylindre",
+"d": 0.68,
+"len": 0.12,
+"pos": [
+0,
+2.7,
+0
+],
+"matiere": "acier",
+"couleur": "#8E939A",
+"tourne": true
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 12,
+"depl": [
+0,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+-1,
+0,
+0
+],
+"estime": true
+},
+{
+"id": "pd-longeron",
+"nom": "longeron intérieur",
+"dims": [
+3.6,
+6.5,
+69.2
+],
+"pos": [
+3.3,
+30.0,
+10.7
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hdl3"
+},
+{
+"id": "pd-longeron",
+"nom": "longeron extérieur",
+"dims": [
+3.6,
+6.5,
+69.2
+],
+"pos": [
+59.2,
+30.0,
+10.7
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hdl59"
+},
+{
+"id": "pd-traverse-assise",
+"nom": "traverse avant",
+"dims": [
+52.3,
+6.5,
+4.6
+],
+"pos": [
+31.25,
+30.0,
+43.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true
+},
+{
+"id": "pd-traverse-assise",
+"nom": "traverse arrière",
+"dims": [
+52.3,
+6.5,
+4.6
+],
+"pos": [
+31.25,
+30.0,
+-20.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+14.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+25.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+34.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-ressort",
+"nom": "ressort",
+"type": "assemblage",
+"pos": [
+45.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.38,
+"points": [
+[
+0.0,
+31.5,
+-18.0
+],
+[
+-1.9,
+31.5,
+-17.073
+],
+[
+-1.9,
+31.5,
+-14.713
+],
+[
+1.9,
+31.5,
+-12.859
+],
+[
+1.9,
+31.5,
+-10.499
+],
+[
+-1.9,
+31.5,
+-8.644
+],
+[
+-1.9,
+31.5,
+-6.284
+],
+[
+1.9,
+31.5,
+-4.43
+],
+[
+1.9,
+31.5,
+-2.07
+],
+[
+-1.9,
+31.5,
+-0.216
+],
+[
+-1.9,
+31.5,
+2.144
+],
+[
+1.9,
+31.5,
+3.999
+],
+[
+1.9,
+31.5,
+6.359
+],
+[
+-1.9,
+31.5,
+8.213
+],
+[
+-1.9,
+31.5,
+10.573
+],
+[
+1.9,
+31.5,
+12.427
+],
+[
+1.9,
+31.5,
+14.787
+],
+[
+-1.9,
+31.5,
+16.641
+],
+[
+-1.9,
+31.5,
+19.001
+],
+[
+1.9,
+31.5,
+20.856
+],
+[
+1.9,
+31.5,
+23.216
+],
+[
+-1.9,
+31.5,
+25.07
+],
+[
+-1.9,
+31.5,
+27.43
+],
+[
+1.9,
+31.5,
+29.284
+],
+[
+1.9,
+31.5,
+31.644
+],
+[
+-1.9,
+31.5,
+33.499
+],
+[
+-1.9,
+31.5,
+35.859
+],
+[
+1.9,
+31.5,
+37.713
+],
+[
+1.9,
+31.5,
+40.073
+],
+[
+0.0,
+31.5,
+41.0
+]
+],
+"matiere": "plastique_gris",
+"couleur": "#55595F"
+}
+]
+},
+{
+"id": "pd-joue-liaison",
+"nom": "joue de liaison",
+"dims": [
+1.5,
+10.0,
+34.0
+],
+"pos": [
+0.75,
+22.0,
+11.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hdj",
+"trous": [
+{
+"normale": "-x",
+"r": 0.43,
+"pts": [
+[
+-0.75,
+0.0,
+9.2
+],
+[
+-0.75,
+0.0,
+-9.2
+]
+]
+}
+]
+},
+{
+"id": "pd-repose-pied",
+"nom": "panneau du repose-pieds",
+"dims": [
+58.8,
+24.0,
+1.5
+],
+"pos": [
+31.0,
+19.0,
+46.1
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#A98B66",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"trous": [
+{
+"normale": "+z",
+"r": 0.43,
+"pts": [
+[
+-22.6,
+6.5,
+0.75
+],
+[
+-22.6,
+-1.1,
+0.75
+],
+[
+22.6,
+6.5,
+0.75
+],
+[
+22.6,
+-1.1,
+0.75
+]
+]
+},
+{
+"normale": "+z",
+"r": 1.0,
+"pts": [
+[
+0,
+9,
+0.75
+]
+]
+}
+]
+},
+{
+"id": "pd-mousse-repose-pied",
+"nom": "mousse du repose-pieds",
+"dims": [
+60.6,
+26.0,
+1.1
+],
+"pos": [
+30.8,
+19.0,
+47.45
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+}
+},
+{
+"id": "pd-rail-sol",
+"nom": "rail de sol",
+"dims": [
+58.0,
+2.0,
+4.5
+],
+"pos": [
+31.0,
+4.3,
+39.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hdr0"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+7.0,
+3.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+7.0,
+0.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hdr0"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+55.0,
+3.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+55.0,
+0.3,
+39.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hdr0"
+},
+{
+"id": "pd-rail-sol",
+"nom": "rail de sol",
+"dims": [
+58.0,
+2.0,
+4.5
+],
+"pos": [
+31.0,
+4.3,
+-14.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true,
+"cle": "hdr1"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+7.0,
+3.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+7.0,
+0.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hdr1"
+},
+{
+"id": "pd-plot",
+"nom": "pied rond d'usine",
+"type": "assemblage",
+"pos": [
+55.0,
+3.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 5,
+"len": 3.0,
+"pos": [
+0,
+-1.5,
+0
+],
+"matiere": "plastique_noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+55.0,
+0.3,
+-14.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+0
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hdr1"
+},
+{
+"id": "pd-barre-mecanisme",
+"nom": "barre du mécanisme",
+"type": "assemblage",
+"pos": [
+13.0,
+6.0,
+12.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+2.0,
+1.4,
+56.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+12.0
+],
+"matiere": "plastique_gris",
+"rot": [
+30,
+0,
+0
+],
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+-14.0
+],
+"matiere": "plastique_gris",
+"rot": [
+-30,
+0,
+0
+],
+"couleur": "#6B7077"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "pd-barre-mecanisme",
+"nom": "barre du mécanisme",
+"type": "assemblage",
+"pos": [
+49.0,
+6.0,
+12.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+2.0,
+1.4,
+56.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+12.0
+],
+"matiere": "plastique_gris",
+"rot": [
+30,
+0,
+0
+],
+"couleur": "#6B7077"
+},
+{
+"forme": "boite",
+"dims": [
+1.2,
+16.0,
+2.5
+],
+"pos": [
+0.0,
+8.6,
+-14.0
+],
+"matiere": "plastique_gris",
+"rot": [
+-30,
+0,
+0
+],
+"couleur": "#6B7077"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true
+},
+{
+"id": "pd-patte-sol",
+"nom": "patte arrière du mécanisme",
+"type": "assemblage",
+"pos": [
+13.0,
+0.3,
+-24.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+3.0,
+0.5,
+16.0
+],
+"pos": [
+0.0,
+0.25,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#8E939A"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"cle": "hdp"
+},
+{
+"id": "10002300",
+"nom": "patin feutre hexagonal",
+"type": "assemblage",
+"pos": [
+13.0,
+0.02,
+-29.0
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 3.8,
+"len": 0.3,
+"pos": [
+0,
+0.15,
+0
+],
+"matiere": "plastique_gris",
+"couleur": "#6E7074"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 2,
+"sortie": 4,
+"depl": [
+0,
+-7,
+-4
+],
+"echelle": 1.8
+},
+"dir": [
+0,
+-1,
+0
+],
+"suit": "hdp",
+"estime": true
+},
+{
+"id": "pd-accoudoir-d",
+"nom": "accoudoir",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 12.0,
+"points": [
+[
+47.5,
+13.6
+],
+[
+47.5,
+54
+],
+{
+"q": [
+47.5,
+58,
+42.0,
+58
+]
+},
+[
+-37.3,
+58
+],
+[
+-23.900000000000006,
+4.6
+]
+]
+},
+"pos": [
+67.3,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#BDBBB6",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"cle": "hda"
+},
+{
+"id": "pd-manchette-d",
+"nom": "rouleau d'accoudoir",
+"type": "assemblage",
+"pos": [
+70.37,
+54.19,
+5.35
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 14.5,
+"len": 84.4,
+"pos": [
+0,
+0,
+0
+],
+"rot": [
+90,
+0,
+0
+],
+"matiere": "tissu",
+"couleur": "#C9C7C2"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"dans": [
+"hda"
+]
+},
+{
+"id": "pd-coussin-d",
+"nom": "assise garnie",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 59.6,
+"points": [
+[
+48.0,
+33.3
+],
+[
+48.0,
+42
+],
+{
+"q": [
+47.0,
+47.5,
+40.0,
+47
+]
+},
+[
+-16.0,
+42
+],
+[
+-16.0,
+33.3
+]
+]
+},
+"pos": [
+31.1,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 4,
+"depl": [
+13,
+0,
+0
+]
+},
+"estime": true
+},
+{
+"id": "pd-flanc-dossier",
+"nom": "flanc du dossier",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-16.0,
+33.5
+],
+[
+-27.0,
+33.5
+],
+[
+-47.0,
+84
+],
+[
+-43.5,
+85.13
+],
+[
+-29.0,
+52
+],
+{
+"q": [
+-25.0,
+48,
+-18.0,
+46
+]
+}
+]
+},
+"pos": [
+3.3,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+13,
+32,
+-6
+]
+},
+"cle": "hdf-1"
+},
+{
+"id": "pd-flanc-dossier",
+"nom": "flanc du dossier",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 1.5,
+"points": [
+[
+-16.0,
+33.5
+],
+[
+-27.0,
+33.5
+],
+[
+-47.0,
+84
+],
+[
+-43.5,
+85.13
+],
+[
+-29.0,
+52
+],
+{
+"q": [
+-25.0,
+48,
+-18.0,
+46
+]
+}
+]
+},
+"pos": [
+58.7,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+13,
+32,
+-6
+]
+},
+"cle": "hdf1"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau haut du dossier",
+"dims": [
+53.9,
+4.0,
+2.2
+],
+"pos": [
+31.0,
+82.0,
+-43.808
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+13,
+32,
+-6
+]
+},
+"dans": [
+"hdf-1",
+"hdf1"
+],
+"cle": "hdt82"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau du dossier",
+"dims": [
+53.9,
+4.0,
+2.2
+],
+"pos": [
+31.0,
+56.0,
+-33.511
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+13,
+32,
+-6
+]
+},
+"dans": [
+"hdf-1",
+"hdf1"
+],
+"cle": "hdt56"
+},
+{
+"id": "pd-tasseau-dossier",
+"nom": "tasseau bas du dossier",
+"dims": [
+53.9,
+4.0,
+2.2
+],
+"pos": [
+31.0,
+37.0,
+-25.986
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#C9A77A",
+"demontage": {
+"etape": 1,
+"depl": [
+13,
+32,
+-6
+]
+},
+"dans": [
+"hdf-1",
+"hdf1"
+],
+"cle": "hdt37"
+},
+{
+"id": "pd-fond-dossier",
+"nom": "panneau arrière du dossier",
+"dims": [
+53.9,
+26.0,
+0.8
+],
+"pos": [
+31.0,
+68.0,
+-40.063
+],
+"si": "M==2",
+"matiere": "bois_brut",
+"couleur": "#A98B66",
+"demontage": {
+"etape": 1,
+"depl": [
+13,
+32,
+-6
+]
+},
+"rot": [
+-21.6,
+0,
+0
+],
+"dans": [
+"hdf-1",
+"hdf1"
+]
+},
+{
+"id": "pd-coussin-dossier",
+"nom": "dossier garni",
+"forme": "profil",
+"profil": {
+"plan": "zy",
+"ep": 59.4,
+"points": [
+[
+-25.0,
+40
+],
+[
+-12.0,
+40
+],
+{
+"q": [
+-13.0,
+66,
+-26.0,
+78
+]
+},
+{
+"q": [
+-33.0,
+85,
+-41.0,
+85.1
+]
+},
+[
+-44.0,
+82
+],
+[
+-30.0,
+54
+]
+]
+},
+"pos": [
+31.0,
+0.0,
+0.0
+],
+"si": "M==2",
+"matiere": "tissu",
+"couleur": "#C9C7C2",
+"demontage": {
+"etape": 1,
+"depl": [
+13,
+32,
+-6
+]
+},
+"estime": true,
+"dans": [
+"hdf-1",
+"hdf1",
+"hdt82",
+"hdt56",
+"hdt37"
+]
+},
+{
+"id": "10224425",
+"nom": "moteur de relevage",
+"type": "assemblage",
+"pos": [
+31.0,
+12.0,
+18.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+2.4,
+2.4,
+36.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+7.0,
+7.0,
+9.0
+],
+"pos": [
+0.0,
+-1.5,
+14.0
+],
+"matiere": "noir"
+},
+{
+"forme": "cylindre",
+"d": 5.5,
+"len": 8,
+"pos": [
+5,
+-1.5,
+14
+],
+"rot": [
+0,
+0,
+90
+],
+"matiere": "acier",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+4.0,
+3.0,
+4.0
+],
+"pos": [
+0.0,
+0.0,
+-19.0
+],
+"matiere": "noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 5,
+"depl": [
+0,
+-16,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"suit": "hdl3"
+},
+{
+"id": "10222391",
+"nom": "boîtier de commande",
+"type": "assemblage",
+"pos": [
+31.0,
+23.0,
+-12.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+14.0,
+4.0,
+6.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+3.0,
+2.0,
+3.0
+],
+"pos": [
+8.5,
+0.0,
+0.0
+],
+"matiere": "noir"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 5,
+"depl": [
+0,
+-24,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"suit": "hdl3"
+},
+{
+"id": "10219540",
+"nom": "interrupteur",
+"type": "assemblage",
+"pos": [
+60.9,
+45.0,
+36.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+0.9,
+3.2,
+8.0
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+1.4,
+1.4
+],
+"pos": [
+-0.6,
+0.0,
+1.8
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+1.4,
+1.4
+],
+"pos": [
+-0.6,
+0.0,
+-1.8
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 5,
+"depl": [
+0,
+14,
+0
+],
+"echelle": 1,
+"sortie": 0
+},
+"estime": true,
+"suit": "hdl3"
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+1.575,
+22.0,
+20.2
+],
+"dir": [
+1,
+0,
+0
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 3,
+"depl": [
+4,
+0,
+0
+],
+"echelle": 2.5
+},
+"suit": "hdj",
+"estime": true
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+1.65,
+22.0,
+20.2
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+4,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+1,
+0,
+0
+],
+"suit": "hdj",
+"estime": true
+},
+{
+"id": "100828",
+"nom": "rondelle",
+"type": "rondelle",
+"d": 1.2,
+"e": 0.15,
+"pos": [
+1.575,
+22.0,
+1.8
+],
+"dir": [
+1,
+0,
+0
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 3,
+"depl": [
+4,
+0,
+0
+],
+"echelle": 2.5
+},
+"suit": "hdj",
+"estime": true
+},
+{
+"id": "100726",
+"nom": "écrou papillon M6",
+"type": "assemblage",
+"pos": [
+1.65,
+22.0,
+1.8
+],
+"elements": [
+{
+"forme": "cylindre",
+"d": 1.1,
+"len": 0.6,
+"pos": [
+0,
+0.3,
+0
+],
+"matiere": "acier",
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+-30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+},
+{
+"forme": "boite",
+"dims": [
+0.25,
+1.2,
+0.9
+],
+"pos": [
+-0.85,
+0.8,
+0.0
+],
+"matiere": "acier",
+"rot": [
+0,
+0,
+30
+],
+"tourne": true,
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 3,
+"sortie": 6,
+"depl": [
+4,
+0,
+0
+],
+"tours": 6,
+"echelle": 2
+},
+"dir": [
+1,
+0,
+0
+],
+"suit": "hdj",
+"estime": true
+},
+{
+"id": "10224337",
+"nom": "câble en Y",
+"type": "assemblage",
+"pos": [
+0,
+0,
+0
+],
+"si": "M==2",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+0,
+-14
+],
+"echelle": 1
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.6,
+"points": [
+[
+-31.0,
+6.0,
+-22.0
+],
+[
+-22.0,
+0.6,
+-52.0
+],
+[
+-8.0,
+0.6,
+-57.0
+],
+[
+0.0,
+0.6,
+-58.0
+],
+[
+8.0,
+0.6,
+-57.0
+],
+[
+22.0,
+0.6,
+-52.0
+],
+[
+31.0,
+6.0,
+-22.0
+]
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+3.0,
+1.4,
+1.6
+],
+"pos": [
+-31.0,
+1.0,
+-22.0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+3.0,
+1.4,
+1.6
+],
+"pos": [
+31.0,
+1.0,
+-22.0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+3.0,
+1.4,
+1.6
+],
+"pos": [
+0.0,
+1.0,
+-58.0
+],
+"matiere": "noir"
+}
+],
+"estime": true
+},
+{
+"id": "10224286",
+"nom": "bloc d'alimentation",
+"type": "assemblage",
+"pos": [
+22.0,
+2.2,
+-62.0
+],
+"elements": [
+{
+"forme": "boite",
+"dims": [
+18.0,
+4.4,
+7.5
+],
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"matiere": "noir"
+},
+{
+"forme": "boite",
+"dims": [
+0.3,
+1.2,
+2.0
+],
+"pos": [
+9.1,
+0.0,
+0.0
+],
+"matiere": "plastique_gris",
+"couleur": "#C4C8CE"
+}
+],
+"si": "M==2",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+0,
+-26
+],
+"echelle": 1
+},
+"estime": true
+},
+{
+"id": "pd-cable-alim",
+"nom": "câble du bloc",
+"type": "assemblage",
+"pos": [
+0,
+0,
+0
+],
+"si": "M==2",
+"demontage": {
+"etape": 1,
+"depl": [
+0,
+0,
+-20
+],
+"echelle": 1
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.6,
+"points": [
+[
+0.0,
+0.6,
+-58.0
+],
+[
+5.0,
+0.6,
+-63.0
+],
+[
+13.0,
+1.5,
+-62.0
+]
+],
+"matiere": "noir"
+}
+],
+"estime": true
+},
+{
+"id": "pd-cordon",
+"nom": "cordon secteur",
+"type": "assemblage",
+"pos": [
+0,
+0,
+0
+],
+"si": "M==2",
+"demontage": {
+"etape": 1,
+"depl": [
+8,
+0,
+-26
+],
+"echelle": 1
+},
+"elements": [
+{
+"forme": "courbe",
+"d": 0.6,
+"points": [
+[
+31.0,
+2.0,
+-62.0
+],
+[
+40.0,
+0.6,
+-61.0
+],
+[
+46.0,
+0.6,
+-66.0
+],
+[
+40.0,
+0.6,
+-72.0
+],
+[
+50.0,
+0.6,
+-74.0
+]
+],
+"matiere": "noir"
+}
+],
+"estime": true
+}
+]
+}

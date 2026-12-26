@@ -1,0 +1,304 @@
+{
+ "notice": "AA-716096-6",
+ "titre": "ASKERSUND / FÖRBÄTTRA panneau latéral de finition",
+ "sources": {
+  "cotes": "dessins PDoc AA-1905793-5 p.9 et AA-2406741-2",
+  "montage": "notice AA-716096-6, étapes 1 à 8"
+ },
+ "params": {
+  "H": 240,
+  "P": 61.5
+ },
+ "vue": {
+  "demonte": [
+   0.8,
+   0.35,
+   0.5
+  ]
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 6 vis depuis l'intérieur du caisson",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Écarter le panneau du caisson",
+   "notice": "étapes 7 et 6"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "panneau",
+   "id": "pd-panneau",
+   "nom": "Panneau latéral de finition",
+   "dims": [
+    1.2,
+    "H",
+    "P"
+   ],
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "fil": "z",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 14
+   }
+  },
+  {
+   "id": "117494",
+   "nom": "Vis",
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "estime": true,
+   "copies": [
+    {
+     "pos": [
+      1.05,
+      "H*0.962",
+      "P/2-5"
+     ]
+    },
+    {
+     "pos": [
+      1.05,
+      "H*0.489",
+      "P/2-5"
+     ]
+    },
+    {
+     "pos": [
+      1.05,
+      "H*0.038",
+      "P/2-5"
+     ]
+    },
+    {
+     "pos": [
+      1.05,
+      "H*0.962",
+      "-P/2+8"
+     ]
+    },
+    {
+     "pos": [
+      1.05,
+      "H*0.489",
+      "-P/2+8"
+     ]
+    },
+    {
+     "pos": [
+      1.05,
+      "H*0.038",
+      "-P/2+8"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.3,
+     "len": 2.3,
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cone",
+     "d": 0.05,
+     "d2": 0.3,
+     "len": 0.4,
+     "pos": [
+      0,
+      -1.15,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.3,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.3,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.3,
+     "e": 0.08,
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.3,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.3,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.3,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.3,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 0.1,
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.2,
+     "pos": [
+      0,
+      1.55,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.03,
+      0.09
+     ],
+     "pos": [
+      0,
+      1.66,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.09,
+      0.03,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.66,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 9,
+    "echelle": 3.5
+   }
+  },
+  {
+   "cle": "caisson",
+   "id": "caisson",
+   "nom": "Côté du caisson (non fourni)",
+   "dims": [
+    1.8,
+    "H",
+    "P-2"
+   ],
+   "pos": [
+    1.5,
+    "H/2",
+    -1
+   ],
+   "fil": "z",
+   "matiere": "plastique_gris",
+   "couleur": "#B9BDC1",
+   "partie": true,
+   "outil": true,
+   "demontage": {
+    "etape": 1
+   }
+  }
+ ]
+}

@@ -183,6 +183,15 @@ button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .qrbox{background:#fff;padding:14px;border-radius:20px;box-shadow:0 0 0 1px var(--line);line-height:0}
 
 /* idle sheet */
+.chx{position:absolute;inset:0;z-index:7;display:none;align-items:flex-end;justify-content:center;background:rgba(15,28,46,.5)}
+.chx.on{display:flex}
+.chx .box{width:min(660px,94%);max-height:88%;overflow:auto;-webkit-overflow-scrolling:touch;margin-bottom:16px;background:var(--card);border-radius:28px;padding:22px 22px 18px;box-sizing:border-box}
+.chx h3{margin:0 0 4px;font-family:var(--fd);font-size:22px;line-height:1.25}
+.chx .opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:2px solid rgba(15,28,46,.16);background:#fff;color:inherit;border-radius:18px;padding:12px 14px;margin-top:10px;font:inherit;cursor:pointer;box-sizing:border-box}
+.chx .opt img{width:92px;height:92px;object-fit:contain;flex:none;background:#fff;border-radius:10px}
+.chx .opt b{display:block;font-size:17px;line-height:1.25}.chx .opt small{display:block;opacity:.78;margin-top:3px;font-size:14.5px;line-height:1.3}
+.chx .opt.def{border-color:var(--blue,#0058a3);box-shadow:0 0 0 2px rgba(0,88,163,.12)}
+.chx .btn{width:100%;margin-top:14px}
 .horsligne{position:absolute;left:50%;top:14px;transform:translate(-50%,-160%);z-index:9;background:#0f1c2e;color:#fff;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;transition:transform .4s;pointer-events:none}
 .horsligne.on{transform:translate(-50%,0)}
 .sortie{position:absolute;inset:0;z-index:10;display:none;place-items:center;background:rgba(15,28,46,.45)}.sortie.on{display:grid}
@@ -646,6 +655,7 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
       </div>
     </section>
 
+    <div class="chx" id="chx" aria-hidden="true"><div class="box" role="dialog" aria-modal="true" aria-labelledby="chx-t"><h3 id="chx-t"></h3><p class="s" id="chx-s"></p><div id="chx-o"></div><button class="btn sec" type="button" id="chx-x">Retour</button></div></div>
     <div class="horsligne" id="horsligne" role="status">Hors ligne. Reconnexion en cours…</div>
     <div class="sortie" id="sortie"><div class="sheet"><h3>Quitter le mode borne</h3><p>Code collaborateur ou responsable&nbsp;:</p>
       <input id="sortieCode" type="password" autocomplete="off" autocapitalize="off" spellcheck="false"><p class="sm" id="sortieMsg"></p>
@@ -732,7 +742,7 @@ function go(id){
   if(id==="v-ok"||id==="v-no"||id==="v-pd")countdown(id);else clearInterval(endT);
   touch();
 }
-function reset(){if(window.LANGUE)LANGUE.mettre("fr");tkMode(false);msg("ticket","Tapez le numéro imprimé sur votre ticket.");S.qte=1;S.vars={};S.cat=null;S.ticket="";S.ref="";S.q="";S.mb=null;S.pd=null;S.from=null;paintQ();paint("ticket");paint("ref");hideIdle();go("v-splash");
+function reset(){if($("chx"))fermerChx();if(window.LANGUE)LANGUE.mettre("fr");tkMode(false);msg("ticket","Tapez le numéro imprimé sur votre ticket.");S.qte=1;S.vars={};S.chx={};S.chxVu={};S.cat=null;S.ticket="";S.ref="";S.q="";S.mb=null;S.pd=null;S.from=null;paintQ();paint("ticket");paint("ref");hideIdle();go("v-splash");
   /* accueil : les vues 3D sont rendues à la tablette ; si une vue a été refusée pendant ce parcours, la page se recharge au repos */
   setTimeout(()=>{if(cur!=="v-meuble"&&window.M3D&&M3D.liberer){M3D.liberer();S.m3d=null;S.m3dRef=null;}if(cur!=="v-splash")return;if(S.recharge){S.recharge=false;if(window.LIAISON&&LIAISON.actif&&LIAISON.recharger)LIAISON.recharger();else location.reload();}},900);}
 function back(){const to={"v-ticket":"v-splash","v-choix":"v-ticket","v-ref":"v-choix","v-search":"v-choix","v-meuble":S.mbFrom||"v-search","v-cat":S.catFrom||"v-search","v-part":S.from||"v-ref","v-no":S.from==="v-meuble"?"v-meuble":S.from==="v-ref"?"v-ref":"v-splash"}[cur]||"v-splash";if(to==="v-meuble")openMeuble(S.mb,S.mbFrom);else go(to);}
@@ -893,7 +903,24 @@ const VAR=F=>F&&F.variantes?F.variantes[S.vars[F.ref]||0]:null;
 /* référence de la pièce détachée pour la couleur choisie : [réf, désignation Spartacus, autres codes] */
 const refPd=(F,id)=>{const v=VAR(F);return v&&v.pd&&v.pd[id]?v.pd[id]:null;};
 /* vis réelle pour la couleur choisie : table visMap de la couleur (Spartacus, article par article), ou cas KALLAX 104322 */
-const visRef=(F,id)=>{const v=VAR(F);if(!v)return id;if(v.visMap&&v.visMap[id])return v.visMap[id].ref;return id==="104322"&&v.vis?v.vis:id;};
+/* choix de version ou de pays (champ « choix » d'une pièce) : le client dit laquelle il a ; le pays par défaut vient du réglage « pays » de la borne */
+const chxKey=(F,id)=>{const p=F.pieces[id],c=p&&p.choix;return F.ref+"|"+(c&&c.groupe?c.groupe:id);},chxDe=(F,id)=>{const p=F&&F.pieces&&F.pieces[id],c=p&&p.choix;return c&&Array.isArray(c.options)&&c.options.length>1?c:null;};
+const paysBorne=()=>String(regl("pays","EU")||"EU").trim().toUpperCase();
+const chxDef=c=>{if(c.type!=="pays")return 0;const pb=paysBorne(),i=c.options.findIndex(o=>String(o.pays||"").toUpperCase().split(/[\s\/,]+/).includes(pb));return i<0?0:i;};
+const chxIdx=(F,id)=>{const c=chxDe(F,id);if(!c)return -1;const k=chxKey(F,id);return S.chx&&S.chx[k]!=null?S.chx[k]:chxDef(c);};
+const chxOpt=(F,id)=>{const i=chxIdx(F,id);return i<0?null:chxDe(F,id).options[i];};
+const chxQte=(F,id)=>{const o=chxOpt(F,id);return o&&o.qte!=null?o.qte:null;};
+function ouvrirChx(F,id){const c=chxDe(F,id),d=chxIdx(F,id);$("chx-t").textContent=c.titre||"Laquelle avez-vous ?";$("chx-s").textContent=c.type==="pays"?"Touchez votre pays. Le premier choix est celui de ce magasin.":"Regardez la pièce que vous avez en main, puis touchez celle qui lui ressemble.";
+  const ord=c.options.map((o,i)=>i);if(c.type==="pays")ord.sort((a,b)=>(b===d)-(a===d));
+  $("chx-o").innerHTML=ord.map(i=>{const o=c.options[i];return '<button class="opt'+(c.type==="pays"&&i===d?" def":"")+'" type="button" data-i="'+i+'">'+(o.img?'<img src="'+escH(o.img)+'" alt="" loading="lazy">':'')+'<span><b>'+escH(o.nom||("Réf. "+o.ref))+'</b><small>'+escH((o.ref?"Réf. "+o.ref+(o.qte!=null?" · ×"+o.qte:""):"")+(o.indice?(o.ref?" · ":"")+String(o.indice).replace(/\s*\(notice AA-[\d-]+\)/g,""):""))+'</small></span></button>';}).join("");
+  $("chx-o").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const i=+b.dataset.i,o=c.options[i],k=chxKey(F,id);touch();S.chx=S.chx||{};S.chxVu=S.chxVu||{};S.chx[k]=i;S.chxVu[k]=1;
+    if(!o.ref&&i>0){$("chx-t").textContent=o.nom||"Pas de pièce séparée";$("chx-s").textContent=o.indice||"";$("chx-o").innerHTML="";if(cur==="v-meuble")renderMb();return;}
+    fermerChx();if(cur==="v-meuble")renderMb();if(i===0)return choisirMb(id);
+    /* autre version ou autre pays : sa référence, au comptoir si on l'a, sinon à commander */
+    S.subDe=null;S.compat=false;S.mbId=id;S.ref=o.ref;if(enStock(o.ref)){paint("ref");return openPart("v-meuble");}S.from="v-meuble";commander(o.ref,c.type==="pays"?F.pieces[id].nom+(o.nom?" · "+o.nom:""):(o.nom||F.pieces[id].nom),o.img||img3d(F,id)||imgVis(o.ref)||imgVis(id),"● Pas au comptoir du SAV","");});
+  $("chx-x").onclick=fermerChx;$("chx").classList.add("on");$("chx").setAttribute("aria-hidden","false");if(window.LANGUE&&LANGUE.traduire)LANGUE.traduire($("chx"));}
+function fermerChx(){$("chx").classList.remove("on");$("chx").setAttribute("aria-hidden","true");}
+const visRef=(F,id)=>{{const c=chxDe(F,id);if(c){const i=chxIdx(F,id);if(i>0&&c.options[i].ref)return c.options[i].ref;}}const v=VAR(F);if(!v)return id;if(v.visMap&&v.visMap[id])return v.visMap[id].ref;return id==="104322"&&v.vis?v.vis:id;};
 const qteDe=(F,ref)=>{if(F.pieces[ref])return F.pieces[ref].qte;const k=Object.keys(F.pieces).find(id=>(F.variantes||[]).some(v=>v.visMap&&v.visMap[id]&&v.visMap[id].ref===ref));return k?F.pieces[k].qte:"";};
 function varDuTexte(F,mots){if(!F.variantes)return 0;let best=0,score=0;
   F.variantes.forEach((v,i)=>{const sc=mots.filter(w=>w.length>2&&sansAcc(v.couleur).includes(w)).length+(mots.some(w=>w.replace(/\D/g,"")===v.art)?9:0);if(sc>score){score=sc;best=i;}});return best;}
@@ -1043,6 +1070,7 @@ let perdus=[];window.addEventListener("m3d-perdu",e=>{if(cur!=="v-meuble"||!S.mb
   if(perdus.length>3){host.innerHTML='<p class="mhint">Meuble 3D indisponible pour le moment.</p>';return;}host.innerHTML='<div class="wait">Chargement du meuble…</div>';setTimeout(()=>{if(cur==="v-meuble"&&S.mb===F.ref)brancher3d(F);},300);});
 function sync3d(){const F=FI(S.mb);if(S.m3d&&F)S.m3d.sync(null,S.mOng==="notice"&&S.mPage?F.pages[S.mPage].pieces:null);}
 function choisirMb(id){const F=FI(S.mb),p=F.pieces[id];S.subDe=null;S.compat=false;S.mbId=p?id:null;if(!p){if(enStock(id)){touch();S.ref=id;paint("ref");return openPart("v-meuble");}return;}touch();
+  if(chxDe(F,id)&&(!(S.chxVu&&S.chxVu[chxKey(F,id)])||(chxIdx(F,id)>0&&!chxOpt(F,id).ref)))return ouvrirChx(F,id);
   if(p.genre==="pd")return openPd(F,id,"v-meuble");
   const rv=visRef(F,id);if(enStock(rv)){S.ref=rv;paint("ref");return openPart("v-meuble");}
   if(subDe(rv)){S.ref=subDe(rv);S.subDe=rv;paint("ref");return openPart("v-meuble");}
@@ -1053,8 +1081,8 @@ function choisirMb(id){const F=FI(S.mb),p=F.pieces[id];S.subDe=null;S.compat=fal
     commander(rv,p.nom,img3d(F,id)||imgVis(rv)||imgVis(id),"● Pas au comptoir du SAV",cp.length?"Pour votre "+F.nom+(v?" "+v.couleur:"")+", IKEA donne aussi la "+cp.join(" et la ")+" : la même pièce, compatible.":"");}}
 function ligneMb(F,id,sansQ){const p=F.pieces[id],vis=p.genre==="vis";
   const rp=!vis?refPd(F,id):null,rv=vis?visRef(F,id):id,sb=vis?subDe(rv):null,kal=!!sb,cp=vis?compatDe(F,id):[],cs=vis&&!enStock(rv)&&!kal?compatStock(F,id):null,ok=!vis||enStock(rv)||kal||!!cs;
-  const nom=vis&&enStock(rv)?PARTS[rv][0]:vis&&cs?PARTS[cs][0]:p.nom,sous=vis?"Réf. "+rv+(kal?" · au comptoir en noir : "+sb:cs?" · au comptoir, compatible : "+cs:rv!==id&&!enStock(rv)?" · pas au comptoir":(enStock(rv)&&PARTS[rv][1]?" · "+PARTS[rv][1]:""))+(cp.length&&!cs?" · compatible aussi : "+cp.join(", "):""):p.dim+" · "+(rp?"Réf. "+rp[0]:"sans référence pour cette couleur");
-  return '<button class="mitem'+(ok?"":" gris")+'" type="button" data-id="'+id+'" style="--c:'+p.couleur+'"><span class="th">'+vignette(F,id)+'</span><span><b>'+escH(nom)+'</b><small>'+escH(sous)+'</small>'+'</span>'+(sansQ?'':'<span class="q">×'+escH(p.qte)+'</span>')+'</button>'+
+  const nom=vis&&enStock(rv)?PARTS[rv][0]:vis&&cs?PARTS[cs][0]:p.nom,sous=vis?"Réf. "+rv+(kal?" · au comptoir en noir : "+sb:cs?" · au comptoir, compatible : "+cs:rv!==id&&!enStock(rv)?" · pas au comptoir":(enStock(rv)&&PARTS[rv][1]?" · "+PARTS[rv][1]:""))+(cp.length&&!cs?" · compatible aussi : "+cp.join(", "):"")+(chxDe(F,id)?(chxDe(F,id).type==="pays"?" · selon le pays : touchez pour choisir":" · plusieurs versions : touchez pour choisir"):""):p.dim+" · "+(rp?"Réf. "+rp[0]:"sans référence pour cette couleur");
+  return '<button class="mitem'+(ok?"":" gris")+'" type="button" data-id="'+id+'" style="--c:'+p.couleur+'"><span class="th">'+vignette(F,id)+'</span><span><b>'+escH(nom)+'</b><small>'+escH(sous)+'</small>'+'</span>'+(sansQ?'':'<span class="q">×'+escH(vis&&chxQte(F,id)!=null?chxQte(F,id):p.qte)+'</span>')+'</button>'+
     (S.mNote===id?'<div class="mnote">'+noteHors(F,id)+'</div>':"");}
 /* pièce du sachet absente du comptoir : la clé a un équivalent au comptoir pour certaines couleurs (Spartacus) */
 function noteHors(F,id){const v=VAR(F);

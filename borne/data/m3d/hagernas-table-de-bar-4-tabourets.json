@@ -1,0 +1,14559 @@
+{
+ "notice": "AA-2535001-1",
+ "titre": "HÄGERNÄS table de bar + 4 tabourets",
+ "sources": {
+  "cotes": "dessins PDoc AA-2528926-2 à AA-2528948-2",
+  "montage": "notice AA-2535001-1, table étapes 1 à 12 (p.5 à p.15), tabouret étapes 1 à 7 (p.16 à p.22)"
+ },
+ "params": {
+  "L": 118,
+  "H": 95.3,
+  "P": 74
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 16 petites vis sous les assises",
+   "notice": "tabouret, étape 7 (p.22)"
+  },
+  {
+   "titre": "Retirer les 4 assises",
+   "notice": "tabouret, étapes 6 et 5 (p.21 et p.20)"
+  },
+  {
+   "titre": "Tabourets : dévisser les 4 vis du côté droit",
+   "notice": "tabouret, étape 4 (p.19)"
+  },
+  {
+   "titre": "Tabourets : dévisser les 4 vis du côté gauche et l'enlever",
+   "notice": "tabouret, étape 3 (p.18)"
+  },
+  {
+   "titre": "Tabourets : sortir traverses, dossiers et tourillons",
+   "notice": "tabouret, étape 2 (p.17)"
+  },
+  {
+   "titre": "Retirer les 16 pattes blanches des traverses d'assise",
+   "notice": "tabouret, étape 1 (p.16)"
+  },
+  {
+   "titre": "Table : retirer les 4 vis en biais et leurs rondelles",
+   "notice": "table, étape 12 (p.15)"
+  },
+  {
+   "titre": "Dévisser les écrous et retirer les 2 pieds avant",
+   "notice": "table, étapes 11 et 10 (p.14 et p.13)"
+  },
+  {
+   "titre": "Sortir la traverse repose-pieds",
+   "notice": "table, étape 9 (p.12)"
+  },
+  {
+   "titre": "Dévisser les écrous et retirer les 2 pieds arrière",
+   "notice": "table, étape 8 (p.11)"
+  },
+  {
+   "titre": "Dévisser les 4 vis et séparer les traverses basses",
+   "notice": "table, étape 7 (p.10)"
+  },
+  {
+   "titre": "Retirer les 4 gros tourillons",
+   "notice": "table, étape 6 (p.10)"
+  },
+  {
+   "titre": "Dévisser les goujons et sortir les écrous des pieds",
+   "notice": "table, étape 5 (p.9)"
+  },
+  {
+   "titre": "Dévisser les 12 vis et séparer le plateau",
+   "notice": "table, étape 4 (p.8)"
+  },
+  {
+   "titre": "Retirer les 2 tourillons du plateau",
+   "notice": "table, étape 3 (p.7)"
+  },
+  {
+   "titre": "Retirer les 2 grandes traverses (8 vis d'équerre)",
+   "notice": "table, étape 2 (p.6)"
+  },
+  {
+   "titre": "Retirer les 4 équerres des petites traverses",
+   "notice": "table, étape 1 (p.5)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-plateau",
+   "nom": "Plateau de table",
+   "pos": [
+    0,
+    94.2,
+    0
+   ],
+   "cle": "top",
+   "fil": "x",
+   "demontage": {
+    "etape": 14,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 24,
+    "t0": 0.79,
+    "t1": 0.83
+   },
+   "dims": [
+    118.0,
+    2.2,
+    74.0
+   ]
+  },
+  {
+   "id": "pd-pied-table",
+   "nom": "Pied de table avant gauche",
+   "pos": [
+    -55.95,
+    46.7,
+    33.95
+   ],
+   "cle": "legGav",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 92.8,
+    "points": [
+     [
+      -2.25,
+      -2.25
+     ],
+     [
+      0.55,
+      -2.25
+     ],
+     [
+      2.25,
+      -0.55
+     ],
+     [
+      2.25,
+      2.25
+     ],
+     [
+      -2.25,
+      2.25
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ],
+    "sortie": 11,
+    "depl": [
+     -8,
+     0,
+     0
+    ],
+    "t0": 0.46,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "pd-pied-table",
+   "nom": "Pied de table avant gauche (bas)",
+   "pos": [
+    -55.95,
+    42.55,
+    33.95
+   ],
+   "suit": "legGav",
+   "partie": true,
+   "dans": [
+    "legGav"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 84.5,
+    "points": [
+     [
+      2.25,
+      -2.25
+     ],
+     [
+      0.55,
+      -2.25
+     ],
+     [
+      2.25,
+      -0.55
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 8
+   }
+  },
+  {
+   "id": "107271",
+   "nom": "Patin de pied de table avant gauche",
+   "type": "assemblage",
+   "pos": [
+    -55.95,
+    0.15,
+    33.95
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.5,
+    "ligne": false
+   },
+   "suit": "legGav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#D9CFB8"
+  },
+  {
+   "id": "pd-pied-table-miroir",
+   "nom": "Pied de table avant droit",
+   "pos": [
+    55.95,
+    46.7,
+    33.95
+   ],
+   "cle": "legDav",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 92.8,
+    "points": [
+     [
+      -2.25,
+      -0.55
+     ],
+     [
+      -0.55,
+      -2.25
+     ],
+     [
+      2.25,
+      -2.25
+     ],
+     [
+      2.25,
+      2.25
+     ],
+     [
+      -2.25,
+      2.25
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ],
+    "sortie": 11,
+    "depl": [
+     8,
+     0,
+     0
+    ],
+    "t0": 0.46,
+    "t1": 0.5
+   }
+  },
+  {
+   "id": "pd-pied-table-miroir",
+   "nom": "Pied de table avant droit (bas)",
+   "pos": [
+    55.95,
+    42.55,
+    33.95
+   ],
+   "suit": "legDav",
+   "partie": true,
+   "dans": [
+    "legDav"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 84.5,
+    "points": [
+     [
+      -2.25,
+      -2.25
+     ],
+     [
+      -0.55,
+      -2.25
+     ],
+     [
+      -2.25,
+      -0.55
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 8
+   }
+  },
+  {
+   "id": "107271",
+   "nom": "Patin de pied de table avant droit",
+   "type": "assemblage",
+   "pos": [
+    55.95,
+    0.15,
+    33.95
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 5,
+    "echelle": 2.5,
+    "ligne": false
+   },
+   "suit": "legDav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#D9CFB8"
+  },
+  {
+   "id": "pd-pied-table-miroir",
+   "nom": "Pied de table arrière gauche",
+   "pos": [
+    -55.95,
+    46.7,
+    -33.95
+   ],
+   "cle": "legGar",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 92.8,
+    "points": [
+     [
+      -2.25,
+      -2.25
+     ],
+     [
+      2.25,
+      -2.25
+     ],
+     [
+      2.25,
+      0.55
+     ],
+     [
+      0.55,
+      2.25
+     ],
+     [
+      -2.25,
+      2.25
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     -0.7071067811865475,
+     0,
+     -0.7071067811865475
+    ],
+    "sortie": 11,
+    "depl": [
+     -8,
+     0,
+     0
+    ],
+    "t0": 0.58,
+    "t1": 0.62
+   }
+  },
+  {
+   "id": "pd-pied-table-miroir",
+   "nom": "Pied de table arrière gauche (bas)",
+   "pos": [
+    -55.95,
+    42.55,
+    -33.95
+   ],
+   "suit": "legGar",
+   "partie": true,
+   "dans": [
+    "legGar"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 84.5,
+    "points": [
+     [
+      2.25,
+      2.25
+     ],
+     [
+      0.55,
+      2.25
+     ],
+     [
+      2.25,
+      0.55
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 10
+   }
+  },
+  {
+   "id": "107271",
+   "nom": "Patin de pied de table arrière gauche",
+   "type": "assemblage",
+   "pos": [
+    -55.95,
+    0.15,
+    -33.95
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "echelle": 2.5,
+    "ligne": false
+   },
+   "suit": "legGar",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#D9CFB8"
+  },
+  {
+   "id": "pd-pied-table",
+   "nom": "Pied de table arrière droit",
+   "pos": [
+    55.95,
+    46.7,
+    -33.95
+   ],
+   "cle": "legDar",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 92.8,
+    "points": [
+     [
+      -2.25,
+      -2.25
+     ],
+     [
+      2.25,
+      -2.25
+     ],
+     [
+      2.25,
+      2.25
+     ],
+     [
+      -0.55,
+      2.25
+     ],
+     [
+      -2.25,
+      0.55
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0.7071067811865475,
+     0,
+     -0.7071067811865475
+    ],
+    "sortie": 11,
+    "depl": [
+     8,
+     0,
+     0
+    ],
+    "t0": 0.58,
+    "t1": 0.62
+   }
+  },
+  {
+   "id": "pd-pied-table",
+   "nom": "Pied de table arrière droit (bas)",
+   "pos": [
+    55.95,
+    42.55,
+    -33.95
+   ],
+   "suit": "legDar",
+   "partie": true,
+   "dans": [
+    "legDar"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 84.5,
+    "points": [
+     [
+      -2.25,
+      2.25
+     ],
+     [
+      -0.55,
+      2.25
+     ],
+     [
+      -2.25,
+      0.55
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 10
+   }
+  },
+  {
+   "id": "107271",
+   "nom": "Patin de pied de table arrière droit",
+   "type": "assemblage",
+   "pos": [
+    55.95,
+    0.15,
+    -33.95
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 5,
+    "echelle": 2.5,
+    "ligne": false
+   },
+   "suit": "legDar",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.82,
+     "len": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    }
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#D9CFB8"
+  },
+  {
+   "id": "pd-traverse-longue",
+   "nom": "Grande traverse de ceinture avant",
+   "pos": [
+    0,
+    89.35,
+    34.5
+   ],
+   "cle": "lrav",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.1,
+    "points": [
+     [
+      -53.7,
+      3.75
+     ],
+     [
+      53.7,
+      3.75
+     ],
+     [
+      53.7,
+      -3.75
+     ],
+     [
+      47.7,
+      -3.75
+     ],
+     [
+      46.324,
+      -3.718
+     ],
+     [
+      44.947,
+      -3.623
+     ],
+     [
+      43.571,
+      -3.464
+     ],
+     [
+      42.195,
+      -3.241
+     ],
+     [
+      40.818,
+      -2.95
+     ],
+     [
+      39.442,
+      -2.659
+     ],
+     [
+      38.065,
+      -2.436
+     ],
+     [
+      36.689,
+      -2.277
+     ],
+     [
+      35.313,
+      -2.182
+     ],
+     [
+      33.936,
+      -2.15
+     ],
+     [
+      -33.936,
+      -2.15
+     ],
+     [
+      -35.313,
+      -2.182
+     ],
+     [
+      -36.689,
+      -2.277
+     ],
+     [
+      -38.065,
+      -2.436
+     ],
+     [
+      -39.442,
+      -2.659
+     ],
+     [
+      -40.818,
+      -2.95
+     ],
+     [
+      -42.195,
+      -3.241
+     ],
+     [
+      -43.571,
+      -3.464
+     ],
+     [
+      -44.947,
+      -3.623
+     ],
+     [
+      -46.324,
+      -3.718
+     ],
+     [
+      -47.7,
+      -3.75
+     ],
+     [
+      -53.7,
+      -3.75
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 10,
+    "t0": 0.91,
+    "t1": 0.94
+   }
+  },
+  {
+   "id": "pd-traverse-longue",
+   "nom": "Grande traverse de ceinture arrière",
+   "pos": [
+    0,
+    89.35,
+    -34.5
+   ],
+   "cle": "lrar",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.1,
+    "points": [
+     [
+      -53.7,
+      3.75
+     ],
+     [
+      53.7,
+      3.75
+     ],
+     [
+      53.7,
+      -3.75
+     ],
+     [
+      47.7,
+      -3.75
+     ],
+     [
+      46.324,
+      -3.718
+     ],
+     [
+      44.947,
+      -3.623
+     ],
+     [
+      43.571,
+      -3.464
+     ],
+     [
+      42.195,
+      -3.241
+     ],
+     [
+      40.818,
+      -2.95
+     ],
+     [
+      39.442,
+      -2.659
+     ],
+     [
+      38.065,
+      -2.436
+     ],
+     [
+      36.689,
+      -2.277
+     ],
+     [
+      35.313,
+      -2.182
+     ],
+     [
+      33.936,
+      -2.15
+     ],
+     [
+      -33.936,
+      -2.15
+     ],
+     [
+      -35.313,
+      -2.182
+     ],
+     [
+      -36.689,
+      -2.277
+     ],
+     [
+      -38.065,
+      -2.436
+     ],
+     [
+      -39.442,
+      -2.659
+     ],
+     [
+      -40.818,
+      -2.95
+     ],
+     [
+      -42.195,
+      -3.241
+     ],
+     [
+      -43.571,
+      -3.464
+     ],
+     [
+      -44.947,
+      -3.623
+     ],
+     [
+      -46.324,
+      -3.718
+     ],
+     [
+      -47.7,
+      -3.75
+     ],
+     [
+      -53.7,
+      -3.75
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 16,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 10,
+    "t0": 0.91,
+    "t1": 0.94
+   }
+  },
+  {
+   "id": "pd-traverse-courte",
+   "nom": "Petite traverse de ceinture droite",
+   "pos": [
+    56.5,
+    89.35,
+    0
+   ],
+   "cle": "srD",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.1,
+    "points": [
+     [
+      -31.7,
+      3.75
+     ],
+     [
+      31.7,
+      3.75
+     ],
+     [
+      31.7,
+      -3.75
+     ],
+     [
+      25.7,
+      -3.75
+     ],
+     [
+      24.324,
+      -3.718
+     ],
+     [
+      22.947,
+      -3.623
+     ],
+     [
+      21.571,
+      -3.464
+     ],
+     [
+      20.195,
+      -3.241
+     ],
+     [
+      18.818,
+      -2.95
+     ],
+     [
+      17.442,
+      -2.659
+     ],
+     [
+      16.065,
+      -2.436
+     ],
+     [
+      14.689,
+      -2.277
+     ],
+     [
+      13.313,
+      -2.182
+     ],
+     [
+      11.936,
+      -2.15
+     ],
+     [
+      -11.936,
+      -2.15
+     ],
+     [
+      -13.313,
+      -2.182
+     ],
+     [
+      -14.689,
+      -2.277
+     ],
+     [
+      -16.065,
+      -2.436
+     ],
+     [
+      -17.442,
+      -2.659
+     ],
+     [
+      -18.818,
+      -2.95
+     ],
+     [
+      -20.195,
+      -3.241
+     ],
+     [
+      -21.571,
+      -3.464
+     ],
+     [
+      -22.947,
+      -3.623
+     ],
+     [
+      -24.324,
+      -3.718
+     ],
+     [
+      -25.7,
+      -3.75
+     ],
+     [
+      -31.7,
+      -3.75
+     ]
+    ]
+   },
+   "fil": "z",
+   "demontage": {
+    "etape": 17,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 9,
+    "t0": 0.95,
+    "t1": 0.97
+   }
+  },
+  {
+   "id": "pd-traverse-courte",
+   "nom": "Petite traverse de ceinture gauche",
+   "pos": [
+    -56.5,
+    89.35,
+    0
+   ],
+   "cle": "srG",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 2.1,
+    "points": [
+     [
+      -31.7,
+      3.75
+     ],
+     [
+      31.7,
+      3.75
+     ],
+     [
+      31.7,
+      -3.75
+     ],
+     [
+      25.7,
+      -3.75
+     ],
+     [
+      24.324,
+      -3.718
+     ],
+     [
+      22.947,
+      -3.623
+     ],
+     [
+      21.571,
+      -3.464
+     ],
+     [
+      20.195,
+      -3.241
+     ],
+     [
+      18.818,
+      -2.95
+     ],
+     [
+      17.442,
+      -2.659
+     ],
+     [
+      16.065,
+      -2.436
+     ],
+     [
+      14.689,
+      -2.277
+     ],
+     [
+      13.313,
+      -2.182
+     ],
+     [
+      11.936,
+      -2.15
+     ],
+     [
+      -11.936,
+      -2.15
+     ],
+     [
+      -13.313,
+      -2.182
+     ],
+     [
+      -14.689,
+      -2.277
+     ],
+     [
+      -16.065,
+      -2.436
+     ],
+     [
+      -17.442,
+      -2.659
+     ],
+     [
+      -18.818,
+      -2.95
+     ],
+     [
+      -20.195,
+      -3.241
+     ],
+     [
+      -21.571,
+      -3.464
+     ],
+     [
+      -22.947,
+      -3.623
+     ],
+     [
+      -24.324,
+      -3.718
+     ],
+     [
+      -25.7,
+      -3.75
+     ],
+     [
+      -31.7,
+      -3.75
+     ]
+    ]
+   },
+   "fil": "z",
+   "demontage": {
+    "etape": 17,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 9,
+    "t0": 0.95,
+    "t1": 0.97
+   }
+  },
+  {
+   "id": "pd-traverse-centrale",
+   "nom": "Traverse repose-pieds de la table",
+   "pos": [
+    0,
+    25.8,
+    0
+   ],
+   "cle": "bs",
+   "fil": "x",
+   "demontage": {
+    "etape": 9,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 9,
+    "t0": 0.52,
+    "t1": 0.56
+   },
+   "dims": [
+    109.8,
+    6.6,
+    2.1
+   ]
+  },
+  {
+   "id": "pd-traverse-centrale",
+   "nom": "Traverse repose-pieds (fer noir)",
+   "pos": [
+    0,
+    28.55,
+    0
+   ],
+   "suit": "bs",
+   "partie": true,
+   "dans": [
+    "bs"
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#1F1F21",
+   "demontage": {
+    "etape": 9
+   },
+   "dims": [
+    109.8,
+    1.5,
+    2.16
+   ]
+  },
+  {
+   "id": "pd-traverse-basse-cote",
+   "nom": "Traverse basse de côté droite",
+   "pos": [
+    55.95,
+    25.8,
+    0
+   ],
+   "cle": "rbD",
+   "suit": "bs",
+   "fil": "z",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "t0": 0.66,
+    "t1": 0.68
+   },
+   "dims": [
+    2.1,
+    7.0,
+    63.4
+   ]
+  },
+  {
+   "id": "pd-traverse-basse-cote",
+   "nom": "Traverse basse de côté gauche",
+   "pos": [
+    -55.95,
+    25.8,
+    0
+   ],
+   "cle": "rbG",
+   "suit": "bs",
+   "fil": "z",
+   "demontage": {
+    "etape": 11,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "t0": 0.66,
+    "t1": 0.68
+   },
+   "dims": [
+    2.1,
+    7.0,
+    63.4
+   ]
+  },
+  {
+   "id": "120171",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "cle": "brGar",
+   "pos": [
+    -52.0,
+    89.35,
+    -31.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.9,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      1.65,
+      0.0,
+      -2.35
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      5.5,
+      4.8
+     ],
+     "pos": [
+      -3.35,
+      0.0,
+      2.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.55,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      -2.0,
+      0.0,
+      -1.0
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      -1.9,
+      2.6,
+      -0.9
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      -1.9,
+      -2.6,
+      -0.9
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      -1.9,
+      0.0,
+      -0.9
+     ],
+     "rot": [
+      0,
+      -135.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 7,
+    "echelle": 1,
+    "t0": 0.975,
+    "t1": 1.0
+   }
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    -49.5,
+    90.95,
+    -33.9
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    -55.9,
+    90.95,
+    -27.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    -49.5,
+    87.75,
+    -33.9
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    -55.9,
+    87.75,
+    -27.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "120171",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "cle": "brGav",
+   "pos": [
+    -52.0,
+    89.35,
+    31.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.9,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      1.65,
+      0.0,
+      2.35
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      5.5,
+      4.8
+     ],
+     "pos": [
+      -3.35,
+      0.0,
+      -2.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.55,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      -2.0,
+      0.0,
+      1.0
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      -1.9,
+      2.6,
+      0.9
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      -1.9,
+      -2.6,
+      0.9
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      -1.9,
+      0.0,
+      0.9
+     ],
+     "rot": [
+      0,
+      135.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 7,
+    "echelle": 1,
+    "t0": 0.975,
+    "t1": 1.0
+   }
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    -49.5,
+    90.95,
+    33.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    -55.9,
+    90.95,
+    27.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    -49.5,
+    87.75,
+    33.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    -55.9,
+    87.75,
+    27.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "120171",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "cle": "brDar",
+   "pos": [
+    52.0,
+    89.35,
+    -31.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.9,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      -1.65,
+      0.0,
+      -2.35
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      5.5,
+      4.8
+     ],
+     "pos": [
+      3.35,
+      0.0,
+      2.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.55,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      2.0,
+      0.0,
+      -1.0
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      1.9,
+      2.6,
+      -0.9
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      1.9,
+      -2.6,
+      -0.9
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      1.9,
+      0.0,
+      -0.9
+     ],
+     "rot": [
+      0,
+      -45.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 7,
+    "echelle": 1,
+    "t0": 0.975,
+    "t1": 1.0
+   }
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    49.5,
+    90.95,
+    -33.9
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    55.9,
+    90.95,
+    -27.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    49.5,
+    87.75,
+    -33.9
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    55.9,
+    87.75,
+    -27.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "120171",
+   "nom": "Équerre d'angle",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "cle": "brDav",
+   "pos": [
+    52.0,
+    89.35,
+    31.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.9,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      -1.65,
+      0.0,
+      2.35
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      5.5,
+      4.8
+     ],
+     "pos": [
+      3.35,
+      0.0,
+      -2.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.55,
+      5.5,
+      0.2
+     ],
+     "pos": [
+      2.0,
+      0.0,
+      1.0
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      1.9,
+      2.6,
+      0.9
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      1.9,
+      -2.6,
+      0.9
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      0.35,
+      0.35
+     ],
+     "pos": [
+      1.9,
+      0.0,
+      0.9
+     ],
+     "rot": [
+      0,
+      45.0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 7,
+    "echelle": 1,
+    "t0": 0.975,
+    "t1": 1.0
+   }
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    49.5,
+    90.95,
+    33.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    55.9,
+    90.95,
+    27.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (grande traverse)",
+   "type": "vis",
+   "pos": [
+    49.5,
+    87.75,
+    33.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.88,
+    "t1": 0.91
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "109067",
+   "nom": "Vis d'équerre (petite traverse)",
+   "type": "vis",
+   "pos": [
+    55.9,
+    87.75,
+    27.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "echelle": 2.6,
+    "t0": 0.94,
+    "t1": 0.955
+   },
+   "len": 1.3,
+   "d": 0.62,
+   "tete": "euro"
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    -51.2,
+    91.9,
+    -34.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    -51.2,
+    91.9,
+    34.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    0,
+    91.9,
+    -34.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    0,
+    91.9,
+    34.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    51.2,
+    91.9,
+    -34.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    51.2,
+    91.9,
+    34.5
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    -56.5,
+    91.9,
+    -28.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    -56.5,
+    91.9,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    -56.5,
+    91.9,
+    28.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    56.5,
+    91.9,
+    -28.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    56.5,
+    91.9,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "112628",
+   "nom": "Vis de plateau",
+   "type": "assemblage",
+   "pos": [
+    56.5,
+    91.9,
+    28.8
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 10,
+    "tours": 6,
+    "echelle": 1.7,
+    "t0": 0.755,
+    "t1": 0.79
+   },
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.52,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.25,
+     "len": 0.14,
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      3.24,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.5,
+      0.08,
+      0.1
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.1,
+      0.08,
+      0.5
+     ],
+     "pos": [
+      0,
+      3.43,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon du plateau",
+   "type": "tourillon",
+   "pos": [
+    -56.5,
+    92.8,
+    -3.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 5,
+    "echelle": 2.4,
+    "t0": 0.84,
+    "t1": 0.87
+   },
+   "suit": "top",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon du plateau",
+   "type": "tourillon",
+   "pos": [
+    56.5,
+    92.8,
+    3.2
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 5,
+    "echelle": 2.4,
+    "t0": 0.84,
+    "t1": 0.87
+   },
+   "suit": "top",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique de pied",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -56.85,
+    89.35,
+    34.85
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "legGav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.12,
+      0.18
+     ],
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "matiere": "sombre"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      45
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 9,
+    "echelle": 2.0,
+    "t0": 0.73,
+    "t1": 0.755
+   }
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    -55.259,
+    90.95,
+    33.259
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legGav",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -53.682,
+    90.95,
+    31.682
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.42,
+    "t1": 0.445
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -53.986,
+    90.95,
+    31.986
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.44,
+    "t1": 0.45999999999999996
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    -55.259,
+    87.75,
+    33.259
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legGav",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -53.682,
+    87.75,
+    31.682
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.42,
+    "t1": 0.445
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -53.986,
+    87.75,
+    31.986
+   ],
+   "dir": [
+    0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.44,
+    "t1": 0.45999999999999996
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique de pied",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    56.85,
+    89.35,
+    34.85
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "legDav",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.12,
+      0.18
+     ],
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "matiere": "sombre"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      -45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      -45
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 9,
+    "echelle": 2.0,
+    "t0": 0.73,
+    "t1": 0.755
+   }
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    55.259,
+    90.95,
+    33.259
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legDav",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    53.682,
+    90.95,
+    31.682
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.42,
+    "t1": 0.445
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    53.986,
+    90.95,
+    31.986
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.44,
+    "t1": 0.45999999999999996
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    55.259,
+    87.75,
+    33.259
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legDav",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    53.682,
+    87.75,
+    31.682
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.42,
+    "t1": 0.445
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    53.986,
+    87.75,
+    31.986
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.44,
+    "t1": 0.45999999999999996
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique de pied",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    -56.85,
+    89.35,
+    -34.85
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "legGar",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.12,
+      0.18
+     ],
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "matiere": "sombre"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      -45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      -45
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 9,
+    "echelle": 2.0,
+    "t0": 0.73,
+    "t1": 0.755
+   }
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    -55.259,
+    90.95,
+    -33.259
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legGar",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -53.682,
+    90.95,
+    -31.682
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.54,
+    "t1": 0.5650000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -53.986,
+    90.95,
+    -31.986
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.56,
+    "t1": 0.5800000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    -55.259,
+    87.75,
+    -33.259
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legGar",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    -53.682,
+    87.75,
+    -31.682
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.54,
+    "t1": 0.5650000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    -53.986,
+    87.75,
+    -31.986
+   ],
+   "dir": [
+    0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.56,
+    "t1": 0.5800000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "110912",
+   "nom": "Écrou cylindrique de pied",
+   "type": "assemblage",
+   "matiere": "zinc",
+   "pos": [
+    56.85,
+    89.35,
+    -34.85
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "legDar",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 6.0,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      0.12,
+      0.18
+     ],
+     "pos": [
+      0,
+      3.02,
+      0
+     ],
+     "matiere": "sombre"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      45
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.24,
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      45
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 9,
+    "echelle": 2.0,
+    "t0": 0.73,
+    "t1": 0.755
+   }
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    55.259,
+    90.95,
+    -33.259
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legDar",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    53.682,
+    90.95,
+    -31.682
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.54,
+    "t1": 0.5650000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    53.986,
+    90.95,
+    -31.986
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.56,
+    "t1": 0.5800000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "100037",
+   "nom": "Goujon fileté",
+   "type": "assemblage",
+   "pos": [
+    55.259,
+    87.75,
+    -33.259
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 6,
+    "tours": 6,
+    "echelle": 1.8,
+    "t0": 0.7,
+    "t1": 0.73
+   },
+   "suit": "legDar",
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.66,
+     "len": 5.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.25,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.68,
+     "e": 0.12,
+     "pos": [
+      0,
+      2.7,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100712",
+   "nom": "Écrou M8",
+   "type": "assemblage",
+   "pos": [
+    53.682,
+    87.75,
+    -31.682
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 7,
+    "tours": 4,
+    "echelle": 1.8,
+    "t0": 0.54,
+    "t1": 0.5650000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.45,
+     "len": 0.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.67,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "tourne": true
+    }
+   ]
+  },
+  {
+   "id": "100843",
+   "nom": "Rondelle ressort",
+   "type": "assemblage",
+   "pos": [
+    53.986,
+    87.75,
+    -31.986
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    0.7071
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4.8,
+    "echelle": 1.8,
+    "t0": 0.56,
+    "t1": 0.5800000000000001
+   },
+   "matiere": "zinc",
+   "estime": true,
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 1.15,
+     "e": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.32,
+      0.22,
+      0.12
+     ],
+     "pos": [
+      0.57,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    }
+   ]
+  },
+  {
+   "id": "120202",
+   "nom": "Clé à douille",
+   "type": "assemblage",
+   "pos": [
+    50.5,
+    87.75,
+    28.5
+   ],
+   "dir": [
+    -0.7071,
+    0,
+    -0.7071
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 6,
+    "depl": [
+     -6,
+     -6,
+     0
+    ],
+    "echelle": 1.5,
+    "t0": 0.4,
+    "t1": 0.43
+   },
+   "outil": true,
+   "estime": true,
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.7,
+     "len": 2.0,
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.4,
+     "len": 5.0,
+     "pos": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 6.0,
+     "pos": [
+      0,
+      3.2,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "sphere",
+     "d": 0.9,
+     "pos": [
+      -3,
+      3.2,
+      0
+     ]
+    },
+    {
+     "forme": "sphere",
+     "d": 0.9,
+     "pos": [
+      3,
+      3.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon des traverses basses",
+   "type": "tourillon",
+   "pos": [
+    -55.95,
+    27.3,
+    -31.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 5,
+    "echelle": 2.2,
+    "t0": 0.685,
+    "t1": 0.7
+   },
+   "suit": "rbG",
+   "d": 1.0,
+   "len": 4.0
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon des traverses basses",
+   "type": "tourillon",
+   "pos": [
+    -55.95,
+    27.3,
+    31.7
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 5,
+    "echelle": 2.2,
+    "t0": 0.685,
+    "t1": 0.7
+   },
+   "suit": "rbG",
+   "d": 1.0,
+   "len": 4.0
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon des traverses basses",
+   "type": "tourillon",
+   "pos": [
+    55.95,
+    27.3,
+    -31.7
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 5,
+    "echelle": 2.2,
+    "t0": 0.685,
+    "t1": 0.7
+   },
+   "suit": "rbD",
+   "d": 1.0,
+   "len": 4.0
+  },
+  {
+   "id": "101359",
+   "nom": "Tourillon des traverses basses",
+   "type": "tourillon",
+   "pos": [
+    55.95,
+    27.3,
+    31.7
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 5,
+    "echelle": 2.2,
+    "t0": 0.685,
+    "t1": 0.7
+   },
+   "suit": "rbD",
+   "d": 1.0,
+   "len": 4.0
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage de la traverse repose-pieds",
+   "type": "vis",
+   "pos": [
+    -53.5,
+    27.4,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 16,
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.64,
+    "t1": 0.66
+   },
+   "suit": "bs",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage de la traverse repose-pieds",
+   "type": "vis",
+   "pos": [
+    -53.5,
+    24.2,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 16,
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.64,
+    "t1": 0.66
+   },
+   "suit": "bs",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage de la traverse repose-pieds",
+   "type": "vis",
+   "pos": [
+    53.5,
+    27.4,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 16,
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.64,
+    "t1": 0.66
+   },
+   "suit": "bs",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage de la traverse repose-pieds",
+   "type": "vis",
+   "pos": [
+    53.5,
+    24.2,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 16,
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.64,
+    "t1": 0.66
+   },
+   "suit": "bs",
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "109578",
+   "nom": "Vis en biais des traverses basses",
+   "type": "vis",
+   "pos": [
+    -55.95,
+    24.203,
+    -31.982
+   ],
+   "dir": [
+    0,
+    -0.342,
+    0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "tours": 6,
+    "echelle": 2.0,
+    "t0": 0.36,
+    "t1": 0.39
+   },
+   "len": 5.0,
+   "d": 0.5,
+   "tete": "euro"
+  },
+  {
+   "id": "100827",
+   "nom": "Rondelle de la vis en biais",
+   "type": "rondelle",
+   "pos": [
+    -55.95,
+    23.365,
+    -29.68
+   ],
+   "dir": [
+    0,
+    -0.342,
+    0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "echelle": 2.4,
+    "t0": 0.385,
+    "t1": 0.4
+   },
+   "d": 1.2,
+   "e": 0.1
+  },
+  {
+   "id": "109578",
+   "nom": "Vis en biais des traverses basses",
+   "type": "vis",
+   "pos": [
+    -55.95,
+    24.203,
+    31.982
+   ],
+   "dir": [
+    0,
+    -0.342,
+    -0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "tours": 6,
+    "echelle": 2.0,
+    "t0": 0.36,
+    "t1": 0.39
+   },
+   "len": 5.0,
+   "d": 0.5,
+   "tete": "euro"
+  },
+  {
+   "id": "100827",
+   "nom": "Rondelle de la vis en biais",
+   "type": "rondelle",
+   "pos": [
+    -55.95,
+    23.365,
+    29.68
+   ],
+   "dir": [
+    0,
+    -0.342,
+    -0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "echelle": 2.4,
+    "t0": 0.385,
+    "t1": 0.4
+   },
+   "d": 1.2,
+   "e": 0.1
+  },
+  {
+   "id": "109578",
+   "nom": "Vis en biais des traverses basses",
+   "type": "vis",
+   "pos": [
+    55.95,
+    24.203,
+    -31.982
+   ],
+   "dir": [
+    0,
+    -0.342,
+    0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "tours": 6,
+    "echelle": 2.0,
+    "t0": 0.36,
+    "t1": 0.39
+   },
+   "len": 5.0,
+   "d": 0.5,
+   "tete": "euro"
+  },
+  {
+   "id": "100827",
+   "nom": "Rondelle de la vis en biais",
+   "type": "rondelle",
+   "pos": [
+    55.95,
+    23.365,
+    -29.68
+   ],
+   "dir": [
+    0,
+    -0.342,
+    0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "echelle": 2.4,
+    "t0": 0.385,
+    "t1": 0.4
+   },
+   "d": 1.2,
+   "e": 0.1
+  },
+  {
+   "id": "109578",
+   "nom": "Vis en biais des traverses basses",
+   "type": "vis",
+   "pos": [
+    55.95,
+    24.203,
+    31.982
+   ],
+   "dir": [
+    0,
+    -0.342,
+    -0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "tours": 6,
+    "echelle": 2.0,
+    "t0": 0.36,
+    "t1": 0.39
+   },
+   "len": 5.0,
+   "d": 0.5,
+   "tete": "euro"
+  },
+  {
+   "id": "100827",
+   "nom": "Rondelle de la vis en biais",
+   "type": "rondelle",
+   "pos": [
+    55.95,
+    23.365,
+    29.68
+   ],
+   "dir": [
+    0,
+    -0.342,
+    -0.9397
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5.5,
+    "echelle": 2.4,
+    "t0": 0.385,
+    "t1": 0.4
+   },
+   "d": 1.2,
+   "e": 0.1
+  },
+  {
+   "id": "10083377",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "pos": [
+    57.0,
+    27.4,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2,
+    "depl": [
+     13,
+     -9,
+     4
+    ],
+    "echelle": 1.5,
+    "t0": 0.63,
+    "t1": 0.64
+   },
+   "outil": true,
+   "estime": true,
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 1.6,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 6.0,
+     "pos": [
+      0,
+      1.6,
+      3.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 1.6,
+     "pos": [
+      0,
+      2.4,
+      6.0
+     ]
+    }
+   ],
+   "suit": "bs"
+  },
+  {
+   "id": "pd-cote-chaise-gauche",
+   "nom": "Côté gauche de tabouret (tabouret 1)",
+   "pos": [
+    -49.75,
+    0,
+    0
+   ],
+   "cle": "c1G",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -38.85,
+      0.0
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -42.55,
+      32.55
+     ],
+     [
+      -77.205,
+      32.55
+     ],
+     [
+      -75.65,
+      55.83
+     ],
+     [
+      -75.65,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -38.85,
+      61.7
+     ],
+     [
+      -75.65,
+      61.7
+     ],
+     [
+      -75.65,
+      63.43
+     ],
+     [
+      -82.2,
+      96.6
+     ],
+     [
+      -85.49,
+      95.97
+     ],
+     [
+      -80.41,
+      66.3
+     ],
+     {
+      "q": [
+       -79.95,
+       61.0,
+       -79.95,
+       55.83
+      ]
+     },
+     [
+      -83.08,
+      0.0
+     ],
+     [
+      -79.38,
+      0.0
+     ],
+     [
+      -77.406,
+      29.55
+     ],
+     [
+      -42.55,
+      29.55
+     ],
+     [
+      -42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.195,
+    "t1": 0.22
+   }
+  },
+  {
+   "id": "pd-cote-chaise-droit",
+   "nom": "Côté droit de tabouret (tabouret 1)",
+   "pos": [
+    -16.25,
+    0,
+    0
+   ],
+   "cle": "c1D",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -38.85,
+      0.0
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -42.55,
+      32.55
+     ],
+     [
+      -77.205,
+      32.55
+     ],
+     [
+      -75.65,
+      55.83
+     ],
+     [
+      -75.65,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -38.85,
+      61.7
+     ],
+     [
+      -75.65,
+      61.7
+     ],
+     [
+      -75.65,
+      63.43
+     ],
+     [
+      -82.2,
+      96.6
+     ],
+     [
+      -85.49,
+      95.97
+     ],
+     [
+      -80.41,
+      66.3
+     ],
+     {
+      "q": [
+       -79.95,
+       61.0,
+       -79.95,
+       55.83
+      ]
+     },
+     [
+      -83.08,
+      0.0
+     ],
+     [
+      -79.38,
+      0.0
+     ],
+     [
+      -77.406,
+      29.55
+     ],
+     [
+      -42.55,
+      29.55
+     ],
+     [
+      -42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-assise",
+   "nom": "Assise de tabouret (tabouret 1)",
+   "pos": [
+    -33.0,
+    62.35,
+    0
+   ],
+   "dans": [
+    "c1G",
+    "c1D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.3,
+    "points": [
+     [
+      -18.0,
+      -38.0
+     ],
+     [
+      18.0,
+      -38.0
+     ],
+     {
+      "q": [
+       20.0,
+       -38.0,
+       20.0,
+       -40.0
+      ]
+     },
+     [
+      18.55,
+      -75.65
+     ],
+     [
+      15.2,
+      -75.65
+     ],
+     [
+      15.2,
+      -79.3
+     ],
+     [
+      -15.2,
+      -79.3
+     ],
+     [
+      -15.2,
+      -75.65
+     ],
+     [
+      -18.55,
+      -75.65
+     ],
+     [
+      -20.0,
+      -40.0
+     ],
+     {
+      "q": [
+       -20.0,
+       -38.0,
+       -18.0,
+       -38.0
+      ]
+     }
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 22,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.06,
+    "t1": 0.1
+   }
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise avant (tabouret 1)",
+   "pos": [
+    -33.0,
+    59.2,
+    -40.7
+   ],
+   "cle": "c1tav",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise arrière (tabouret 1)",
+   "pos": [
+    -33.0,
+    59.13,
+    -77.15
+   ],
+   "cle": "c1tar",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-dossier-haut",
+   "nom": "Dossier haut (tabouret 1)",
+   "pos": [
+    -33.0,
+    94.16,
+    -82.785
+   ],
+   "cle": "c1dh",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      2.0
+     ],
+     [
+      13.76,
+      2.0
+     ],
+     [
+      12.0,
+      2.052
+     ],
+     [
+      10.0,
+      2.237
+     ],
+     [
+      8.5,
+      2.465
+     ],
+     [
+      6.88,
+      2.8
+     ],
+     [
+      5.0,
+      3.18
+     ],
+     [
+      2.5,
+      3.496
+     ],
+     [
+      0.0,
+      3.6
+     ],
+     [
+      -2.5,
+      3.496
+     ],
+     [
+      -5.0,
+      3.18
+     ],
+     [
+      -6.88,
+      2.8
+     ],
+     [
+      -8.5,
+      2.465
+     ],
+     [
+      -10.0,
+      2.237
+     ],
+     [
+      -12.0,
+      2.052
+     ],
+     [
+      -13.76,
+      2.0
+     ],
+     [
+      -15.25,
+      2.0
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-dossier-milieu",
+   "nom": "Dossier du milieu (tabouret 1)",
+   "pos": [
+    -33.0,
+    76.675,
+    -79.49
+   ],
+   "cle": "c1dm",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.3,
+    1.8
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Traverse repose-pieds de tabouret (tabouret 1)",
+   "pos": [
+    -33.0,
+    19.0,
+    -40.7
+   ],
+   "cle": "c1rp",
+   "dans": [
+    "c1G",
+    "c1D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -16.75,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.2
+     ],
+     [
+      16.75,
+      -1.2
+     ],
+     [
+      16.75,
+      1.2
+     ],
+     [
+      15.25,
+      1.2
+     ],
+     [
+      15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.2
+     ],
+     [
+      -16.75,
+      1.2
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Repose-pieds (fer noir) (tabouret 1)",
+   "pos": [
+    -33.0,
+    20.15,
+    -40.7
+   ],
+   "suit": "c1rp",
+   "partie": true,
+   "dans": [
+    "c1rp",
+    "c1G",
+    "c1D"
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#1F1F21",
+   "demontage": {
+    "etape": 5
+   },
+   "dims": [
+    30.5,
+    0.9,
+    2.06
+   ]
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    94.93,
+    -83.29
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    94.93,
+    -83.29
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    91.79,
+    -82.67
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    91.79,
+    -82.67
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    78.25,
+    -80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    78.25,
+    -80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    75.1,
+    -79.38
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    75.1,
+    -79.38
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    60.8,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    60.8,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    57.6,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    57.6,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    60.73,
+    -77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    60.73,
+    -77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    57.53,
+    -77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    57.53,
+    -77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c1tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    93.36,
+    -82.985
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    59.13,
+    -77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    59.2,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    19.0,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    93.36,
+    -82.985
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    59.13,
+    -77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    59.2,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    19.0,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -43.4,
+    60.65,
+    -41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c1tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -43.4,
+    62.1,
+    -42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -22.6,
+    60.65,
+    -41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c1tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -22.6,
+    62.1,
+    -42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -43.4,
+    60.65,
+    -76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c1tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -43.4,
+    62.1,
+    -75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -22.6,
+    60.65,
+    -76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c1tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -22.6,
+    62.1,
+    -75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "pd-cote-chaise-gauche",
+   "nom": "Côté gauche de tabouret (tabouret 2)",
+   "pos": [
+    16.25,
+    0,
+    0
+   ],
+   "cle": "c2G",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -38.85,
+      0.0
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -42.55,
+      32.55
+     ],
+     [
+      -77.205,
+      32.55
+     ],
+     [
+      -75.65,
+      55.83
+     ],
+     [
+      -75.65,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -38.85,
+      61.7
+     ],
+     [
+      -75.65,
+      61.7
+     ],
+     [
+      -75.65,
+      63.43
+     ],
+     [
+      -82.2,
+      96.6
+     ],
+     [
+      -85.49,
+      95.97
+     ],
+     [
+      -80.41,
+      66.3
+     ],
+     {
+      "q": [
+       -79.95,
+       61.0,
+       -79.95,
+       55.83
+      ]
+     },
+     [
+      -83.08,
+      0.0
+     ],
+     [
+      -79.38,
+      0.0
+     ],
+     [
+      -77.406,
+      29.55
+     ],
+     [
+      -42.55,
+      29.55
+     ],
+     [
+      -42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.195,
+    "t1": 0.22
+   }
+  },
+  {
+   "id": "pd-cote-chaise-droit",
+   "nom": "Côté droit de tabouret (tabouret 2)",
+   "pos": [
+    49.75,
+    0,
+    0
+   ],
+   "cle": "c2D",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      -38.85,
+      0.0
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -42.55,
+      32.55
+     ],
+     [
+      -77.205,
+      32.55
+     ],
+     [
+      -75.65,
+      55.83
+     ],
+     [
+      -75.65,
+      56.7
+     ],
+     [
+      -42.55,
+      56.7
+     ],
+     [
+      -38.85,
+      56.7
+     ],
+     [
+      -38.85,
+      61.7
+     ],
+     [
+      -75.65,
+      61.7
+     ],
+     [
+      -75.65,
+      63.43
+     ],
+     [
+      -82.2,
+      96.6
+     ],
+     [
+      -85.49,
+      95.97
+     ],
+     [
+      -80.41,
+      66.3
+     ],
+     {
+      "q": [
+       -79.95,
+       61.0,
+       -79.95,
+       55.83
+      ]
+     },
+     [
+      -83.08,
+      0.0
+     ],
+     [
+      -79.38,
+      0.0
+     ],
+     [
+      -77.406,
+      29.55
+     ],
+     [
+      -42.55,
+      29.55
+     ],
+     [
+      -42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-assise",
+   "nom": "Assise de tabouret (tabouret 2)",
+   "pos": [
+    33.0,
+    62.35,
+    0
+   ],
+   "dans": [
+    "c2G",
+    "c2D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.3,
+    "points": [
+     [
+      -18.0,
+      -38.0
+     ],
+     [
+      18.0,
+      -38.0
+     ],
+     {
+      "q": [
+       20.0,
+       -38.0,
+       20.0,
+       -40.0
+      ]
+     },
+     [
+      18.55,
+      -75.65
+     ],
+     [
+      15.2,
+      -75.65
+     ],
+     [
+      15.2,
+      -79.3
+     ],
+     [
+      -15.2,
+      -79.3
+     ],
+     [
+      -15.2,
+      -75.65
+     ],
+     [
+      -18.55,
+      -75.65
+     ],
+     [
+      -20.0,
+      -40.0
+     ],
+     {
+      "q": [
+       -20.0,
+       -38.0,
+       -18.0,
+       -38.0
+      ]
+     }
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 22,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.06,
+    "t1": 0.1
+   }
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise avant (tabouret 2)",
+   "pos": [
+    33.0,
+    59.2,
+    -40.7
+   ],
+   "cle": "c2tav",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise arrière (tabouret 2)",
+   "pos": [
+    33.0,
+    59.13,
+    -77.15
+   ],
+   "cle": "c2tar",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-dossier-haut",
+   "nom": "Dossier haut (tabouret 2)",
+   "pos": [
+    33.0,
+    94.16,
+    -82.785
+   ],
+   "cle": "c2dh",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      2.0
+     ],
+     [
+      13.76,
+      2.0
+     ],
+     [
+      12.0,
+      2.052
+     ],
+     [
+      10.0,
+      2.237
+     ],
+     [
+      8.5,
+      2.465
+     ],
+     [
+      6.88,
+      2.8
+     ],
+     [
+      5.0,
+      3.18
+     ],
+     [
+      2.5,
+      3.496
+     ],
+     [
+      0.0,
+      3.6
+     ],
+     [
+      -2.5,
+      3.496
+     ],
+     [
+      -5.0,
+      3.18
+     ],
+     [
+      -6.88,
+      2.8
+     ],
+     [
+      -8.5,
+      2.465
+     ],
+     [
+      -10.0,
+      2.237
+     ],
+     [
+      -12.0,
+      2.052
+     ],
+     [
+      -13.76,
+      2.0
+     ],
+     [
+      -15.25,
+      2.0
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-dossier-milieu",
+   "nom": "Dossier du milieu (tabouret 2)",
+   "pos": [
+    33.0,
+    76.675,
+    -79.49
+   ],
+   "cle": "c2dm",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.3,
+    1.8
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Traverse repose-pieds de tabouret (tabouret 2)",
+   "pos": [
+    33.0,
+    19.0,
+    -40.7
+   ],
+   "cle": "c2rp",
+   "dans": [
+    "c2G",
+    "c2D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -16.75,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.2
+     ],
+     [
+      16.75,
+      -1.2
+     ],
+     [
+      16.75,
+      1.2
+     ],
+     [
+      15.25,
+      1.2
+     ],
+     [
+      15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.2
+     ],
+     [
+      -16.75,
+      1.2
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Repose-pieds (fer noir) (tabouret 2)",
+   "pos": [
+    33.0,
+    20.15,
+    -40.7
+   ],
+   "suit": "c2rp",
+   "partie": true,
+   "dans": [
+    "c2rp",
+    "c2G",
+    "c2D"
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#1F1F21",
+   "demontage": {
+    "etape": 5
+   },
+   "dims": [
+    30.5,
+    0.9,
+    2.06
+   ]
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    94.93,
+    -83.29
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    94.93,
+    -83.29
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    91.79,
+    -82.67
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    91.79,
+    -82.67
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    78.25,
+    -80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    78.25,
+    -80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    75.1,
+    -79.38
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    75.1,
+    -79.38
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    60.8,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    60.8,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    57.6,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    57.6,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    60.73,
+    -77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    60.73,
+    -77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    57.53,
+    -77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    57.53,
+    -77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c2tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    18.25,
+    93.36,
+    -82.985
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    18.25,
+    59.13,
+    -77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    18.25,
+    59.2,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    18.25,
+    19.0,
+    -40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    47.75,
+    93.36,
+    -82.985
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    47.75,
+    59.13,
+    -77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    47.75,
+    59.2,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    47.75,
+    19.0,
+    -40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    22.6,
+    60.65,
+    -41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c2tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    22.6,
+    62.1,
+    -42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    43.4,
+    60.65,
+    -41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c2tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    43.4,
+    62.1,
+    -42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    22.6,
+    60.65,
+    -76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c2tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    22.6,
+    62.1,
+    -75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    43.4,
+    60.65,
+    -76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c2tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    43.4,
+    62.1,
+    -75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     -28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "pd-cote-chaise-gauche",
+   "nom": "Côté gauche de tabouret (tabouret 3)",
+   "pos": [
+    -16.25,
+    0,
+    0
+   ],
+   "cle": "c3G",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      38.85,
+      0.0
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      42.55,
+      32.55
+     ],
+     [
+      77.205,
+      32.55
+     ],
+     [
+      75.65,
+      55.83
+     ],
+     [
+      75.65,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      38.85,
+      61.7
+     ],
+     [
+      75.65,
+      61.7
+     ],
+     [
+      75.65,
+      63.43
+     ],
+     [
+      82.2,
+      96.6
+     ],
+     [
+      85.49,
+      95.97
+     ],
+     [
+      80.41,
+      66.3
+     ],
+     {
+      "q": [
+       79.95,
+       61.0,
+       79.95,
+       55.83
+      ]
+     },
+     [
+      83.08,
+      0.0
+     ],
+     [
+      79.38,
+      0.0
+     ],
+     [
+      77.406,
+      29.55
+     ],
+     [
+      42.55,
+      29.55
+     ],
+     [
+      42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.195,
+    "t1": 0.22
+   }
+  },
+  {
+   "id": "pd-cote-chaise-droit",
+   "nom": "Côté droit de tabouret (tabouret 3)",
+   "pos": [
+    -49.75,
+    0,
+    0
+   ],
+   "cle": "c3D",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      38.85,
+      0.0
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      42.55,
+      32.55
+     ],
+     [
+      77.205,
+      32.55
+     ],
+     [
+      75.65,
+      55.83
+     ],
+     [
+      75.65,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      38.85,
+      61.7
+     ],
+     [
+      75.65,
+      61.7
+     ],
+     [
+      75.65,
+      63.43
+     ],
+     [
+      82.2,
+      96.6
+     ],
+     [
+      85.49,
+      95.97
+     ],
+     [
+      80.41,
+      66.3
+     ],
+     {
+      "q": [
+       79.95,
+       61.0,
+       79.95,
+       55.83
+      ]
+     },
+     [
+      83.08,
+      0.0
+     ],
+     [
+      79.38,
+      0.0
+     ],
+     [
+      77.406,
+      29.55
+     ],
+     [
+      42.55,
+      29.55
+     ],
+     [
+      42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-assise",
+   "nom": "Assise de tabouret (tabouret 3)",
+   "pos": [
+    -33.0,
+    62.35,
+    0
+   ],
+   "dans": [
+    "c3G",
+    "c3D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.3,
+    "points": [
+     [
+      18.0,
+      38.0
+     ],
+     [
+      -18.0,
+      38.0
+     ],
+     {
+      "q": [
+       -20.0,
+       38.0,
+       -20.0,
+       40.0
+      ]
+     },
+     [
+      -18.55,
+      75.65
+     ],
+     [
+      -15.2,
+      75.65
+     ],
+     [
+      -15.2,
+      79.3
+     ],
+     [
+      15.2,
+      79.3
+     ],
+     [
+      15.2,
+      75.65
+     ],
+     [
+      18.55,
+      75.65
+     ],
+     [
+      20.0,
+      40.0
+     ],
+     {
+      "q": [
+       20.0,
+       38.0,
+       18.0,
+       38.0
+      ]
+     }
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 22,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.06,
+    "t1": 0.1
+   }
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise avant (tabouret 3)",
+   "pos": [
+    -33.0,
+    59.2,
+    40.7
+   ],
+   "cle": "c3tav",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise arrière (tabouret 3)",
+   "pos": [
+    -33.0,
+    59.13,
+    77.15
+   ],
+   "cle": "c3tar",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-dossier-haut",
+   "nom": "Dossier haut (tabouret 3)",
+   "pos": [
+    -33.0,
+    94.16,
+    82.785
+   ],
+   "cle": "c3dh",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      2.0
+     ],
+     [
+      13.76,
+      2.0
+     ],
+     [
+      12.0,
+      2.052
+     ],
+     [
+      10.0,
+      2.237
+     ],
+     [
+      8.5,
+      2.465
+     ],
+     [
+      6.88,
+      2.8
+     ],
+     [
+      5.0,
+      3.18
+     ],
+     [
+      2.5,
+      3.496
+     ],
+     [
+      0.0,
+      3.6
+     ],
+     [
+      -2.5,
+      3.496
+     ],
+     [
+      -5.0,
+      3.18
+     ],
+     [
+      -6.88,
+      2.8
+     ],
+     [
+      -8.5,
+      2.465
+     ],
+     [
+      -10.0,
+      2.237
+     ],
+     [
+      -12.0,
+      2.052
+     ],
+     [
+      -13.76,
+      2.0
+     ],
+     [
+      -15.25,
+      2.0
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-dossier-milieu",
+   "nom": "Dossier du milieu (tabouret 3)",
+   "pos": [
+    -33.0,
+    76.675,
+    79.49
+   ],
+   "cle": "c3dm",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.3,
+    1.8
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Traverse repose-pieds de tabouret (tabouret 3)",
+   "pos": [
+    -33.0,
+    19.0,
+    40.7
+   ],
+   "cle": "c3rp",
+   "dans": [
+    "c3G",
+    "c3D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -16.75,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.2
+     ],
+     [
+      16.75,
+      -1.2
+     ],
+     [
+      16.75,
+      1.2
+     ],
+     [
+      15.25,
+      1.2
+     ],
+     [
+      15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.2
+     ],
+     [
+      -16.75,
+      1.2
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Repose-pieds (fer noir) (tabouret 3)",
+   "pos": [
+    -33.0,
+    20.15,
+    40.7
+   ],
+   "suit": "c3rp",
+   "partie": true,
+   "dans": [
+    "c3rp",
+    "c3G",
+    "c3D"
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#1F1F21",
+   "demontage": {
+    "etape": 5
+   },
+   "dims": [
+    30.5,
+    0.9,
+    2.06
+   ]
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    94.93,
+    83.29
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    94.93,
+    83.29
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    91.79,
+    82.67
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    91.79,
+    82.67
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    78.25,
+    80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    78.25,
+    80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -17.75,
+    75.1,
+    79.38
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    -48.25,
+    75.1,
+    79.38
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    60.8,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    60.8,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    57.6,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    57.6,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    60.73,
+    77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    60.73,
+    77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -18.45,
+    57.53,
+    77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    -47.55,
+    57.53,
+    77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c3tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    93.36,
+    82.985
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    59.13,
+    77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    59.2,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    -18.25,
+    19.0,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    93.36,
+    82.985
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    59.13,
+    77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    59.2,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    -47.75,
+    19.0,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -22.6,
+    60.65,
+    41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c3tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -22.6,
+    62.1,
+    42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -43.4,
+    60.65,
+    41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c3tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -43.4,
+    62.1,
+    42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -22.6,
+    60.65,
+    76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c3tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -22.6,
+    62.1,
+    75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    -43.4,
+    60.65,
+    76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c3tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    -43.4,
+    62.1,
+    75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "pd-cote-chaise-gauche",
+   "nom": "Côté gauche de tabouret (tabouret 4)",
+   "pos": [
+    49.75,
+    0,
+    0
+   ],
+   "cle": "c4G",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      38.85,
+      0.0
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      42.55,
+      32.55
+     ],
+     [
+      77.205,
+      32.55
+     ],
+     [
+      75.65,
+      55.83
+     ],
+     [
+      75.65,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      38.85,
+      61.7
+     ],
+     [
+      75.65,
+      61.7
+     ],
+     [
+      75.65,
+      63.43
+     ],
+     [
+      82.2,
+      96.6
+     ],
+     [
+      85.49,
+      95.97
+     ],
+     [
+      80.41,
+      66.3
+     ],
+     {
+      "q": [
+       79.95,
+       61.0,
+       79.95,
+       55.83
+      ]
+     },
+     [
+      83.08,
+      0.0
+     ],
+     [
+      79.38,
+      0.0
+     ],
+     [
+      77.406,
+      29.55
+     ],
+     [
+      42.55,
+      29.55
+     ],
+     [
+      42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.195,
+    "t1": 0.22
+   }
+  },
+  {
+   "id": "pd-cote-chaise-droit",
+   "nom": "Côté droit de tabouret (tabouret 4)",
+   "pos": [
+    16.25,
+    0,
+    0
+   ],
+   "cle": "c4D",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 3.0,
+    "points": [
+     [
+      38.85,
+      0.0
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      42.55,
+      32.55
+     ],
+     [
+      77.205,
+      32.55
+     ],
+     [
+      75.65,
+      55.83
+     ],
+     [
+      75.65,
+      56.7
+     ],
+     [
+      42.55,
+      56.7
+     ],
+     [
+      38.85,
+      56.7
+     ],
+     [
+      38.85,
+      61.7
+     ],
+     [
+      75.65,
+      61.7
+     ],
+     [
+      75.65,
+      63.43
+     ],
+     [
+      82.2,
+      96.6
+     ],
+     [
+      85.49,
+      95.97
+     ],
+     [
+      80.41,
+      66.3
+     ],
+     {
+      "q": [
+       79.95,
+       61.0,
+       79.95,
+       55.83
+      ]
+     },
+     [
+      83.08,
+      0.0
+     ],
+     [
+      79.38,
+      0.0
+     ],
+     [
+      77.406,
+      29.55
+     ],
+     [
+      42.55,
+      29.55
+     ],
+     [
+      42.55,
+      0.0
+     ]
+    ]
+   },
+   "fil": "y",
+   "demontage": {
+    "etape": 5,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 7,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-assise",
+   "nom": "Assise de tabouret (tabouret 4)",
+   "pos": [
+    33.0,
+    62.35,
+    0
+   ],
+   "dans": [
+    "c4G",
+    "c4D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": 1.3,
+    "points": [
+     [
+      18.0,
+      38.0
+     ],
+     [
+      -18.0,
+      38.0
+     ],
+     {
+      "q": [
+       -20.0,
+       38.0,
+       -20.0,
+       40.0
+      ]
+     },
+     [
+      -18.55,
+      75.65
+     ],
+     [
+      -15.2,
+      75.65
+     ],
+     [
+      -15.2,
+      79.3
+     ],
+     [
+      15.2,
+      79.3
+     ],
+     [
+      15.2,
+      75.65
+     ],
+     [
+      18.55,
+      75.65
+     ],
+     [
+      20.0,
+      40.0
+     ],
+     {
+      "q": [
+       20.0,
+       38.0,
+       18.0,
+       38.0
+      ]
+     }
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 22,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.06,
+    "t1": 0.1
+   }
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise avant (tabouret 4)",
+   "pos": [
+    33.0,
+    59.2,
+    40.7
+   ],
+   "cle": "c4tav",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-traverse-assise",
+   "nom": "Traverse d'assise arrière (tabouret 4)",
+   "pos": [
+    33.0,
+    59.13,
+    77.15
+   ],
+   "cle": "c4tar",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.0,
+    2.0
+   ]
+  },
+  {
+   "id": "pd-dossier-haut",
+   "nom": "Dossier haut (tabouret 4)",
+   "pos": [
+    33.0,
+    94.16,
+    82.785
+   ],
+   "cle": "c4dh",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 1.8,
+    "points": [
+     [
+      -15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      -3.6
+     ],
+     [
+      15.25,
+      2.0
+     ],
+     [
+      13.76,
+      2.0
+     ],
+     [
+      12.0,
+      2.052
+     ],
+     [
+      10.0,
+      2.237
+     ],
+     [
+      8.5,
+      2.465
+     ],
+     [
+      6.88,
+      2.8
+     ],
+     [
+      5.0,
+      3.18
+     ],
+     [
+      2.5,
+      3.496
+     ],
+     [
+      0.0,
+      3.6
+     ],
+     [
+      -2.5,
+      3.496
+     ],
+     [
+      -5.0,
+      3.18
+     ],
+     [
+      -6.88,
+      2.8
+     ],
+     [
+      -8.5,
+      2.465
+     ],
+     [
+      -10.0,
+      2.237
+     ],
+     [
+      -12.0,
+      2.052
+     ],
+     [
+      -13.76,
+      2.0
+     ],
+     [
+      -15.25,
+      2.0
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-dossier-milieu",
+   "nom": "Dossier du milieu (tabouret 4)",
+   "pos": [
+    33.0,
+    76.675,
+    79.49
+   ],
+   "cle": "c4dm",
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   },
+   "dims": [
+    30.5,
+    5.3,
+    1.8
+   ]
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Traverse repose-pieds de tabouret (tabouret 4)",
+   "pos": [
+    33.0,
+    19.0,
+    40.7
+   ],
+   "cle": "c4rp",
+   "dans": [
+    "c4G",
+    "c4D"
+   ],
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 2.0,
+    "points": [
+     [
+      -16.75,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.2
+     ],
+     [
+      -15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.5
+     ],
+     [
+      15.25,
+      -1.2
+     ],
+     [
+      16.75,
+      -1.2
+     ],
+     [
+      16.75,
+      1.2
+     ],
+     [
+      15.25,
+      1.2
+     ],
+     [
+      15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.5
+     ],
+     [
+      -15.25,
+      1.2
+     ],
+     [
+      -16.75,
+      1.2
+     ]
+    ]
+   },
+   "fil": "x",
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "t0": 0.235,
+    "t1": 0.27
+   }
+  },
+  {
+   "id": "pd-repose-pieds-chaise",
+   "nom": "Repose-pieds (fer noir) (tabouret 4)",
+   "pos": [
+    33.0,
+    20.15,
+    40.7
+   ],
+   "suit": "c4rp",
+   "partie": true,
+   "dans": [
+    "c4rp",
+    "c4G",
+    "c4D"
+   ],
+   "matiere": "plastique_noir",
+   "couleur": "#1F1F21",
+   "demontage": {
+    "etape": 5
+   },
+   "dims": [
+    30.5,
+    0.9,
+    2.06
+   ]
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    94.93,
+    83.29
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    94.93,
+    83.29
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    91.79,
+    82.67
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier haut",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    91.79,
+    82.67
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dh",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    78.25,
+    80.0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    78.25,
+    80.0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    48.25,
+    75.1,
+    79.38
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de dossier du milieu",
+   "type": "tourillon",
+   "pos": [
+    17.75,
+    75.1,
+    79.38
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4dm",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    60.8,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    60.8,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    57.6,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise avant",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    57.6,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tav",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    60.73,
+    77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    60.73,
+    77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    47.55,
+    57.53,
+    77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon de traverse d'assise arrière",
+   "type": "tourillon",
+   "pos": [
+    18.45,
+    57.53,
+    77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.2,
+    "echelle": 2.0,
+    "t0": 0.275,
+    "t1": 0.29,
+    "ligne": false
+   },
+   "suit": "c4tar",
+   "d": 0.8,
+   "len": 3.0
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    47.75,
+    93.36,
+    82.985
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    47.75,
+    59.13,
+    77.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    47.75,
+    59.2,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    47.75,
+    19.0,
+    40.7
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.165,
+    "t1": 0.195
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : dossier haut",
+   "type": "vis",
+   "pos": [
+    18.25,
+    93.36,
+    82.985
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise arrière",
+   "type": "vis",
+   "pos": [
+    18.25,
+    59.13,
+    77.15
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : traverse d'assise avant",
+   "type": "vis",
+   "pos": [
+    18.25,
+    59.2,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "104322",
+   "nom": "Vis d'assemblage : repose-pieds",
+   "type": "vis",
+   "pos": [
+    18.25,
+    19.0,
+    40.7
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     -5,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 1.6,
+    "t0": 0.12,
+    "t1": 0.15
+   },
+   "len": 7.0,
+   "d": 0.7,
+   "tete": "fraisee",
+   "matiere": "noir"
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    43.4,
+    60.65,
+    41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c4tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    43.4,
+    62.1,
+    42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    22.6,
+    60.65,
+    41.7
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "suit": "c4tav",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    22.6,
+    62.1,
+    42.7
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    43.4,
+    60.65,
+    76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c4tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    43.4,
+    62.1,
+    75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "122620",
+   "nom": "Patte de fixation de l'assise",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "pos": [
+    22.6,
+    60.65,
+    76.15
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "suit": "c4tar",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      2.0
+     ],
+     "pos": [
+      0,
+      0.95,
+      -1.0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      2.0,
+      0.2
+     ],
+     "pos": [
+      0,
+      0.05,
+      -0.1
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      -0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.22,
+      1.7,
+      0.9
+     ],
+     "pos": [
+      0.89,
+      0.1,
+      -0.55
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      0.84,
+      -1.0
+     ],
+     "matiere": "sombre"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 3.5,
+    "echelle": 1.8,
+    "t0": 0.3,
+    "t1": 0.33
+   }
+  },
+  {
+   "id": "122925",
+   "nom": "Petite vis de l'assise",
+   "type": "vis",
+   "pos": [
+    22.6,
+    62.1,
+    75.15
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     28.0
+    ],
+    "tours": 6,
+    "echelle": 2.2,
+    "t0": 0.01,
+    "t1": 0.05
+   },
+   "len": 1.2,
+   "d": 0.55,
+   "tete": "euro",
+   "estime": true
+  },
+  {
+   "id": "10083377",
+   "nom": "Clé hexagonale 4 mm",
+   "type": "assemblage",
+   "pos": [
+    -14.75,
+    93.36,
+    -82.985
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "depl": [
+     5,
+     8,
+     -14
+    ],
+    "echelle": 1.5,
+    "t0": 0.105,
+    "t1": 0.12
+   },
+   "outil": true,
+   "estime": true,
+   "matiere": "zinc",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 1.6,
+     "pos": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 6.0,
+     "pos": [
+      0,
+      1.6,
+      3.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 1.6,
+     "pos": [
+      0,
+      2.4,
+      6.0
+     ]
+    }
+   ]
+  }
+ ]
+}
