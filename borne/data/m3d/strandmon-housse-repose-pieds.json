@@ -1,0 +1,2363 @@
+{
+ "notice": "AA-2615016-1",
+ "titre": "STRANDMON Housse pour repose-pieds",
+ "sources": {
+  "cotes": "repose-pieds : PDoc AA-2584823/2584862/2584905 ; housse : aucune cote",
+  "montage": "notice AA-2615016-1, étapes 1 à 10 (p.4-8)"
+ },
+ "params": {
+  "C": 0
+ },
+ "vue": {
+  "demonte": [
+   0.55,
+   0.3,
+   0.78
+  ]
+ },
+ "etapes": [
+  {
+   "titre": "Décoller les 2 bandes et soulever le couvercle",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Décrocher les 4 boucles et retirer la housse du couvercle",
+   "notice": "étapes 5 à 9"
+  },
+  {
+   "titre": "Décrocher les 2 boucles et retirer la housse de la caisse",
+   "notice": "étapes 3 et 4"
+  },
+  {
+   "titre": "Retirer les 2 taquets",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "voisin-caisse",
+   "cle": "cote-av",
+   "nom": "grand côté avant",
+   "dims": [
+    53.2,
+    18,
+    1.5
+   ],
+   "pos": [
+    0,
+    23.3,
+    15.85
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8F9296",
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "voisin-caisse",
+   "cle": "cote-arr",
+   "nom": "grand côté arrière",
+   "dims": [
+    53.2,
+    18,
+    1.5
+   ],
+   "pos": [
+    0,
+    23.3,
+    -15.85
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8F9296",
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "voisin-caisse",
+   "cle": "cote-c-1",
+   "nom": "petit côté",
+   "dims": [
+    1.5,
+    18,
+    30.2
+   ],
+   "pos": [
+    -25.85,
+    23.3,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8F9296",
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "voisin-caisse",
+   "cle": "cote-c1",
+   "nom": "petit côté",
+   "dims": [
+    1.5,
+    18,
+    30.2
+   ],
+   "pos": [
+    25.85,
+    23.3,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8F9296",
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "voisin-caisse",
+   "cle": "fond",
+   "nom": "fond",
+   "dims": [
+    53.2,
+    1.8,
+    33.2
+   ],
+   "pos": [
+    0,
+    13.4,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#8F9296",
+   "demontage": {
+    "etape": 4
+   },
+   "partie": true,
+   "suit": "cote-av",
+   "dans": [
+    "cote-av"
+   ]
+  },
+  {
+   "id": "voisin-pied",
+   "cle": "pied-1-1",
+   "nom": "Pied (non fourni)",
+   "type": "assemblage",
+   "pos": [
+    -22.9,
+    6.3,
+    -12.9
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "matiere": "plastique_gris",
+     "couleur": "#6F7276"
+    }
+   ],
+   "suit": "cote-av",
+   "partie": true,
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "voisin-pied",
+   "cle": "pied-11",
+   "nom": "Pied (non fourni)",
+   "type": "assemblage",
+   "pos": [
+    -22.9,
+    6.3,
+    12.9
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "matiere": "plastique_gris",
+     "couleur": "#6F7276"
+    }
+   ],
+   "suit": "cote-av",
+   "partie": true,
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "voisin-pied",
+   "cle": "pied1-1",
+   "nom": "Pied (non fourni)",
+   "type": "assemblage",
+   "pos": [
+    22.9,
+    6.3,
+    -12.9
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "matiere": "plastique_gris",
+     "couleur": "#6F7276"
+    }
+   ],
+   "suit": "cote-av",
+   "partie": true,
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "voisin-pied",
+   "cle": "pied11",
+   "nom": "Pied (non fourni)",
+   "type": "assemblage",
+   "pos": [
+    22.9,
+    6.3,
+    12.9
+   ],
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       -6
+      ],
+      [
+       1.15,
+       -6
+      ],
+      [
+       1.3,
+       -5.6
+      ],
+      [
+       2.35,
+       5.7
+      ],
+      [
+       2.2,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "lisse": false,
+     "matiere": "plastique_gris",
+     "couleur": "#6F7276"
+    }
+   ],
+   "suit": "cote-av",
+   "partie": true,
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "voisin-couvercle",
+   "cle": "couv",
+   "nom": "couvercle",
+   "dims": [
+    54.6,
+    4.4,
+    34.6
+   ],
+   "pos": [
+    0,
+    34.6,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#A9ACB0",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     34,
+     -8
+    ]
+   }
+  },
+  {
+   "id": "voisin-couvercle",
+   "cle": "mousse",
+   "nom": "coussin du couvercle",
+   "dims": [
+    55.4,
+    6.0,
+    35.4
+   ],
+   "pos": [
+    0,
+    39.8,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#A9ACB0",
+   "demontage": {
+    "etape": 1
+   },
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv"
+   ]
+  },
+  {
+   "id": "voisin-plot",
+   "cle": "plot-1-1",
+   "nom": "Plot sous le couvercle",
+   "type": "assemblage",
+   "pos": [
+    -23.4,
+    32.4,
+    -13.4
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3B3D"
+    }
+   ],
+   "suit": "couv",
+   "partie": true,
+   "dans": [
+    "couv"
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "voisin-plot",
+   "cle": "plot-11",
+   "nom": "Plot sous le couvercle",
+   "type": "assemblage",
+   "pos": [
+    -23.4,
+    32.4,
+    13.4
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3B3D"
+    }
+   ],
+   "suit": "couv",
+   "partie": true,
+   "dans": [
+    "couv"
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "voisin-plot",
+   "cle": "plot1-1",
+   "nom": "Plot sous le couvercle",
+   "type": "assemblage",
+   "pos": [
+    23.4,
+    32.4,
+    -13.4
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3B3D"
+    }
+   ],
+   "suit": "couv",
+   "partie": true,
+   "dans": [
+    "couv"
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "voisin-plot",
+   "cle": "plot11",
+   "nom": "Plot sous le couvercle",
+   "type": "assemblage",
+   "pos": [
+    23.4,
+    32.4,
+    13.4
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.8,
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3B3D"
+    }
+   ],
+   "suit": "couv",
+   "partie": true,
+   "dans": [
+    "couv"
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1
+   }
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-av0",
+   "nom": "Housse de la caisse",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-arr0",
+   "nom": "panneau arrière",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    -17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av0",
+   "dans": [
+    "h-av0"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c0-1",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    -27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av0",
+   "dans": [
+    "h-av0"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab0-1",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    -15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av0",
+   "dans": [
+    "h-av0"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou0-1",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    -13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av0",
+   "dans": [
+    "h-av0"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c01",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av0",
+   "dans": [
+    "h-av0"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab01",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av0",
+   "dans": [
+    "h-av0"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou01",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av0",
+   "dans": [
+    "h-av0"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-top0",
+   "nom": "Housse du couvercle",
+   "dims": [
+    56.4,
+    0.5,
+    36.4
+   ],
+   "pos": [
+    0,
+    43.1,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   },
+   "suit": "couv",
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l0-1",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    -18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top0",
+   "dans": [
+    "h-top0",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p0-1",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    -27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top0",
+   "dans": [
+    "h-top0",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r0-1",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    -16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top0",
+   "dans": [
+    "h-top0",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l01",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top0",
+   "dans": [
+    "h-top0",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p01",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top0",
+   "dans": [
+    "h-top0",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r01",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#A39E93",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top0",
+   "dans": [
+    "h-top0",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==0",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-av1",
+   "nom": "Housse de la caisse",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-arr1",
+   "nom": "panneau arrière",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    -17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av1",
+   "dans": [
+    "h-av1"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c1-1",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    -27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av1",
+   "dans": [
+    "h-av1"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab1-1",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    -15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av1",
+   "dans": [
+    "h-av1"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou1-1",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    -13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av1",
+   "dans": [
+    "h-av1"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c11",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av1",
+   "dans": [
+    "h-av1"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab11",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av1",
+   "dans": [
+    "h-av1"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou11",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av1",
+   "dans": [
+    "h-av1"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-top1",
+   "nom": "Housse du couvercle",
+   "dims": [
+    56.4,
+    0.5,
+    36.4
+   ],
+   "pos": [
+    0,
+    43.1,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   },
+   "suit": "couv",
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l1-1",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    -18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top1",
+   "dans": [
+    "h-top1",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p1-1",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    -27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top1",
+   "dans": [
+    "h-top1",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r1-1",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    -16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top1",
+   "dans": [
+    "h-top1",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l11",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top1",
+   "dans": [
+    "h-top1",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p11",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top1",
+   "dans": [
+    "h-top1",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r11",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#CCBDA9",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top1",
+   "dans": [
+    "h-top1",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==1",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-av2",
+   "nom": "Housse de la caisse",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-arr2",
+   "nom": "panneau arrière",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    -17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av2",
+   "dans": [
+    "h-av2"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c2-1",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    -27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av2",
+   "dans": [
+    "h-av2"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab2-1",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    -15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av2",
+   "dans": [
+    "h-av2"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou2-1",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    -13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av2",
+   "dans": [
+    "h-av2"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c21",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av2",
+   "dans": [
+    "h-av2"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab21",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av2",
+   "dans": [
+    "h-av2"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou21",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av2",
+   "dans": [
+    "h-av2"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-top2",
+   "nom": "Housse du couvercle",
+   "dims": [
+    56.4,
+    0.5,
+    36.4
+   ],
+   "pos": [
+    0,
+    43.1,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   },
+   "suit": "couv",
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l2-1",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    -18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top2",
+   "dans": [
+    "h-top2",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p2-1",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    -27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top2",
+   "dans": [
+    "h-top2",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r2-1",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    -16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top2",
+   "dans": [
+    "h-top2",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l21",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top2",
+   "dans": [
+    "h-top2",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p21",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top2",
+   "dans": [
+    "h-top2",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r21",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#757761",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top2",
+   "dans": [
+    "h-top2",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==2",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-av3",
+   "nom": "Housse de la caisse",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   },
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-arr3",
+   "nom": "panneau arrière",
+   "dims": [
+    55.4,
+    20.4,
+    0.5
+   ],
+   "pos": [
+    0,
+    22.7,
+    -17.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av3",
+   "dans": [
+    "h-av3"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c3-1",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    -27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av3",
+   "dans": [
+    "h-av3"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab3-1",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    -15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av3",
+   "dans": [
+    "h-av3"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou3-1",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    -13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av3",
+   "dans": [
+    "h-av3"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-c31",
+   "nom": "panneau de côté",
+   "dims": [
+    0.5,
+    20.4,
+    33.5
+   ],
+   "pos": [
+    27.45,
+    22.7,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av3",
+   "dans": [
+    "h-av3"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-rab31",
+   "nom": "rabat",
+   "dims": [
+    20,
+    0.25,
+    2.6
+   ],
+   "pos": [
+    0,
+    32.6,
+    15.9
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av3",
+   "dans": [
+    "h-av3"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-caisse",
+   "cle": "h-bou31",
+   "nom": "boucle",
+   "dims": [
+    1.0,
+    2.4,
+    0.2
+   ],
+   "pos": [
+    0,
+    31.4,
+    13.25
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 3
+   },
+   "partie": true,
+   "suit": "h-av3",
+   "dans": [
+    "h-av3"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-top3",
+   "nom": "Housse du couvercle",
+   "dims": [
+    56.4,
+    0.5,
+    36.4
+   ],
+   "pos": [
+    0,
+    43.1,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     14,
+     0
+    ]
+   },
+   "suit": "couv",
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l3-1",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    -18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top3",
+   "dans": [
+    "h-top3",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p3-1",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    -27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top3",
+   "dans": [
+    "h-top3",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r3-1",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    -16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top3",
+   "dans": [
+    "h-top3",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-l31",
+   "nom": "retombée longue",
+   "dims": [
+    56.4,
+    10.8,
+    0.5
+   ],
+   "pos": [
+    0,
+    37.45,
+    18.0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top3",
+   "dans": [
+    "h-top3",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-p31",
+   "nom": "retombée de côté",
+   "dims": [
+    0.5,
+    10.8,
+    35.5
+   ],
+   "pos": [
+    27.95,
+    37.45,
+    0
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top3",
+   "dans": [
+    "h-top3",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "pd-housse-couvercle",
+   "cle": "h-r31",
+   "nom": "revers",
+   "dims": [
+    52,
+    0.25,
+    3.0
+   ],
+   "pos": [
+    0,
+    32.2,
+    16.3
+   ],
+   "matiere": "tissu",
+   "couleur": "#A7A4A1",
+   "demontage": {
+    "etape": 2
+   },
+   "partie": true,
+   "suit": "h-top3",
+   "dans": [
+    "h-top3",
+    "mousse",
+    "couv"
+   ],
+   "si": "C==3",
+   "estime": true
+  },
+  {
+   "id": "101577",
+   "cle": "taq-1",
+   "nom": "Taquet dans le grand côté",
+   "type": "assemblage",
+   "pos": [
+    0,
+    30.4,
+    -15.1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E8E8E4"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.76,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E8E8E4"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 0.1,
+     "pos": [
+      0,
+      0.82,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "estime": true,
+   "note": "Côté et sens lus p.4-5 ; place en hauteur et en largeur lue à l'oeil, aucune cote.",
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     12,
+     -4
+    ],
+    "echelle": 3.2
+   }
+  },
+  {
+   "id": "101577",
+   "cle": "taq1",
+   "nom": "Taquet dans le grand côté",
+   "type": "assemblage",
+   "pos": [
+    0,
+    30.4,
+    15.1
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      0,
+      -0.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E8E8E4"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.76,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E8E8E4"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.4,
+     "len": 0.1,
+     "pos": [
+      0,
+      0.82,
+      0
+     ],
+     "matiere": "noir"
+    }
+   ],
+   "estime": true,
+   "note": "Côté et sens lus p.4-5 ; place en hauteur et en largeur lue à l'oeil, aucune cote.",
+   "demontage": {
+    "etape": 4,
+    "sortie": 4,
+    "depl": [
+     0,
+     12,
+     4
+    ],
+    "echelle": 3.2
+   }
+  }
+ ]
+}
