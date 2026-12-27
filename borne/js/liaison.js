@@ -193,6 +193,41 @@
         pas();
       };
       window.addEventListener('load', () => setTimeout(() => chauffer().catch(() => {}), 15000));
+      /* Préchargement complet à la demande, pour les bornes : 5 appuis rapides sur « Service après-vente » de l'accueil.
+         Rien n'est visible pour le client. Le responsable valide, la tablette copie tous les fichiers une bonne fois. */
+      const panneau = () => {
+        if (document.getElementById('pc-tout')) return;
+        const d = document.createElement('div'); d.id = 'pc-tout';
+        d.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(15,28,46,.55);display:flex;align-items:center;justify-content:center;font-family:inherit';
+        d.innerHTML = '<div style="background:#fff;border-radius:22px;padding:26px 28px;width:min(520px,88vw);box-shadow:0 30px 60px -20px rgba(15,28,46,.5);color:#0F1C2E">' +
+          '<div style="font-size:21px;font-weight:800;margin-bottom:8px">Préchargement de la tablette</div>' +
+          '<div id="pc-txt" style="font-size:15px;line-height:1.45;color:#44505F;margin-bottom:16px">Copie tous les meubles sur cette tablette, une bonne fois. À faire sur le wifi, tablette branchée.</div>' +
+          '<div style="height:12px;border-radius:6px;background:#E9ECF1;overflow:hidden;margin-bottom:8px"><div id="pc-bar" style="height:100%;width:0;background:#0058A3;border-radius:6px;transition:width .3s"></div></div>' +
+          '<div id="pc-num" style="font-size:13px;color:#5B6675;min-height:18px;margin-bottom:18px"></div>' +
+          '<div style="display:flex;gap:10px;justify-content:flex-end"><button id="pc-non" style="height:52px;padding:0 20px;border-radius:14px;border:1.5px solid #D9D5CB;background:#fff;font-size:16px;font-weight:700">Fermer</button>' +
+          '<button id="pc-oui" style="height:52px;padding:0 22px;border-radius:14px;border:0;background:#0058A3;color:#fff;font-size:16px;font-weight:700">Tout précharger</button></div></div>';
+        document.body.appendChild(d);
+        const $ = i => document.getElementById(i); let stop = false, enCours = false;
+        const fr = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+        $('pc-non').onclick = () => { stop = true; d.remove(); };
+        $('pc-oui').onclick = async () => {
+          if (enCours) return; enCours = true; $('pc-oui').style.opacity = '.4'; $('pc-txt').textContent = 'Copie en cours. Laissez cet écran ouvert. Vous pouvez fermer : la copie reprendra où elle s\'est arrêtée.';
+          try {
+            await navigator.serviceWorker.ready;
+            const m = await fetch('prechauffe.json', { cache: 'no-store' }).then(r => r.json()), F = m.fichiers, N = F.length;
+            let i = 0, fait = 0, rate = [];
+            const montrer = () => { $('pc-bar').style.width = (fait / N * 100) + '%'; $('pc-num').textContent = fr(fait) + ' fichiers sur ' + fr(N) + (rate.length ? ' · ' + fr(rate.length) + ' à reprendre' : ''); };
+            const un = async u => { try { if (!(await caches.match(u))) { const r = await fetch(u); if (!r.ok) throw 0; } fait++; } catch (e) { rate.push(u); } };
+            const ouvrier = async L => { while (!stop) { const k = i++; if (k >= L.length) return; await un(L[k]); if (k % 20 === 0) montrer(); } };
+            let L = F; for (let tour = 0; tour < 3 && L.length && !stop; tour++) { i = 0; rate = []; await Promise.all([0, 1, 2, 3, 4, 5].map(() => ouvrier(L))); L = rate.slice(); if (L.length) await new Promise(z => setTimeout(z, 3000)); }
+            montrer(); if (stop) return;
+            if (!rate.length) { LS.set('chauffe', { [m.version]: N }); $('pc-txt').textContent = 'Terminé. Tous les meubles sont sur cette tablette.'; }
+            else $('pc-txt').textContent = 'Presque terminé : ' + fr(rate.length) + ' fichiers n\'ont pas pu être copiés (réseau ou mémoire de la tablette). Relancez plus tard.';
+          } catch (e) { $('pc-txt').textContent = 'La copie n\'a pas pu démarrer sur cet appareil.'; }
+          enCours = false; $('pc-oui').style.opacity = '1';
+        };
+      };
+      { let n = 0, t = 0; document.addEventListener('pointerdown', e => { const c = e.target && e.target.closest && e.target.closest('#v-splash .eyebrow'); if (!c) { n = 0; return; } const h = Date.now(); n = h - t < 900 ? n + 1 : 1; t = h; if (n >= 5) { n = 0; panneau(); } }, true); }
     }
   } catch (e) { /* pas de copie locale sur cet appareil : la borne marche comme avant */ }
 
