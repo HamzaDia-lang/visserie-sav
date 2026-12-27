@@ -216,7 +216,7 @@
             await navigator.serviceWorker.ready;
             const m = await fetch('prechauffe.json', { cache: 'no-store' }).then(r => r.json()), F = m.fichiers, N = F.length;
             let i = 0, fait = 0, rate = [];
-            const montrer = () => { $('pc-bar').style.width = (fait / N * 100) + '%'; $('pc-num').textContent = fr(fait) + ' fichiers sur ' + fr(N) + (rate.length ? ' · ' + fr(rate.length) + ' à reprendre' : ''); };
+            const montrer = () => { if (stop || !$('pc-bar')) return; $('pc-bar').style.width = (fait / N * 100) + '%'; $('pc-num').textContent = fr(fait) + ' fichiers sur ' + fr(N) + (rate.length ? ' · ' + fr(rate.length) + ' à reprendre' : ''); };
             const un = async u => { try { if (!(await caches.match(u))) { const r = await fetch(u); if (!r.ok) throw 0; } fait++; } catch (e) { rate.push(u); } };
             const ouvrier = async L => { while (!stop) { const k = i++; if (k >= L.length) return; await un(L[k]); if (k % 20 === 0) montrer(); } };
             let L = F; for (let tour = 0; tour < 3 && L.length && !stop; tour++) { i = 0; rate = []; await Promise.all([0, 1, 2, 3, 4, 5].map(() => ouvrier(L))); L = rate.slice(); if (L.length) await new Promise(z => setTimeout(z, 3000)); }
@@ -227,7 +227,13 @@
           enCours = false; $('pc-oui').style.opacity = '1';
         };
       };
-      { let n = 0, t = 0; document.addEventListener('pointerdown', e => { const c = e.target && e.target.closest && e.target.closest('#v-splash .eyebrow'); if (!c) { n = 0; return; } const h = Date.now(); n = h - t < 900 ? n + 1 : 1; t = h; if (n >= 5) { n = 0; panneau(); } }, true); }
+      /* Un appui sur l'accueil lance le parcours du client. Sur ces deux mots seulement, on attend 0,9 s pour voir si d'autres appuis suivent :
+         5 appuis rapides ouvrent le panneau ; sinon le parcours démarre comme d'habitude. */
+      { let n = 0, t = 0, att = 0; const ici = e => e.target && e.target.closest && e.target.closest('#v-splash .eyebrow');
+        document.addEventListener('click', e => { if (!ici(e) || e.isTrusted === false && e.detail === -1) return; e.stopPropagation(); e.preventDefault();
+          const h = Date.now(); n = h - t < 900 ? n + 1 : 1; t = h; clearTimeout(att);
+          if (n >= 5) { n = 0; panneau(); return; }
+          att = setTimeout(() => { n = 0; const v = document.getElementById('v-splash'); if (v && v.classList.contains('on') && !document.getElementById('pc-tout')) v.dispatchEvent(new MouseEvent('click', { bubbles: false, detail: -1 })); }, 900); }, true); }
     }
   } catch (e) { /* pas de copie locale sur cet appareil : la borne marche comme avant */ }
 
