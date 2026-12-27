@@ -7,6 +7,7 @@ import { OrbitControls } from '../lib/three/examples/jsm/controls/OrbitControls.
 import { RoundedBoxGeometry } from '../lib/three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { RoomEnvironment } from '../lib/three/examples/jsm/environments/RoomEnvironment.js';
 
+const PAS = !!window.__PAS;   /* démontage pas à pas (maquette) : une étape à la fois */
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const easeOut = t => 1 - Math.pow(1 - t, 3);
@@ -186,6 +187,12 @@ function construireGenerique(scene, ajouter, F) {
   /* 26/12 — douceur. Un meuble à portes ou à tiroirs a 25 à 40 étapes : chaque pièce n'avait que 0,15 s pour sortir, elle « sautait ».
      Chaque pièce garde maintenant au moins un quart du trajet (les sorties se chevauchent) et le démontage complet dure plus longtemps. */
   const WF = Math.max(.9 / NE * 1.6, .27), ETAL = NE > 5 ? 1 - WF - .05 : .9, DUREE = NE > 5 ? Math.min(4.8, 2.8 + (NE - 5) * .1) : 2.8;
+  /* 27/12 — les grandes pièces d'une même étape (5 tiroirs, 2 portes, 4 tablettes) ne partent plus toutes ensemble :
+     elles sortent l'une après l'autre, de haut en bas. GN[étape] = combien de grandes pièces dans l'étape. */
+  const GN = {}; { const G = {}; liste.forEach(d => { const dm = d.demontage || {}; if ((d.type && d.type !== 'panneau') || d.suit || dm.t0 !== undefined || !Array.isArray(dm.depl)) return;
+      let v; try { v = ev(dm.depl); } catch (e) { return; } if (!(Math.hypot(v[0], v[1], v[2]) >= 25)) return; const k = rang[kDe(d)] || kDe(d); (G[k] = G[k] || []).push(d); });
+    const hy = d => { try { return ev(d.pos || [0, 0, 0])[1] || 0; } catch (e) { return 0; } };
+    Object.keys(G).forEach(k => { const L = G[k]; GN[k] = L.length; if (L.length < 2) return; L.sort((a, b) => hy(b) - hy(a)); L.forEach((d, i) => { d._g = i; d._gn = L.length; }); }); }
   liste.forEach(d => {
     if (d.si !== undefined && !ev(d.si)) return;
     let obj; const panneau = !d.type || d.type === 'panneau';
@@ -213,8 +220,12 @@ function construireGenerique(scene, ajouter, F) {
       obj = fab(o, mat, S); obj.traverse(x => { if (x.isMesh && x.material.opacity !== 0) x.castShadow = true; });
       if (d.oriente || d.dir) orienter(obj, ev(d.oriente || d.dir), d.haut ? ev(d.haut) : null); else if (d.rot) obj.rotation.set(...ev(d.rot).map(a => a * Math.PI / 180));
     }
-    const dm = d.demontage || {}, k = rang[kDe(d)] || kDe(d), t0 = dm.t0 !== undefined ? ev(dm.t0) : (k - 1) / NE * ETAL + Math.min(.05, d._i * .004);
-    const t1 = dm.t1 !== undefined ? ev(dm.t1) : Math.min(1, t0 + WF), dirv = (d.dir || dm.dir) ? V(...ev(d.dir || dm.dir)).normalize() : V(0, 1, 0) /* sens de sortie : "dir" de la pièce, sinon "demontage.dir" */, sortie = ev(dm.sortie) || 0;
+    const dm = d.demontage || {}, k = rang[kDe(d)] || kDe(d), gn = d._gn || 1, g = d._g || 0;
+    let t0, t1;
+    if (dm.t0 !== undefined) { t0 = ev(dm.t0); t1 = dm.t1 !== undefined ? ev(dm.t1) : Math.min(1, t0 + WF); }
+    else if (PAS) { const a = (k - 1) / NE, w = 1 / NE, f = 1 / (1 + (gn - 1) * .6); t0 = a + (gn > 1 ? g * .6 * f * w : Math.min(.35 * w, d._i * .05 * w)); t1 = gn > 1 ? t0 + f * w : k / NE; }
+    else { t0 = (k - 1) / NE * ETAL + Math.min(.05, d._i * .004) + (gn > 1 ? g * WF * .45 * Math.min(1, 4 / (gn - 1)) : 0); t0 = Math.min(t0, Math.max(0, 1 - WF)); t1 = dm.t1 !== undefined ? ev(dm.t1) : Math.min(1, t0 + WF); }
+    const dirv = (d.dir || dm.dir) ? V(...ev(d.dir || dm.dir)).normalize() : V(0, 1, 0) /* sens de sortie : "dir" de la pièce, sinon "demontage.dir" */, sortie = ev(dm.sortie) || 0;
     const ech = dm.echelle !== undefined ? ev(dm.echelle) : (panneau ? undefined : 2.4), vis = !panneau || sortie > 0;
     const p = ajouter(obj, { id: d.id, base: V(...ev(d.pos || [0, 0, 0])), off: V(...ev(dm.depl || [0, 0, 0])), t0, t1, vis, axe: dirv, sortie, echelle: ech, tours: dm.tours !== undefined ? ev(dm.tours) : (obj.userData.rot ? 6 : 0),
       ligne: dm.ligne !== undefined ? dm.ligne : !panneau, suit: d.suit ? parCle[d.suit] : undefined, ancre: d.ancre ? parCle[d.ancre] : undefined });
@@ -272,7 +283,7 @@ function construireGenerique(scene, ajouter, F) {
   const recadre = a => { a = Math.max(.5, Math.min(1.7, a)); if (Math.abs(a - forme) < .02) return false; forme = a;
     const A2 = vise(b0, VU.monte || [.42, .3, .86], 1.1), B2 = vise(b1, VU.demonte || [.52, .42, .74], 1.16);
     A.cam.copy(A2.cam); A.tgt.copy(A2.tgt); B.cam.copy(B2.cam); B.tgt.copy(B2.tgt); return true; };
-  return { recadre, duree: DUREE, CAM0: A.cam, TGT0: A.tgt, CAM1: B.cam, TGT1: B.tgt, sol: desc.sol !== undefined ? desc.sol : Math.min(40, Math.max(0, -b1.min.y + 3)), ancres,
+  return { recadre, duree: DUREE, gn: GN, CAM0: A.cam, TGT0: A.tgt, CAM1: B.cam, TGT1: B.tgt, sol: desc.sol !== undefined ? desc.sol : Math.min(40, Math.max(0, -b1.min.y + 3)), ancres,
     cadre(_, { camera, controls, sol, contact, plan }) { const e = Math.max(b1.max.x - b1.min.x, b1.max.z - b1.min.z, b1.max.y);
       /* meuble haut (colonne, armoire) : lumière plus haute, sinon son ombre au sol part loin derrière et ressemble à un panneau gris qui flotte */
       if (b0.max.y > 150) sol.position.set(140, 300 * b0.max.y / 150, 190);
@@ -599,6 +610,8 @@ function creer(F, rappels) {
   bouton.onclick = () => { if (st.cible > .5) remonter(); else demonter(); };
   cur.addEventListener('input', () => { st.glisse = st.touche = true; st.vol = null; st.eclat = st.cible = cur.value / 100; });
   cur.addEventListener('change', () => { st.glisse = false; });
+  /* accroches pour un pilotage étape par étape (maquette du démontage pas à pas) */
+  el.__eclat = x => { st.touche = true; st.eclat = st.cible = x; }; el.__lire = () => st.eclat; el.__cam = b => voler(b ? M.CAM1 : M.CAM0, b ? M.TGT1 : M.TGT0, 1.6); el.__gn = k => (M.gn && M.gn[k]) || 1;
 
   /* Étiquettes jamais posées sur le meuble : elles se rangent dans l'espace libre à côté (gauche, droite, sinon au-dessus),
      reliées à leur pièce par un trait fin. Meuble démonté sans page de notice ouverte : aucune étiquette, les pièces brillent dans leur couleur. */
@@ -658,6 +671,8 @@ function creer(F, rappels) {
     const choix = st.choix, fp = st.focus, zn = st.zone;
     pieces.forEach(p => { const k = clamp((st.eclat - p.t0) / (p.t1 - p.t0));
       if (p.vis) { const k1 = easeOut(clamp(k / .45)), k2 = ease(clamp((k - .45) / .55)); p.obj.position.copy(p.base).addScaledVector(p.axe, p.sortie * k1).addScaledVector(p.off, k2); if (p.obj.userData.rot) p.obj.userData.rot.rotation.y = -k1 * Math.PI * (p.tours ?? 6); if (p.echelle) p.obj.scale.setScalar(1 + (p.echelle - 1) * k2); }
+      else if (p.panneau && !p.suit && Math.abs(p.off.z) >= 12 && Math.hypot(p.off.x, p.off.y) >= 12) {   /* tiroir, porte : d'abord vers l'avant, comme on l'ouvre, puis sur le côté */
+        const ka = ease(clamp(k / .52)), kb = ease(clamp((k - .4) / .6)); p.obj.position.set(p.base.x + p.off.x * kb, p.base.y + p.off.y * kb, p.base.z + p.off.z * ka); if (p.echelle) p.obj.scale.setScalar(1 + (p.echelle - 1) * kb); }
       else { const kk = ease(k); p.obj.position.copy(p.base).addScaledVector(p.off, kk); if (p.echelle) p.obj.scale.setScalar(1 + (p.echelle - 1) * kk); }
       if (p.suit) p.obj.position.add(p.suit.obj.position).sub(p.suit.base);
       /* "outil": true (clé fournie) : invisible tant que le meuble est monté, apparaît à son étape */
