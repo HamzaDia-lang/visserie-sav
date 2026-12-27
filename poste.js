@@ -315,10 +315,11 @@ const REGLAGES = [['magasin', 'Nom affiché sur la borne', 'texte'], ['qte_max',
   ['expire_h', 'Une demande non traitée expire après (heures)', 'nombre'], ['inactivite_s', 'Remise à zéro de la borne après inactivité (secondes)', 'nombre'], ['ticket_longueur', 'Longueur maximale du numéro de ticket', 'nombre'],
   ['ticket_lettres', 'Le numéro de ticket peut contenir des lettres', 'bool'], ['cloture_proposee', 'Proposer au client de libérer sa place quand tout est indisponible', 'bool'],
   ['led_duree_s', 'Durée d\'allumage d\'une LED (secondes)', 'nombre'], ['led_couleur', 'Couleur des LED hors demande (hexadécimal, ex. 00FF00)', 'texte'],
-  ['delai_reappro_j', 'Délai de réapprovisionnement (jours)', 'nombre'], ['marge', 'Marge de sécurité du réapprovisionnement (ex. 1,5)', 'texte'], ['url_commande', 'Adresse de commande en ligne affichée au client', 'texte']];
+  ['delai_reappro_j', 'Délai de réapprovisionnement (jours)', 'nombre'], ['marge', 'Marge de sécurité du réapprovisionnement (ex. 1,5)', 'texte'], ['url_commande', 'Adresse de commande en ligne affichée au client', 'texte'],
+  ['pays', 'Pays de la borne, pour les pièces électriques : EU (France, Europe), UK, US, AU, JP, KR, CN ou IN', 'texte']];
 function vueReglages() {
   const f = S.poste;
-  if (!f.regl) { f.regl = {}; for (const r of REGLAGES) f.regl[r[0]] = param(r[0], r[2] === 'bool' ? true : ''); f.regl.collaborateurs = (Array.isArray(param('collaborateurs', [])) ? param('collaborateurs', []) : []).join('\n'); }
+  if (!f.regl) { f.regl = {}; for (const r of REGLAGES) f.regl[r[0]] = param(r[0], r[2] === 'bool' ? true : ''); if (!f.regl.pays) f.regl.pays = 'EU'; f.regl.collaborateurs = (Array.isArray(param('collaborateurs', [])) ? param('collaborateurs', []) : []).join('\n'); }
   f.codes = f.codes || { poste: '', borne: '', admin: '' };
   let h = '<div class="card"><h2>Réglages</h2><div class="champs">' + REGLAGES.filter(r => r[2] !== 'bool').map(r => '<label>' + esc(r[1]) + '<input id="rg_' + r[0] + '" data-i="reglChamp" data-k="' + r[0] + '" value="' + esc(String(f.regl[r[0]] == null ? '' : f.regl[r[0]]).replace(r[0] === 'marge' ? '.' : '\u0000', ',')) + '"' + (r[2] === 'nombre' ? ' inputmode="numeric"' : '') + ' autocomplete="off"></label>').join('') + '</div>' +
     '<div style="margin-top:.8rem">' + REGLAGES.filter(r => r[2] === 'bool').map(r => '<label class="ligne" style="margin:.4rem 0"><input type="checkbox" id="rg_' + r[0] + '" data-i="reglChamp" data-k="' + r[0] + '"' + (f.regl[r[0]] !== false ? ' checked' : '') + '> ' + esc(r[1]) + '</label>').join('') + '</div>' +
@@ -492,6 +493,7 @@ Object.assign(A, {
       if (d[2] === 'nombre') { v = parseInt(String(v).trim(), 10); if (!(v >= 0)) { toast('Valeur invalide : ' + d[1], 'ko'); return; } }
       else if (d[0] === 'marge') { v = parseFloat(String(v).replace(',', '.')); if (!(v > 0)) { toast('Marge invalide.', 'ko'); return; } }
       else if (d[0] === 'led_couleur') { v = String(v).trim().replace('#', '').toUpperCase(); if (!/^[0-9A-F]{6}$/.test(v)) { toast('Couleur invalide : 6 caractères hexadécimaux.', 'ko'); return; } }
+      else if (d[0] === 'pays') { v = String(v).trim().toUpperCase() || 'EU'; if (!['EU', 'UK', 'US', 'AU', 'JP', 'KR', 'CN', 'IN'].includes(v)) { toast('Pays invalide : EU, UK, US, AU, JP, KR, CN ou IN.', 'ko'); return; } }
       else if (d[2] === 'bool') v = v !== false;
       else v = String(v).trim();
       params[d[0]] = v;
