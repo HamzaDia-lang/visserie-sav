@@ -193,7 +193,11 @@ function construireGenerique(scene, ajouter, F) {
   vus.forEach((k, i) => { rang[k] = i + 1; }); const NE = Math.max(1, vus.length);
   /* 26/12 — douceur. Un meuble à portes ou à tiroirs a 25 à 40 étapes : chaque pièce n'avait que 0,15 s pour sortir, elle « sautait ».
      Chaque pièce garde maintenant au moins un quart du trajet (les sorties se chevauchent) et le démontage complet dure plus longtemps. */
-  const WF = Math.max(.9 / NE * 1.6, .27), ETAL = NE > 5 ? 1 - WF - .05 : .9, DUREE = NE > 5 ? Math.min(4.8, 2.8 + (NE - 5) * .1) : 2.8;
+  /* 27/12 — vitesse limitée. Aucune pièce ne doit « partir en éclats » : chaque pièce a le temps qu'il faut pour sa distance
+     (VREF cm par seconde en moyenne, la vitesse jugée bonne sur les tiroirs du caisson ALEX). DM[étape] = plus long trajet de l'étape. */
+  const VREF = 50, distDe = d => { const dm = d.demontage || {}; let v = 0; try { if (Array.isArray(dm.depl)) { const o = ev(dm.depl); v = Math.hypot(o[0], o[1], o[2]); } v += Math.abs(ev(dm.sortie) || 0); } catch (e) { /* cote illisible : ignorée */ } return v || 0; };
+  const DM = {}; let DMAX = 0; liste.forEach(d => { if (d.si !== undefined && !ev(d.si)) return; const k = rang[kDe(d)] || kDe(d), v = distDe(d); if (v > (DM[k] || 0)) DM[k] = v; if (v > DMAX) DMAX = v; });
+  const WF = Math.max(.9 / NE * 1.6, .27), ETAL = NE > 5 ? 1 - WF - .05 : .9, DUREE = Math.max(NE > 5 ? Math.min(4.8, 2.8 + (NE - 5) * .1) : 2.8, Math.min(8, DMAX / VREF / .5));
   /* 27/12 — les grandes pièces d'une même étape (5 tiroirs, 2 portes, 4 tablettes) ne partent plus toutes ensemble :
      elles sortent l'une après l'autre, de haut en bas. GN[étape] = combien de grandes pièces dans l'étape. */
   const GN = {}; { const G = {}; liste.forEach(d => { const dm = d.demontage || {}; if ((d.type && d.type !== 'panneau') || d.suit || dm.t0 !== undefined || !Array.isArray(dm.depl)) return;
@@ -228,14 +232,14 @@ function construireGenerique(scene, ajouter, F) {
       if (d.oriente || d.dir) orienter(obj, ev(d.oriente || d.dir), d.haut ? ev(d.haut) : null); else if (d.rot) obj.rotation.set(...ev(d.rot).map(a => a * Math.PI / 180));
     }
     const dm = d.demontage || {}, k = rang[kDe(d)] || kDe(d), gn = d._gn || 1, g = d._g || 0;
-    let t0, t1, s0, s1;
+    let t0, t1, s0, s1; const Wi = Math.min(.6, Math.max(WF, distDe(d) / (VREF * DUREE)));   /* part du démontage laissée à cette pièce */
     /* pas à pas : chaque étape a sa tranche ; dans la tranche, les grandes pièces sortent l'une après l'autre */
     { const a = (k - 1) / NE, w = 1 / NE, f = 1 / (1 + (gn - 1) * .75); s0 = a + (gn > 1 ? g * .75 * f * w : Math.min(.35 * w, d._i * .05 * w)); s1 = gn > 1 ? s0 + f * w : k / NE; }
     if (dm.t0 !== undefined) { t0 = ev(dm.t0); t1 = dm.t1 !== undefined ? ev(dm.t1) : Math.min(1, t0 + WF); }
-    else { t0 = (k - 1) / NE * ETAL + Math.min(.05, d._i * .004) + (gn > 1 ? g * WF * .45 * Math.min(1, 4 / (gn - 1)) : 0); t0 = Math.min(t0, Math.max(0, 1 - WF)); t1 = dm.t1 !== undefined ? ev(dm.t1) : Math.min(1, t0 + WF); }
+    else { t0 = (k - 1) / NE * ETAL + Math.min(.05, d._i * .004) + (gn > 1 ? g * WF * .45 * Math.min(1, 4 / (gn - 1)) : 0); t0 = Math.min(t0, Math.max(0, 1 - Wi)); t1 = dm.t1 !== undefined ? ev(dm.t1) : Math.min(1, t0 + Wi); }
     /* démontage continu : la pièce portée par un tiroir attend que le tiroir soit sorti */
     if (dm.t0 === undefined && d.suit) { let L = parCle[d.suit], n = 0; while (L && !(L.off && L.off.z >= 25) && L.suit && n++ < 6) L = L.suit;
-      if (L && L.off && L.off.z >= 25 && L.t1 > t0) { t0 = Math.min(L.t1, 1 - WF * .5); t1 = Math.min(1, t0 + WF); } }
+      if (L && L.off && L.off.z >= 25 && L.t1 > t0) { t0 = Math.min(L.t1, 1 - Wi * .5); t1 = Math.min(1, t0 + Wi); } }
     const dirv = (d.dir || dm.dir) ? V(...ev(d.dir || dm.dir)).normalize() : V(0, 1, 0) /* sens de sortie : "dir" de la pièce, sinon "demontage.dir" */, sortie = ev(dm.sortie) || 0;
     const ech = dm.echelle !== undefined ? ev(dm.echelle) : (panneau ? undefined : 2.4), vis = !panneau || sortie > 0;
     const p = ajouter(obj, { id: d.id, base: V(...ev(d.pos || [0, 0, 0])), off: V(...ev(dm.depl || [0, 0, 0])), t0, t1, s0, s1, vis, axe: dirv, sortie, echelle: ech, tours: dm.tours !== undefined ? ev(dm.tours) : (obj.userData.rot ? 6 : 0),
@@ -294,7 +298,7 @@ function construireGenerique(scene, ajouter, F) {
   const recadre = a => { a = Math.max(.5, Math.min(1.7, a)); if (Math.abs(a - forme) < .02) return false; forme = a;
     const A2 = vise(b0, VU.monte || [.42, .3, .86], 1.1), B2 = vise(b1, VU.demonte || [.52, .42, .74], 1.16);
     A.cam.copy(A2.cam); A.tgt.copy(A2.tgt); B.cam.copy(B2.cam); B.tgt.copy(B2.tgt); return true; };
-  return { recadre, duree: DUREE, gn: GN, NE, ordre: vus, CAM0: A.cam, TGT0: A.tgt, CAM1: B.cam, TGT1: B.tgt, sol: desc.sol !== undefined ? desc.sol : Math.min(40, Math.max(0, -b1.min.y + 3)), ancres,
+  return { recadre, duree: DUREE, gn: GN, dm: DM, NE, ordre: vus, CAM0: A.cam, TGT0: A.tgt, CAM1: B.cam, TGT1: B.tgt, sol: desc.sol !== undefined ? desc.sol : Math.min(40, Math.max(0, -b1.min.y + 3)), ancres,
     cadre(_, { camera, controls, sol, contact, plan }) { const e = Math.max(b1.max.x - b1.min.x, b1.max.z - b1.min.z, b1.max.y);
       /* meuble haut (colonne, armoire) : lumière plus haute, sinon son ombre au sol part loin derrière et ressemble à un panneau gris qui flotte */
       if (b0.max.y > 150) sol.position.set(140, 300 * b0.max.y / 150, 190);
@@ -623,14 +627,23 @@ function creer(F, rappels) {
   cur.addEventListener('change', () => { st.glisse = false; });
   /* accroches pour un pilotage étape par étape (maquette du démontage pas à pas) */
   /* démontage étape par étape : les flèches avancent ou reculent d'une étape de la notice, lentement */
-  const dureePas = k => { const n = (M.gn && M.gn[k]) || 1; return n > 1 ? 1.9 * (1 + (n - 1) * .75) : 1.7; };
+  /* les trajets réels dépendent de la forme de l'écran (le cadrage les allonge ou les raccourcit) : après chaque cadrage,
+     chaque pièce reçoit le temps qu'il faut pour son trajet réel (50 cm par seconde en moyenne au plus) */
+  const ajusterVitesse = () => { if (!M.NE) return; const D = M.duree || 2.8, dm = {};
+    pieces.forEach(p => { if (p.s1 === undefined) return; if (p.t0b === undefined) { p.t0b = p.t0; p.t1b = p.t1; }
+      const d = p.off.length() + (p.sortie || 0), besoin = Math.min(.7, d / (50 * D)); let a = p.t0b, b = p.t1b;
+      if (b - a < besoin) { b = Math.min(1, a + besoin); if (b - a < besoin) a = Math.max(0, b - besoin); } p.t0 = a; p.t1 = b;
+      const k = Math.min(M.NE, Math.floor(p.s1 * M.NE - 1e-9) + 1); if (d > (dm[k] || 0)) dm[k] = d; });
+    M.dm = dm; };
+  ajusterVitesse();
+  const dureePas = k => { const n = (M.gn && M.gn[k]) || 1, T = Math.min(3.6, Math.max(n > 1 ? 1.9 : 1.7, ((M.dm && M.dm[k]) || 0) / 45)); return n > 1 ? T * (1 + (n - 1) * .75) : T; };
   const pas = s => { if (!M.NE) return; const NE = M.NE; fermerMenu(); finZone();
     if (!st.pas) { st.pas = true; st.eclat = Math.round(st.eclat * NE) / NE; }
     const ici = s > 0 ? Math.floor(st.cible * NE + 1e-6) : Math.ceil(st.cible * NE - 1e-6), but = Math.min(NE, Math.max(0, ici + s)); if (but === ici && st.cible === st.eclat) return;
     if (but > 0 && st.cible === 0) voler(M.CAM1, M.TGT1, 1.8); if (but === 0) { voler(M.CAM0, M.TGT0, 1.8); rappels.choisir(null); }
     st.vit = (1 / NE) / dureePas(Math.max(ici, but)); st.cible = but / NE; st.touche = but > 0; st.apres = null; };
   const fl = el.querySelectorAll('.m3d-pas'); if (fl.length === 2) { if (!M.NE) fl.forEach(b => b.style.display = 'none'); fl[0].onclick = () => pas(-1); fl[1].onclick = () => pas(1); }
-  el.__pas = pas; el.__etape = () => M.NE ? Math.round(st.cible * M.NE) : 0; el.__ne = () => M.NE || 0; el.__ordre = () => M.ordre || []; el.__lire = () => st.eclat;
+  el.__pas = pas; el.__etape = () => M.NE ? Math.round(st.cible * M.NE) : 0; el.__ne = () => M.NE || 0; el.__mesure = () => ({ duree: M.duree || 2.8, NE: M.NE || 0, gn: M.gn || {}, dm: M.dm || {}, pieces: pieces.map(p => ({ id: p.id, d: p.off.length() + (p.sortie || 0), t0: p.t0, t1: p.t1, s0: p.s0, s1: p.s1, pan: !!p.panneau, suit: !!p.suit })) }); el.__ordre = () => M.ordre || []; el.__lire = () => st.eclat;
   el.__poser = x => { st.pas = true; st.vit = null; st.touche = x > 0; st.eclat = st.cible = clamp(x); };
   el.__aller = n => { if (!M.NE) return; if (!st.pas) { st.pas = true; st.eclat = Math.round(st.eclat * M.NE) / M.NE; } const but = Math.min(M.NE, Math.max(0, n)); if (but === 0) { voler(M.CAM0, M.TGT0, 1.8); rappels.choisir(null); } else if (st.cible === 0) voler(M.CAM1, M.TGT1, 1.8); st.vit = null; st.cible = but / M.NE; st.touche = but > 0; };
   el.__cam = b => voler(b ? M.CAM1 : M.CAM0, b ? M.TGT1 : M.TGT0, 1.6);
@@ -682,7 +695,7 @@ function creer(F, rappels) {
     if (!st.vol && !st.glisse && st.eclat === st.cible && performance.now() - geste > 1500) { saut = !saut; if (saut) return; }
     const W = el.clientWidth, H = el.clientHeight; if (W + 'x' + H !== taille && W && H) { taille = W + 'x' + H; renderer.setSize(W, H); camera.aspect = W / H; camera.updateProjectionMatrix();
       /* le cadrage suit la forme de la vue ; la caméra n'est replacée que si le client ne l'a pas déplacée */
-      if (M.recadre && M.recadre(W / H)) { if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact, plan });
+      if (M.recadre && M.recadre(W / H)) { ajusterVitesse(); if (M.cadre) M.cadre(pieces, { camera, controls, sol, contact, plan });
         if (!st.touche && !st.choix && !st.focus) { st.vol = null; const dem = st.cible >= 1; camera.position.copy(dem ? M.CAM1 : M.CAM0); controls.target.copy(dem ? M.TGT1 : M.TGT0); } } }
     const dt = Math.min(horloge.getDelta(), .05), t = horloge.elapsedTime;
     if (!st.glisse) st.eclat += Math.sign(st.cible - st.eclat) * Math.min(Math.abs(st.cible - st.eclat), st.pas ? dt * (st.vit || 1 / Math.min(12, (M.NE || 4) * .8)) : dt / (M.duree || 2.8));
