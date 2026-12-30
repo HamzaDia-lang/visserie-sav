@@ -1,0 +1,2793 @@
+{
+ "notice": [
+  "AA-1914472-10"
+ ],
+ "titre": "PLATSA structure 60x40",
+ "sources": {
+  "cotes": "dessins 2596848, 2597181, 2594480, 2708134",
+  "montage": "notice AA-1914472-10, étapes 1 à 10"
+ },
+ "params": {
+  "H": 180
+ },
+ "aere": false,
+ "etapes": [
+  {
+   "titre": "Retirer les 2 caches ronds, en haut à l'intérieur",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Détacher du mur (vis non fournies), puis retirer les 2 rondelles",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser les 2 butées réglables à l'arrière",
+   "notice": "étapes 7 et 8"
+  },
+  {
+   "titre": "Retirer les 2 supports à ergots, en haut à l'arrière",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer les 8 goupilles du panneau arrière",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 8 chevilles du panneau arrière",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Écarter les deux côtés",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Reculer le panneau arrière",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer le dessous",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer le dessus",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "coteG",
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "dims": [
+    1.8,
+    "H",
+    40
+   ],
+   "pos": [
+    -29.1,
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "+x",
+     "r": 0.13,
+     "grille": {
+      "depart": [
+       0.9,
+       "3.75-H/2",
+       17.0
+      ],
+      "pas": [
+       0,
+       2.5,
+       0
+      ],
+      "n": "(H-7.5)/2.5+1"
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.13,
+     "grille": {
+      "depart": [
+       0.9,
+       "3.75-H/2",
+       -3.0
+      ],
+      "pas": [
+       0,
+       2.5,
+       0
+      ],
+      "n": "(H-7.5)/2.5+1"
+     }
+    },
+    {
+     "normale": "+x",
+     "r": 0.13,
+     "grille": {
+      "depart": [
+       0.9,
+       "3.75-H/2",
+       -17.0
+      ],
+      "pas": [
+       0,
+       2.5,
+       0
+      ],
+      "n": "(H-7.5)/2.5+1"
+     }
+    }
+   ],
+   "demontage": {
+    "etape": 7,
+    "t0": 0.32,
+    "t1": 0.5,
+    "depl": [
+     -6,
+     0,
+     0
+    ]
+   },
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "cle": "coteD",
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "dims": [
+    1.8,
+    "H",
+    40
+   ],
+   "pos": [
+    29.1,
+    "H/2",
+    0
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-x",
+     "r": 0.13,
+     "grille": {
+      "depart": [
+       -0.9,
+       "3.75-H/2",
+       17.0
+      ],
+      "pas": [
+       0,
+       2.5,
+       0
+      ],
+      "n": "(H-7.5)/2.5+1"
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.13,
+     "grille": {
+      "depart": [
+       -0.9,
+       "3.75-H/2",
+       -3.0
+      ],
+      "pas": [
+       0,
+       2.5,
+       0
+      ],
+      "n": "(H-7.5)/2.5+1"
+     }
+    },
+    {
+     "normale": "-x",
+     "r": 0.13,
+     "grille": {
+      "depart": [
+       -0.9,
+       "3.75-H/2",
+       -17.0
+      ],
+      "pas": [
+       0,
+       2.5,
+       0
+      ],
+      "n": "(H-7.5)/2.5+1"
+     }
+    }
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "t0": 0.32,
+    "t1": 0.5,
+    "depl": [
+     6,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "haut",
+   "id": "pd-dessus",
+   "nom": "Dessus",
+   "dims": [
+    56.4,
+    2.2,
+    37.85
+   ],
+   "pos": [
+    0,
+    "H-1.13",
+    0.875
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.75,
+     "pts": [
+      [
+       -27.15,
+       1.1,
+       16.275000000000002
+      ],
+      [
+       -27.15,
+       1.1,
+       -16.775000000000002
+      ],
+      [
+       27.15,
+       1.1,
+       16.275000000000002
+      ],
+      [
+       27.15,
+       1.1,
+       -16.775000000000002
+      ]
+     ]
+    }
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 10,
+    "t0": 0.84,
+    "t1": 1.0,
+    "depl": [
+     0,
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "bas",
+   "id": "pd-dessous",
+   "nom": "Dessous",
+   "dims": [
+    56.4,
+    2.2,
+    37.85
+   ],
+   "pos": [
+    0,
+    1.13,
+    0.875
+   ],
+   "fil": "x",
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.75,
+     "pts": [
+      [
+       -27.15,
+       -1.1,
+       16.275000000000002
+      ],
+      [
+       -27.15,
+       -1.1,
+       -16.775000000000002
+      ],
+      [
+       27.15,
+       -1.1,
+       16.275000000000002
+      ],
+      [
+       27.15,
+       -1.1,
+       -16.775000000000002
+      ]
+     ]
+    }
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "t0": 0.72,
+    "t1": 0.87,
+    "depl": [
+     0,
+     -10,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "fond",
+   "id": "pd-fond",
+   "nom": "Panneau arrière",
+   "dims": [
+    57.8,
+    "H-0.6",
+    0.275
+   ],
+   "pos": [
+    0,
+    "H/2",
+    -18.25
+   ],
+   "fil": "x",
+   "dans": [
+    "coteG",
+    "coteD"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.5,
+     "pts": [
+      [
+       -25.7,
+       "H/2-5",
+       -0.14
+      ],
+      [
+       25.7,
+       "H/2-5",
+       -0.14
+      ]
+     ]
+    },
+    {
+     "normale": "+z",
+     "r": 0.5,
+     "pts": [
+      [
+       -25.7,
+       "H/2-5",
+       0.14
+      ],
+      [
+       25.7,
+       "H/2-5",
+       0.14
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "t0": 0.52,
+    "t1": 0.7,
+    "depl": [
+     0,
+     0,
+     -18
+    ]
+   }
+  },
+  {
+   "id": "10005905",
+   "type": "assemblage",
+   "nom": "Cache rond",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -25.7,
+    "H-5",
+    -17.95
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.3,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9EAE6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.5,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9EAE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.45,
+      0.5
+     ],
+     "pos": [
+      1.25,
+      -0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D5D7D2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.45,
+      0.5
+     ],
+     "pos": [
+      -1.25,
+      -0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D5D7D2"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "t0": 0.0,
+    "t1": 0.09,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     20
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "126916",
+   "type": "assemblage",
+   "nom": "Rondelle",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    -25.7,
+    "H-5",
+    -18.060000000000002
+   ],
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 2.1,
+     "e": 0.22,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.22,
+     "pos": [
+      0,
+      -0.02,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 0.9,
+     "e": 0.22,
+     "pos": [
+      0,
+      -0.02,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "t0": 0.05,
+    "t1": 0.14,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     11
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "150689",
+   "type": "assemblage",
+   "nom": "Butée réglable",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -25.7,
+    "H-5",
+    -20.27
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.7,
+     "len": 2.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26282B",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      1.34,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8A8D90"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      1.35,
+      -0.3,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      1.169,
+      -0.3,
+      0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      0.675,
+      -0.3,
+      1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      0.0,
+      -0.3,
+      1.35
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -0.675,
+      -0.3,
+      1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -1.169,
+      -0.3,
+      0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -1.35,
+      -0.3,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -1.169,
+      -0.3,
+      -0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -0.675,
+      -0.3,
+      -1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -0.0,
+      -0.3,
+      -1.35
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      0.675,
+      -0.3,
+      -1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      1.169,
+      -0.3,
+      -0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "t0": 0.09,
+    "t1": 0.17,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     -22
+    ],
+    "echelle": 1.4,
+    "tours": 4
+   }
+  },
+  {
+   "id": "150688",
+   "type": "assemblage",
+   "nom": "Support à ergots",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "pos": [
+    -25.7,
+    "H-5",
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      3.8,
+      1.55
+     ],
+     "pos": [
+      -2.42,
+      0,
+      -0.78
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26282B"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      3.4,
+      0.15
+     ],
+     "pos": [
+      -0.6,
+      0,
+      -0.08
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26282B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.95
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#303337"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.05,
+     "pos": [
+      0,
+      0,
+      -1.77
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8A8D90"
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.16,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#4A4E53"
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.16,
+     "pos": [
+      0,
+      0,
+      -0.95
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#4A4E53"
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.35
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#4A4E53"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.1,
+     "pos": [
+      -2.95,
+      1.25,
+      -0.82
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.1,
+     "pos": [
+      -2.95,
+      -1.25,
+      -0.82
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "t0": 0.15,
+    "t1": 0.22,
+    "sortie": 1.4,
+    "depl": [
+     0,
+     0,
+     -21.5
+    ],
+    "echelle": 1.3
+   }
+  },
+  {
+   "id": "10005905",
+   "type": "assemblage",
+   "nom": "Cache rond",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    25.7,
+    "H-5",
+    -17.95
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.3,
+     "len": 0.2,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9EAE6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.6,
+     "len": 0.5,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9EAE6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.45,
+      0.5
+     ],
+     "pos": [
+      1.25,
+      -0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D5D7D2"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.45,
+      0.5
+     ],
+     "pos": [
+      -1.25,
+      -0.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D5D7D2"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "t0": 0.0,
+    "t1": 0.09,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     20
+    ],
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "126916",
+   "type": "assemblage",
+   "nom": "Rondelle",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "pos": [
+    25.7,
+    "H-5",
+    -18.060000000000002
+   ],
+   "elements": [
+    {
+     "forme": "tore",
+     "d": 2.1,
+     "e": 0.22,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 1.5,
+     "e": 0.22,
+     "pos": [
+      0,
+      -0.02,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "tore",
+     "d": 0.9,
+     "e": 0.22,
+     "pos": [
+      0,
+      -0.02,
+      0
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "t0": 0.05,
+    "t1": 0.14,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     11
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "150689",
+   "type": "assemblage",
+   "nom": "Butée réglable",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    25.7,
+    "H-5",
+    -20.27
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.7,
+     "len": 2.65,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26282B",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.04,
+     "pos": [
+      0,
+      1.34,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8A8D90"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      1.35,
+      -0.3,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      1.169,
+      -0.3,
+      0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      0.675,
+      -0.3,
+      1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      0.0,
+      -0.3,
+      1.35
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -0.675,
+      -0.3,
+      1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -1.169,
+      -0.3,
+      0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -1.35,
+      -0.3,
+      0.0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -1.169,
+      -0.3,
+      -0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -0.675,
+      -0.3,
+      -1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      -0.0,
+      -0.3,
+      -1.35
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      0.675,
+      -0.3,
+      -1.169
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.0,
+      0.25
+     ],
+     "pos": [
+      1.169,
+      -0.3,
+      -0.675
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#3A3D41",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "t0": 0.09,
+    "t1": 0.17,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     -22
+    ],
+    "echelle": 1.4,
+    "tours": 4
+   }
+  },
+  {
+   "id": "150688",
+   "type": "assemblage",
+   "nom": "Support à ergots",
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "pos": [
+    25.7,
+    "H-5",
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      3.8,
+      1.55
+     ],
+     "pos": [
+      2.42,
+      0,
+      -0.78
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26282B"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      3.4,
+      0.15
+     ],
+     "pos": [
+      0.6,
+      0,
+      -0.08
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#26282B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.5,
+     "len": 1.6,
+     "pos": [
+      0,
+      0,
+      -0.95
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#303337"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 0.05,
+     "pos": [
+      0,
+      0,
+      -1.77
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#8A8D90"
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.16,
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#4A4E53"
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.16,
+     "pos": [
+      0,
+      0,
+      -0.95
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#4A4E53"
+    },
+    {
+     "forme": "tore",
+     "d": 2.5,
+     "e": 0.16,
+     "pos": [
+      0,
+      0,
+      -1.35
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir",
+     "couleur": "#4A4E53"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.1,
+     "pos": [
+      2.95,
+      1.25,
+      -0.82
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 1.1,
+     "pos": [
+      2.95,
+      -1.25,
+      -0.82
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "t0": 0.15,
+    "t1": 0.22,
+    "sortie": 1.4,
+    "depl": [
+     0,
+     0,
+     -21.5
+    ],
+    "echelle": 1.3
+   }
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -23.75,
+    "H-1.13",
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -23.75,
+    "H-1.13",
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -3.75,
+    "H-1.13",
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -3.75,
+    "H-1.13",
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    3.75,
+    "H-1.13",
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    3.75,
+    "H-1.13",
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    23.75,
+    "H-1.13",
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   },
+   "etiquette": true
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    23.75,
+    "H-1.13",
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   },
+   "etiquette": true
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -23.75,
+    1.13,
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -23.75,
+    1.13,
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -3.75,
+    1.13,
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    -3.75,
+    1.13,
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    3.75,
+    1.13,
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    3.75,
+    1.13,
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151705",
+   "type": "assemblage",
+   "nom": "Goupille",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    23.75,
+    1.13,
+    -18.55
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.14,
+     "pos": [
+      0,
+      0.07,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.1,
+     "pos": [
+      0,
+      -1.05,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.46,
+     "len": 0.2,
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "t0": 0.18,
+    "t1": 0.25,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -23.6
+    ],
+    "echelle": 1.8
+   }
+  },
+  {
+   "id": "151706",
+   "type": "assemblage",
+   "nom": "Cheville",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "pos": [
+    23.75,
+    1.13,
+    -18.39
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 0.16,
+     "pos": [
+      0,
+      0.08,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.58,
+     "len": 1.95,
+     "pos": [
+      0,
+      -0.98,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.45,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "tore",
+     "d": 0.6,
+     "e": 0.12,
+     "pos": [
+      0,
+      -1.8,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E6E2"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.42,
+     "len": 0.03,
+     "pos": [
+      0,
+      0.17,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#6E7276"
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "t0": 0.22,
+    "t1": 0.29,
+    "sortie": 2.4,
+    "depl": [
+     0,
+     0,
+     -19.6
+    ],
+    "echelle": 1.8
+   }
+  }
+ ]
+}

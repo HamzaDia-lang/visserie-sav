@@ -1,0 +1,9053 @@
+{
+ "aere": false,
+ "notice": "AA-2382174",
+ "titre": "FAXÄLVEN meuble à miroir éclairage intégré",
+ "sources": {
+  "cotes": "dessins techniques IKEA AA-2358336, 2357478, 2357418, 2375780, 2375611, 2357489, 2357555, 2357596",
+  "montage": "notice AA-2382174, étapes 1 à 34"
+ },
+ "params": {
+  "L": 60
+ },
+ "calc": {
+  "xi": "L/2-1.8",
+  "wp": "(L-3.6-0.9)/2",
+  "A": "L==60?20:L==80?27.5:32.5",
+  "B": "L==60?7.5:L==80?12.5:22.5"
+ },
+ "etapes": [
+  {
+   "titre": "Décrocher les 2 portes miroir",
+   "notice": "étape 33"
+  },
+  {
+   "titre": "Retirer les 3 tablettes en verre",
+   "notice": "étape 34"
+  },
+  {
+   "titre": "Retirer les 12 supports réglables des tablettes en verre",
+   "notice": "étape 34"
+  },
+  {
+   "titre": "Retirer les 4 charnières des portes",
+   "notice": "étape 32"
+  },
+  {
+   "titre": "Sortir le boîtier électrique de son support",
+   "notice": "étapes 30, 26"
+  },
+  {
+   "titre": "Retirer les 2 caches en haut",
+   "notice": "étape 29"
+  },
+  {
+   "titre": "Dévisser les 2 vis et rondelles de sécurité",
+   "notice": "étape 29"
+  },
+  {
+   "titre": "Décrocher le meuble du rail mural",
+   "notice": "étape 28"
+  },
+  {
+   "titre": "Retirer les cales du rail mural",
+   "notice": "étapes 26-27"
+  },
+  {
+   "titre": "Dévisser le support du boîtier",
+   "notice": "étape 21"
+  },
+  {
+   "titre": "Retirer la tablette fixe (hauteur réglable)",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Retirer les 4 supports de la tablette fixe",
+   "notice": "étape 18"
+  },
+  {
+   "titre": "Retirer la butée de porte",
+   "notice": "étape 17"
+  },
+  {
+   "titre": "Retirer les 4 bandes translucides",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Retirer les bandes LED",
+   "notice": "étapes 15 à 11"
+  },
+  {
+   "titre": "Dévisser les 2 vis des attaches murales",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Retirer les 2 attaches murales",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Retirer les 6 clips du panneau arrière",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer les 8 chevilles du panneau arrière",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Écarter les deux côtés",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Relever puis reculer le panneau arrière",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Retirer le dessus et le dessous",
+   "notice": "étapes 4 et 3"
+  },
+  {
+   "titre": "Dévisser les 4 platines de charnière",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 2 équerres de fixation",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-cote-g",
+   "nom": "Côté gauche",
+   "pos": [
+    "-1*(L/2-0.9)",
+    47.5,
+    0
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 0,
+    "depl": [
+     -6,
+     0,
+     0
+    ]
+   },
+   "cle": "coteg",
+   "dims": [
+    1.8,
+    95,
+    15
+   ],
+   "fil": "y",
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "pd-cote-d",
+   "nom": "Côté droit",
+   "pos": [
+    "1*(L/2-0.9)",
+    47.5,
+    0
+   ],
+   "demontage": {
+    "etape": 20,
+    "sortie": 22
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "cle": "coted",
+   "dims": [
+    1.8,
+    95,
+    15
+   ],
+   "fil": "y"
+  },
+  {
+   "id": "pd-dessus",
+   "nom": "Dessus",
+   "pos": [
+    0,
+    93.8,
+    1.0
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 7,
+    "depl": [
+     0,
+     9,
+     0
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "cle": "haut",
+   "dims": [
+    "L-3.6",
+    2.2,
+    13
+   ],
+   "fil": "x"
+  },
+  {
+   "id": "pd-dessous",
+   "nom": "Dessous",
+   "pos": [
+    0,
+    1.2,
+    1.0
+   ],
+   "demontage": {
+    "etape": 22,
+    "sortie": 7,
+    "depl": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "cle": "bas",
+   "dims": [
+    "L-3.6",
+    2.2,
+    13
+   ],
+   "fil": "x"
+  },
+  {
+   "id": "pd-fond",
+   "nom": "Panneau arrière",
+   "pos": [
+    0,
+    47.5,
+    -5.715
+   ],
+   "demontage": {
+    "etape": 21,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     -18
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "cle": "fond",
+   "dims": [
+    "L-2.2",
+    94.6,
+    0.23
+   ],
+   "matiere": "bois",
+   "fil": "y",
+   "dans": [
+    "coteg",
+    "coted"
+   ]
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Tablette fixe",
+   "pos": [
+    0,
+    16.1,
+    -1.29
+   ],
+   "demontage": {
+    "etape": 11,
+    "sortie": 2,
+    "depl": [
+     0,
+     0,
+     19
+    ]
+   },
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "cle": "tab",
+   "fil": "x",
+   "dims": [
+    "L-3.6",
+    2.2,
+    8.6
+   ]
+  },
+  {
+   "id": "pd-porte-g",
+   "nom": "Porte miroir gauche",
+   "pos": [
+    "-1*(0.15+wp/2)",
+    52.5,
+    3.9
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 24,
+    "depl": [
+     "-1*14",
+     0,
+     14
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "porteg",
+   "dims": [
+    "wp",
+    79.8,
+    1.7
+   ],
+   "fil": "y"
+  },
+  {
+   "id": "pd-porte-g",
+   "nom": "Miroir g",
+   "pos": [
+    "-1*(0.15+wp/2)",
+    52.5,
+    4.76
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "suit": "porteg",
+   "dims": [
+    "wp",
+    79.8,
+    0.02
+   ],
+   "partie": true,
+   "matiere": "alu",
+   "couleur": "#cfd9df"
+  },
+  {
+   "id": "pd-porte-d",
+   "nom": "Porte miroir droite",
+   "pos": [
+    "1*(0.15+wp/2)",
+    52.5,
+    3.9
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 24,
+    "depl": [
+     "1*14",
+     0,
+     14
+    ]
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "ported",
+   "dims": [
+    "wp",
+    79.8,
+    1.7
+   ],
+   "fil": "y"
+  },
+  {
+   "id": "pd-porte-d",
+   "nom": "Miroir d",
+   "pos": [
+    "1*(0.15+wp/2)",
+    52.5,
+    4.76
+   ],
+   "demontage": {
+    "etape": 1
+   },
+   "suit": "ported",
+   "dims": [
+    "wp",
+    79.8,
+    0.02
+   ],
+   "partie": true,
+   "matiere": "alu",
+   "couleur": "#cfd9df"
+  },
+  {
+   "id": "10101996",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    71.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199671",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==60"
+  },
+  {
+   "id": "10101996",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    51.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199651",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==60"
+  },
+  {
+   "id": "10101996",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    31.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199631",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==60"
+  },
+  {
+   "id": "10101997",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    71.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199771",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==80"
+  },
+  {
+   "id": "10101997",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    51.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199751",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==80"
+  },
+  {
+   "id": "10101997",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    31.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199731",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==80"
+  },
+  {
+   "id": "10101998",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    71.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199871",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==100"
+  },
+  {
+   "id": "10101998",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    51.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199851",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==100"
+  },
+  {
+   "id": "10101998",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    31.5,
+    -1.25
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 21
+   },
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "cle": "v1010199831",
+   "dims": [
+    "L-4",
+    0.5,
+    8.5
+   ],
+   "matiere": "verre",
+   "si": "L==100"
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "-1*(xi)",
+    71.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "-1*(xi)",
+    71.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "-1*(xi)",
+    51.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "-1*(xi)",
+    51.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "-1*(xi)",
+    31.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "-1*(xi)",
+    31.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "1*(xi)",
+    71.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      -0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      -0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      -0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "1*(xi)",
+    71.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      -0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      -0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      -0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "1*(xi)",
+    51.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      -0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      -0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      -0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "1*(xi)",
+    51.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      -0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      -0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      -0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "1*(xi)",
+    31.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      -0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      -0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      -0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "158461",
+   "nom": "Support tablette verre",
+   "pos": [
+    "1*(xi)",
+    31.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 1.6,
+    "depl": [
+     0,
+     0,
+     15
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      1.6,
+      1.0
+     ],
+     "pos": [
+      -0.08,
+      0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.2,
+      1.0
+     ],
+     "pos": [
+      -0.45,
+      -0.1,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "pos": [
+      -0.3,
+      0.65,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "10095296",
+   "nom": "Charnière",
+   "pos": [
+    "-1*(xi-2.54)",
+    80,
+    3.05
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      5.6,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      -0.06
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      1.6,
+      0.8
+     ],
+     "pos": [
+      -1.0,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.6,
+      4.4
+     ],
+     "pos": [
+      -1.65,
+      0,
+      -2.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      -2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "porteg",
+   "matiere": "acier"
+  },
+  {
+   "id": "10095296",
+   "nom": "Charnière",
+   "pos": [
+    "-1*(xi-2.54)",
+    25,
+    3.05
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      5.6,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      -0.06
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      1.6,
+      0.8
+     ],
+     "pos": [
+      -1.0,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.6,
+      4.4
+     ],
+     "pos": [
+      -1.65,
+      0,
+      -2.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      -2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "porteg",
+   "matiere": "acier"
+  },
+  {
+   "id": "10095296",
+   "nom": "Charnière",
+   "pos": [
+    "1*(xi-2.54)",
+    80,
+    3.05
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      5.6,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      -0.06
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      1.6,
+      0.8
+     ],
+     "pos": [
+      1.0,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.6,
+      4.4
+     ],
+     "pos": [
+      1.65,
+      0,
+      -2.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      -2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "ported",
+   "matiere": "acier"
+  },
+  {
+   "id": "10095296",
+   "nom": "Charnière",
+   "pos": [
+    "1*(xi-2.54)",
+    25,
+    3.05
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "echelle": 1.3
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 3.5,
+     "len": 1.2,
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.6,
+      5.6,
+      0.12
+     ],
+     "pos": [
+      0,
+      0,
+      -0.06
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      1.6,
+      0.8
+     ],
+     "pos": [
+      1.0,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      1.6,
+      4.4
+     ],
+     "pos": [
+      1.65,
+      0,
+      -2.6
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.2,
+     "pos": [
+      0,
+      -2.25,
+      -0.14
+     ],
+     "matiere": "zinc",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "ported",
+   "matiere": "acier"
+  },
+  {
+   "id": "pd-driver",
+   "nom": "Boîtier électrique",
+   "pos": [
+    0,
+    87.7,
+    -4.35
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 20,
+    "depl": [
+     0,
+     8,
+     0
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      17,
+      4.2,
+      1.8
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#e9e9e4"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.5,
+      2.6,
+      0.2
+     ],
+     "pos": [
+      5,
+      0,
+      0.95
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.5,
+     "pos": [
+      8.7,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-support-boitier",
+   "nom": "Support du boîtier",
+   "pos": [
+    0,
+    87.7,
+    -5.52
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     14
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      13,
+      4.6,
+      0.16
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      30,
+      0.6,
+      0.16
+     ],
+     "pos": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      30,
+      0.6,
+      0.16
+     ],
+     "pos": [
+      0,
+      -2.3,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      4.6,
+      0.16
+     ],
+     "pos": [
+      -14.6,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      4.6,
+      0.16
+     ],
+     "pos": [
+      14.6,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      -14.6,
+      1.6,
+      0.7
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      14.6,
+      1.6,
+      0.7
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      -14.6,
+      -1.6,
+      0.7
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.8,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      14.6,
+      -1.6,
+      0.7
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "gris_metal",
+   "cle": "supbo"
+  },
+  {
+   "id": "102930",
+   "nom": "Vis M4x12",
+   "pos": [
+    -5.8,
+    89.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 17,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.2,
+   "d": 0.4
+  },
+  {
+   "id": "100782",
+   "nom": "Écrou M4",
+   "pos": [
+    -5.8,
+    89.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc"
+  },
+  {
+   "id": "102930",
+   "nom": "Vis M4x12",
+   "pos": [
+    -5.8,
+    86.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 17,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.2,
+   "d": 0.4
+  },
+  {
+   "id": "100782",
+   "nom": "Écrou M4",
+   "pos": [
+    -5.8,
+    86.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc"
+  },
+  {
+   "id": "102930",
+   "nom": "Vis M4x12",
+   "pos": [
+    5.8,
+    89.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 17,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.2,
+   "d": 0.4
+  },
+  {
+   "id": "100782",
+   "nom": "Écrou M4",
+   "pos": [
+    5.8,
+    89.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc"
+  },
+  {
+   "id": "102930",
+   "nom": "Vis M4x12",
+   "pos": [
+    5.8,
+    86.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 17,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.2,
+   "d": 0.4
+  },
+  {
+   "id": "100782",
+   "nom": "Écrou M4",
+   "pos": [
+    5.8,
+    86.2,
+    -6.0
+   ],
+   "demontage": {
+    "etape": 10,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.85,
+     "len": 0.34,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "segments": 6,
+     "tourne": true
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc"
+  },
+  {
+   "id": "158701",
+   "nom": "Équerre de fixation gauche",
+   "pos": [
+    "-1*(xi)",
+    90,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 6.5,
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.0,
+      1.77
+     ],
+     "pos": [
+      0.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.75,
+      3.5,
+      0.2
+     ],
+     "pos": [
+      1.95,
+      0,
+      -0.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.24,
+     "pos": [
+      2.5,
+      0,
+      -0.95
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "coteg",
+   "matiere": "zinc"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "-1*(xi+0.55)",
+    91.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coteg"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "-1*(xi+0.55)",
+    88.75,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coteg"
+  },
+  {
+   "id": "126916",
+   "nom": "Rondelle",
+   "pos": [
+    "-1*(xi-2.5)",
+    90,
+    -5.29
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "echelle": 1.5
+   },
+   "type": "rondelle",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 2.5,
+   "e": 0.12
+  },
+  {
+   "id": "110494",
+   "nom": "Vis M6x16",
+   "pos": [
+    "-1*(xi-2.5)",
+    90,
+    -6.03
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 14,
+    "echelle": 1.8
+   },
+   "type": "vis",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.6,
+   "d": 0.6
+  },
+  {
+   "id": "158484",
+   "nom": "Cache",
+   "pos": [
+    "-1*(xi-1.95)",
+    90,
+    -4.3
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 16,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 1.3
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.9,
+      4.0,
+      0.15
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.9,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0,
+      1.95,
+      -0.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.9,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0,
+      -1.95,
+      -0.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      4.0,
+      1.2
+     ],
+     "pos": [
+      1.9,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "158701",
+   "nom": "Équerre de fixation droit",
+   "pos": [
+    "1*(xi)",
+    90,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 6.5,
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      4.0,
+      1.77
+     ],
+     "pos": [
+      -0.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.75,
+      3.5,
+      0.2
+     ],
+     "pos": [
+      -1.95,
+      0,
+      -0.95
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.24,
+     "pos": [
+      -2.5,
+      0,
+      -0.95
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "coted",
+   "matiere": "zinc"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "1*(xi+0.55)",
+    91.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coted"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "1*(xi+0.55)",
+    88.75,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 24,
+    "sortie": 10,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coted"
+  },
+  {
+   "id": "126916",
+   "nom": "Rondelle",
+   "pos": [
+    "1*(xi-2.5)",
+    90,
+    -5.29
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8,
+    "echelle": 1.5
+   },
+   "type": "rondelle",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "d": 2.5,
+   "e": 0.12
+  },
+  {
+   "id": "110494",
+   "nom": "Vis M6x16",
+   "pos": [
+    "1*(xi-2.5)",
+    90,
+    -6.03
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 14,
+    "echelle": 1.8
+   },
+   "type": "vis",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "len": 1.6,
+   "d": 0.6
+  },
+  {
+   "id": "158484",
+   "nom": "Cache",
+   "pos": [
+    "1*(xi-1.95)",
+    90,
+    -4.3
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 16,
+    "depl": [
+     0,
+     3,
+     0
+    ],
+    "echelle": 1.3
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.9,
+      4.0,
+      0.15
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.9,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0,
+      1.95,
+      -0.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.9,
+      0.15,
+      1.2
+     ],
+     "pos": [
+      0,
+      -1.95,
+      -0.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.15,
+      4.0,
+      1.2
+     ],
+     "pos": [
+      -1.9,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "158480",
+   "nom": "Rail de suspension",
+   "pos": [
+    0,
+    90,
+    -7.3
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "depl": [
+     0,
+     21,
+     -6
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      55.8,
+      4.6,
+      0.18
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      55.8,
+      0.3,
+      0.7
+     ],
+     "pos": [
+      0,
+      2.3,
+      0.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      55.8,
+      0.3,
+      0.5
+     ],
+     "pos": [
+      0,
+      -2.3,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      -26.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      -26.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      26.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      26.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "matiere": "zinc",
+   "cle": "rail158480"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "suit": "rail158480",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "suit": "rail158480",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 33)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "suit": "rail158480",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "suit": "rail158480",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 33)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    0,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "suit": "rail158480",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 34)."
+  },
+  {
+   "id": "158481",
+   "nom": "Rail de suspension",
+   "pos": [
+    0,
+    90,
+    -7.3
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "depl": [
+     0,
+     21,
+     -6
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      75.8,
+      4.6,
+      0.18
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      75.8,
+      0.3,
+      0.7
+     ],
+     "pos": [
+      0,
+      2.3,
+      0.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      75.8,
+      0.3,
+      0.5
+     ],
+     "pos": [
+      0,
+      -2.3,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      -36.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      -36.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      36.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      36.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "matiere": "zinc",
+   "cle": "rail158481"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "suit": "rail158481",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "suit": "rail158481",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 33)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "suit": "rail158481",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "suit": "rail158481",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 33)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    -22.0,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "suit": "rail158481",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 34)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    22.0,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "suit": "rail158481",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 34)."
+  },
+  {
+   "id": "10091605",
+   "nom": "Rail de suspension",
+   "pos": [
+    0,
+    90,
+    -7.3
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "depl": [
+     0,
+     21,
+     -6
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      95.8,
+      4.6,
+      0.18
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      95.8,
+      0.3,
+      0.7
+     ],
+     "pos": [
+      0,
+      2.3,
+      0.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      95.8,
+      0.3,
+      0.5
+     ],
+     "pos": [
+      0,
+      -2.3,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      -46.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      -46.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      46.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      46.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "matiere": "zinc",
+   "cle": "rail10091605"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 33)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 33)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    -32.0,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 34)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    -10.666666666666668,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 34)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    10.666666666666664,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 34)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    32.0,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 34)."
+  },
+  {
+   "id": "190094",
+   "nom": "Clé Allen",
+   "pos": [
+    "-(xi-1.9)",
+    98.5,
+    -6.7
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 2.6,
+     "pos": [
+      1.3,
+      3.5,
+      0
+     ],
+     "matiere": "acier",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10097091",
+   "nom": "Support de la tablette fixe",
+   "pos": [
+    "-1*(xi)",
+    16.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     14
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.5,
+     "pos": [
+      0.47,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      0.15,
+      1.3
+     ],
+     "pos": [
+      0.65,
+      -1.3,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.9,
+      1.0
+     ],
+     "pos": [
+      0.15,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10097091",
+   "nom": "Support de la tablette fixe",
+   "pos": [
+    "-1*(xi)",
+    16.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     14
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.5,
+     "pos": [
+      0.47,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      0.15,
+      1.3
+     ],
+     "pos": [
+      0.65,
+      -1.3,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.9,
+      1.0
+     ],
+     "pos": [
+      0.15,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10097091",
+   "nom": "Support de la tablette fixe",
+   "pos": [
+    "1*(xi)",
+    16.25,
+    1.93
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     14
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.5,
+     "pos": [
+      -0.47,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      0.15,
+      1.3
+     ],
+     "pos": [
+      -0.65,
+      -1.3,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.9,
+      1.0
+     ],
+     "pos": [
+      -0.15,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10097091",
+   "nom": "Support de la tablette fixe",
+   "pos": [
+    "1*(xi)",
+    16.25,
+    -4.5
+   ],
+   "demontage": {
+    "etape": 12,
+    "sortie": 1.8,
+    "depl": [
+     0,
+     0,
+     14
+    ],
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.9,
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.0,
+     "len": 1.5,
+     "pos": [
+      -0.47,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.3,
+      0.15,
+      1.3
+     ],
+     "pos": [
+      -0.65,
+      -1.3,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      0.9,
+      1.0
+     ],
+     "pos": [
+      -0.15,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "teinte": true,
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10094318",
+   "nom": "Butée de porte",
+   "pos": [
+    0,
+    92.7,
+    2.0
+   ],
+   "demontage": {
+    "etape": 13,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     13
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.9,
+      1.0,
+      1.7
+     ],
+     "pos": [
+      0,
+      -0.5,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.4,
+      1.0
+     ],
+     "pos": [
+      0,
+      -1.2,
+      0.4
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      -1.25,
+      0.5,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.35,
+     "len": 1.0,
+     "pos": [
+      1.25,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_transparent"
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande LED",
+   "pos": [
+    -28.63,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande translucide",
+   "pos": [
+    -28.18,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.14,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==60",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande LED",
+   "pos": [
+    28.63,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande translucide",
+   "pos": [
+    28.18,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.14,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==60",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande LED",
+   "pos": [
+    0.0,
+    93.17,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      55.5,
+      0.9,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande translucide",
+   "pos": [
+    0,
+    92.72,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      55.5,
+      0.14,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==60",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande LED",
+   "pos": [
+    0.0,
+    1.8299999999999998,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      55.5,
+      0.9,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==60",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114351",
+   "nom": "Bande translucide",
+   "pos": [
+    0,
+    2.28,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      55.5,
+      0.14,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==60",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande LED",
+   "pos": [
+    -38.63,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande translucide",
+   "pos": [
+    -38.18,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.14,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==80",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande LED",
+   "pos": [
+    38.63,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande translucide",
+   "pos": [
+    38.18,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.14,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==80",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande LED",
+   "pos": [
+    0.0,
+    93.17,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      75.5,
+      0.9,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande translucide",
+   "pos": [
+    0,
+    92.72,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      75.5,
+      0.14,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==80",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande LED",
+   "pos": [
+    0.0,
+    1.8299999999999998,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      75.5,
+      0.9,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==80",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114309",
+   "nom": "Bande translucide",
+   "pos": [
+    0,
+    2.28,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      75.5,
+      0.14,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==80",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande LED",
+   "pos": [
+    -48.63,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande translucide",
+   "pos": [
+    -48.18,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.14,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==100",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande LED",
+   "pos": [
+    48.63,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande translucide",
+   "pos": [
+    48.18,
+    47.5,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.14,
+      90.4,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==100",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande LED",
+   "pos": [
+    0.0,
+    93.17,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      95.5,
+      0.9,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande translucide",
+   "pos": [
+    0,
+    92.72,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      95.5,
+      0.14,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==100",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande LED",
+   "pos": [
+    0.0,
+    1.8299999999999998,
+    5.6
+   ],
+   "demontage": {
+    "etape": 15,
+    "sortie": 3.2,
+    "depl": [
+     0,
+     0,
+     7
+    ],
+    "echelle": 1,
+    "t0": 0.53
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      95.5,
+      0.9,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f6e9b0"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "matiere": "plastique_blanc",
+   "partie": true
+  },
+  {
+   "id": "10114352",
+   "nom": "Bande translucide",
+   "pos": [
+    0,
+    2.28,
+    5.6
+   ],
+   "demontage": {
+    "etape": 14,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     0,
+     12
+    ],
+    "echelle": 1,
+    "t0": 0.49
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      95.5,
+      0.14,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "couleur": "#f7f7f2"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "partie": true,
+   "si": "L==100",
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "109053",
+   "nom": "Vis de l'attache",
+   "pos": [
+    "-1*(xi+0.23)",
+    87.4,
+    -6.65
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 1.6
+   },
+   "type": "vis",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 2.85,
+   "d": 0.4,
+   "tete": "fraisee"
+  },
+  {
+   "id": "158482",
+   "nom": "Attache murale gauche",
+   "pos": [
+    "-1*(xi)",
+    89.75,
+    -6.65
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.0,
+      1.5
+     ],
+     "pos": [
+      0.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.85,
+      6.0,
+      0.2
+     ],
+     "pos": [
+      1.92,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.0,
+      1.3
+     ],
+     "pos": [
+      1.4,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.85,
+      0.25,
+      1.5
+     ],
+     "pos": [
+      1.92,
+      3.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.3,
+     "pos": [
+      -0.6,
+      1.5,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.3,
+     "pos": [
+      -0.6,
+      -1.0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.25,
+     "pos": [
+      2.6,
+      0.2,
+      -0.6
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc"
+  },
+  {
+   "id": "109053",
+   "nom": "Vis de l'attache",
+   "pos": [
+    "1*(xi+0.23)",
+    87.4,
+    -6.65
+   ],
+   "demontage": {
+    "etape": 16,
+    "sortie": 8,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 1.6
+   },
+   "type": "vis",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 2.85,
+   "d": 0.4,
+   "tete": "fraisee"
+  },
+  {
+   "id": "158483",
+   "nom": "Attache murale droit",
+   "pos": [
+    "1*(xi)",
+    89.75,
+    -6.65
+   ],
+   "demontage": {
+    "etape": 17,
+    "sortie": 3,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.0,
+      1.5
+     ],
+     "pos": [
+      -0.1,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.85,
+      6.0,
+      0.2
+     ],
+     "pos": [
+      -1.92,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.2,
+      6.0,
+      1.3
+     ],
+     "pos": [
+      -1.4,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.85,
+      0.25,
+      1.5
+     ],
+     "pos": [
+      -1.92,
+      3.0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.3,
+     "pos": [
+      0.6,
+      1.5,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.45,
+     "len": 1.3,
+     "pos": [
+      0.6,
+      -1.0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.25,
+     "pos": [
+      -2.6,
+      0.2,
+      -0.6
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "zinc"
+  },
+  {
+   "id": "10093081",
+   "nom": "Clip du fond (douille)",
+   "pos": [
+    "-1*(xi)",
+    72.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.6,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 1.25,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.3,
+     "pos": [
+      0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      1.7,
+      0.25
+     ],
+     "pos": [
+      0.15,
+      0,
+      -0.35
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093082",
+   "nom": "Clip du fond (bouchon)",
+   "pos": [
+    "-1*(xi-0.32)",
+    72.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.28,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093081",
+   "nom": "Clip du fond (douille)",
+   "pos": [
+    "-1*(xi)",
+    47.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.6,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 1.25,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.3,
+     "pos": [
+      0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      1.7,
+      0.25
+     ],
+     "pos": [
+      0.15,
+      0,
+      -0.35
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093082",
+   "nom": "Clip du fond (bouchon)",
+   "pos": [
+    "-1*(xi-0.32)",
+    47.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.28,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093081",
+   "nom": "Clip du fond (douille)",
+   "pos": [
+    "-1*(xi)",
+    22.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.6,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 1.25,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.3,
+     "pos": [
+      0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      1.7,
+      0.25
+     ],
+     "pos": [
+      0.15,
+      0,
+      -0.35
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093082",
+   "nom": "Clip du fond (bouchon)",
+   "pos": [
+    "-1*(xi-0.32)",
+    22.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.28,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093081",
+   "nom": "Clip du fond (douille)",
+   "pos": [
+    "1*(xi)",
+    72.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.6,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 1.25,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.3,
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      1.7,
+      0.25
+     ],
+     "pos": [
+      -0.15,
+      0,
+      -0.35
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093082",
+   "nom": "Clip du fond (bouchon)",
+   "pos": [
+    "1*(xi-0.32)",
+    72.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.28,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093081",
+   "nom": "Clip du fond (douille)",
+   "pos": [
+    "1*(xi)",
+    47.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.6,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 1.25,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.3,
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      1.7,
+      0.25
+     ],
+     "pos": [
+      -0.15,
+      0,
+      -0.35
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093082",
+   "nom": "Clip du fond (bouchon)",
+   "pos": [
+    "1*(xi-0.32)",
+    47.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.28,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093081",
+   "nom": "Clip du fond (douille)",
+   "pos": [
+    "1*(xi)",
+    22.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 2.6,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.95,
+     "len": 1.25,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.3,
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.35,
+      1.7,
+      0.25
+     ],
+     "pos": [
+      -0.15,
+      0,
+      -0.35
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "10093082",
+   "nom": "Clip du fond (bouchon)",
+   "pos": [
+    "1*(xi-0.32)",
+    22.5,
+    -6.25
+   ],
+   "demontage": {
+    "etape": 18,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     -23
+    ],
+    "echelle": 2
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.28,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_noir"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "-(B/2+A)",
+    93.8,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "-(B/2+A)",
+    93.8,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "-B/2",
+    93.8,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "-B/2",
+    93.8,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "B/2",
+    93.8,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "B/2",
+    93.8,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "B/2+A",
+    93.8,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "B/2+A",
+    93.8,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "-(B/2+A)",
+    1.2,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "-(B/2+A)",
+    1.2,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "-B/2",
+    1.2,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "-B/2",
+    1.2,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "B/2",
+    1.2,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "B/2",
+    1.2,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151706",
+   "nom": "Manchon",
+   "pos": [
+    "B/2+A",
+    1.2,
+    -5.9
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.15,
+     "len": 0.16,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.6,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 0.5,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "151705",
+   "nom": "Cheville",
+   "pos": [
+    "B/2+A",
+    1.2,
+    -6.04
+   ],
+   "demontage": {
+    "etape": 19,
+    "sortie": 24,
+    "echelle": 2.2
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.12,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.36,
+     "len": 2.0,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10078211",
+   "nom": "Platine de charnière",
+   "pos": [
+    "-1*(xi)",
+    80,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3,
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.2,
+      6.7
+     ],
+     "pos": [
+      0.15,
+      0,
+      0.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      1.9,
+      4.6
+     ],
+     "pos": [
+      0.75,
+      0,
+      0.3
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      0.5,
+      1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      0.5,
+      -1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "coteg",
+   "matiere": "acier"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "-1*(xi+0.45)",
+    81.25,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coteg"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "-1*(xi+0.45)",
+    78.75,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coteg"
+  },
+  {
+   "id": "10078211",
+   "nom": "Platine de charnière",
+   "pos": [
+    "-1*(xi)",
+    25,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3,
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.2,
+      6.7
+     ],
+     "pos": [
+      0.15,
+      0,
+      0.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      1.9,
+      4.6
+     ],
+     "pos": [
+      0.75,
+      0,
+      0.3
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      0.5,
+      1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      0.5,
+      -1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "coteg",
+   "matiere": "acier"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "-1*(xi+0.45)",
+    26.25,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coteg"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "-1*(xi+0.45)",
+    23.75,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coteg"
+  },
+  {
+   "id": "10078211",
+   "nom": "Platine de charnière",
+   "pos": [
+    "1*(xi)",
+    80,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3,
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.2,
+      6.7
+     ],
+     "pos": [
+      -0.15,
+      0,
+      0.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      1.9,
+      4.6
+     ],
+     "pos": [
+      -0.75,
+      0,
+      0.3
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      -0.5,
+      1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      -0.5,
+      -1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "coted",
+   "matiere": "acier"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "1*(xi+0.45)",
+    81.25,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coted"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "1*(xi+0.45)",
+    78.75,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coted"
+  },
+  {
+   "id": "10078211",
+   "nom": "Platine de charnière",
+   "pos": [
+    "1*(xi)",
+    25,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 3,
+    "echelle": 1.4
+   },
+   "type": "assemblage",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.3,
+      4.2,
+      6.7
+     ],
+     "pos": [
+      -0.15,
+      0,
+      0.25
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.9,
+      1.9,
+      4.6
+     ],
+     "pos": [
+      -0.75,
+      0,
+      0.3
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      -0.5,
+      1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.45,
+     "pos": [
+      -0.5,
+      -1.25,
+      2.83
+     ],
+     "matiere": "zinc",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "suit": "coted",
+   "matiere": "acier"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "1*(xi+0.45)",
+    26.25,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coted"
+  },
+  {
+   "id": "151931",
+   "nom": "Vis Euro 5x15",
+   "pos": [
+    "1*(xi+0.45)",
+    23.75,
+    -0.9
+   ],
+   "demontage": {
+    "etape": 23,
+    "sortie": 8,
+    "echelle": 2.2
+   },
+   "type": "vis",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.5,
+   "suit": "coted"
+  }
+ ]
+}
