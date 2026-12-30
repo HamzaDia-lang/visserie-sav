@@ -546,7 +546,7 @@ body{padding:0;background:var(--screen);overflow:hidden;min-height:0}
             <em>Taper le numéro <svg viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 6 6-6 6"/></svg></em>
           </button>
           <button class="ccard s" type="button" id="c-mb">
-            <span class="cvis photo"><img data-apres="meubles/kallax/photo-2.webp" alt=""></span>
+            <span class="cvis photo"><img data-apres="https://eoarxregfmsuhaibckbw.supabase.co/storage/v1/object/public/borne/meubles/kallax/photo-2.webp" alt=""></span>
             <span class="ctxt"><b>Je cherche par meuble</b><small>Son nom (KALLAX…) ou son type (étagère, armoire…). Vous touchez ensuite la pièce sur le meuble.</small></span>
             <em>Chercher le meuble <svg viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 6 6-6 6"/></svg></em>
           </button>
@@ -1160,7 +1160,7 @@ function openPdResult(){const {F,id}=S.pd,p=F.pieces[id],rp=refPd(F,id),v=VAR(F)
 
 
 function cadrerCrops(){document.querySelectorAll(".ncrop").forEach(el=>{const W=el.clientWidth,H=el.clientHeight;if(!W)return;const z=+el.dataset.z,BW=W*z,BH=BW*1075/758,x=+el.dataset.x,y=+el.dataset.y;
-  el.style.backgroundImage="url(meubles/kallax/n-10.webp)";el.style.backgroundSize=BW+"px "+BH+"px";el.style.backgroundPosition=(W/2-x*BW)+"px "+(H/2-y*BH)+"px";
+  el.style.backgroundImage="url(https://eoarxregfmsuhaibckbw.supabase.co/storage/v1/object/public/borne/meubles/kallax/n-10.webp)";el.style.backgroundSize=BW+"px "+BH+"px";el.style.backgroundPosition=(W/2-x*BW)+"px "+(H/2-y*BH)+"px";
   const r=el.querySelector(".anneau");if(r){const rw=Math.max(22,.06*BW),rh=Math.max(34,.075*BH);r.style.width=rw+"px";r.style.height=rh+"px";r.style.margin=(-rh/2)+"px 0 0 "+(-rw/2)+"px";r.style.left=(W/2+(+el.dataset.rx-x)*BW)+"px";r.style.top=(H/2+(+el.dataset.ry-y)*BH)+"px";}});}
 window.addEventListener("resize",cadrerCrops);
 paint("ticket");paint("ref");paintQ();startShow();cadrerCrops();setTimeout(cadrerCrops,300);

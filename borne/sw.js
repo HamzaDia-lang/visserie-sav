@@ -2,9 +2,10 @@
    Tout fichier déjà chargé est resservi depuis la tablette : la borne s'ouvre vite et tient avec un wifi faible.
    La page elle-même est toujours redemandée au site d'abord (4 s au plus), pour prendre les mises à jour.
    À chaque mise en ligne, VERSION change : la tablette repart avec une copie neuve et jette l'ancienne. */
-const VERSION = '20261230-200631', CACHE = 'borne-' + VERSION;
+const VERSION = '20261230-211509', CACHE = 'borne-' + VERSION;
 const DEBUT = ['./', 'js/liaison.js', 'js/fiches.js', 'js/langue.js', 'js/meuble3d.js', 'js/images_vis.js', 'data/catalogue.json', 'data/en.json',
   'lib/three/build/three.module.js', 'lib/three/examples/jsm/controls/OrbitControls.js', 'lib/three/examples/jsm/geometries/RoundedBoxGeometry.js', 'lib/three/examples/jsm/environments/RoomEnvironment.js', 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js'];
+const LOURD = 'https://eoarxregfmsuhaibckbw.supabase.co/storage/v1/object/public/borne/';
 const AILLEURS = ['cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 self.addEventListener('install', e => { self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(DEBUT.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {}))))); });
@@ -13,6 +14,8 @@ const garder = (req, rep) => { if (rep && (rep.status === 200 || rep.type === 'o
 self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
   const u = new URL(req.url), ici = u.origin === location.origin && u.pathname.startsWith(new URL('./', location.href).pathname);
+  /* images lourdes des meubles, rangées ailleurs (Supabase Storage) : la copie de la tablette d'abord, sinon lecture en CORS */
+  if (LOURD && req.url.startsWith(LOURD)) { e.respondWith(caches.match(req.url, { ignoreVary: true }).then(r => r || fetch(req.url, { mode: 'cors', credentials: 'omit' }).then(rep => garder(new Request(req.url), rep)))); return; }
   if (!ici && !AILLEURS.includes(u.hostname)) return;
   if (ici && (req.mode === 'navigate' || u.pathname.endsWith('/') || u.pathname.endsWith('/index.html'))) {
     /* la page : le site d'abord, la copie si le site ne répond pas en 4 s */

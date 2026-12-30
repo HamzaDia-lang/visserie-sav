@@ -12,8 +12,8 @@
  "calc": {
   "xi": "L/2-1.8",
   "wp": "L/2-0.3",
-  "A": "L==60?20:27.5",
-  "B": "L==60?7.5:12.5"
+  "A": "L==60?20:L==80?27.5:32.5",
+  "B": "L==60?7.5:L==80?12.5:22.5"
  },
  "etapes": [
   {
@@ -1350,6 +1350,178 @@
    "cle": "t15848119",
    "matiere": "verre",
    "si": "L==80"
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    79.0,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 21,
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      96,
+      0.4,
+      10.7
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "cle": "t1009160579",
+   "matiere": "verre",
+   "si": "L==100"
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    59.0,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 21,
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      96,
+      0.4,
+      10.7
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "cle": "t1009160559",
+   "matiere": "verre",
+   "si": "L==100"
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    39.0,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 21,
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      96,
+      0.4,
+      10.7
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "cle": "t1009160539",
+   "matiere": "verre",
+   "si": "L==100"
+  },
+  {
+   "id": "pd-tablette",
+   "nom": "Tablette en verre",
+   "pos": [
+    0,
+    19.0,
+    -0.15
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 21,
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      96,
+      0.4,
+      10.7
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "cle": "t1009160519",
+   "matiere": "verre",
+   "si": "L==100"
   },
   {
    "id": "158461",
@@ -4142,6 +4314,614 @@
    ],
    "si": "L==80",
    "suit": "rail158481",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 17)."
+  },
+  {
+   "id": "10091605",
+   "nom": "Rail de suspension",
+   "pos": [
+    0,
+    90,
+    -7.3
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 12,
+    "depl": [
+     0,
+     21,
+     -6
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      95.8,
+      4.6,
+      0.18
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      95.8,
+      0.3,
+      0.7
+     ],
+     "pos": [
+      0,
+      2.3,
+      0.3
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      95.8,
+      0.3,
+      0.5
+     ],
+     "pos": [
+      0,
+      -2.3,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      -46.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      -46.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.2,
+      3.4,
+      1.1
+     ],
+     "pos": [
+      46.4,
+      0.4,
+      0.55
+     ],
+     "matiere": "gris_metal"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.6,
+     "pos": [
+      46.4,
+      2.4,
+      0.55
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "matiere": "zinc",
+   "cle": "rail10091605"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "-1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 16)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc"
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail",
+   "pos": [
+    "1*(L/2-7.5)",
+    89.0,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 9,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Trou du bas du rail : hauteur non cotée (notice p. 16)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    -32.0,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 17)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    -10.666666666666668,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 17)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    10.666666666666664,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
+   "matiere": "zinc",
+   "estime": true,
+   "note": "Point en plus : place libre le long du rail (notice p. 17)."
+  },
+  {
+   "id": "117687",
+   "nom": "Cale du rail (point en plus)",
+   "pos": [
+    32.0,
+    91.5,
+    -7.05
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 5,
+    "echelle": 1.8
+   },
+   "type": "assemblage",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      1.2,
+      0.28
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.3,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "sombre",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "si": "L==100",
+   "suit": "rail10091605",
    "matiere": "zinc",
    "estime": true,
    "note": "Point en plus : place libre le long du rail (notice p. 17)."
