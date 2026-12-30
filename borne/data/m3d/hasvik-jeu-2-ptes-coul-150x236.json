@@ -1,0 +1,4067 @@
+{
+ "notice": "AA-2294181-8",
+ "titre": "HASVIK jeu de 2 portes coulissantes 150 cm",
+ "sources": {
+  "cotes": "dessins techniques 2647883 p.3-4, 2593924 p.3-4, 2638644 p.3-4, 2597745 p.5-8",
+  "montage": "notice AA-2294181-8, étapes 1 à 25 et encadrés p.30-31"
+ },
+ "params": {
+  "H": 201.73,
+  "Hd": 196.15
+ },
+ "calc": {
+  "g236": "Hd>220 ? 1 : 0",
+  "y0": 2.1,
+  "yT": "y0+Hd",
+  "yc": "y0+Hd/2",
+  "lg": "g236 ? 236.0 : 200.7",
+  "lb": "g236 ? 231.5 : 195.8",
+  "la": "g236 ? 231.25 : 196.05"
+ },
+ "etapes": [
+  {
+   "titre": "Réglage des portes : la clé à 6 pans (information)",
+   "notice": "encadrés pages 30-31"
+  },
+  {
+   "titre": "Retirer le cache du dessus du rail",
+   "notice": "étape 25"
+  },
+  {
+   "titre": "Dévisser les 5 vis du profilé en aluminium",
+   "notice": "étape 24"
+  },
+  {
+   "titre": "Retirer le profilé en aluminium à droite",
+   "notice": "étape 23"
+  },
+  {
+   "titre": "Dévisser les 8 vis des 2 profilés de côté",
+   "notice": "étape 22"
+  },
+  {
+   "titre": "Retirer les 2 profilés de côté",
+   "notice": "étape 22"
+  },
+  {
+   "titre": "Retirer la brosse sur le bord de la porte avant",
+   "notice": "étape 21"
+  },
+  {
+   "titre": "Retirer les 2 joints des profilés de côté",
+   "notice": "étape 20"
+  },
+  {
+   "titre": "Décrocher la porte avant",
+   "notice": "étapes 19, 18 (réglage des guides) puis 17"
+  },
+  {
+   "titre": "Décoller les 4 feutres de la porte avant",
+   "notice": "étape 16"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 guides de la porte avant",
+   "notice": "étape 15"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 roulettes de la porte avant",
+   "notice": "étape 14"
+  },
+  {
+   "titre": "Décrocher la porte arrière",
+   "notice": "étapes 13, 12 (réglage des guides) puis 11"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 guides de la porte arrière",
+   "notice": "étape 10"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 roulettes de la porte arrière",
+   "notice": "étape 9"
+  },
+  {
+   "titre": "Dévisser les 4 vis sous le rail du bas",
+   "notice": "étape 8"
+  },
+  {
+   "titre": "Retirer les 2 vis aux bouts du rail du bas",
+   "notice": "étape 7"
+  },
+  {
+   "titre": "Retirer le rail du bas",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Dévisser les 4 vis du rail du haut",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Retirer les 2 vis aux bouts du rail du haut",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer le rail du haut",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 2 vis qui relient les caissons",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "10085856",
+   "nom": "Rail du haut",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 144.6,
+    "points": [
+     [
+      -4.85,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-1.8"
+     ],
+     [
+      -4.45,
+      "H-1.8"
+     ],
+     [
+      -4.45,
+      "H-3.1"
+     ],
+     [
+      -4.85,
+      "H-3.1"
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 21,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 3,
+    "depl": [
+     0,
+     30,
+     30
+    ]
+   },
+   "couleur": "#9A9EA2",
+   "cle": "railH",
+   "note": "profondeur 51 mm (dessin 2638644) ; section simplifiée"
+  },
+  {
+   "id": "10085859",
+   "nom": "Rail du bas",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 144.6,
+    "points": [
+     [
+      -4.85,
+      0
+     ],
+     [
+      0.25,
+      0
+     ],
+     [
+      0.25,
+      0.9
+     ],
+     [
+      -0.6,
+      0.9
+     ],
+     [
+      -0.6,
+      1.6
+     ],
+     [
+      -1.2,
+      1.6
+     ],
+     [
+      -1.2,
+      0.9
+     ],
+     [
+      -2.7,
+      0.9
+     ],
+     [
+      -2.7,
+      1.6
+     ],
+     [
+      -3.3,
+      1.6
+     ],
+     [
+      -3.3,
+      0.9
+     ],
+     [
+      -4.45,
+      0.9
+     ],
+     [
+      -4.45,
+      1.6
+     ],
+     [
+      -4.85,
+      1.6
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 18,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 3,
+    "depl": [
+     0,
+     -22,
+     30
+    ]
+   },
+   "couleur": "#9A9EA2",
+   "cle": "railB",
+   "note": "même longueur que le rail du haut ; section simplifiée"
+  },
+  {
+   "id": "10085854",
+   "nom": "Profilé de côté gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      -74.9,
+      -4.85
+     ],
+     [
+      -74.9,
+      -0.25
+     ],
+     [
+      -72.4,
+      -0.25
+     ],
+     [
+      -72.4,
+      -0.45
+     ],
+     [
+      -73.4,
+      -0.45
+     ],
+     [
+      -73.4,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -34,
+     0,
+     12
+    ]
+   },
+   "couleur": "#9A9EA2",
+   "cle": "sL0",
+   "si": "!g236",
+   "note": "hauteur du cadre (dessin 2638644) ; section en L simplifiée"
+  },
+  {
+   "id": "10085854",
+   "nom": "Profilé de côté droit",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      73.4,
+      -4.85
+     ],
+     [
+      73.4,
+      -0.45
+     ],
+     [
+      72.4,
+      -0.45
+     ],
+     [
+      72.4,
+      -0.25
+     ],
+     [
+      74.9,
+      -0.25
+     ],
+     [
+      74.9,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     34,
+     0,
+     12
+    ]
+   },
+   "couleur": "#9A9EA2",
+   "cle": "sR0",
+   "si": "!g236",
+   "note": "hauteur du cadre (dessin 2638644) ; section en L simplifiée"
+  },
+  {
+   "id": "10085944",
+   "nom": "Profilé de côté gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      -74.9,
+      -4.85
+     ],
+     [
+      -74.9,
+      -0.25
+     ],
+     [
+      -72.4,
+      -0.25
+     ],
+     [
+      -72.4,
+      -0.45
+     ],
+     [
+      -73.4,
+      -0.45
+     ],
+     [
+      -73.4,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     -34,
+     0,
+     12
+    ]
+   },
+   "couleur": "#9A9EA2",
+   "cle": "sL1",
+   "si": "g236",
+   "note": "hauteur du cadre (dessin 2638644) ; section en L simplifiée"
+  },
+  {
+   "id": "10085944",
+   "nom": "Profilé de côté droit",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "H",
+    "points": [
+     [
+      73.4,
+      -4.85
+     ],
+     [
+      73.4,
+      -0.45
+     ],
+     [
+      72.4,
+      -0.45
+     ],
+     [
+      72.4,
+      -0.25
+     ],
+     [
+      74.9,
+      -0.25
+     ],
+     [
+      74.9,
+      -4.85
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "H/2",
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 6,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     34,
+     0,
+     12
+    ]
+   },
+   "couleur": "#9A9EA2",
+   "cle": "sR1",
+   "si": "g236",
+   "note": "hauteur du cadre (dessin 2638644) ; section en L simplifiée"
+  },
+  {
+   "id": "10109633",
+   "nom": "Profilé en aluminium de droite",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "la",
+    "points": [
+     [
+      73.4,
+      -0.25
+     ],
+     [
+      74.4,
+      -0.25
+     ],
+     [
+      74.4,
+      1.0
+     ],
+     [
+      73.9,
+      1.0
+     ],
+     [
+      73.9,
+      0.0
+     ],
+     [
+      73.4,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "yc",
+    0
+   ],
+   "matiere": "alu",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     24,
+     0,
+     20
+    ]
+   },
+   "cle": "alu0",
+   "si": "!g236",
+   "estime": true,
+   "note": "bord droit, derrière la porte avant (vignette p.27) ; profondeur et section non cotées"
+  },
+  {
+   "id": "10109635",
+   "nom": "Profilé en aluminium de droite",
+   "forme": "profil",
+   "profil": {
+    "plan": "xz",
+    "ep": "la",
+    "points": [
+     [
+      73.4,
+      -0.25
+     ],
+     [
+      74.4,
+      -0.25
+     ],
+     [
+      74.4,
+      1.0
+     ],
+     [
+      73.9,
+      1.0
+     ],
+     [
+      73.9,
+      0.0
+     ],
+     [
+      73.4,
+      0.0
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    "yc",
+    0
+   ],
+   "matiere": "alu",
+   "demontage": {
+    "etape": 4,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     24,
+     0,
+     20
+    ]
+   },
+   "cle": "alu1",
+   "si": "g236",
+   "estime": true,
+   "note": "bord droit, derrière la porte avant (vignette p.27) ; profondeur et section non cotées"
+  },
+  {
+   "id": "10055763",
+   "nom": "Cache du dessus du rail",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 75.0,
+    "points": [
+     [
+      -4.85,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-0.3"
+     ],
+     [
+      0.25,
+      "H-1.3"
+     ],
+     [
+      0.55,
+      "H-1.3"
+     ],
+     [
+      0.55,
+      "H"
+     ],
+     [
+      -4.85,
+      "H"
+     ]
+    ]
+   },
+   "pos": [
+    -25,
+    0,
+    0
+   ],
+   "matiere": "plastique_gris",
+   "demontage": {
+    "etape": 2,
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "sortie": 3,
+    "depl": [
+     0,
+     30,
+     14
+    ]
+   },
+   "couleur": "#9A9EA2",
+   "cle": "cache",
+   "dans": [
+    "railH"
+   ],
+   "estime": true,
+   "note": "longueur et position en largeur relevées sur la vignette p.29 (non cotées)"
+  },
+  {
+   "cle": "pB",
+   "id": "pd-porte",
+   "nom": "Porte arrière",
+   "dims": [
+    76.55,
+    "Hd",
+    2.2
+   ],
+   "pos": [
+    -36.625,
+    "yc",
+    1.35
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "si": "!g236",
+     "pts": [
+      [
+       -36.885,
+       -94.505,
+       -1.1
+      ],
+      [
+       -33.785,
+       -94.505,
+       -1.1
+      ],
+      [
+       -35.335,
+       -90.605,
+       -1.1
+      ],
+      [
+       -36.885,
+       94.505,
+       -1.1
+      ],
+      [
+       -33.785,
+       94.505,
+       -1.1
+      ],
+      [
+       -35.335,
+       90.605,
+       -1.1
+      ],
+      [
+       36.885,
+       -94.505,
+       -1.1
+      ],
+      [
+       33.785,
+       -94.505,
+       -1.1
+      ],
+      [
+       35.335,
+       -90.605,
+       -1.1
+      ],
+      [
+       36.885,
+       94.505,
+       -1.1
+      ],
+      [
+       33.785,
+       94.505,
+       -1.1
+      ],
+      [
+       35.335,
+       90.605,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.1,
+     "si": "!g236",
+     "pts": [
+      [
+       -35.335,
+       -92.805,
+       -1.1
+      ],
+      [
+       -35.335,
+       92.805,
+       -1.1
+      ],
+      [
+       35.335,
+       -92.805,
+       -1.1
+      ],
+      [
+       35.335,
+       92.805,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "si": "g236",
+     "pts": [
+      [
+       -36.885,
+       -112.105,
+       -1.1
+      ],
+      [
+       -33.785,
+       -112.105,
+       -1.1
+      ],
+      [
+       -35.335,
+       -108.205,
+       -1.1
+      ],
+      [
+       -36.885,
+       112.105,
+       -1.1
+      ],
+      [
+       -33.785,
+       112.105,
+       -1.1
+      ],
+      [
+       -35.335,
+       108.205,
+       -1.1
+      ],
+      [
+       36.885,
+       -112.105,
+       -1.1
+      ],
+      [
+       33.785,
+       -112.105,
+       -1.1
+      ],
+      [
+       35.335,
+       -108.205,
+       -1.1
+      ],
+      [
+       36.885,
+       112.105,
+       -1.1
+      ],
+      [
+       33.785,
+       112.105,
+       -1.1
+      ],
+      [
+       35.335,
+       108.205,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.1,
+     "si": "g236",
+     "pts": [
+      [
+       -35.335,
+       -110.405,
+       -1.1
+      ],
+      [
+       -35.335,
+       110.405,
+       -1.1
+      ],
+      [
+       35.335,
+       -110.405,
+       -1.1
+      ],
+      [
+       35.335,
+       110.405,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 13,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8,
+    "depl": [
+     -46,
+     0,
+     28
+    ]
+   },
+   "note": "765,5 x 1961,5 / 2313,5 x 22 mm (dessin 2593924 p.3-4) ; porte avant à droite : vignettes p.25 et p.27"
+  },
+  {
+   "cle": "pF",
+   "id": "pd-porte",
+   "nom": "Porte avant",
+   "dims": [
+    76.55,
+    "Hd",
+    2.2
+   ],
+   "pos": [
+    36.625,
+    "yc",
+    3.75
+   ],
+   "fil": "y",
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "si": "!g236",
+     "pts": [
+      [
+       -36.885,
+       -94.505,
+       -1.1
+      ],
+      [
+       -33.785,
+       -94.505,
+       -1.1
+      ],
+      [
+       -35.335,
+       -90.605,
+       -1.1
+      ],
+      [
+       -36.885,
+       94.505,
+       -1.1
+      ],
+      [
+       -33.785,
+       94.505,
+       -1.1
+      ],
+      [
+       -35.335,
+       90.605,
+       -1.1
+      ],
+      [
+       36.885,
+       -94.505,
+       -1.1
+      ],
+      [
+       33.785,
+       -94.505,
+       -1.1
+      ],
+      [
+       35.335,
+       -90.605,
+       -1.1
+      ],
+      [
+       36.885,
+       94.505,
+       -1.1
+      ],
+      [
+       33.785,
+       94.505,
+       -1.1
+      ],
+      [
+       35.335,
+       90.605,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.1,
+     "si": "!g236",
+     "pts": [
+      [
+       -35.335,
+       -92.805,
+       -1.1
+      ],
+      [
+       -35.335,
+       92.805,
+       -1.1
+      ],
+      [
+       35.335,
+       -92.805,
+       -1.1
+      ],
+      [
+       35.335,
+       92.805,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.25,
+     "si": "g236",
+     "pts": [
+      [
+       -36.885,
+       -112.105,
+       -1.1
+      ],
+      [
+       -33.785,
+       -112.105,
+       -1.1
+      ],
+      [
+       -35.335,
+       -108.205,
+       -1.1
+      ],
+      [
+       -36.885,
+       112.105,
+       -1.1
+      ],
+      [
+       -33.785,
+       112.105,
+       -1.1
+      ],
+      [
+       -35.335,
+       108.205,
+       -1.1
+      ],
+      [
+       36.885,
+       -112.105,
+       -1.1
+      ],
+      [
+       33.785,
+       -112.105,
+       -1.1
+      ],
+      [
+       35.335,
+       -108.205,
+       -1.1
+      ],
+      [
+       36.885,
+       112.105,
+       -1.1
+      ],
+      [
+       33.785,
+       112.105,
+       -1.1
+      ],
+      [
+       35.335,
+       108.205,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 1.1,
+     "si": "g236",
+     "pts": [
+      [
+       -35.335,
+       -110.405,
+       -1.1
+      ],
+      [
+       -35.335,
+       110.405,
+       -1.1
+      ],
+      [
+       35.335,
+       -110.405,
+       -1.1
+      ],
+      [
+       35.335,
+       110.405,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 9,
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "sortie": 8,
+    "depl": [
+     46,
+     0,
+     46
+    ]
+   },
+   "note": "765,5 x 1961,5 / 2313,5 x 22 mm (dessin 2593924 p.3-4) ; porte avant à droite : vignettes p.25 et p.27"
+  },
+  {
+   "id": "10084086",
+   "nom": "Roulette gauche de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -71.96,
+    "yT-8.6",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      0,
+      0.15,
+      8.8
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.25,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.6,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      0.64,
+      9.4
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "note": "posée sur les 3 trous ø5 et le ø22 du coin (dessin 2593924) ; forme d'après les vignettes p.13 et p.18",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     -9,
+     24,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5932,
+    "t1": 0.6382
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "10084113",
+   "nom": "Guide gauche de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -71.96,
+    "y0+0.2",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      1.5,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.9,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.55,
+      -0.25
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "posé sur les 3 trous ø5 du coin bas (dessin 2593924) ; forme d'après les vignettes p.14 et p.19",
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     -9,
+     -22,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5523,
+    "t1": 0.5973
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 de la roulette gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -73.51,
+    "yT-3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     -13.65,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5727,
+    "t1": 0.6136
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 de la roulette gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -70.41,
+    "yT-3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     -4.35,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5727,
+    "t1": 0.6136
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 de la roulette gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -71.96,
+    "yT-7.47",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5727,
+    "t1": 0.6136
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 du guide gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -73.51,
+    "y0+3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -13.65,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5318,
+    "t1": 0.5727
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 du guide gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -70.41,
+    "y0+3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -4.35,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5318,
+    "t1": 0.5727
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 du guide gauche (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -71.96,
+    "y0+7.47",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5318,
+    "t1": 0.5727
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "10084086",
+   "nom": "Roulette droit de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -1.29,
+    "yT-8.6",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      0,
+      0.15,
+      8.8
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      0.25,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      0.6,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      0.64,
+      9.4
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "note": "posée sur les 3 trous ø5 et le ø22 du coin (dessin 2593924) ; forme d'après les vignettes p.13 et p.18",
+   "demontage": {
+    "etape": 15,
+    "sortie": 4,
+    "depl": [
+     9,
+     24,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5932,
+    "t1": 0.6382
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "10084113",
+   "nom": "Guide droit de la porte arrière",
+   "type": "assemblage",
+   "pos": [
+    -1.29,
+    "y0+0.2",
+    0.25
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      1.5,
+      0.15
+     ],
+     "pos": [
+      0,
+      0.9,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      1.55,
+      -0.25
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "posé sur les 3 trous ø5 du coin bas (dessin 2593924) ; forme d'après les vignettes p.14 et p.19",
+   "demontage": {
+    "etape": 14,
+    "sortie": 4,
+    "depl": [
+     9,
+     -22,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.5523,
+    "t1": 0.5973
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 de la roulette droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    0.26,
+    "yT-3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     13.65,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5727,
+    "t1": 0.6136
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 de la roulette droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -2.84,
+    "yT-3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     4.35,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5727,
+    "t1": 0.6136
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 de la roulette droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -1.29,
+    "yT-7.47",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 15,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5727,
+    "t1": 0.6136
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 du guide droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    0.26,
+    "y0+3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     13.65,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5318,
+    "t1": 0.5727
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 du guide droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -2.84,
+    "y0+3.57",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     4.35,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5318,
+    "t1": 0.5727
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 du guide droit (porte arrière)",
+   "type": "vis",
+   "pos": [
+    -1.29,
+    "y0+7.47",
+    0.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 14,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.5318,
+    "t1": 0.5727
+   },
+   "suit": "pB",
+   "ancre": "pB"
+  },
+  {
+   "id": "10084121",
+   "nom": "Roulette gauche de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    1.29,
+    "yT-8.6",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      0,
+      0.15,
+      8.8
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      5.3,
+      0.3
+     ],
+     "pos": [
+      0,
+      2.8,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      5.5,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      5.85,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      5.89,
+      9.4
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "note": "posée sur les 3 trous ø5 et le ø22 du coin (dessin 2593924) ; forme d'après les vignettes p.13 et p.18",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     -9,
+     24,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.4705,
+    "t1": 0.5155
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10084115",
+   "nom": "Guide gauche de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    1.29,
+    "y0-0.4",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      5.95,
+      0.15
+     ],
+     "pos": [
+      0,
+      3.125,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      6.1,
+      -0.25
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "posé sur les 3 trous ø5 du coin bas (dessin 2593924) ; forme d'après les vignettes p.14 et p.19",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4,
+    "depl": [
+     -9,
+     -22,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.4295,
+    "t1": 0.4745
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 de la roulette gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    -0.26,
+    "yT-3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     -13.65,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.45,
+    "t1": 0.4909
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 de la roulette gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    2.84,
+    "yT-3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     -4.35,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.45,
+    "t1": 0.4909
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 de la roulette gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    1.29,
+    "yT-7.47",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.45,
+    "t1": 0.4909
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 du guide gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    -0.26,
+    "y0+3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     -13.65,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.4091,
+    "t1": 0.45
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 du guide gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    2.84,
+    "y0+3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     -4.35,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.4091,
+    "t1": 0.45
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 du guide gauche (porte avant)",
+   "type": "vis",
+   "pos": [
+    1.29,
+    "y0+7.47",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     -9.0,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.4091,
+    "t1": 0.45
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre sur la roulette gauche",
+   "type": "boite",
+   "pos": [
+    3.55,
+    "yT-1.6",
+    2.4
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "note": "étape 16 p.20 : collé sur la patte de la roulette, au-dessus des 2 vis",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     12,
+     -5
+    ],
+    "echelle": 1.6
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre à mi-hauteur, côté gauche",
+   "type": "boite",
+   "pos": [
+    3.55,
+    "yc",
+    2.55
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "estime": true,
+   "note": "étape 16 p.20 : collé sur la face arrière de la porte avant, à mi-hauteur près du bord ; hauteur et retrait non cotés",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     0,
+     -8
+    ],
+    "echelle": 1.6
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10084121",
+   "nom": "Roulette droit de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    71.96,
+    "yT-8.6",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      0.3,
+      1.4
+     ],
+     "pos": [
+      0,
+      0.15,
+      8.8
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.2,
+      5.3,
+      0.3
+     ],
+     "pos": [
+      0,
+      2.8,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 0.25,
+     "pos": [
+      0,
+      5.5,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 0.7,
+     "pos": [
+      0,
+      5.85,
+      9.4
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.7,
+     "len": 0.76,
+     "pos": [
+      0,
+      5.89,
+      9.4
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "note": "posée sur les 3 trous ø5 et le ø22 du coin (dessin 2593924) ; forme d'après les vignettes p.13 et p.18",
+   "demontage": {
+    "etape": 12,
+    "sortie": 4,
+    "depl": [
+     9,
+     24,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.4705,
+    "t1": 0.5155
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10084115",
+   "nom": "Guide droit de la porte avant",
+   "type": "assemblage",
+   "pos": [
+    71.96,
+    "y0-0.4",
+    2.65
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.0,
+      0.15,
+      8.4
+     ],
+     "pos": [
+      0,
+      0.075,
+      4.2
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      5.95,
+      0.15
+     ],
+     "pos": [
+      0,
+      3.125,
+      0.075
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.15,
+      0.8
+     ],
+     "pos": [
+      0,
+      6.1,
+      -0.25
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "posé sur les 3 trous ø5 du coin bas (dessin 2593924) ; forme d'après les vignettes p.14 et p.19",
+   "demontage": {
+    "etape": 11,
+    "sortie": 4,
+    "depl": [
+     9,
+     -22,
+     -4
+    ],
+    "echelle": 1.8,
+    "t0": 0.4295,
+    "t1": 0.4745
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 de la roulette droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    73.51,
+    "yT-3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     13.65,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.45,
+    "t1": 0.4909
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 de la roulette droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    70.41,
+    "yT-3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     4.35,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.45,
+    "t1": 0.4909
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 de la roulette droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    71.96,
+    "yT-7.47",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 12,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     14,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.45,
+    "t1": 0.4909
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 1 du guide droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    73.51,
+    "y0+3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     13.65,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.4091,
+    "t1": 0.45
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 2 du guide droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    70.41,
+    "y0+3.57",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     4.35,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.4091,
+    "t1": 0.45
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "105307",
+   "nom": "Vis 3 du guide droit (porte avant)",
+   "type": "vis",
+   "pos": [
+    71.96,
+    "y0+7.47",
+    3.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "len": 1.6,
+   "d": 0.66,
+   "tete": "euro",
+   "demontage": {
+    "etape": 11,
+    "sortie": 3,
+    "depl": [
+     9.0,
+     -12,
+     -8
+    ],
+    "echelle": 3,
+    "t0": 0.4091,
+    "t1": 0.45
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre sur la roulette droit",
+   "type": "boite",
+   "pos": [
+    69.7,
+    "yT-1.6",
+    2.4
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "note": "étape 16 p.20 : collé sur la patte de la roulette, au-dessus des 2 vis",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     12,
+     -5
+    ],
+    "echelle": 1.6
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10093441",
+   "nom": "Feutre à mi-hauteur, côté droit",
+   "type": "boite",
+   "pos": [
+    69.7,
+    "yc",
+    2.55
+   ],
+   "dims": [
+    10.0,
+    1.5,
+    0.2
+   ],
+   "matiere": "tissu",
+   "couleur": "#8A8F96",
+   "estime": true,
+   "note": "étape 16 p.20 : collé sur la face arrière de la porte avant, à mi-hauteur près du bord ; hauteur et retrait non cotés",
+   "demontage": {
+    "etape": 10,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     0,
+     -8
+    ],
+    "echelle": 1.6
+   },
+   "suit": "pF",
+   "ancre": "pF"
+  },
+  {
+   "id": "10111126",
+   "nom": "Brosse sur le bord gauche de la porte avant",
+   "type": "boite",
+   "si": "!g236",
+   "pos": [
+    -2.0,
+    "yc",
+    3.0
+   ],
+   "dims": [
+    0.7,
+    "lb",
+    0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6E7378",
+   "note": "bord de la porte avant côté centre (vignette p.25) ; suit la porte jusqu'à son étape : retirée avant la porte",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -30,
+     0,
+     16
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10111140",
+   "nom": "Brosse sur le bord gauche de la porte avant",
+   "type": "boite",
+   "si": "g236",
+   "pos": [
+    -2.0,
+    "yc",
+    3.0
+   ],
+   "dims": [
+    0.7,
+    "lb",
+    0.5
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#6E7378",
+   "note": "bord de la porte avant côté centre (vignette p.25) ; suit la porte jusqu'à son étape : retirée avant la porte",
+   "demontage": {
+    "etape": 7,
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "sortie": 6,
+    "depl": [
+     -30,
+     0,
+     16
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109639",
+   "nom": "Joint du profilé de côté gauche",
+   "type": "boite",
+   "si": "!g236",
+   "pos": [
+    -73.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sL0",
+   "ancre": "sL0",
+   "note": "se clipse sur le profilé de côté (p.24)",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109639",
+   "nom": "Joint du profilé de côté droit",
+   "type": "boite",
+   "si": "!g236",
+   "pos": [
+    73.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sR0",
+   "ancre": "sR0",
+   "note": "se clipse sur le profilé de côté (p.24)",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109638",
+   "nom": "Joint du profilé de côté gauche",
+   "type": "boite",
+   "si": "g236",
+   "pos": [
+    -73.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sL1",
+   "ancre": "sL1",
+   "note": "se clipse sur le profilé de côté (p.24)",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     -6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "10109638",
+   "nom": "Joint du profilé de côté droit",
+   "type": "boite",
+   "si": "g236",
+   "pos": [
+    73.7,
+    "H/2",
+    -0.15
+   ],
+   "dims": [
+    1.6,
+    "lg",
+    0.2
+   ],
+   "matiere": "plastique_transparent",
+   "suit": "sR1",
+   "ancre": "sR1",
+   "note": "se clipse sur le profilé de côté (p.24)",
+   "demontage": {
+    "etape": 8,
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "sortie": 5,
+    "depl": [
+     6,
+     0,
+     -12
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 1",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "y0+Hd*0.94",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 2",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "y0+Hd*0.72",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 3",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "y0+Hd*0.5",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 4",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "y0+Hd*0.28",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du profilé en aluminium 5",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "y0+Hd*0.06",
+    -0.12
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 3,
+    "sortie": 3,
+    "depl": [
+     -14,
+     0,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 1 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.03",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 2 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.35",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 3 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.66",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 4 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.97",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 1 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.03",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 2 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.35",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 3 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.66",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 4 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.97",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "!g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 1 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.03",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 2 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.35",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 3 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.66",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 4 du profilé de côté gauche",
+   "type": "vis",
+   "pos": [
+    -74.15,
+    "H*0.97",
+    -2.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 1 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.03",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 2 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.35",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 3 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.66",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis 4 du profilé de côté droit",
+   "type": "vis",
+   "pos": [
+    74.15,
+    "H*0.97",
+    -2.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 5,
+    "sortie": 3,
+    "depl": [
+     -12,
+     0,
+     12
+    ],
+    "echelle": 3
+   },
+   "si": "g236",
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 1",
+   "type": "vis",
+   "pos": [
+    -43.4,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     -14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 1",
+   "type": "vis",
+   "pos": [
+    -43.4,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3,
+    "depl": [
+     0,
+     14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 2",
+   "type": "vis",
+   "pos": [
+    -7.5,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     -14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 2",
+   "type": "vis",
+   "pos": [
+    -7.5,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3,
+    "depl": [
+     0,
+     14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 3",
+   "type": "vis",
+   "pos": [
+    7.5,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     -14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 3",
+   "type": "vis",
+   "pos": [
+    7.5,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3,
+    "depl": [
+     0,
+     14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du haut 4",
+   "type": "vis",
+   "pos": [
+    43.4,
+    "H-1.05",
+    -2.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 19,
+    "sortie": 3,
+    "depl": [
+     0,
+     -14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "110438",
+   "nom": "Vis du rail du bas 4",
+   "type": "vis",
+   "pos": [
+    43.4,
+    0.15,
+    -2.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "len": 1.5,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 16,
+    "sortie": 3,
+    "depl": [
+     0,
+     14,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout gauche du rail du haut",
+   "type": "vis",
+   "pos": [
+    -70.8,
+    "H-2.45",
+    -4.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4,
+    "depl": [
+     -10,
+     -6,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout gauche du rail du bas",
+   "type": "vis",
+   "pos": [
+    -70.8,
+    1.2,
+    -4.65
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "depl": [
+     -10,
+     6,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout droit du rail du haut",
+   "type": "vis",
+   "pos": [
+    70.8,
+    "H-2.45",
+    -4.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 20,
+    "sortie": 4,
+    "depl": [
+     10,
+     -6,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "109590",
+   "nom": "Vis du bout droit du rail du bas",
+   "type": "vis",
+   "pos": [
+    70.8,
+    1.2,
+    -4.65
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "len": 3.0,
+   "d": 0.35,
+   "tete": "euro",
+   "demontage": {
+    "etape": 17,
+    "sortie": 4,
+    "depl": [
+     10,
+     6,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true
+  },
+  {
+   "id": "114667",
+   "nom": "Vis qui relie les 2 caissons PAX (caissons non dessinés)",
+   "type": "vis",
+   "pos": [
+    0,
+    "H*0.05",
+    -6.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.3,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 22,
+    "sortie": 5,
+    "depl": [
+     -14,
+     0,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true,
+   "note": "p.8, étape 2 : près du haut et du bas des montants voisins ; les caissons PAX ne font pas partie de l'article"
+  },
+  {
+   "id": "114667",
+   "nom": "Vis qui relie les 2 caissons PAX (caissons non dessinés)",
+   "type": "vis",
+   "pos": [
+    0,
+    "H*0.95",
+    -6.5
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "len": 3.3,
+   "d": 0.4,
+   "tete": "euro",
+   "demontage": {
+    "etape": 22,
+    "sortie": 5,
+    "depl": [
+     -14,
+     0,
+     8
+    ],
+    "echelle": 3
+   },
+   "estime": true,
+   "note": "p.8, étape 2 : près du haut et du bas des montants voisins ; les caissons PAX ne font pas partie de l'article"
+  },
+  {
+   "id": "108490",
+   "nom": "Clé à 6 pans",
+   "type": "assemblage",
+   "pos": [
+    -30,
+    6,
+    14
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "haut": [
+    0,
+    1,
+    0
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 7.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "zinc"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.5,
+     "len": 2.4,
+     "pos": [
+      -0.95,
+      3.55,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "zinc"
+    }
+   ],
+   "note": "outil des réglages p.30-31",
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     6,
+     10
+    ],
+    "echelle": 3
+   }
+  }
+ ]
+}

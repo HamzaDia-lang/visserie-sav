@@ -1,0 +1,564 @@
+{
+ "notice": "AA-2575437-2",
+ "titre": "LÄRBRO miroir 48x60",
+ "sources": {
+  "cotes": "dessins AA-2558892-1, AA-2180508-2 ; notice p.6 à p.14",
+  "montage": "notice AA-2575437-2, montage vertical"
+ },
+ "params": {},
+ "etapes": [
+  {
+   "titre": "Écarter les 2 attaches des côtés pour libérer le miroir",
+   "notice": "étapes 8 et 7"
+  },
+  {
+   "titre": "Soulever le miroir puis le sortir vers l'avant",
+   "notice": "étapes 8 et 4"
+  },
+  {
+   "titre": "Dévisser les 2 rondelles murales des côtés",
+   "notice": "étape 6"
+  },
+  {
+   "titre": "Remonter et retirer les 2 attaches du bas",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Dévisser les 2 rondelles murales du bas",
+   "notice": "étape 2"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-miroir",
+   "cle": "m",
+   "nom": "Miroir",
+   "pos": [
+    0,
+    30.25,
+    0.9
+   ],
+   "dims": [
+    48,
+    60,
+    0.3
+   ],
+   "matiere": "plastique_gris",
+   "couleur": "#D6E6F0",
+   "teinte": false,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 1.0,
+    "depl": [
+     0,
+     0,
+     26
+    ]
+   }
+  },
+  {
+   "id": "10140006",
+   "nom": "Attache de côté",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.04,
+      2.5,
+      0.15
+     ],
+     "pos": [
+      -21.98,
+      50.25,
+      0.675
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.5,
+      1.4
+     ],
+     "pos": [
+      -24.125,
+      50.25,
+      0.78
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.65,
+      2.5,
+      0.43
+     ],
+     "pos": [
+      -23.675,
+      50.25,
+      1.265
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     -8,
+     0,
+     0
+    ],
+    "tours": 0,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "139299",
+   "nom": "Rondelle murale de côté",
+   "type": "assemblage",
+   "pos": [
+    -22.5,
+    50.25,
+    0.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC3"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.62,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10140006",
+   "nom": "Attache du bas",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      4.04,
+      0.15
+     ],
+     "pos": [
+      -14.0,
+      2.27,
+      0.675
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      -14.0,
+      0.125,
+      0.78
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.65,
+      0.43
+     ],
+     "pos": [
+      -14.0,
+      0.575,
+      1.265
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "tours": 0,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "139299",
+   "nom": "Rondelle murale du bas",
+   "type": "assemblage",
+   "pos": [
+    -14,
+    2.25,
+    0.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC3"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.62,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 2
+   },
+   "estime": true
+  },
+  {
+   "id": "10140006",
+   "nom": "Attache de côté",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.04,
+      2.5,
+      0.15
+     ],
+     "pos": [
+      21.98,
+      50.25,
+      0.675
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.5,
+      1.4
+     ],
+     "pos": [
+      24.125,
+      50.25,
+      0.78
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.65,
+      2.5,
+      0.43
+     ],
+     "pos": [
+      23.675,
+      50.25,
+      1.265
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 1.6,
+    "depl": [
+     8,
+     0,
+     0
+    ],
+    "tours": 0,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "139299",
+   "nom": "Rondelle murale de côté",
+   "type": "assemblage",
+   "pos": [
+    22.5,
+    50.25,
+    0.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC3"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.62,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "10140006",
+   "nom": "Attache du bas",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      4.04,
+      0.15
+     ],
+     "pos": [
+      14.0,
+      2.27,
+      0.675
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      14.0,
+      0.125,
+      0.78
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.5,
+      0.65,
+      0.43
+     ],
+     "pos": [
+      14.0,
+      0.575,
+      1.265
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E4E7E9"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "tours": 0,
+    "echelle": 1.6
+   }
+  },
+  {
+   "id": "139299",
+   "nom": "Rondelle murale du bas",
+   "type": "assemblage",
+   "pos": [
+    14,
+    2.25,
+    0.3
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris",
+     "couleur": "#B9BEC3"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 0.62,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_noir"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 9,
+    "echelle": 2
+   },
+   "estime": true
+  }
+ ]
+}
