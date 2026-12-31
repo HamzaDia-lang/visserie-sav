@@ -51,8 +51,7 @@ def main():
         sys.exit('%d fichiers non envoyés : _etat.json non mis à jour, relancez.' % len(rates))
     # contrôle : chaque fichier envoyé est relu en public et comparé
     def relire(p):
-        # relecture par l'accès authentifié (sans le cache public d'une heure, qui peut encore servir l'ancienne version d'un fichier remplacé)
-        st, b = appel('GET', '/storage/v1/object/authenticated/%s/%s' % (ESPACE, urllib.request.quote(p)))
+        st, b = appel('GET', '/storage/v1/object/public/%s/%s' % (ESPACE, urllib.request.quote(p)), public=True)
         return p, st == 200 and hashlib.sha256(b).hexdigest() == local[p]
     faux = []
     with cf.ThreadPoolExecutor(8) as ex:
