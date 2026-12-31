@@ -1,0 +1,4567 @@
+{
+ "notice": "AA-1807284-6",
+ "titre": "ELVARLI montant latéral 216",
+ "sources": {
+  "cotes": "PDoc AA-2529937-1, AA-2530216-1, AA-2528848-2, AA-2529555-2, AA-2572240-1, AA-2572248-1, AA-2528849-2, AA-2567834-1, AA-2529662-1, AA-2567839-1",
+  "montage": "notice AA-1807284-6, p. 11 à 24"
+ },
+ "params": {
+  "L": 4,
+  "H": 215.55,
+  "P": 40,
+  "A": 12
+ },
+ "etapes": [
+  {
+   "titre": "Retirer le cache des trous de fixation",
+   "notice": "étape 8 (p. 23)"
+  },
+  {
+   "titre": "Retirer l'entretoise entre le montant et le mur",
+   "notice": "étape 7 (p. 22)"
+  },
+  {
+   "titre": "Dévisser les 2 pieds réglables",
+   "notice": "p. 19"
+  },
+  {
+   "titre": "Retirer les 2 bouchons en haut du montant",
+   "notice": "étape 4 (p. 16)"
+  },
+  {
+   "titre": "Soulever les 10 rails pour les décrocher",
+   "notice": "étape 4 (p. 16)"
+  },
+  {
+   "titre": "Sortir les 20 supports des fentes",
+   "notice": "étape 3 (p. 15)"
+  },
+  {
+   "titre": "Écarter le cadre avant et le cadre arrière",
+   "notice": "étape 2 (p. 14)"
+  },
+  {
+   "titre": "Retirer le raccord des deux cadres",
+   "notice": "étape 1 (p. 13)"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "cav",
+   "id": "pd-cadre-av",
+   "nom": "Cadre avant",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 4,
+    "points": [
+     [
+      "1*(P/2-0)",
+      215.4
+     ],
+     [
+      "1*(P/2-0)",
+      7.3
+     ],
+     {
+      "q": [
+       "1*(P/2-0)",
+       0.8,
+       "1*(P/2-6.5)",
+       0.8
+      ]
+     },
+     [
+      0.1,
+      0.8
+     ],
+     [
+      0.1,
+      2.8
+     ],
+     [
+      "1*(P/2-6.5)",
+      2.8
+     ],
+     {
+      "q": [
+       "1*(P/2-2)",
+       2.8,
+       "1*(P/2-2)",
+       7.3
+      ]
+     },
+     [
+      "1*(P/2-2)",
+      215.4
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "dans": [],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8
+   }
+  },
+  {
+   "cle": "fcav0",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    213.36,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav1",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    190.86,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav2",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    168.36,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav3",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    145.86,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav4",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    123.36,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav5",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    100.86,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav6",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    78.36,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav7",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    55.86,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav8",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    33.36,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcav9",
+   "id": "pd-cadre-av",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    10.86,
+    "1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "cav",
+   "dans": [
+    "cav"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "car",
+   "id": "pd-cadre-ar",
+   "nom": "Cadre arrière",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 4,
+    "points": [
+     [
+      "-1*(P/2-0)",
+      215.4
+     ],
+     [
+      "-1*(P/2-0)",
+      7.3
+     ],
+     {
+      "q": [
+       "-1*(P/2-0)",
+       0.8,
+       "-1*(P/2-6.5)",
+       0.8
+      ]
+     },
+     [
+      -0.1,
+      0.8
+     ],
+     [
+      -0.1,
+      2.8
+     ],
+     [
+      "-1*(P/2-6.5)",
+      2.8
+     ],
+     {
+      "q": [
+       "-1*(P/2-2)",
+       2.8,
+       "-1*(P/2-2)",
+       7.3
+      ]
+     },
+     [
+      "-1*(P/2-2)",
+      215.4
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "dans": [],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 8
+   }
+  },
+  {
+   "cle": "fcar0",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    213.36,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar1",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    190.86,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar2",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    168.36,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar3",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    145.86,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar4",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    123.36,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar5",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    100.86,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar6",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    78.36,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar7",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    55.86,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar8",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    33.36,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "fcar9",
+   "id": "pd-cadre-ar",
+   "partie": true,
+   "nom": "Fente",
+   "dims": [
+    0.3,
+    2.08,
+    0.04
+   ],
+   "pos": [
+    0,
+    10.86,
+    "-1*(P/2-2.02)"
+   ],
+   "matiere": "noir",
+   "suit": "car",
+   "dans": [
+    "car"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 7
+   }
+  },
+  {
+   "cle": "rail0",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    9.5,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail1",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    32.0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail2",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    54.5,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail3",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    77.0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail4",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    99.5,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail5",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    122.0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail6",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    144.5,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail7",
+   "id": "pd-rail",
+   "nom": "Rail latéral",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    167.0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail8",
+   "id": "pd-rail-4t",
+   "nom": "Rail à trous en plus",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    189.5,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    },
+    {
+     "si": "P<50",
+     "normale": "+y",
+     "r": 0.4,
+     "pts": [
+      [
+       -1.05,
+       0.17,
+       10
+      ],
+      [
+       -1.05,
+       0.17,
+       -10
+      ],
+      [
+       1.05,
+       0.17,
+       10
+      ],
+      [
+       1.05,
+       0.17,
+       -10
+      ]
+     ]
+    },
+    {
+     "si": "P>50",
+     "normale": "+y",
+     "r": 0.4,
+     "pts": [
+      [
+       -1.05,
+       0.17,
+       0
+      ],
+      [
+       1.05,
+       0.17,
+       0
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "rail9",
+   "id": "pd-rail-4t",
+   "nom": "Rail à trous en plus",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": "P-4",
+    "points": [
+     [
+      -1.8,
+      0
+     ],
+     [
+      1.8,
+      0
+     ],
+     [
+      1.8,
+      0.17
+     ],
+     [
+      0.3,
+      0.17
+     ],
+     [
+      0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      2.67
+     ],
+     [
+      -0.3,
+      0.17
+     ],
+     [
+      -1.8,
+      0.17
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    212.0,
+    0
+   ],
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "trous": [
+    {
+     "normale": "+y",
+     "r": 0.325,
+     "pts": [
+      [
+       -1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       -1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "1*(P/2-2.9)"
+      ],
+      [
+       1.1,
+       0.17,
+       "-1*(P/2-2.9)"
+      ]
+     ]
+    },
+    {
+     "si": "P<50",
+     "normale": "+y",
+     "r": 0.4,
+     "pts": [
+      [
+       -1.05,
+       0.17,
+       10
+      ],
+      [
+       -1.05,
+       0.17,
+       -10
+      ],
+      [
+       1.05,
+       0.17,
+       10
+      ],
+      [
+       1.05,
+       0.17,
+       -10
+      ]
+     ]
+    },
+    {
+     "si": "P>50",
+     "normale": "+y",
+     "r": 0.4,
+     "pts": [
+      [
+       -1.05,
+       0.17,
+       0
+      ],
+      [
+       1.05,
+       0.17,
+       0
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "cav",
+    "car"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 3.5,
+    "depl": [
+     11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    9.5,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav0"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    9.5,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar0"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    32.0,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav1"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    32.0,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar1"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    54.5,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav2"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    54.5,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar2"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    77.0,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav3"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    77.0,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar3"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    99.5,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav4",
+   "etiquette": true
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    99.5,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar4"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    122.0,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav5"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    122.0,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar5"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    144.5,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav6"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    144.5,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar6"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    167.0,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav7"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    167.0,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar7"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    189.5,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav8"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    189.5,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar8"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    212.0,
+    "1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      -0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      -0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      -0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      -0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supav9"
+  },
+  {
+   "id": "192284",
+   "nom": "Support de rail",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    212.0,
+    "-1*(P/2-2)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      1.8,
+      0.4
+     ],
+     "pos": [
+      0,
+      1.36,
+      -0.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      2.2,
+      0.45
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.22
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.25,
+      0.7,
+      1.6
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0.8
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 0.35,
+     "pos": [
+      0,
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "forme": "tore",
+     "d": 1.3,
+     "e": 0.3,
+     "pos": [
+      0,
+      -1.2,
+      0.9
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 2.6,
+    "depl": [
+     -19,
+     0,
+     0
+    ],
+    "echelle": 3
+   },
+   "cle": "supar9"
+  },
+  {
+   "id": "141474",
+   "nom": "Bouchon du haut",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "pos": [
+    0,
+    215.475,
+    "1*(P/2-1)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.05,
+      0.15,
+      2.05
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.2,
+      1.5
+     ],
+     "pos": [
+      -1.0,
+      -0.65,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.2,
+      1.5
+     ],
+     "pos": [
+      1.0,
+      -0.65,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     "1*4"
+    ],
+    "echelle": 2.2
+   },
+   "suit": "cav",
+   "cle": "bouav",
+   "etiquette": true
+  },
+  {
+   "id": "141474",
+   "nom": "Bouchon du haut",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "pos": [
+    0,
+    215.475,
+    "-1*(P/2-1)"
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      4.05,
+      0.15,
+      2.05
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.2,
+      1.5
+     ],
+     "pos": [
+      -1.0,
+      -0.65,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.2,
+      1.5
+     ],
+     "pos": [
+      1.0,
+      -0.65,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 6,
+    "depl": [
+     0,
+     0,
+     "-1*4"
+    ],
+    "echelle": 2.2
+   },
+   "suit": "car",
+   "cle": "bouar"
+  },
+  {
+   "id": "144578",
+   "nom": "Cache des trous de fixation",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "pos": [
+    0,
+    207.85,
+    "-(P/2-2.1)"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.7,
+      1.55,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.3,
+     "pos": [
+      -1.08,
+      0,
+      -0.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.2,
+     "len": 0.3,
+     "pos": [
+      1.08,
+      0,
+      -0.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "depl": [
+     9,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "suit": "car",
+   "cle": "cache"
+  },
+  {
+   "id": "130900",
+   "nom": "Entretoise murale",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#F0F0EB",
+   "pos": [
+    -1.08,
+    207.85,
+    "-(P/2+0.75)"
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 1.5,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.75,
+     "len": 1.52,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "noir",
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     -7,
+     0,
+     0
+    ],
+    "echelle": 2.6
+   },
+   "suit": "car",
+   "cle": "entre"
+  },
+  {
+   "id": "131399",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "acier",
+   "couleur": "#B9BEC4",
+   "pos": [
+    0,
+    0.4,
+    "1*(0.1+A)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.8999999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.7999999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      2.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.6,
+    "depl": [
+     "1*6",
+     2.6,
+     0
+    ],
+    "tours": 6,
+    "echelle": 2.8
+   },
+   "suit": "cav",
+   "cle": "piedav",
+   "etiquette": true
+  },
+  {
+   "id": "131399",
+   "nom": "Pied réglable",
+   "type": "assemblage",
+   "matiere": "acier",
+   "couleur": "#B9BEC4",
+   "pos": [
+    0,
+    0.4,
+    "-1*(0.1+A)"
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.8,
+     "len": 0.7,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 2.0,
+     "pos": [
+      0,
+      1.35,
+      0
+     ],
+     "tourne": true
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      0.8999999999999999,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      1.7999999999999998,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    },
+    {
+     "forme": "tore",
+     "d": 0.8,
+     "e": 0.08,
+     "pos": [
+      0,
+      2.1,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "acier",
+     "couleur": "#8E949A"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 2.6,
+    "depl": [
+     "-1*6",
+     2.6,
+     0
+    ],
+    "tours": 6,
+    "echelle": 2.8
+   },
+   "suit": "car",
+   "cle": "piedar"
+  },
+  {
+   "id": "144832",
+   "nom": "Raccord des deux cadres",
+   "type": "assemblage",
+   "matiere": "plastique_gris",
+   "couleur": "#C9CDD2",
+   "pos": [
+    0,
+    1.8,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      3.8,
+      1.8,
+      0.2
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      2.0
+     ],
+     "pos": [
+      -0.9,
+      0,
+      1.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.6,
+     "pos": [
+      -0.9,
+      0,
+      2.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      2.0
+     ],
+     "pos": [
+      0.9,
+      0,
+      1.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.6,
+     "pos": [
+      0.9,
+      0,
+      2.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      2.0
+     ],
+     "pos": [
+      -0.9,
+      0,
+      -1.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.6,
+     "pos": [
+      -0.9,
+      0,
+      -2.2
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.5,
+      1.5,
+      2.0
+     ],
+     "pos": [
+      0.9,
+      0,
+      -1.1
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.6,
+     "pos": [
+      0.9,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "depl": [
+     8,
+     0,
+     0
+    ],
+    "echelle": 2.2
+   },
+   "cle": "raccord"
+  }
+ ]
+}

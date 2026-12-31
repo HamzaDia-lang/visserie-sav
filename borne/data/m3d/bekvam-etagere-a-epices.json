@@ -1,0 +1,794 @@
+{
+ "notice": "AA-111092-12",
+ "titre": "BEKVÄM étagère à épices",
+ "sources": {
+  "cotes": "dessins PDoc AA-2214888, 2214891, 2214894, 2215207, 2347244",
+  "montage": "notice AA-111092-12, étapes 1 et 2 (3 à 5 : pose au mur, vis non fournies)"
+ },
+ "params": {
+  "L": 40,
+  "H": 8.5,
+  "P": 10
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 4 vis du fond",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Sortir les côtés et la barre du fond",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Écarter les côtés de la barre",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-fond",
+   "cle": "fond",
+   "nom": "Fond de l'étagère",
+   "dims": [
+    40,
+    1.6,
+    10
+   ],
+   "pos": [
+    0,
+    0.8,
+    0
+   ],
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.255,
+     "pts": [
+      [
+       -19.2,
+       -0.8,
+       -3
+      ],
+      [
+       -19.2,
+       -0.8,
+       3
+      ],
+      [
+       19.2,
+       -0.8,
+       -3
+      ],
+      [
+       19.2,
+       -0.8,
+       3
+      ]
+     ]
+    }
+   ],
+   "teinte": false,
+   "couleur": "#E3D3BF"
+  },
+  {
+   "id": "pd-barre",
+   "cle": "barre",
+   "nom": "Barre d'appui",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 36.8,
+    "points": [
+     [
+      0.5,
+      0.475
+     ],
+     [
+      0.433,
+      0.725
+     ],
+     [
+      0.25,
+      0.908
+     ],
+     [
+      0.0,
+      0.975
+     ],
+     [
+      -0.25,
+      0.908
+     ],
+     [
+      -0.433,
+      0.725
+     ],
+     [
+      -0.5,
+      0.475
+     ],
+     [
+      -0.5,
+      -0.475
+     ],
+     [
+      -0.433,
+      -0.725
+     ],
+     [
+      -0.25,
+      -0.908
+     ],
+     [
+      -0.0,
+      -0.975
+     ],
+     [
+      0.25,
+      -0.908
+     ],
+     [
+      0.433,
+      -0.725
+     ],
+     [
+      0.5,
+      -0.475
+     ]
+    ]
+   },
+   "pos": [
+    0,
+    5.725,
+    4.2
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     6,
+     0
+    ]
+   },
+   "teinte": false,
+   "couleur": "#E3D3BF"
+  },
+  {
+   "id": "pd-barre",
+   "partie": true,
+   "cle": "ten0",
+   "nom": "Tenon de la barre",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.6,
+    "points": [
+     [
+      0.3,
+      0.475
+     ],
+     [
+      0.26,
+      0.625
+     ],
+     [
+      0.15,
+      0.735
+     ],
+     [
+      0.0,
+      0.775
+     ],
+     [
+      -0.15,
+      0.735
+     ],
+     [
+      -0.26,
+      0.625
+     ],
+     [
+      -0.3,
+      0.475
+     ],
+     [
+      -0.3,
+      -0.475
+     ],
+     [
+      -0.26,
+      -0.625
+     ],
+     [
+      -0.15,
+      -0.735
+     ],
+     [
+      -0.0,
+      -0.775
+     ],
+     [
+      0.15,
+      -0.735
+     ],
+     [
+      0.26,
+      -0.625
+     ],
+     [
+      0.3,
+      -0.475
+     ]
+    ]
+   },
+   "pos": [
+    -18.7,
+    5.725,
+    4.2
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "barre",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "barre",
+    "cg",
+    "cd"
+   ],
+   "teinte": false,
+   "couleur": "#E3D3BF"
+  },
+  {
+   "id": "pd-barre",
+   "partie": true,
+   "cle": "ten1",
+   "nom": "Tenon de la barre",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.6,
+    "points": [
+     [
+      0.3,
+      0.475
+     ],
+     [
+      0.26,
+      0.625
+     ],
+     [
+      0.15,
+      0.735
+     ],
+     [
+      0.0,
+      0.775
+     ],
+     [
+      -0.15,
+      0.735
+     ],
+     [
+      -0.26,
+      0.625
+     ],
+     [
+      -0.3,
+      0.475
+     ],
+     [
+      -0.3,
+      -0.475
+     ],
+     [
+      -0.26,
+      -0.625
+     ],
+     [
+      -0.15,
+      -0.735
+     ],
+     [
+      -0.0,
+      -0.775
+     ],
+     [
+      0.15,
+      -0.735
+     ],
+     [
+      0.26,
+      -0.625
+     ],
+     [
+      0.3,
+      -0.475
+     ]
+    ]
+   },
+   "pos": [
+    18.7,
+    5.725,
+    4.2
+   ],
+   "matiere": "bois",
+   "fil": "x",
+   "suit": "barre",
+   "demontage": {
+    "etape": 2,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "barre",
+    "cg",
+    "cd"
+   ],
+   "teinte": false,
+   "couleur": "#E3D3BF"
+  },
+  {
+   "id": "pd-cote-g",
+   "cle": "cg",
+   "nom": "Côté gauche",
+   "dims": [
+    1.6,
+    6.9,
+    10
+   ],
+   "pos": [
+    -19.2,
+    5.05,
+    0
+   ],
+   "fil": "z",
+   "suit": "barre",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     -5,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "barre",
+    "ten0"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.2,
+     "pts": [
+      [
+       0,
+       -3.45,
+       -3
+      ],
+      [
+       0,
+       -3.45,
+       3
+      ]
+     ]
+    }
+   ],
+   "teinte": false,
+   "couleur": "#E3D3BF"
+  },
+  {
+   "id": "pd-cote-g",
+   "partie": true,
+   "nom": "Côté gauche (ferrure de suspension)",
+   "dims": [
+    1.2,
+    5.2,
+    0.06
+   ],
+   "pos": [
+    -19.2,
+    5.5,
+    -5.02
+   ],
+   "matiere": "acier",
+   "suit": "cg",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "cg"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.3,
+     "pts": [
+      [
+       0,
+       1.75,
+       -0.03
+      ],
+      [
+       0,
+       -1.75,
+       -0.03
+      ],
+      [
+       0,
+       -0.45,
+       -0.03
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.13,
+     "pts": [
+      [
+       0,
+       0.0,
+       -0.03
+      ],
+      [
+       0,
+       0.3,
+       -0.03
+      ],
+      [
+       0,
+       0.6,
+       -0.03
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-cote-d",
+   "cle": "cd",
+   "nom": "Côté droit",
+   "dims": [
+    1.6,
+    6.9,
+    10
+   ],
+   "pos": [
+    19.2,
+    5.05,
+    0
+   ],
+   "fil": "z",
+   "suit": "barre",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     5,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "barre",
+    "ten1"
+   ],
+   "trous": [
+    {
+     "normale": "-y",
+     "r": 0.2,
+     "pts": [
+      [
+       0,
+       -3.45,
+       -3
+      ],
+      [
+       0,
+       -3.45,
+       3
+      ]
+     ]
+    }
+   ],
+   "teinte": false,
+   "couleur": "#E3D3BF"
+  },
+  {
+   "id": "pd-cote-d",
+   "partie": true,
+   "nom": "Côté droit (ferrure de suspension)",
+   "dims": [
+    1.2,
+    5.2,
+    0.06
+   ],
+   "pos": [
+    19.2,
+    5.5,
+    -5.02
+   ],
+   "matiere": "acier",
+   "suit": "cd",
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dans": [
+    "cd"
+   ],
+   "trous": [
+    {
+     "normale": "-z",
+     "r": 0.3,
+     "pts": [
+      [
+       0,
+       1.75,
+       -0.03
+      ],
+      [
+       0,
+       -1.75,
+       -0.03
+      ],
+      [
+       0,
+       -0.45,
+       -0.03
+      ]
+     ]
+    },
+    {
+     "normale": "-z",
+     "r": 0.13,
+     "pts": [
+      [
+       0,
+       0.0,
+       -0.03
+      ],
+      [
+       0,
+       0.3,
+       -0.03
+      ],
+      [
+       0,
+       0.6,
+       -0.03
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "100224",
+   "nom": "Vis à manchon 5 × 40",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.55,
+   "tete": "fraisee",
+   "pos": [
+    -19.2,
+    2.0,
+    -3.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -2,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "dans": [
+    "fond",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "100224",
+   "nom": "Vis à manchon 5 × 40",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.55,
+   "tete": "fraisee",
+   "pos": [
+    -19.2,
+    2.0,
+    3.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -2,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "dans": [
+    "fond",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "100224",
+   "nom": "Vis à manchon 5 × 40",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.55,
+   "tete": "fraisee",
+   "pos": [
+    19.2,
+    2.0,
+    -3.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -2,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "dans": [
+    "fond",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "100224",
+   "nom": "Vis à manchon 5 × 40",
+   "type": "vis",
+   "len": 4.0,
+   "d": 0.55,
+   "tete": "fraisee",
+   "pos": [
+    19.2,
+    2.0,
+    3.0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 4.5,
+    "depl": [
+     0,
+     -2,
+     0
+    ],
+    "echelle": 1.6
+   },
+   "dans": [
+    "fond",
+    "cg",
+    "cd"
+   ]
+  },
+  {
+   "id": "100006",
+   "nom": "Clé hexagonale",
+   "type": "assemblage",
+   "pos": [
+    19.2,
+    -0.3,
+    3.0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "outil": true,
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 2.2,
+     "pos": [
+      0,
+      -1.1,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.34,
+     "len": 6.0,
+     "pos": [
+      3.0,
+      -2.2,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     5,
+     -3,
+     5
+    ],
+    "echelle": 1.2
+   }
+  }
+ ]
+}
