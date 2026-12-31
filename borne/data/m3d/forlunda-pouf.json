@@ -1,0 +1,1795 @@
+{
+ "notice": "AA-2413645-2",
+ "titre": "FÖRLUNDA pouf avec rangement",
+ "sources": {
+  "cotes": "dessins 2402988, 2402986, 2409494, 2402990, 2402984, 2409067, 2402991",
+  "montage": "notice AA-2413645-2, étapes 1 à 3"
+ },
+ "params": {
+  "rouge": 0
+ },
+ "etapes": [
+  {
+   "titre": "Retirer le couvercle du pouf",
+   "notice": "étape 3"
+  },
+  {
+   "titre": "Retirer les 4 patins sous les pieds",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Dévisser les 8 vis depuis l'intérieur (clé fournie)",
+   "notice": "étape 1"
+  },
+  {
+   "titre": "Retirer les 4 pieds",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "fond",
+   "id": "pd-structure",
+   "nom": "Structure du pouf",
+   "forme": "cylindre",
+   "r": 19.5,
+   "h": 1.5,
+   "axe": "y",
+   "pos": [
+    0,
+    16.75,
+    0
+   ],
+   "matiere": "bois_brut",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 4
+   }
+  },
+  {
+   "id": "pd-structure",
+   "nom": "Structure du pouf",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "partie": true,
+   "cle": "paroi",
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "echelle": 1
+   },
+   "teinte": true,
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       19.62,
+       16.0
+      ],
+      [
+       19.62,
+       34.7
+      ],
+      [
+       19.4,
+       35.0
+      ],
+      [
+       17.4,
+       35.0
+      ],
+      [
+       17.0,
+       34.6
+      ],
+      [
+       17.0,
+       17.5
+      ],
+      [
+       19.5,
+       17.5
+      ],
+      [
+       19.5,
+       16.0
+      ],
+      [
+       19.62,
+       16.0
+      ]
+     ],
+     "matiere": "tissu",
+     "teinte": true
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      1.0,
+      2.6,
+      2.2
+     ],
+     "pos": [
+      19.9,
+      31.5,
+      0
+     ],
+     "matiere": "tissu",
+     "teinte": true
+    }
+   ]
+  },
+  {
+   "cle": "couv",
+   "id": "pd-couvercle",
+   "nom": "Couvercle rembourré",
+   "forme": "cylindre",
+   "r": 19.5,
+   "h": 1.5,
+   "axe": "y",
+   "pos": [
+    0,
+    35.75,
+    0
+   ],
+   "matiere": "bois_brut",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 0,
+    "depl": [
+     0,
+     17,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pd-couvercle",
+   "nom": "Couvercle rembourré",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "partie": true,
+   "suit": "couv",
+   "dans": [
+    "couv",
+    "paroi"
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 1
+   },
+   "teinte": true,
+   "elements": [
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       19.62,
+       36.5
+      ],
+      [
+       19.8,
+       37.4
+      ],
+      [
+       19.0,
+       38.4
+      ],
+      [
+       17.0,
+       39.2
+      ],
+      [
+       12.0,
+       39.5
+      ],
+      [
+       0,
+       39.6
+      ]
+     ],
+     "lisse": true,
+     "matiere": "tissu",
+     "teinte": true
+    },
+    {
+     "forme": "tour",
+     "profil": [
+      [
+       0,
+       36.5
+      ],
+      [
+       19.62,
+       36.5
+      ]
+     ],
+     "matiere": "tissu",
+     "teinte": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.8,
+     "pos": [
+      0.0,
+      34.1,
+      -15.3
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.8,
+     "pos": [
+      -13.25,
+      34.1,
+      7.65
+     ],
+     "matiere": "plastique_noir"
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.0,
+     "len": 1.8,
+     "pos": [
+      13.25,
+      34.1,
+      7.65
+     ],
+     "matiere": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "cle": "pied00",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    14.387,
+    14.3,
+    14.387
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0.707,
+    0,
+    0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    14.387,
+    0.3,
+    14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied00",
+   "dans": [
+    "pied00"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     2.121,
+     0,
+     2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "cle": "pied01",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    14.387,
+    14.3,
+    14.387
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0.707,
+    0,
+    0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    14.387,
+    0.3,
+    14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied01",
+   "dans": [
+    "pied01"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     2.121,
+     0,
+     2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    13.433,
+    26.3,
+    13.433
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied00",
+    "pied01"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    13.433,
+    20.3,
+    13.433
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied00",
+    "pied01"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "pied10",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    14.387,
+    14.3,
+    -14.387
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    14.387,
+    0.3,
+    -14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied10",
+   "dans": [
+    "pied10"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     2.121,
+     0,
+     -2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "cle": "pied11",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    14.387,
+    14.3,
+    -14.387
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    14.387,
+    0.3,
+    -14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied11",
+   "dans": [
+    "pied11"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     2.121,
+     0,
+     -2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    13.433,
+    26.3,
+    -13.433
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied10",
+    "pied11"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    13.433,
+    20.3,
+    -13.433
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied10",
+    "pied11"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "pied20",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    -14.387,
+    14.3,
+    -14.387
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    -14.387,
+    0.3,
+    -14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied20",
+   "dans": [
+    "pied20"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     -2.121,
+     0,
+     -2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "cle": "pied21",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    -14.387,
+    14.3,
+    -14.387
+   ],
+   "dir": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    -0.707,
+    0,
+    -0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    -14.387,
+    0.3,
+    -14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied21",
+   "dans": [
+    "pied21"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     -2.121,
+     0,
+     -2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    -13.433,
+    26.3,
+    -13.433
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied20",
+    "pied21"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    -13.433,
+    20.3,
+    -13.433
+   ],
+   "dir": [
+    0.707,
+    0,
+    0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied20",
+    "pied21"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "cle": "pied30",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    -14.387,
+    14.3,
+    14.387
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#BEA788"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==0",
+   "pos": [
+    -14.387,
+    0.3,
+    14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied30",
+   "dans": [
+    "pied30"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     -2.121,
+     0,
+     2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "cle": "pied31",
+   "id": "10114745",
+   "nom": "Pied",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    -14.387,
+    14.3,
+    14.387
+   ],
+   "dir": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    -0.707,
+    0,
+    0.707
+   ],
+   "dans": [
+    "paroi",
+    "fond"
+   ],
+   "demontage": {
+    "etape": 4,
+    "sortie": 9,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      7.0,
+      21.0,
+      2.0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    },
+    {
+     "forme": "cylindre",
+     "d": 7.0,
+     "len": 2.0,
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#B0242B"
+    }
+   ]
+  },
+  {
+   "id": "115309",
+   "nom": "Patin feutre",
+   "type": "assemblage",
+   "si": "rouge==1",
+   "pos": [
+    -14.387,
+    0.3,
+    14.387
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "suit": "pied31",
+   "dans": [
+    "pied31"
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 4,
+    "depl": [
+     -2.121,
+     0,
+     2.121
+    ],
+    "echelle": 2
+   },
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.3,
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#EDEBE5"
+    }
+   ]
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    -13.433,
+    26.3,
+    13.433
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied30",
+    "pied31"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "105109",
+   "nom": "Vis M6 × 40",
+   "type": "vis",
+   "pos": [
+    -13.433,
+    20.3,
+    13.433
+   ],
+   "dir": [
+    0.707,
+    0,
+    -0.707
+   ],
+   "len": 4.0,
+   "d": 0.6,
+   "tete": "euro",
+   "dans": [
+    "paroi",
+    "pied30",
+    "pied31"
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6.5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100092",
+   "nom": "Clé hexagonale",
+   "type": "assemblage",
+   "pos": [
+    0,
+    24,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "haut": [
+    0,
+    0,
+    1
+   ],
+   "outil": true,
+   "demontage": {
+    "etape": 3,
+    "sortie": 0,
+    "depl": [
+     -6,
+     24,
+     8
+    ],
+    "echelle": 1
+   },
+   "note": "Outil fourni : pas de place sur le meuble.",
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      6.6,
+      0.4
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "acier"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.4,
+      0.4,
+      0.4
+     ],
+     "pos": [
+      1.2,
+      3.3,
+      0
+     ],
+     "matiere": "acier"
+    }
+   ]
+  }
+ ]
+}

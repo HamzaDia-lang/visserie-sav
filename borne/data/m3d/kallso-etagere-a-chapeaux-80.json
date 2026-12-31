@@ -1,0 +1,1981 @@
+{
+ "notice": "AA-2524968-2",
+ "titre": "KALLSO etagere a chapeaux 80",
+ "sources": {
+  "cotes": "dessins PDoc 2501495, 2501497, 2501498, 2501499, 2501500",
+  "montage": "notice AA-2524968-2"
+ },
+ "params": {
+  "L": 80,
+  "H": 23.8,
+  "P": 32
+ },
+ "etapes": [
+  {
+   "titre": "Retirer les 3 attaches murales",
+   "notice": "étape 9 (p. 13)"
+  },
+  {
+   "titre": "Démonter les 3 patères",
+   "notice": "étape 8 (p. 13)"
+  },
+  {
+   "titre": "Démonter un support de tringle",
+   "notice": "étape 7 (p. 12)"
+  },
+  {
+   "titre": "Faire glisser la tringle",
+   "notice": "étape 6 (p. 11)"
+  },
+  {
+   "titre": "Démonter l’autre support de tringle",
+   "notice": "étape 5 (p. 11)"
+  },
+  {
+   "titre": "Dévisser et soulever la tablette du dessus",
+   "notice": "étape 4 (p. 10)"
+  },
+  {
+   "titre": "Retirer les 2 tourillons du panneau arrière",
+   "notice": "étape 3 (p. 10)"
+  },
+  {
+   "titre": "Dévisser et retirer les 2 équerres en biais",
+   "notice": "étape 2 (p. 9)"
+  },
+  {
+   "titre": "Retirer les tourillons des équerres",
+   "notice": "étape 1 (p. 9)"
+  }
+ ],
+ "pieces": [
+  {
+   "matiere": "plastique_gris",
+   "couleur": "#97978F",
+   "id": "pd-fond",
+   "cle": "fond",
+   "nom": "Panneau arrière",
+   "dims": [
+    80,
+    22,
+    1.8
+   ],
+   "pos": [
+    0,
+    11,
+    -15.1
+   ],
+   "demontage": {
+    "etape": 9
+   }
+  },
+  {
+   "matiere": "bois_clair",
+   "couleur": "#C8A577",
+   "id": "pd-dessus",
+   "cle": "top",
+   "nom": "Tablette du dessus",
+   "dims": [
+    80,
+    1.8,
+    32
+   ],
+   "pos": [
+    0,
+    22.9,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "matiere": "plastique_gris",
+   "couleur": "#97978F",
+   "id": "pd-support",
+   "cle": "sg",
+   "nom": "Équerre en biais gauche",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.8,
+    "points": [
+     [
+      -14.2,
+      2.0
+     ],
+     [
+      -14.2,
+      12.57
+     ],
+     [
+      -3.38,
+      22.0
+     ],
+     [
+      8.8,
+      22.0
+     ]
+    ]
+   },
+   "pos": [
+    -37.5,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     0,
+     0,
+     9
+    ]
+   }
+  },
+  {
+   "matiere": "plastique_gris",
+   "couleur": "#97978F",
+   "id": "pd-support",
+   "cle": "sd",
+   "nom": "Équerre en biais droite",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 1.8,
+    "points": [
+     [
+      -14.2,
+      2.0
+     ],
+     [
+      -14.2,
+      12.57
+     ],
+     [
+      -3.38,
+      22.0
+     ],
+     [
+      8.8,
+      22.0
+     ]
+    ]
+   },
+   "pos": [
+    37.5,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     0,
+     0,
+     9
+    ]
+   }
+  },
+  {
+   "matiere": "bois_clair",
+   "couleur": "#C8A577",
+   "id": "pd-tringle",
+   "cle": "tr",
+   "nom": "Tringle",
+   "forme": "cylindre",
+   "r": 1.2,
+   "h": 76.2,
+   "axe": "x",
+   "pos": [
+    0,
+    14.9,
+    12.3
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     22,
+     0,
+     14
+    ]
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "len": 3.0,
+   "d": 0.8,
+   "pos": [
+    -37.5,
+    9.7,
+    -13.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2
+   },
+   "suit": "sg"
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "len": 3.0,
+   "d": 0.8,
+   "pos": [
+    -37.5,
+    21.5,
+    4.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2
+   },
+   "suit": "sg"
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "len": 3.0,
+   "d": 0.8,
+   "pos": [
+    -19.2,
+    21.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100214",
+   "nom": "Vis du support",
+   "type": "vis",
+   "len": 4.65,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -37.5,
+    6.5,
+    -13.325
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "100214",
+   "nom": "Vis du dessus dans le support",
+   "type": "vis",
+   "len": 4.65,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -37.5,
+    21.125,
+    1.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "100214",
+   "nom": "Vis du dessus dans le fond",
+   "type": "vis",
+   "len": 4.65,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    -25.6,
+    21.125,
+    -15.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "len": 3.0,
+   "d": 0.8,
+   "pos": [
+    37.5,
+    9.7,
+    -13.9
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2
+   },
+   "suit": "sd"
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "len": 3.0,
+   "d": 0.8,
+   "pos": [
+    37.5,
+    21.5,
+    4.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 9,
+    "sortie": 4,
+    "echelle": 2
+   },
+   "suit": "sd"
+  },
+  {
+   "id": "101350",
+   "nom": "Tourillon",
+   "type": "tourillon",
+   "len": 3.0,
+   "d": 0.8,
+   "pos": [
+    19.2,
+    21.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 7,
+    "sortie": 5,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100214",
+   "nom": "Vis du support",
+   "type": "vis",
+   "len": 4.65,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    37.5,
+    6.5,
+    -13.325
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 8,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "100214",
+   "nom": "Vis du dessus dans le support",
+   "type": "vis",
+   "len": 4.65,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    37.5,
+    21.125,
+    1.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "100214",
+   "nom": "Vis du dessus dans le fond",
+   "type": "vis",
+   "len": 4.65,
+   "d": 0.7,
+   "tete": "fraisee",
+   "pos": [
+    25.6,
+    21.125,
+    -15.1
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 6,
+    "sortie": 8,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10119993",
+   "cle": "hd",
+   "nom": "Support de tringle",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    37.5,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.25,
+      4.6
+     ],
+     "pos": [
+      0,
+      21.87,
+      12.3
+     ],
+     "arrondi": 0.1
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.9,
+     "pos": [
+      0,
+      22.45,
+      13.9
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.9,
+     "pos": [
+      0,
+      22.45,
+      10.7
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      5.6,
+      0.9
+     ],
+     "pos": [
+      0,
+      19.0,
+      12.3
+     ],
+     "arrondi": 0.1
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 1.7,
+     "pos": [
+      0.25,
+      14.9,
+      12.3
+     ],
+     "ouvert": true,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 0.4,
+     "pos": [
+      0.85,
+      14.9,
+      12.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      0.15,
+      14.5,
+      12.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     8,
+     -1.5,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis du support de tringle",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    37.5,
+    22.9,
+    13.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis du support de tringle",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    37.5,
+    22.9,
+    10.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10119993",
+   "cle": "hg",
+   "nom": "Support de tringle",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -37.5,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      1.7,
+      0.25,
+      4.6
+     ],
+     "pos": [
+      0,
+      21.87,
+      12.3
+     ],
+     "arrondi": 0.1
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.9,
+     "pos": [
+      0,
+      22.45,
+      13.9
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 0.9,
+     "pos": [
+      0,
+      22.45,
+      10.7
+     ]
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.4,
+      5.6,
+      0.9
+     ],
+     "pos": [
+      0,
+      19.0,
+      12.3
+     ],
+     "arrondi": 0.1
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 1.7,
+     "pos": [
+      -0.25,
+      14.9,
+      12.3
+     ],
+     "ouvert": true,
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 3.2,
+     "len": 0.4,
+     "pos": [
+      -0.85,
+      14.9,
+      12.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.55,
+     "len": 1.0,
+     "pos": [
+      -0.15,
+      14.5,
+      12.3
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     -8,
+     -1.5,
+     0
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis du support de tringle",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -37.5,
+    22.9,
+    13.9
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis du support de tringle",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -37.5,
+    22.9,
+    10.7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 5,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10120071",
+   "cle": "p0",
+   "nom": "Patère",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    -22.4,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.3,
+     "len": 0.45,
+     "pos": [
+      0,
+      7.5,
+      -13.97
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.2,
+     "pos": [
+      -1.6,
+      7.5,
+      -14.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.2,
+     "pos": [
+      1.6,
+      7.5,
+      -14.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.8,
+     "points": [
+      [
+       0,
+       8.6,
+       -13.8
+      ],
+      [
+       0,
+       9.3,
+       -12.8
+      ],
+      [
+       0,
+       7.5,
+       -12.0
+      ],
+      [
+       0,
+       5.3,
+       -11.4
+      ],
+      [
+       0,
+       5.0,
+       -10.2
+      ],
+      [
+       0,
+       6.2,
+       -9.9
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.55,
+     "points": [
+      [
+       0,
+       7.0,
+       -13.8
+      ],
+      [
+       -0.9,
+       5.2,
+       -12.8
+      ],
+      [
+       -2.6,
+       4.9,
+       -11.4
+      ],
+      [
+       -3.6,
+       5.6,
+       -10.5
+      ],
+      [
+       -3.7,
+       6.8,
+       -10.3
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.55,
+     "points": [
+      [
+       0,
+       7.0,
+       -13.8
+      ],
+      [
+       0.9,
+       5.2,
+       -12.8
+      ],
+      [
+       2.6,
+       4.9,
+       -11.4
+      ],
+      [
+       3.6,
+       5.6,
+       -10.5
+      ],
+      [
+       3.7,
+       6.8,
+       -10.3
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     8
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis de patère",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -24.0,
+    7.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis de patère",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -20.799999999999997,
+    7.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10120071",
+   "cle": "p1",
+   "nom": "Patère",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    0.0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.3,
+     "len": 0.45,
+     "pos": [
+      0,
+      7.5,
+      -13.97
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.2,
+     "pos": [
+      -1.6,
+      7.5,
+      -14.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.2,
+     "pos": [
+      1.6,
+      7.5,
+      -14.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.8,
+     "points": [
+      [
+       0,
+       8.6,
+       -13.8
+      ],
+      [
+       0,
+       9.3,
+       -12.8
+      ],
+      [
+       0,
+       7.5,
+       -12.0
+      ],
+      [
+       0,
+       5.3,
+       -11.4
+      ],
+      [
+       0,
+       5.0,
+       -10.2
+      ],
+      [
+       0,
+       6.2,
+       -9.9
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.55,
+     "points": [
+      [
+       0,
+       7.0,
+       -13.8
+      ],
+      [
+       -0.9,
+       5.2,
+       -12.8
+      ],
+      [
+       -2.6,
+       4.9,
+       -11.4
+      ],
+      [
+       -3.6,
+       5.6,
+       -10.5
+      ],
+      [
+       -3.7,
+       6.8,
+       -10.3
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.55,
+     "points": [
+      [
+       0,
+       7.0,
+       -13.8
+      ],
+      [
+       0.9,
+       5.2,
+       -12.8
+      ],
+      [
+       2.6,
+       4.9,
+       -11.4
+      ],
+      [
+       3.6,
+       5.6,
+       -10.5
+      ],
+      [
+       3.7,
+       6.8,
+       -10.3
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     8
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis de patère",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -1.6,
+    7.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis de patère",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    1.6,
+    7.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10120071",
+   "cle": "p2",
+   "nom": "Patère",
+   "type": "assemblage",
+   "matiere": "plastique_noir",
+   "pos": [
+    22.4,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 4.3,
+     "len": 0.45,
+     "pos": [
+      0,
+      7.5,
+      -13.97
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.2,
+     "pos": [
+      -1.6,
+      7.5,
+      -14.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.9,
+     "len": 1.2,
+     "pos": [
+      1.6,
+      7.5,
+      -14.8
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.8,
+     "points": [
+      [
+       0,
+       8.6,
+       -13.8
+      ],
+      [
+       0,
+       9.3,
+       -12.8
+      ],
+      [
+       0,
+       7.5,
+       -12.0
+      ],
+      [
+       0,
+       5.3,
+       -11.4
+      ],
+      [
+       0,
+       5.0,
+       -10.2
+      ],
+      [
+       0,
+       6.2,
+       -9.9
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.55,
+     "points": [
+      [
+       0,
+       7.0,
+       -13.8
+      ],
+      [
+       -0.9,
+       5.2,
+       -12.8
+      ],
+      [
+       -2.6,
+       4.9,
+       -11.4
+      ],
+      [
+       -3.6,
+       5.6,
+       -10.5
+      ],
+      [
+       -3.7,
+       6.8,
+       -10.3
+      ]
+     ]
+    },
+    {
+     "forme": "courbe",
+     "d": 0.55,
+     "points": [
+      [
+       0,
+       7.0,
+       -13.8
+      ],
+      [
+       0.9,
+       5.2,
+       -12.8
+      ],
+      [
+       2.6,
+       4.9,
+       -11.4
+      ],
+      [
+       3.6,
+       5.6,
+       -10.5
+      ],
+      [
+       3.7,
+       6.8,
+       -10.3
+      ]
+     ]
+    }
+   ],
+   "dans": [
+    "fond"
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     0,
+     8
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis de patère",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    20.799999999999997,
+    7.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "115461",
+   "nom": "Vis de patère",
+   "type": "vis",
+   "len": 1.2,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    24.0,
+    7.5,
+    -15.1
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 2,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10122472",
+   "cle": "a0",
+   "nom": "Attache murale",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#E4E4E0",
+   "pos": [
+    -30.3,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      6.35,
+      0.2
+     ],
+     "pos": [
+      0,
+      22.56,
+      -15.9
+     ],
+     "arrondi": 0.05
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      25.73,
+      -15.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.24,
+     "pos": [
+      0,
+      24.99,
+      -15.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.0,
+      0.24
+     ],
+     "pos": [
+      0,
+      25.65,
+      -15.9
+     ],
+     "matiere": "sombre",
+     "arrondi": 0.02
+    }
+   ],
+   "dans": [
+    "fond",
+    "top"
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109503",
+   "nom": "Vis d’attache murale",
+   "type": "vis",
+   "len": 1.35,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    -30.3,
+    22.9,
+    -15.125
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "109503",
+   "nom": "Vis d’attache murale",
+   "type": "vis",
+   "len": 1.35,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    -30.3,
+    20.6,
+    -15.125
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10122472",
+   "cle": "a1",
+   "nom": "Attache murale",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#E4E4E0",
+   "pos": [
+    0.0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      6.35,
+      0.2
+     ],
+     "pos": [
+      0,
+      22.56,
+      -15.9
+     ],
+     "arrondi": 0.05
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      25.73,
+      -15.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.24,
+     "pos": [
+      0,
+      24.99,
+      -15.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.0,
+      0.24
+     ],
+     "pos": [
+      0,
+      25.65,
+      -15.9
+     ],
+     "matiere": "sombre",
+     "arrondi": 0.02
+    }
+   ],
+   "dans": [
+    "fond",
+    "top"
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109503",
+   "nom": "Vis d’attache murale",
+   "type": "vis",
+   "len": 1.35,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    0.0,
+    22.9,
+    -15.125
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "109503",
+   "nom": "Vis d’attache murale",
+   "type": "vis",
+   "len": 1.35,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    0.0,
+    20.6,
+    -15.125
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "10122472",
+   "cle": "a2",
+   "nom": "Attache murale",
+   "type": "assemblage",
+   "matiere": "plastique_blanc",
+   "couleur": "#E4E4E0",
+   "pos": [
+    30.3,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      6.35,
+      0.2
+     ],
+     "pos": [
+      0,
+      22.56,
+      -15.9
+     ],
+     "arrondi": 0.05
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 0.2,
+     "pos": [
+      0,
+      25.73,
+      -15.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.1,
+     "len": 0.24,
+     "pos": [
+      0,
+      24.99,
+      -15.9
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "sombre"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      0.55,
+      1.0,
+      0.24
+     ],
+     "pos": [
+      0,
+      25.65,
+      -15.9
+     ],
+     "matiere": "sombre",
+     "arrondi": 0.02
+    }
+   ],
+   "dans": [
+    "fond",
+    "top"
+   ],
+   "demontage": {
+    "etape": 1,
+    "depl": [
+     0,
+     0,
+     -7
+    ],
+    "echelle": 1
+   }
+  },
+  {
+   "id": "109503",
+   "nom": "Vis d’attache murale",
+   "type": "vis",
+   "len": 1.35,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    30.3,
+    22.9,
+    -15.125
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "109503",
+   "nom": "Vis d’attache murale",
+   "type": "vis",
+   "len": 1.35,
+   "d": 0.4,
+   "tete": "fraisee",
+   "pos": [
+    30.3,
+    20.6,
+    -15.125
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 6,
+    "echelle": 2.5
+   }
+  },
+  {
+   "id": "100001",
+   "nom": "Clé six pans 4 mm",
+   "type": "assemblage",
+   "outil": true,
+   "matiere": "zinc",
+   "pos": [
+    48,
+    26,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "oriente": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.45,
+     "droit": true,
+     "points": [
+      [
+       2.2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       -6.6,
+       0
+      ],
+      [
+       -2.2,
+       -6.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 2.5,
+    "ligne": false
+   }
+  }
+ ]
+}

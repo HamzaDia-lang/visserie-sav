@@ -1,0 +1,1434 @@
+{
+ "notice": "AA-2316466-2",
+ "titre": "JOSTEIN etendoir a linge 36x115x180",
+ "sources": {
+  "cotes": "dessins PDoc 2302485, 2302479, 2302493, 2302486 a 2302502",
+  "montage": "notice AA-2316466-2"
+ },
+ "params": {
+  "L": 115,
+  "H": 180,
+  "P": 36
+ },
+ "etapes": [
+  {
+   "titre": "Dévisser les 2 vis sous les supports de bout",
+   "notice": "étape 9 (p. 10)"
+  },
+  {
+   "titre": "Faire glisser l’étendoir hors des 4 supports",
+   "notice": "étape 8 (p. 9)"
+  },
+  {
+   "titre": "Dévisser le pied",
+   "notice": "étape 7 (p. 8)"
+  },
+  {
+   "titre": "Séparer le rail du bas",
+   "notice": "étape 6 (p. 7)"
+  },
+  {
+   "titre": "Dévisser le rail du haut",
+   "notice": "étape 5 (p. 7)"
+  },
+  {
+   "titre": "Dévisser les 2 parties du montant",
+   "notice": "étape 4 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 2 supports du milieu",
+   "notice": "étape 3 (p. 6)"
+  },
+  {
+   "titre": "Retirer les 2 supports de bout",
+   "notice": "étape 2 (p. 5)"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "pd-montant-bas",
+   "cle": "mb",
+   "nom": "Montant du bas",
+   "forme": "cylindre",
+   "r": 0.8,
+   "h": 83.25,
+   "axe": "y",
+   "pos": [
+    56.7,
+    42.625,
+    0
+   ],
+   "dans": [
+    "pied"
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     42,
+     8,
+     0
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#ECECEA"
+  },
+  {
+   "id": "pd-montant-haut",
+   "cle": "mh",
+   "nom": "Montant du haut",
+   "forme": "cylindre",
+   "r": 0.8,
+   "h": 83.9,
+   "axe": "y",
+   "pos": [
+    56.7,
+    126.7,
+    0
+   ],
+   "suit": "mb",
+   "demontage": {
+    "etape": 6,
+    "depl": [
+     0,
+     5,
+     0
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#ECECEA"
+  },
+  {
+   "id": "pd-pied",
+   "cle": "pied",
+   "nom": "Pied",
+   "forme": "cylindre",
+   "r": 0.8,
+   "h": 35.6,
+   "axe": "z",
+   "pos": [
+    56.7,
+    0.8,
+    0
+   ],
+   "suit": "mb",
+   "dans": [
+    "mb"
+   ],
+   "demontage": {
+    "etape": 3,
+    "depl": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "matiere": "plastique_blanc",
+   "couleur": "#ECECEA"
+  },
+  {
+   "id": "pd-rail-haut",
+   "cle": "rh",
+   "nom": "Rail telescopique du haut",
+   "pos": [
+    0,
+    174.7,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "suit": "mb",
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "points": [
+      [
+       13.5,
+       0,
+       0
+      ],
+      [
+       53.900000000000006,
+       0.0,
+       0
+      ],
+      [
+       54.44625290164517,
+       -0.053801214870954794,
+       0
+      ],
+      [
+       54.97151361062226,
+       -0.21313730896839722,
+       0
+      ],
+      [
+       55.455596652454894,
+       -0.4718850855528731,
+       0
+      ],
+      [
+       55.879898987322335,
+       -0.8201010126776667,
+       0
+      ],
+      [
+       56.22811491444713,
+       -1.2444033475451135,
+       0
+      ],
+      [
+       56.48686269103161,
+       -1.7284863893777485,
+       0
+      ],
+      [
+       56.64619878512905,
+       -2.2537470983548404,
+       0
+      ],
+      [
+       56.7,
+       -2.8,
+       0
+      ],
+      [
+       56.7,
+       -6.05,
+       0
+      ]
+     ],
+     "droit": true,
+     "matiere": "plastique_blanc",
+     "couleur": "#ECECEA"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 38.0,
+     "pos": [
+      -38.5,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECECEA",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 33.0,
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECECEA",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.33,
+     "len": 1.5,
+     "pos": [
+      -18.75,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D5",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.85,
+     "len": 0.3,
+     "pos": [
+      13.65,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D5",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "sphere",
+     "d": 0.8,
+     "pos": [
+      53.2,
+      1.1,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECECEA"
+    }
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     10,
+     0
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-rail-bas",
+   "cle": "rb",
+   "nom": "Rail telescopique du bas",
+   "pos": [
+    0,
+    5.2,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "suit": "mb",
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.6,
+     "len": 42.400000000000006,
+     "pos": [
+      34.7,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECECEA",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.4,
+     "len": 38.0,
+     "pos": [
+      -38.5,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECECEA",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.0,
+     "len": 33.0,
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#ECECEA",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.33,
+     "len": 1.5,
+     "pos": [
+      -18.75,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D5",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "forme": "cylindre",
+     "d": 1.85,
+     "len": 0.3,
+     "pos": [
+      13.65,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D8D8D5",
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     -9,
+     0,
+     0
+    ],
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-support-bout",
+   "cle": "sbh",
+   "nom": "Support de bout du haut",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.3,
+    "points": [
+     [
+      -3,
+      5.0
+     ],
+     [
+      3,
+      5.0
+     ],
+     [
+      3,
+      3.2
+     ],
+     [
+      1.3,
+      1.8
+     ],
+     [
+      1.3,
+      -0.3
+     ],
+     [
+      0.7,
+      -1.3
+     ],
+     [
+      -0.7,
+      -1.3
+     ],
+     [
+      -1.3,
+      -0.3
+     ],
+     [
+      -1.3,
+      1.8
+     ],
+     [
+      -3,
+      3.2
+     ]
+    ]
+   },
+   "pos": [
+    -57.65,
+    174.7,
+    0
+   ],
+   "couleur": "#D9D9D6",
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     -7,
+     0,
+     9
+    ]
+   },
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "pd-support-bout",
+   "partie": true,
+   "nom": "Demi-lune du support de bout",
+   "suit": "sbh",
+   "pos": [
+    -57.65,
+    174.7,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.2639954260045712,
+      -0.9852443428148497
+     ],
+     "rot": [
+      285.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.7212489168102785,
+      -0.7212489168102787
+     ],
+     "rot": [
+      315.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.9852443428148497,
+      -0.26399542600457104
+     ],
+     "rot": [
+      345.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.9852443428148498,
+      0.2639954260045707
+     ],
+     "rot": [
+      375.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.7212489168102787,
+      0.7212489168102784
+     ],
+     "rot": [
+      405.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.2639954260045711,
+      0.9852443428148497
+     ],
+     "rot": [
+      435.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-support-milieu",
+   "cle": "smh",
+   "nom": "Support du milieu du haut",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.3,
+    "points": [
+     [
+      -3,
+      5.0
+     ],
+     [
+      3,
+      5.0
+     ],
+     [
+      3,
+      3.2
+     ],
+     [
+      1.6,
+      1.8
+     ],
+     [
+      1.6,
+      -0.6
+     ],
+     [
+      0.8,
+      -1.6
+     ],
+     [
+      -0.8,
+      -1.6
+     ],
+     [
+      -1.6,
+      -0.6
+     ],
+     [
+      -1.6,
+      1.8
+     ],
+     [
+      -3,
+      3.2
+     ],
+     [
+      -3,
+      5.0
+     ],
+     [
+      0,
+      5.0
+     ],
+     [
+      0.0,
+      1.25
+     ],
+     [
+      -0.625,
+      1.083
+     ],
+     [
+      -1.083,
+      0.625
+     ],
+     [
+      -1.25,
+      0.0
+     ],
+     [
+      -1.083,
+      -0.625
+     ],
+     [
+      -0.625,
+      -1.083
+     ],
+     [
+      -0.0,
+      -1.25
+     ],
+     [
+      0.625,
+      -1.083
+     ],
+     [
+      1.083,
+      -0.625
+     ],
+     [
+      1.25,
+      -0.0
+     ],
+     [
+      1.083,
+      0.625
+     ],
+     [
+      0.625,
+      1.083
+     ],
+     [
+      0.0,
+      1.25
+     ],
+     [
+      0,
+      5.0
+     ]
+    ]
+   },
+   "pos": [
+    -20.0,
+    174.7,
+    0
+   ],
+   "couleur": "#D9D9D6",
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0,
+     0,
+     11
+    ]
+   },
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support de bout",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -58.0,
+    179.14999999999998,
+    -2.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support du milieu",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -19.65,
+    179.14999999999998,
+    -2.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support de bout",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -58.0,
+    179.14999999999998,
+    2.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support du milieu",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -19.65,
+    179.14999999999998,
+    2.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis sous le support de bout",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -56.5,
+    173.85,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "pd-support-bout",
+   "cle": "sbb",
+   "nom": "Support de bout du bas",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.3,
+    "points": [
+     [
+      -3,
+      5.0
+     ],
+     [
+      3,
+      5.0
+     ],
+     [
+      3,
+      3.2
+     ],
+     [
+      1.3,
+      1.8
+     ],
+     [
+      1.3,
+      -0.3
+     ],
+     [
+      0.7,
+      -1.3
+     ],
+     [
+      -0.7,
+      -1.3
+     ],
+     [
+      -1.3,
+      -0.3
+     ],
+     [
+      -1.3,
+      1.8
+     ],
+     [
+      -3,
+      3.2
+     ]
+    ]
+   },
+   "pos": [
+    -57.65,
+    5.2,
+    0
+   ],
+   "couleur": "#D9D9D6",
+   "demontage": {
+    "etape": 8,
+    "depl": [
+     -7,
+     0,
+     9
+    ]
+   },
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "pd-support-bout",
+   "partie": true,
+   "nom": "Demi-lune du support de bout",
+   "suit": "sbb",
+   "pos": [
+    -57.65,
+    5.2,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.2639954260045712,
+      -0.9852443428148497
+     ],
+     "rot": [
+      285.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.7212489168102785,
+      -0.7212489168102787
+     ],
+     "rot": [
+      315.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.9852443428148497,
+      -0.26399542600457104
+     ],
+     "rot": [
+      345.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.9852443428148498,
+      0.2639954260045707
+     ],
+     "rot": [
+      375.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.7212489168102787,
+      0.7212489168102784
+     ],
+     "rot": [
+      405.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      2.0,
+      0.2,
+      0.62
+     ],
+     "pos": [
+      1.15,
+      -0.2639954260045711,
+      0.9852443428148497
+     ],
+     "rot": [
+      435.0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#D9D9D6"
+    }
+   ],
+   "demontage": {
+    "etape": 8,
+    "echelle": 1
+   },
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "pd-support-milieu",
+   "cle": "smb",
+   "nom": "Support du milieu du bas",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 0.3,
+    "points": [
+     [
+      -3,
+      5.0
+     ],
+     [
+      3,
+      5.0
+     ],
+     [
+      3,
+      3.2
+     ],
+     [
+      1.6,
+      1.8
+     ],
+     [
+      1.6,
+      -0.6
+     ],
+     [
+      0.8,
+      -1.6
+     ],
+     [
+      -0.8,
+      -1.6
+     ],
+     [
+      -1.6,
+      -0.6
+     ],
+     [
+      -1.6,
+      1.8
+     ],
+     [
+      -3,
+      3.2
+     ],
+     [
+      -3,
+      5.0
+     ],
+     [
+      0,
+      5.0
+     ],
+     [
+      0.0,
+      1.25
+     ],
+     [
+      -0.625,
+      1.083
+     ],
+     [
+      -1.083,
+      0.625
+     ],
+     [
+      -1.25,
+      0.0
+     ],
+     [
+      -1.083,
+      -0.625
+     ],
+     [
+      -0.625,
+      -1.083
+     ],
+     [
+      -0.0,
+      -1.25
+     ],
+     [
+      0.625,
+      -1.083
+     ],
+     [
+      1.083,
+      -0.625
+     ],
+     [
+      1.25,
+      -0.0
+     ],
+     [
+      1.083,
+      0.625
+     ],
+     [
+      0.625,
+      1.083
+     ],
+     [
+      0.0,
+      1.25
+     ],
+     [
+      0,
+      5.0
+     ]
+    ]
+   },
+   "pos": [
+    -20.0,
+    5.2,
+    0
+   ],
+   "couleur": "#D9D9D6",
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "depl": [
+     0,
+     0,
+     11
+    ]
+   },
+   "matiere": "plastique_blanc"
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support de bout",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -58.0,
+    9.65,
+    -2.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support du milieu",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -19.65,
+    9.65,
+    -2.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support de bout",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -58.0,
+    9.65,
+    2.25
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 8,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis du support du milieu",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -19.65,
+    9.65,
+    2.25
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "estime": true,
+   "demontage": {
+    "etape": 7,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10089708",
+   "nom": "Vis sous le support de bout",
+   "type": "vis",
+   "len": 1.0,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -56.5,
+    4.35,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 3,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10083605",
+   "nom": "Vis du rail du bas",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    56.25,
+    5.2,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "suit": "mb",
+   "demontage": {
+    "etape": 4,
+    "sortie": 7,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "10083605",
+   "nom": "Vis du pied",
+   "type": "vis",
+   "len": 2.5,
+   "d": 0.6,
+   "tete": "fraisee",
+   "pos": [
+    56.7,
+    1.25,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "suit": "mb",
+   "demontage": {
+    "etape": 3,
+    "sortie": 9,
+    "echelle": 3
+   }
+  },
+  {
+   "id": "100092",
+   "nom": "Cle six pans 4 mm",
+   "outil": true,
+   "pos": [
+    86,
+    24,
+    14
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.45,
+     "droit": true,
+     "points": [
+      [
+       2.2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       -6.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 2.5,
+    "ligne": false
+   },
+   "type": "assemblage",
+   "oriente": [
+    0,
+    1,
+    0
+   ]
+  }
+ ]
+}

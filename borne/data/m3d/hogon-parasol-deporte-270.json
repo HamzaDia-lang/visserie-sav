@@ -1,0 +1,4594 @@
+{
+ "notice": "AA-2182505",
+ "titre": "HÖGÖN parasol déporté 270",
+ "sources": {
+  "cotes": "PDoc 2170580, 2170560, 2170561, 2170567, 2170593, 2175419, 2175420",
+  "montage": "notice AA-2182505-3"
+ },
+ "params": {
+  "L": 265,
+  "H": 243,
+  "P": 232
+ },
+ "calc": {},
+ "etapes": [
+  {
+   "titre": "Retirer les 3 vis à la jonction des deux mâts",
+   "notice": "étape 5"
+  },
+  {
+   "titre": "Soulever le mât du haut avec la toile",
+   "notice": "étape 4"
+  },
+  {
+   "titre": "Retirer les 4 grosses vis au pied du mât",
+   "notice": "étapes 3 et 2"
+  },
+  {
+   "titre": "Soulever le mât du bas",
+   "notice": "étape 2"
+  },
+  {
+   "titre": "Séparer les deux barres du pied",
+   "notice": "étape 1"
+  }
+ ],
+ "pieces": [
+  {
+   "cle": "bas",
+   "id": "pd-profil-bas",
+   "nom": "Barre du pied, dessous",
+   "forme": "profil",
+   "profil": {
+    "plan": "zy",
+    "ep": 90,
+    "points": [
+     [
+      -4.5,
+      0
+     ],
+     [
+      -2.0,
+      0
+     ],
+     [
+      -1.55,
+      0.5
+     ],
+     [
+      -1.55,
+      4.0
+     ],
+     [
+      -1.0,
+      4.5
+     ],
+     [
+      1.0,
+      4.5
+     ],
+     [
+      1.55,
+      4.0
+     ],
+     [
+      1.55,
+      0.5
+     ],
+     [
+      2.0,
+      0
+     ],
+     [
+      4.5,
+      0
+     ],
+     [
+      4.5,
+      0.3
+     ],
+     [
+      2.2,
+      0.3
+     ],
+     [
+      1.85,
+      0.7
+     ],
+     [
+      1.85,
+      4.2
+     ],
+     [
+      1.2,
+      4.5
+     ],
+     [
+      -1.2,
+      4.5
+     ],
+     [
+      -1.85,
+      4.2
+     ],
+     [
+      -1.85,
+      0.7
+     ],
+     [
+      -2.2,
+      0.3
+     ],
+     [
+      -4.5,
+      0.3
+     ]
+    ]
+   },
+   "pos": [
+    -100,
+    0,
+    0
+   ],
+   "teinte": false,
+   "couleur": "#E9E9E6",
+   "dans": [
+    "haut"
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "haut",
+   "id": "pd-profil-haut",
+   "nom": "Barre du pied, dessus",
+   "forme": "profil",
+   "profil": {
+    "plan": "xy",
+    "ep": 90,
+    "points": [
+     [
+      -4.5,
+      0
+     ],
+     [
+      -2.0,
+      0
+     ],
+     [
+      -1.55,
+      0.5
+     ],
+     [
+      -1.55,
+      4.0
+     ],
+     [
+      -1.0,
+      4.5
+     ],
+     [
+      1.0,
+      4.5
+     ],
+     [
+      1.55,
+      4.0
+     ],
+     [
+      1.55,
+      0.5
+     ],
+     [
+      2.0,
+      0
+     ],
+     [
+      4.5,
+      0
+     ],
+     [
+      4.5,
+      0.3
+     ],
+     [
+      2.2,
+      0.3
+     ],
+     [
+      1.85,
+      0.7
+     ],
+     [
+      1.85,
+      4.2
+     ],
+     [
+      1.2,
+      4.5
+     ],
+     [
+      -1.2,
+      4.5
+     ],
+     [
+      -1.85,
+      4.2
+     ],
+     [
+      -1.85,
+      0.7
+     ],
+     [
+      -2.2,
+      0.3
+     ],
+     [
+      -4.5,
+      0.3
+     ]
+    ]
+   },
+   "pos": [
+    -100,
+    0,
+    0
+   ],
+   "teinte": false,
+   "couleur": "#E9E9E6",
+   "dans": [
+    "bas"
+   ],
+   "demontage": {
+    "etape": 5,
+    "depl": [
+     0,
+     22,
+     0
+    ]
+   }
+  },
+  {
+   "cle": "mb",
+   "id": "pd-mat-bas",
+   "nom": "Mât du bas avec sa platine",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "boite",
+     "dims": [
+      16.5,
+      0.5,
+      3
+     ],
+     "pos": [
+      -100,
+      4.75,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      3,
+      0.5,
+      16.5
+     ],
+     "pos": [
+      -100,
+      4.75,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 4.9,
+     "droit": true,
+     "points": [
+      [
+       -100.0,
+       5,
+       0
+      ],
+      [
+       -103.65,
+       74.6,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      5.6,
+      1.2,
+      4.6
+     ],
+     "pos": [
+      -103.65,
+      74.0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      3
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      4.6,
+      10,
+      3.6
+     ],
+     "pos": [
+      -103.91,
+      79.6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      3
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.5,
+     "droit": true,
+     "points": [
+      [
+       -94.5,
+       5.2,
+       0.0
+      ],
+      [
+       -97.6,
+       8.2,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.5,
+     "droit": true,
+     "points": [
+      [
+       -105.5,
+       5.2,
+       0.0
+      ],
+      [
+       -102.4,
+       8.2,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.5,
+     "droit": true,
+     "points": [
+      [
+       -100.0,
+       5.2,
+       5.5
+      ],
+      [
+       -100.0,
+       8.2,
+       2.4
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 0.5,
+     "droit": true,
+     "points": [
+      [
+       -100.0,
+       5.2,
+       -5.5
+      ],
+      [
+       -100.0,
+       8.2,
+       -2.4
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    }
+   ],
+   "demontage": {
+    "etape": 4,
+    "depl": [
+     0,
+     28,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "cle": "mh",
+   "id": "pd-parasol",
+   "nom": "Mât du haut avec bras et toile",
+   "type": "assemblage",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 5.0,
+     "droit": true,
+     "points": [
+      [
+       -103.65,
+       74.6,
+       0
+      ],
+      [
+       -111.77,
+       229.6,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      8,
+      9,
+      5.6
+     ],
+     "pos": [
+      -108.07,
+      178,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      3
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      6.4,
+      12,
+      5.2
+     ],
+     "pos": [
+      -108.54,
+      168,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      3
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "cylindre",
+     "d": 2.2,
+     "len": 1.2,
+     "pos": [
+      -109.07,
+      178,
+      3.2
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "matiere": "plastique_gris"
+    },
+    {
+     "forme": "boite",
+     "dims": [
+      7,
+      6,
+      5.4
+     ],
+     "pos": [
+      -111.67,
+      227.6,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      3
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "droit": true,
+     "points": [
+      [
+       -111.58,
+       226,
+       0
+      ],
+      [
+       -52,
+       213,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 2.6,
+     "droit": true,
+     "points": [
+      [
+       -52,
+       213,
+       0
+      ],
+      [
+       25,
+       236,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 3.2,
+     "droit": true,
+     "points": [
+      [
+       -109.49,
+       186,
+       0
+      ],
+      [
+       -45,
+       200,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 2.6,
+     "droit": true,
+     "points": [
+      [
+       -45,
+       200,
+       0
+      ],
+      [
+       25,
+       207,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "droit": true,
+     "points": [
+      [
+       -52,
+       213,
+       0
+      ],
+      [
+       -45,
+       200,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.4,
+     "droit": true,
+     "points": [
+      [
+       25,
+       207,
+       0
+      ],
+      [
+       25,
+       236,
+       0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "droit": true,
+     "points": [
+      [
+       25,
+       235,
+       0
+      ],
+      [
+       154.0,
+       204.5,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.4,
+     "droit": true,
+     "points": [
+      [
+       25,
+       207,
+       0
+      ],
+      [
+       83.05,
+       219.95,
+       0.0
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       34.21,
+       240.36,
+       0.0
+      ],
+      [
+       29.61,
+       240.14,
+       7.98
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       38.82,
+       239.04,
+       0.0
+      ],
+      [
+       31.91,
+       238.71,
+       11.97
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       43.43,
+       237.71,
+       0.0
+      ],
+      [
+       34.21,
+       237.29,
+       15.96
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       48.04,
+       236.39,
+       0.0
+      ],
+      [
+       36.52,
+       235.86,
+       19.95
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       52.64,
+       235.07,
+       0.0
+      ],
+      [
+       38.82,
+       234.43,
+       23.94
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       57.25,
+       233.75,
+       0.0
+      ],
+      [
+       41.12,
+       233.0,
+       27.93
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       61.86,
+       232.43,
+       0.0
+      ],
+      [
+       43.43,
+       231.57,
+       31.92
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       66.46,
+       231.11,
+       0.0
+      ],
+      [
+       45.73,
+       230.14,
+       35.91
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       71.07,
+       229.79,
+       0.0
+      ],
+      [
+       48.04,
+       228.71,
+       39.9
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       75.68,
+       228.46,
+       0.0
+      ],
+      [
+       50.34,
+       227.29,
+       43.89
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       80.29,
+       227.14,
+       0.0
+      ],
+      [
+       52.64,
+       225.86,
+       47.88
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       84.89,
+       225.82,
+       0.0
+      ],
+      [
+       54.95,
+       224.43,
+       51.87
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       89.5,
+       224.5,
+       0.0
+      ],
+      [
+       57.25,
+       223.0,
+       55.86
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       94.11,
+       223.18,
+       0.0
+      ],
+      [
+       59.55,
+       221.57,
+       59.85
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       98.71,
+       221.86,
+       0.0
+      ],
+      [
+       61.86,
+       220.14,
+       63.84
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       103.32,
+       220.54,
+       0.0
+      ],
+      [
+       64.16,
+       218.71,
+       67.83
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       107.93,
+       219.21,
+       0.0
+      ],
+      [
+       66.46,
+       217.29,
+       71.82
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       112.54,
+       217.89,
+       0.0
+      ],
+      [
+       68.77,
+       215.86,
+       75.81
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       117.14,
+       216.57,
+       0.0
+      ],
+      [
+       71.07,
+       214.43,
+       79.8
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       121.75,
+       215.25,
+       0.0
+      ],
+      [
+       73.38,
+       213.0,
+       83.79
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       126.36,
+       213.93,
+       0.0
+      ],
+      [
+       75.68,
+       211.57,
+       87.78
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       130.96,
+       212.61,
+       0.0
+      ],
+      [
+       77.98,
+       210.14,
+       91.77
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       135.57,
+       211.29,
+       0.0
+      ],
+      [
+       80.29,
+       208.71,
+       95.76
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       140.18,
+       209.96,
+       0.0
+      ],
+      [
+       82.59,
+       207.29,
+       99.75
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       144.79,
+       208.64,
+       0.0
+      ],
+      [
+       84.89,
+       205.86,
+       103.74
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       149.39,
+       207.32,
+       0.0
+      ],
+      [
+       87.2,
+       204.43,
+       107.73
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       154.0,
+       206.0,
+       0.0
+      ],
+      [
+       89.5,
+       203.0,
+       111.72
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "droit": true,
+     "points": [
+      [
+       25,
+       235,
+       0
+      ],
+      [
+       89.5,
+       201.5,
+       111.72
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.4,
+     "droit": true,
+     "points": [
+      [
+       25,
+       207,
+       0
+      ],
+      [
+       54.03,
+       218.6,
+       50.27
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       29.61,
+       240.14,
+       7.98
+      ],
+      [
+       20.39,
+       239.93,
+       7.98
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       31.91,
+       238.71,
+       11.97
+      ],
+      [
+       18.09,
+       238.39,
+       11.97
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       34.21,
+       237.29,
+       15.96
+      ],
+      [
+       15.79,
+       236.86,
+       15.96
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       36.52,
+       235.86,
+       19.95
+      ],
+      [
+       13.48,
+       235.32,
+       19.95
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       38.82,
+       234.43,
+       23.94
+      ],
+      [
+       11.18,
+       233.79,
+       23.94
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       41.12,
+       233.0,
+       27.93
+      ],
+      [
+       8.88,
+       232.25,
+       27.93
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       43.43,
+       231.57,
+       31.92
+      ],
+      [
+       6.57,
+       230.71,
+       31.92
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       45.73,
+       230.14,
+       35.91
+      ],
+      [
+       4.27,
+       229.18,
+       35.91
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       48.04,
+       228.71,
+       39.9
+      ],
+      [
+       1.96,
+       227.64,
+       39.9
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       50.34,
+       227.29,
+       43.89
+      ],
+      [
+       -0.34,
+       226.11,
+       43.89
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       52.64,
+       225.86,
+       47.88
+      ],
+      [
+       -2.64,
+       224.57,
+       47.88
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       54.95,
+       224.43,
+       51.87
+      ],
+      [
+       -4.95,
+       223.04,
+       51.87
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       57.25,
+       223.0,
+       55.86
+      ],
+      [
+       -7.25,
+       221.5,
+       55.86
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       59.55,
+       221.57,
+       59.85
+      ],
+      [
+       -9.55,
+       219.96,
+       59.85
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       61.86,
+       220.14,
+       63.84
+      ],
+      [
+       -11.86,
+       218.43,
+       63.84
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       64.16,
+       218.71,
+       67.83
+      ],
+      [
+       -14.16,
+       216.89,
+       67.83
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       66.46,
+       217.29,
+       71.82
+      ],
+      [
+       -16.46,
+       215.36,
+       71.82
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       68.77,
+       215.86,
+       75.81
+      ],
+      [
+       -18.77,
+       213.82,
+       75.81
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       71.07,
+       214.43,
+       79.8
+      ],
+      [
+       -21.07,
+       212.29,
+       79.8
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       73.38,
+       213.0,
+       83.79
+      ],
+      [
+       -23.37,
+       210.75,
+       83.79
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       75.68,
+       211.57,
+       87.78
+      ],
+      [
+       -25.68,
+       209.21,
+       87.78
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       77.98,
+       210.14,
+       91.77
+      ],
+      [
+       -27.98,
+       207.68,
+       91.77
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       80.29,
+       208.71,
+       95.76
+      ],
+      [
+       -30.29,
+       206.14,
+       95.76
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       82.59,
+       207.29,
+       99.75
+      ],
+      [
+       -32.59,
+       204.61,
+       99.75
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       84.89,
+       205.86,
+       103.74
+      ],
+      [
+       -34.89,
+       203.07,
+       103.74
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       87.2,
+       204.43,
+       107.73
+      ],
+      [
+       -37.2,
+       201.54,
+       107.73
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       89.5,
+       203.0,
+       111.72
+      ],
+      [
+       -39.5,
+       200.0,
+       111.72
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "droit": true,
+     "points": [
+      [
+       25,
+       235,
+       0
+      ],
+      [
+       -39.5,
+       198.5,
+       111.72
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.4,
+     "droit": true,
+     "points": [
+      [
+       25,
+       207,
+       0
+      ],
+      [
+       -4.02,
+       217.25,
+       50.27
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       20.39,
+       239.93,
+       7.98
+      ],
+      [
+       15.79,
+       239.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       18.09,
+       238.39,
+       11.97
+      ],
+      [
+       11.18,
+       237.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       15.79,
+       236.86,
+       15.96
+      ],
+      [
+       6.57,
+       236.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       13.48,
+       235.32,
+       19.95
+      ],
+      [
+       1.96,
+       234.25,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       11.18,
+       233.79,
+       23.94
+      ],
+      [
+       -2.64,
+       232.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       8.88,
+       232.25,
+       27.93
+      ],
+      [
+       -7.25,
+       230.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       6.57,
+       230.71,
+       31.92
+      ],
+      [
+       -11.86,
+       229.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       4.27,
+       229.18,
+       35.91
+      ],
+      [
+       -16.46,
+       227.25,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       1.96,
+       227.64,
+       39.9
+      ],
+      [
+       -21.07,
+       225.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -0.34,
+       226.11,
+       43.89
+      ],
+      [
+       -25.68,
+       223.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -2.64,
+       224.57,
+       47.88
+      ],
+      [
+       -30.29,
+       222.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -4.95,
+       223.04,
+       51.87
+      ],
+      [
+       -34.89,
+       220.25,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -7.25,
+       221.5,
+       55.86
+      ],
+      [
+       -39.5,
+       218.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -9.55,
+       219.96,
+       59.85
+      ],
+      [
+       -44.11,
+       216.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -11.86,
+       218.43,
+       63.84
+      ],
+      [
+       -48.71,
+       215.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -14.16,
+       216.89,
+       67.83
+      ],
+      [
+       -53.32,
+       213.25,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -16.46,
+       215.36,
+       71.82
+      ],
+      [
+       -57.93,
+       211.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -18.77,
+       213.82,
+       75.81
+      ],
+      [
+       -62.54,
+       209.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -21.07,
+       212.29,
+       79.8
+      ],
+      [
+       -67.14,
+       208.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -23.37,
+       210.75,
+       83.79
+      ],
+      [
+       -71.75,
+       206.25,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -25.68,
+       209.21,
+       87.78
+      ],
+      [
+       -76.36,
+       204.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -27.98,
+       207.68,
+       91.77
+      ],
+      [
+       -80.96,
+       202.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -30.29,
+       206.14,
+       95.76
+      ],
+      [
+       -85.57,
+       201.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -32.59,
+       204.61,
+       99.75
+      ],
+      [
+       -90.18,
+       199.25,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -34.89,
+       203.07,
+       103.74
+      ],
+      [
+       -94.79,
+       197.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -37.2,
+       201.54,
+       107.73
+      ],
+      [
+       -99.39,
+       195.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -39.5,
+       200.0,
+       111.72
+      ],
+      [
+       -104.0,
+       194.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       15.79,
+       239.5,
+       0.0
+      ],
+      [
+       20.39,
+       239.93,
+       -7.98
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       11.18,
+       237.75,
+       0.0
+      ],
+      [
+       18.09,
+       238.39,
+       -11.97
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       6.57,
+       236.0,
+       0.0
+      ],
+      [
+       15.79,
+       236.86,
+       -15.96
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       1.96,
+       234.25,
+       0.0
+      ],
+      [
+       13.48,
+       235.32,
+       -19.95
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -2.64,
+       232.5,
+       0.0
+      ],
+      [
+       11.18,
+       233.79,
+       -23.94
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -7.25,
+       230.75,
+       0.0
+      ],
+      [
+       8.87,
+       232.25,
+       -27.93
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -11.86,
+       229.0,
+       0.0
+      ],
+      [
+       6.57,
+       230.71,
+       -31.92
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -16.46,
+       227.25,
+       0.0
+      ],
+      [
+       4.27,
+       229.18,
+       -35.91
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -21.07,
+       225.5,
+       0.0
+      ],
+      [
+       1.96,
+       227.64,
+       -39.9
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -25.68,
+       223.75,
+       0.0
+      ],
+      [
+       -0.34,
+       226.11,
+       -43.89
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -30.29,
+       222.0,
+       0.0
+      ],
+      [
+       -2.64,
+       224.57,
+       -47.88
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -34.89,
+       220.25,
+       0.0
+      ],
+      [
+       -4.95,
+       223.04,
+       -51.87
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -39.5,
+       218.5,
+       0.0
+      ],
+      [
+       -7.25,
+       221.5,
+       -55.86
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -44.11,
+       216.75,
+       0.0
+      ],
+      [
+       -9.55,
+       219.96,
+       -59.85
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -48.71,
+       215.0,
+       0.0
+      ],
+      [
+       -11.86,
+       218.43,
+       -63.84
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -53.32,
+       213.25,
+       0.0
+      ],
+      [
+       -14.16,
+       216.89,
+       -67.83
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -57.93,
+       211.5,
+       0.0
+      ],
+      [
+       -16.46,
+       215.36,
+       -71.82
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -62.54,
+       209.75,
+       0.0
+      ],
+      [
+       -18.77,
+       213.82,
+       -75.81
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -67.14,
+       208.0,
+       0.0
+      ],
+      [
+       -21.07,
+       212.29,
+       -79.8
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -71.75,
+       206.25,
+       0.0
+      ],
+      [
+       -23.38,
+       210.75,
+       -83.79
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -76.36,
+       204.5,
+       0.0
+      ],
+      [
+       -25.68,
+       209.21,
+       -87.78
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -80.96,
+       202.75,
+       0.0
+      ],
+      [
+       -27.98,
+       207.68,
+       -91.77
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -85.57,
+       201.0,
+       0.0
+      ],
+      [
+       -30.29,
+       206.14,
+       -95.76
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -90.18,
+       199.25,
+       0.0
+      ],
+      [
+       -32.59,
+       204.61,
+       -99.75
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -94.79,
+       197.5,
+       0.0
+      ],
+      [
+       -34.89,
+       203.07,
+       -103.74
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -99.39,
+       195.75,
+       0.0
+      ],
+      [
+       -37.2,
+       201.54,
+       -107.73
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -104.0,
+       194.0,
+       0.0
+      ],
+      [
+       -39.5,
+       200.0,
+       -111.72
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "droit": true,
+     "points": [
+      [
+       25,
+       235,
+       0
+      ],
+      [
+       -39.5,
+       198.5,
+       -111.72
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.4,
+     "droit": true,
+     "points": [
+      [
+       25,
+       207,
+       0
+      ],
+      [
+       -4.03,
+       217.25,
+       -50.27
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       20.39,
+       239.93,
+       -7.98
+      ],
+      [
+       29.61,
+       240.14,
+       -7.98
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       18.09,
+       238.39,
+       -11.97
+      ],
+      [
+       31.91,
+       238.71,
+       -11.97
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       15.79,
+       236.86,
+       -15.96
+      ],
+      [
+       34.21,
+       237.29,
+       -15.96
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       13.48,
+       235.32,
+       -19.95
+      ],
+      [
+       36.52,
+       235.86,
+       -19.95
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       11.18,
+       233.79,
+       -23.94
+      ],
+      [
+       38.82,
+       234.43,
+       -23.94
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       8.87,
+       232.25,
+       -27.93
+      ],
+      [
+       41.12,
+       233.0,
+       -27.93
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       6.57,
+       230.71,
+       -31.92
+      ],
+      [
+       43.43,
+       231.57,
+       -31.92
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       4.27,
+       229.18,
+       -35.91
+      ],
+      [
+       45.73,
+       230.14,
+       -35.91
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       1.96,
+       227.64,
+       -39.9
+      ],
+      [
+       48.04,
+       228.71,
+       -39.9
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -0.34,
+       226.11,
+       -43.89
+      ],
+      [
+       50.34,
+       227.29,
+       -43.89
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -2.64,
+       224.57,
+       -47.88
+      ],
+      [
+       52.64,
+       225.86,
+       -47.88
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -4.95,
+       223.04,
+       -51.87
+      ],
+      [
+       54.95,
+       224.43,
+       -51.87
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -7.25,
+       221.5,
+       -55.86
+      ],
+      [
+       57.25,
+       223.0,
+       -55.86
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -9.55,
+       219.96,
+       -59.85
+      ],
+      [
+       59.55,
+       221.57,
+       -59.85
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -11.86,
+       218.43,
+       -63.84
+      ],
+      [
+       61.86,
+       220.14,
+       -63.84
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -14.16,
+       216.89,
+       -67.83
+      ],
+      [
+       64.16,
+       218.71,
+       -67.83
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -16.46,
+       215.36,
+       -71.82
+      ],
+      [
+       66.46,
+       217.29,
+       -71.82
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -18.77,
+       213.82,
+       -75.81
+      ],
+      [
+       68.77,
+       215.86,
+       -75.81
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -21.07,
+       212.29,
+       -79.8
+      ],
+      [
+       71.07,
+       214.43,
+       -79.8
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -23.38,
+       210.75,
+       -83.79
+      ],
+      [
+       73.38,
+       213.0,
+       -83.79
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -25.68,
+       209.21,
+       -87.78
+      ],
+      [
+       75.68,
+       211.57,
+       -87.78
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -27.98,
+       207.68,
+       -91.77
+      ],
+      [
+       77.98,
+       210.14,
+       -91.77
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -30.29,
+       206.14,
+       -95.76
+      ],
+      [
+       80.29,
+       208.71,
+       -95.76
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -32.59,
+       204.61,
+       -99.75
+      ],
+      [
+       82.59,
+       207.29,
+       -99.75
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -34.89,
+       203.07,
+       -103.74
+      ],
+      [
+       84.89,
+       205.86,
+       -103.74
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -37.2,
+       201.54,
+       -107.73
+      ],
+      [
+       87.2,
+       204.43,
+       -107.73
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       -39.5,
+       200.0,
+       -111.72
+      ],
+      [
+       89.5,
+       203.0,
+       -111.72
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.6,
+     "droit": true,
+     "points": [
+      [
+       25,
+       235,
+       0
+      ],
+      [
+       89.5,
+       201.5,
+       -111.72
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 1.4,
+     "droit": true,
+     "points": [
+      [
+       25,
+       207,
+       0
+      ],
+      [
+       54.03,
+       218.6,
+       -50.27
+      ]
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       29.61,
+       240.14,
+       -7.98
+      ],
+      [
+       34.21,
+       240.36,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       31.91,
+       238.71,
+       -11.97
+      ],
+      [
+       38.82,
+       239.04,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       34.21,
+       237.29,
+       -15.96
+      ],
+      [
+       43.43,
+       237.71,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       36.52,
+       235.86,
+       -19.95
+      ],
+      [
+       48.04,
+       236.39,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       38.82,
+       234.43,
+       -23.94
+      ],
+      [
+       52.64,
+       235.07,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       41.12,
+       233.0,
+       -27.93
+      ],
+      [
+       57.25,
+       233.75,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       43.43,
+       231.57,
+       -31.92
+      ],
+      [
+       61.86,
+       232.43,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       45.73,
+       230.14,
+       -35.91
+      ],
+      [
+       66.46,
+       231.11,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       48.04,
+       228.71,
+       -39.9
+      ],
+      [
+       71.07,
+       229.79,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       50.34,
+       227.29,
+       -43.89
+      ],
+      [
+       75.68,
+       228.46,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       52.64,
+       225.86,
+       -47.88
+      ],
+      [
+       80.29,
+       227.14,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       54.95,
+       224.43,
+       -51.87
+      ],
+      [
+       84.89,
+       225.82,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       57.25,
+       223.0,
+       -55.86
+      ],
+      [
+       89.5,
+       224.5,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       59.55,
+       221.57,
+       -59.85
+      ],
+      [
+       94.11,
+       223.18,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       61.86,
+       220.14,
+       -63.84
+      ],
+      [
+       98.71,
+       221.86,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       64.16,
+       218.71,
+       -67.83
+      ],
+      [
+       103.32,
+       220.54,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       66.46,
+       217.29,
+       -71.82
+      ],
+      [
+       107.93,
+       219.21,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       68.77,
+       215.86,
+       -75.81
+      ],
+      [
+       112.54,
+       217.89,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       71.07,
+       214.43,
+       -79.8
+      ],
+      [
+       117.14,
+       216.57,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       73.38,
+       213.0,
+       -83.79
+      ],
+      [
+       121.75,
+       215.25,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       75.68,
+       211.57,
+       -87.78
+      ],
+      [
+       126.36,
+       213.93,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       77.98,
+       210.14,
+       -91.77
+      ],
+      [
+       130.96,
+       212.61,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       80.29,
+       208.71,
+       -95.76
+      ],
+      [
+       135.57,
+       211.29,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       82.59,
+       207.29,
+       -99.75
+      ],
+      [
+       140.18,
+       209.96,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       84.89,
+       205.86,
+       -103.74
+      ],
+      [
+       144.79,
+       208.64,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       87.2,
+       204.43,
+       -107.73
+      ],
+      [
+       149.39,
+       207.32,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "courbe",
+     "d": 5.4,
+     "droit": true,
+     "points": [
+      [
+       89.5,
+       203.0,
+       -111.72
+      ],
+      [
+       154.0,
+       206.0,
+       0.0
+      ]
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "cylindre",
+     "d": 13,
+     "len": 3,
+     "pos": [
+      25,
+      243,
+      0
+     ],
+     "matiere": "tissu",
+     "couleur": "#8B8A88"
+    },
+    {
+     "forme": "sphere",
+     "d": 6,
+     "pos": [
+      25,
+      245,
+      0
+     ],
+     "matiere": "plastique_blanc",
+     "couleur": "#E9E9E6"
+    }
+   ],
+   "demontage": {
+    "etape": 2,
+    "depl": [
+     0,
+     42,
+     0
+    ],
+    "echelle": 1,
+    "ligne": false
+   }
+  },
+  {
+   "id": "128960",
+   "nom": "Rondelle",
+   "type": "rondelle",
+   "d": 1.2,
+   "e": 0.15,
+   "pos": [
+    -106.41,
+    78.1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10050803",
+   "nom": "Vis M6 × 15",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -105.74,
+    78.1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 12,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "128960",
+   "nom": "Rondelle",
+   "type": "rondelle",
+   "d": 1.2,
+   "e": 0.15,
+   "pos": [
+    -106.52,
+    80.1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10050803",
+   "nom": "Vis M6 × 15",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -105.85,
+    80.1,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 12,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "128960",
+   "nom": "Rondelle",
+   "type": "rondelle",
+   "d": 1.2,
+   "e": 0.15,
+   "pos": [
+    -101.15,
+    76.1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 5,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10050803",
+   "nom": "Vis M6 × 15",
+   "type": "vis",
+   "len": 1.5,
+   "d": 0.6,
+   "tete": "euro",
+   "pos": [
+    -101.82,
+    76.1,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "demontage": {
+    "etape": 1,
+    "sortie": 12,
+    "depl": [
+     0,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "123617",
+   "nom": "Rondelle",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.16,
+   "pos": [
+    -93.5,
+    5.08,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     9,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10049263",
+   "nom": "Vis M8 × 16",
+   "type": "assemblage",
+   "pos": [
+    -93.5,
+    5.16,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.6,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.81,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     9,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "123617",
+   "nom": "Rondelle",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.16,
+   "pos": [
+    -106.5,
+    5.08,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     -9,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10049263",
+   "nom": "Vis M8 × 16",
+   "type": "assemblage",
+   "pos": [
+    -106.5,
+    5.16,
+    0.0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.6,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.81,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     -9,
+     0,
+     0
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "123617",
+   "nom": "Rondelle",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.16,
+   "pos": [
+    -100.0,
+    5.08,
+    6.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10049263",
+   "nom": "Vis M8 × 16",
+   "type": "assemblage",
+   "pos": [
+    -100.0,
+    5.16,
+    6.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.6,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.81,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     9
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "123617",
+   "nom": "Rondelle",
+   "type": "rondelle",
+   "d": 1.6,
+   "e": 0.16,
+   "pos": [
+    -100.0,
+    5.08,
+    -6.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 4,
+    "depl": [
+     0,
+     0,
+     -9
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "10049263",
+   "nom": "Vis M8 × 16",
+   "type": "assemblage",
+   "pos": [
+    -100.0,
+    5.16,
+    -6.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "cylindre",
+     "d": 1.3,
+     "len": 0.8,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.8,
+     "len": 1.6,
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "matiere": "acier",
+     "tourne": true
+    },
+    {
+     "forme": "cylindre",
+     "d": 0.65,
+     "len": 0.06,
+     "pos": [
+      0,
+      0.81,
+      0
+     ],
+     "matiere": "noir",
+     "tourne": true
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "sortie": 10,
+    "depl": [
+     0,
+     0,
+     -9
+    ],
+    "echelle": 4
+   }
+  },
+  {
+   "id": "100049",
+   "nom": "Grande clé hexagonale",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    -90,
+    0.6,
+    20
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 1.0,
+     "droit": true,
+     "points": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       10,
+       0,
+       0
+      ],
+      [
+       10,
+       0,
+       -3.5
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 3,
+    "echelle": 2
+   }
+  },
+  {
+   "id": "100092",
+   "nom": "Petite clé hexagonale 4 mm",
+   "type": "assemblage",
+   "outil": true,
+   "pos": [
+    -90,
+    0.6,
+    30
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "elements": [
+    {
+     "forme": "courbe",
+     "d": 0.5,
+     "droit": true,
+     "points": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       10,
+       0,
+       0
+      ],
+      [
+       10,
+       0,
+       -3.5
+      ]
+     ],
+     "matiere": "acier"
+    }
+   ],
+   "demontage": {
+    "etape": 1,
+    "echelle": 2
+   }
+  }
+ ]
+}
